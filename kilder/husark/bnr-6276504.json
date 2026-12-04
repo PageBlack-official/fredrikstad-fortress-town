@@ -1,0 +1,810 @@
+{
+ "id": "bnr-6276504",
+ "navn": "Heibergs gate 35 (enebolig)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1752 (HUS 12): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v5b, v5, v5c, v4, v4b, v4k, v5k, v7k, v7k2, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v5b",
+   "fasade": "fasaden mot SØ (Heibergs gate), apr. 2024, 8°, 19,1 m: hele fasaden; hvit liggende panel, to vinduer, rød tegl med takvindu; lest og målt",
+   "pano": "HAyZV_NiiCmO419MQ9Oc2g",
+   "dato": "apr. 2024",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (8° fra normalen, 19,1 m)"
+  },
+  {
+   "del": "v5",
+   "fasade": "samme, sep. 2026, 9°, 23,7 m: uendret (farge i dag), busker foran 1. etasje",
+   "pano": "wIzCEvDTvnlE1tX1-lLgXg",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (9° fra normalen, 23,7 m)"
+  },
+  {
+   "del": "v5c",
+   "fasade": "samme, apr. 2010, 13°, 19,2 m: da okergul panel og mørkt tak; samme to vinduer (huset er pusset opp mellom 2010 og 2024)",
+   "pano": "jpIxSQufxVmb4zZeMiVNzg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (13° fra normalen, 19,2 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "gavlen mot NØ, sep. 2026, 45°, 39 m: halvvalm (gavlen er klippet i toppen), to vinduer i gavlen; nedre del bak hekk",
+   "pano": "GoTr43IPcJ8jCfnpkrqM_Q",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (45° fra normalen, 39,4 m)"
+  },
+  {
+   "del": "v4b",
+   "fasade": "samme, apr. 2010, 51°, 29,7 m: motlys, bak trær",
+   "pano": "2cuWYMsfaLitIOLc-zCG6Q",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (51° fra normalen, 29,7 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "samme, apr. 2024 (kalkylen): samme som v4",
+   "pano": "49hV4vkZBUYqOXWNpmtPCg",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (36° fra normalen, 38,7 m)"
+  },
+  {
+   "del": "v5k",
+   "fasade": "fasaden mot SØ fra parkeringsplassen, apr. 2024, langt unna: ikke lesbar",
+   "pano": "k4zHmwfeADNOFnVp6muX4g",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (7° fra normalen, 64,7 m)"
+  },
+  {
+   "del": "v7k",
+   "fasade": "veggen mot NV fra Carsten Ankers gate, nov. 2020: bak trær, ikke lesbar",
+   "pano": "uvtVc8eWJqby49iJ4ma_xw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (11° fra normalen, 53,5 m)"
+  },
+  {
+   "del": "v7k2",
+   "fasade": "samme, apr. 2010, 60 m: bare et glimt",
+   "pano": "L3UtOp4QzX8fkY_-A4YNCA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (4° fra normalen, 60,9 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "veggen mot NV fra General Ohmes vei, okt. 2019: bak naboens hus og trær",
+   "pano": "tMBrXvbuXonONa4P0fQEhw",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (6° fra normalen, 68,1 m)"
+  }
+ ],
+ "maalt_mot": "v5b: hjørnene (u 0,06 og 11,1 = modellen 11,1) og foten (z 0,54 over kameraets bakke, trukket fra); takfoten 4,44 over foten. v4 bare skrått (45°): gavlvinduene plassert etter avstanden over takfoten (1,5 m), breddene fra v5b-vinduenes karm.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.19 m, p90 7.13 m, sikkerhet høy (tegnet_h 3.5 gir 2.0 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   240,
+   240,
+   234
+  ],
+  "vegg_merknad": "hvit liggende panel (apr. 2024 og sep. 2026; rå [187,189,183] i overskyet lys, samme som de hvite karmene). Okergul i apr. 2010",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite karmer og hjørnebord",
+  "tak": [
+   200,
+   120,
+   100
+  ],
+  "tak_merknad": "rød/oransje tegl, nylagt (v5b rå [159,105,95] ×1,27). Mørkt tak i 2010",
+  "takfot": 4.44,
+  "takfot_merknad": "målt i v5b apr. 2024",
+  "mone": 7.1,
+  "mone_merknad": "DOM p90",
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      278.23,
+      -250.02
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      285.72,
+      -241.86
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 5.77
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    281.85,
+    -253.36
+   ],
+   "hoyre": [
+    289.35,
+    -245.21
+   ],
+   "bilde": "v5b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.87,
+     "z": 1.61,
+     "b": 1.55,
+     "h": 1.15,
+     "merknad": "tofags vindu med overlys, hvit karm",
+     "usikker": "målt 1,80 × 1,21 med foring"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 8.2,
+     "z": 1.59,
+     "b": 1.55,
+     "h": 1.15,
+     "usikker": "målt 1,78 × 1,25 med foring"
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot innkjørselen",
+   "venstre": [
+    289.35,
+    -245.21
+   ],
+   "hoyre": [
+    282.94,
+    -239.3
+   ],
+   "bilde": "v4",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.96,
+     "z": 4.8,
+     "b": 0.8,
+     "h": 1.0,
+     "merknad": "gavlvindu (loft), hvit karm",
+     "usikker": "45° skrått, 39 m: bredden ikke målbar",
+     "z_merknad": "PAG-1831 24.11 (Fable-mottak 07:20, regel 44): z 5,95 -> 4,8. Med 5,95 sto toppen (6,95) over taklinja i gavlen (takfot 4,44, møne 7,1, DOM; bakken foran gavlen flat, DTM ±0,05 m). Høyden var ikke målbar i v4 (45° skrått, 39 m); begge loftsvinduene står nå i samme høyde med toppen under taket ved det venstre"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.87,
+     "z": 4.8,
+     "b": 0.8,
+     "h": 1.0,
+     "usikker": "45° skrått, 39 m",
+     "z_merknad": "PAG-1831 24.11 (Fable-mottak 07:20, regel 44): z 5,95 -> 4,8. Med 5,95 sto toppen (6,95) over taklinja i gavlen (takfot 4,44, møne 7,1, DOM; bakken foran gavlen flat, DTM ±0,05 m). Høyden var ikke målbar i v4 (45° skrått, 39 m); begge loftsvinduene står nå i samme høyde med toppen under taket ved det venstre"
+    }
+   ],
+   "lest_u": [
+    2.0,
+    6.0
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v5b apr. 2024 og v5 sep. 2026",
+  "listverk": "Street View v5b",
+  "tak": "Street View v5b apr. 2024",
+  "takfot": "Street View v5b, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 7.1 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.8 m; arket hadde 7.13 m",
+  "takform": "Street View v4 sep. 2026: gavlen mot NØ er klippet i toppen",
+  "vinduer_dorer": "Street View v5b apr. 2024; gavlvinduene v4 sep. 2026",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.25, 0.05]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: Street View v4 sep. 2026: gavlen mot NØ er klippet i toppen)"
+ },
+ "ukjent": [
+  "veggene mot NV (v3, v7): bak naboens hus og trær i alle panoramaer som er prøvd (okt. 2019, nov. 2020, apr. 2010)",
+  "gavlen mot SV: ingen panorama",
+  "inngangsdøra: ikke på gatefasaden",
+  "nedre del av gavlen mot NØ: bak hekk"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takvindu i takflaten mot gata (v5b)",
+   "hvorfor": "arket har ikke felt for det (sett i bildet, ikke tegnet)"
+  },
+  {
+   "hva": "halvvalm: gavlen mot NØ er klippet i toppen (v4); den andre enden ikke sett",
+   "hvorfor": "arket har ikke felt for det (sett i bildet, ikke tegnet)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "halvvalm",
+   "kilde": "Street View v4 sep. 2026: gavlen mot NØ er klippet i toppen",
+   "dato": "2026"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-6276504/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 7.1,
+   "takfot": 3.8
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 3.0,
+   "beste": {
+    "pano": "tMBrXvbuXonONa4P0fQEhw",
+    "dato": "10.2019",
+    "vinkel": 6,
+    "avstand": 68.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NØ",
+   "lengde": 8.7,
+   "beste": {
+    "pano": "49hV4vkZBUYqOXWNpmtPCg",
+    "dato": "04.2024",
+    "vinkel": 36,
+    "avstand": 38.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "SØ",
+   "lengde": 11.1,
+   "beste": {
+    "pano": "k4zHmwfeADNOFnVp6muX4g",
+    "dato": "04.2024",
+    "vinkel": 7,
+    "avstand": 64.7,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 7,
+   "vender": "NV",
+   "lengde": 5.3,
+   "beste": {
+    "pano": "uvtVc8eWJqby49iJ4ma_xw",
+    "dato": "11.2020",
+    "vinkel": 11,
+    "avstand": 53.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit liggende panel)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 3"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-6276504",
+   "p": [
+    [
+     279.0,
+     -243.54
+    ],
+    [
+     278.17,
+     -242.78
+    ],
+    [
+     280.05,
+     -240.75
+    ],
+    [
+     280.89,
+     -241.53
+    ],
+    [
+     282.94,
+     -239.3
+    ],
+    [
+     289.35,
+     -245.21
+    ],
+    [
+     281.85,
+     -253.36
+    ],
+    [
+     275.42,
+     -247.43
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    281.97,
+    -245.94,
+    9.87,
+    11.08,
+    -42.6
+   ],
+   "rf": 0.91,
+   "tk": [
+    [
+     283.07,
+     -246.32,
+     10.0,
+     12.0,
+     -42.6
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "tegnet_h": 3.5,
+   "tak2": [
+    [
+     [
+      279.0,
+      -243.54,
+      0.0
+     ],
+     [
+      278.17,
+      -242.78,
+      0.0
+     ],
+     [
+      279.11,
+      -241.77,
+      1.382
+     ],
+     [
+      280.95,
+      -243.46,
+      1.382
+     ]
+    ],
+    [
+     [
+      275.42,
+      -247.43,
+      0.0
+     ],
+     [
+      279.0,
+      -243.54,
+      0.0
+     ],
+     [
+      280.95,
+      -243.46,
+      1.382
+     ],
+     [
+      281.1,
+      -247.2,
+      4.024
+     ]
+    ],
+    [
+     [
+      281.85,
+      -253.36,
+      0.0
+     ],
+     [
+      275.42,
+      -247.43,
+      0.0
+     ],
+     [
+      281.1,
+      -247.2,
+      4.024
+     ],
+     [
+      281.12,
+      -247.21,
+      4.024
+     ],
+     [
+      281.6,
+      -247.19,
+      4.361
+     ]
+    ],
+    [
+     [
+      289.35,
+      -245.21,
+      0.0
+     ],
+     [
+      281.85,
+      -253.36,
+      0.0
+     ],
+     [
+      281.6,
+      -247.19,
+      4.361
+     ],
+     [
+      286.15,
+      -242.26,
+      4.361
+     ]
+    ],
+    [
+     [
+      280.89,
+      -241.53,
+      0.0
+     ],
+     [
+      282.94,
+      -239.3,
+      0.0
+     ],
+     [
+      286.15,
+      -242.26,
+      4.361
+     ],
+     [
+      281.6,
+      -247.19,
+      4.361
+     ],
+     [
+      281.12,
+      -247.21,
+      4.024
+     ]
+    ],
+    [
+     [
+      280.05,
+      -240.75,
+      0.0
+     ],
+     [
+      280.89,
+      -241.53,
+      0.0
+     ],
+     [
+      281.12,
+      -247.21,
+      4.024
+     ],
+     [
+      281.1,
+      -247.2,
+      4.024
+     ],
+     [
+      280.95,
+      -243.46,
+      1.382
+     ],
+     [
+      279.11,
+      -241.77,
+      1.382
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      282.94,
+      -239.3,
+      0.0
+     ],
+     [
+      286.15,
+      -242.26,
+      4.361
+     ]
+    ],
+    [
+     [
+      286.15,
+      -242.26,
+      4.361
+     ],
+     [
+      289.35,
+      -245.21,
+      0.0
+     ]
+    ],
+    [
+     [
+      278.17,
+      -242.78,
+      0.0
+     ],
+     [
+      279.11,
+      -241.77,
+      1.382
+     ]
+    ],
+    [
+     [
+      279.11,
+      -241.77,
+      1.382
+     ],
+     [
+      280.05,
+      -240.75,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     282.44,
+     -246.37,
+     7.51,
+     -132.6
+    ]
+   ],
+   "vind": [
+    [
+     288.77,
+     -245.84,
+     1.6,
+     -0.6772,
+     -0.7358,
+     0.7358,
+     -0.6772,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     285.6,
+     -249.29,
+     1.6,
+     -0.6772,
+     -0.7358,
+     0.7358,
+     -0.6772,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     282.43,
+     -252.73,
+     1.6,
+     -0.6772,
+     -0.7358,
+     0.7358,
+     -0.6772,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 6276504,
+     "uuid": "6725d1ed-4935-5f96-b625-8608562d0e01",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17860333"
+     ],
+     "matrikkelenheter": [
+      "17392812"
+     ]
+    }
+   ],
+   "bekreftet": true,
+   "th": 0.7,
+   "fasade_sv": {
+    "kilde": "Street View nov. 2024",
+    "sikkerhet": "middels",
+    "side": "SØ (gatefasade, ~23 m)",
+    "vegg": [
+     285.6,
+     -249.29
+    ],
+    "n": [
+     0.7358,
+     -0.6772
+    ],
+    "kamera": [
+     291.0,
+     -271.5
+    ],
+    "heading": 312.0,
+    "rader": [
+     3
+    ],
+    "dorer": 0
+   },
+   "arker": [
+    [
+     285.16,
+     -248.88,
+     4.92,
+     0.7358,
+     -0.6772,
+     2.4,
+     1.17
+    ]
+   ],
+   "vegg_kilde": "Street View 2024 (hvit liggende panel)",
+   "vegg_aar": 2024,
+   "karm_farge": "#f0f0ec",
+   "takform_lest": "valm"
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.25,
+   0.05
+  ],
+  "mone": 7.1,
+  "takfot": 3.8,
+  "ende_xy": [
+   [
+    278.23,
+    -250.02
+   ],
+   [
+    285.72,
+    -241.86
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "endringer": [
+  {
+   "dato": "2026-11-24",
+   "av": "Studio (PAG-1831)",
+   "hva": "gavl NØ: de to loftsvinduene senket fra z 5,95 til 4,8 (toppen stod over taklinja, regel 44, Fable-mottak 24.11 07:20). u, b, h og typen er som lest"
+  }
+ ]
+}

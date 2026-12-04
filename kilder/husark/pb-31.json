@@ -1,0 +1,352 @@
+{
+ "id": "pb-31",
+ "navn": "mørkt servicetelt (paviljong) i gårdsrommet ved Provianthuset, 2,9 × 6,6 m",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1762 (HUS 16): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "grunn": "PAG-1883: usett i Street View 2019+. Teltet står i gårdsrommet vest for bnr-193870325; alle panoramaer fra okt. 2019, nov. 2020 og mai 2024 står øst for 870325 eller på Laboratoriegata og ser rett i 870325s steinvegg (ark pb-31-1-b, 27,5 m). Aug. 2010 (RHR_5Cw 5,4 m, KN3FX 10,2 m) viser plassen uten telt. Brukerbildet CIHM0ogKEICAgICMirChRg (aug. 2019) gir nå et mai 2024-panorama et annet sted. Skråfoto 02.05.2024 N/Ø/S/V viser et mørkt telt med hvite kantlister og saltak, som arket. Ikke et hus; ingen fasade kan godkjennes."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "aug. 2010, 15°, 10,2 m: der omrisset ligger, står det ingenting; rutenettet ligger på gress, en parkert rød bil og et trehus i bakgrunnen ved steinbygningen (Provianthuset). Teltet fantes ikke da",
+   "pano": "KN3FXIBHu8ZP3wiqAASGgA",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste (15° fra normalen, 10,2 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "mai 2024 (kalkylens valg), 29°, 63 m, fra Toldbodgaten ved «104 Toldbodgaten»: plassen der omrisset ligger er tom i dette panoramaet (grus, folk, trær bak); teltet ses ikke",
+   "pano": "ihcpagm-DczlwzSvGTXNsw",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (29° fra normalen, 63,1 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Formen og fargen er lest i skråfoto 02.05.2024 (alle fire retninger) og ortofoto 2024.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.0 m, p90 2.78 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.2 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler; 50 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   49,
+   61,
+   72
+  ],
+  "vegg_merknad": "mørk grå/sort teltduk i skråfoto 02.05.2024 (W og N, i skygge og sol), tolket",
+  "listverk": [
+   210,
+   214,
+   216
+  ],
+  "listverk_merknad": "lyse kantlister langs møne, gavler og takfot i skråfoto 2024",
+  "tak": [
+   78,
+   90,
+   98
+  ],
+  "tak_merknad": "mørk blågrå teltduk i sol (skråfoto W 2024: 82/97/106), veggene i skygge 49/61/72",
+  "takfot": 2.2,
+  "takfot_merknad": "modellens h 2,2; DOM p90 2,78 på bare 4 piksler (lav sikkerhet), ikke lest"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 02.05.2024, tolket",
+  "listverk": "skråfoto 02.05.2024",
+  "tak": "skråfoto 02.05.2024 og ortofoto 2024",
+  "takfot": "modellens, ikke lest",
+  "takform": "saltak",
+  "vinduer_dorer": "usett"
+ },
+ "ukjent": [
+  "alle fire vegger: ikke i noe panorama med teltet (aug. 2010 før det sto der, mai 2024 sto det ikke der)",
+  "takfot og møne (DOM for få piksler)",
+  "åpninger"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-31 er et telt/paviljong, ikke et hus: det står i skråfoto 02.05.2024 og ortofoto 2024, men ikke i Street View aug. 2010 eller mai 2024",
+   "hvorfor": "midlertidig konstruksjon; om det skal stå i kartet, er Vegars/PAG-1738s valg"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 02.05.2024 (N, Ø, S, V): to takflater med møne langs den lange aksen og gavler i begge ender",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-31/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "11 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 6.6,
+   "beste": {
+    "pano": "ihcpagm-DczlwzSvGTXNsw",
+    "dato": "05.2024",
+    "vinkel": 29,
+    "avstand": 63.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-12-01",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "dom",
+    "kilde": "Vegar 01.12.2026 (mobilbilde 12:18 fra /lest, «Annet du har sett?»): skuret ved Provianthusets gavl sto som en 5,5 m høy plate (saltak med 3,3 m reis over 2,2 m",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 49/45/43",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 140/143/140",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-31",
+   "p": [
+    [
+     -192.81,
+     -136.91
+    ],
+    [
+     -190.19,
+     -135.63
+    ],
+    [
+     -187.66,
+     -141.73
+    ],
+    [
+     -190.38,
+     -142.27
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    -190.27,
+    -139.24,
+    6.6,
+    2.91,
+    -67.5
+   ],
+   "rf": 0.91,
+   "tk": [
+    [
+     -190.27,
+     -139.24,
+     6.6,
+     2.91,
+     -67.5
+    ]
+   ],
+   "tak": [
+    140,
+    143,
+    140
+   ],
+   "vegg": [
+    50,
+    47,
+    45
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -188.92,
+      -138.68,
+      3.289
+     ],
+     [
+      -191.49,
+      -139.82,
+      3.289
+     ],
+     [
+      -190.38,
+      -142.27,
+      0.597
+     ],
+     [
+      -187.66,
+      -141.73,
+      0.0
+     ]
+    ],
+    [
+     [
+      -191.49,
+      -139.82,
+      3.289
+     ],
+     [
+      -188.92,
+      -138.68,
+      3.289
+     ],
+     [
+      -190.19,
+      -135.63,
+      0.0
+     ],
+     [
+      -192.81,
+      -136.91,
+      0.097
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -192.81,
+      -136.91,
+      0.097
+     ],
+     [
+      -190.19,
+      -135.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      -188.92,
+      -138.68,
+      3.29
+     ],
+     [
+      -187.66,
+      -141.73,
+      0.0
+     ]
+    ],
+    [
+     [
+      -190.19,
+      -135.63,
+      0.0
+     ],
+     [
+      -188.92,
+      -138.68,
+      3.29
+     ]
+    ],
+    [
+     [
+      -187.66,
+      -141.73,
+      0.0
+     ],
+     [
+      -190.38,
+      -142.27,
+      0.597
+     ]
+    ],
+    [
+     [
+      -190.38,
+      -142.27,
+      0.597
+     ],
+     [
+      -191.49,
+      -139.82,
+      3.29
+     ]
+    ],
+    [
+     [
+      -191.49,
+      -139.82,
+      3.29
+     ],
+     [
+      -192.81,
+      -136.91,
+      0.097
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg og tak: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 317: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 140/143/140",
+   "tak_aar": 2026,
+   "vegg_kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 49/45/43",
+   "vegg_aar": 2026,
+   "th": 0.301,
+   "takakse": 1.8
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "pb-9",
+ "fasader": [
+  {
+   "vegg": 0,
+   "a": [
+    19.28,
+    195.04
+   ],
+   "b": [
+    22.88,
+    201.25
+   ],
+   "L": 7.18,
+   "bilde": "v0",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "form": "trapp",
+     "type": "stein",
+     "etasje": 0,
+     "u": 1.65,
+     "z": 0.51,
+     "b": 0.82,
+     "h": 0.51,
+     "trinn": 3,
+     "materiale": "stein",
+     "til": "dor",
+     "x": 22.05,
+     "y": 199.82,
+     "vinkel": 16
+    },
+    {
+     "vinkel": 22,
+     "form": "port",
+     "type": "bue",
+     "etasje": 1,
+     "u": 3.15,
+     "z": 0.3,
+     "b": 2.47,
+     "h": 3.36,
+     "x": 21.3,
+     "y": 198.52
+    }
+   ]
+  },
+  {
+   "vegg": 2,
+   "a": [
+    32.22,
+    195.84
+   ],
+   "b": [
+    28.62,
+    189.63
+   ],
+   "L": 7.18,
+   "bilde": "v2",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "vinkel": 1,
+     "form": "port",
+     "type": "bue",
+     "etasje": 1,
+     "u": 3.53,
+     "z": 0,
+     "b": 2.82,
+     "h": 2.75,
+     "x": 30.39,
+     "y": 192.68
+    }
+   ]
+  }
+ ],
+ "bilder": {
+  "v0": {
+   "bokser": 1,
+   "traff": 1,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "v1": {
+   "bokser": 3,
+   "traff": 0,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  },
+  "v2": {
+   "bokser": 1,
+   "traff": 1,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "v3": {
+   "bokser": 7,
+   "traff": 0,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  }
+ }
+}

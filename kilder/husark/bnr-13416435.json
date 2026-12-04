@@ -1,0 +1,1217 @@
+{
+ "id": "bnr-13416435",
+ "navn": "Bolighus, Bjarne Aas gate 1",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1960",
+  "grunn": "PAG-1960 (DØRER 3): Vestgavlen lest og stemmer i ark 1 (v8k). Ikke godkjent: fronton og balkong over inngangen og takvinduene er ikke uttrykt, og sørsida har hekken foran 1. etasje (uendret fra PAG-1889). | PAG-1889 (revisjon 6, 25.11): Rettet: veggfargen. Teglen er målt 1 : 0,80 : 0,69 i k11a nov. 2020 (hvitbalansert mot de hvite karmene), og nordveggen tegnes nå 128/100/88 mot fotoets 140/112/97. Det lyse beige Fable så, er papirtoningen i koden (src/01: smoothstep 380–600 m, huset ligger utenfor festningsbyen), ikke arkets farge; uten toningen tegnes teglen rødbrun. felt_kilde (entall) er slått sammen med felt_kilder. Mangler: hekken og muren mot Strandpromenaden står foran 1. etasje på sørsida i alle år (k3, k5, k7 2023–2024). Vestgavlen er ikke målt (2 + 2 vinduer og en dør ses i v8h). Fronton, balkonger og takvinduer er ikke uttrykt.",
+  "forrige": "PAG-1791: mangler vestgavlen (v8: 2 + 2 vinduer og en dør med trapp ses, ikke målt; modellen tegner den blank). Lest inn 23.11: nordsida i tre deler (østfløy, midtparti med hoveddør og trapp, vestfløy) med homografi i v1 og v9. Sørsida stemmer i modellbildet med øye 7 (promenaden ligger under kartets nullplan). Fronton, balkonger, takvinduer og den runde arken står i ikke_uttrykt; fargene kan ikke kontrolleres, fordi kartet tegner hus utenfor festningsbyen blekt",
+  "dato": "2026-11-27"
+ },
+ "lest_av": "Studio 22.11 (fork, verktoy/husark_maal.py på v5 og v8; fløyene v3/v7 målt i v5-bildet mot sine egne plan)",
+ "dokumentasjon": {
+  "sefrakId": "0106-0301-050",
+  "objektnavn": "BOLIGHUS, BJARNE AASGATE 1",
+  "feltregistrert": "FREDRIKSTAD 14-1-1994 ØYSTEIN HOLME\nSARPSBORG 19-7-1994 HANS A. JAKSJØ",
+  "etasjetall": "2",
+  "lengde_m": 12.5,
+  "bredde_m": 10.5,
+  "skorsteiner": 2,
+  "takform": "22 Helvalmtak",
+  "yttervegg": "22 Mur av teglstein",
+  "fasade": "10 Ingen kledning utenpå konstruksjonen",
+  "tidsangivelse": "191 Mellom årene 1900-1924",
+  "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+  "kjeller": "21 Ganghøyde. Rommet overdekket med trebjelker og tregolv",
+  "fredet": "nei (RA Freda bygninger, kilder/arkiv/<id>/ra-freda.json)",
+  "kulturminneplan": "ingen egen oppføring (kilder/arkiv/bnr-13416435/kulturminneplan.json)",
+  "gamle_foto": "ingen funnet (foto-sok.json)"
+ },
+ "kilder": [
+  {
+   "del": "v5",
+   "fasade": "risalitten mot sør (Strandpromenaden), med fløyene v3/v7 i samme bilde",
+   "pano": "nLQdHTQ16E9Fe-wYzwx1TQ",
+   "dato": "mai 2024",
+   "adresse": "Strandpromenaden",
+   "valgt_av": "verktoy/husark_bilde.py (0° fra normalen, 17,9 m)"
+  },
+  {
+   "del": "v8",
+   "fasade": "gavlen mot vest (Bjarne Aas gate), langt unna bak nabohuset",
+   "pano": "czqch0_Cq965Afv2YXokkw",
+   "dato": "mai 2024",
+   "adresse": "5 Bjarne Aas gate",
+   "valgt_av": "verktoy/husark_bilde.py (23°, 34,8 m); bare brukt til takfoten"
+  }
+ ],
+ "maalt_mot": "Sørsida i v5: veggen mellom ytterhjørnene 11,2 m i fløyplanet mot SEFRAK lengde 12,5 m og fotavtrykket (tre trinn à 4,2–4,5 m, risalitten 1,4–2,7 m fram). Hekken og muren mot promenaden skjuler foten i v5: foten er satt 3,05 m over kameraets bakke ut fra v8 (takfot 6,7 m over gata ved vestgavlen, v5-takfoten 9,75 over promenaden). Mønet: takets topp i v5 regnet tilbake 5,25 m (halve SEFRAK-bredden) bak fløyveggen. Målestokk: sørsida målt i fløy- og risalittplanene til ca. 12,45 m mot fotavtrykkets 12,9 m (faktor 1,04, innenfor Googles posisjonsfeil; målene står uskalert).",
+ "hus": {
+  "vegg": [
+   160,
+   134,
+   125
+  ],
+  "vegg_merknad": "rød teglmur uten puss. PAG-1889: median av teglflatene i k11a (nov. 2020, overskyet, 8,2 m, 1°) 135/108/93 og 144/116/100 med hvite karmer nøytrale (206/207/210) som hvitbalanse = 1 : 0,80 : 0,69; i sol (k5a, k1b mai 2024) 163/132/119 og 177/145/123, samme forhold. Modellbildet av nordveggen (skyggesida) tegnes 128/100/88 med denne verdien. Før: 146/121/112 (1 : 0,83 : 0,77, for blått)",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "listverk_merknad": "hvite vinduskarmer (lest med øyet i v5, samme hvit som husarkene før)",
+  "tak": [
+   182,
+   180,
+   165
+  ],
+  "tak_merknad": "lys grågrønn taktekking (median takflate v5 560,165–740,200); materialet ikke lest",
+  "takfot": 6.7,
+  "mone": 11.1,
+  "takform": {
+   "form": "valm"
+  },
+  "etasjer": 2
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "vestfløy sør",
+   "vender": "S, mot Strandpromenaden",
+   "venstre": [
+    -451.54,
+    252.18
+   ],
+   "hoyre": [
+    -447.1,
+    251.5
+   ],
+   "bilde": "v5",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.0,
+     "z": 4.56,
+     "b": 1.15,
+     "h": 1.25,
+     "usikker": "målt i v5 mot fløyplanet, z fra satt fot"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.04,
+     "z": 1.33,
+     "b": 1.19,
+     "h": 1.63,
+     "usikker": "som over"
+    }
+   ]
+  },
+  {
+   "navn": "risalitt",
+   "vender": "S, mot Strandpromenaden",
+   "venstre": [
+    -447.42,
+    249.42
+   ],
+   "hoyre": [
+    -443.25,
+    248.78
+   ],
+   "bilde": "v5",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 2.44,
+     "z": 0.65,
+     "b": 1.11,
+     "h": 2.39,
+     "merknad": "tofløyet glassdør med trapp ned til hagen (trappa bak hekken); typen tofloyet_overlys passer ikke (overlys ikke sett)",
+     "usikker": "foten satt"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.11,
+     "z": 1.37,
+     "b": 0.46,
+     "h": 1.67,
+     "merknad": "smalt vindu ved døra"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.74,
+     "z": 1.37,
+     "b": 0.51,
+     "h": 1.67,
+     "merknad": "smalt vindu ved døra"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.38,
+     "z": 3.93,
+     "b": 1.86,
+     "h": 1.21,
+     "merknad": "balkongdør/vindusgruppe bak balkongen over inngangen"
+    }
+   ]
+  },
+  {
+   "navn": "østfløy sør",
+   "vender": "S, mot Strandpromenaden",
+   "venstre": [
+    -442.93,
+    250.83
+   ],
+   "hoyre": [
+    -438.65,
+    250.18
+   ],
+   "bilde": "v5",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.08,
+     "z": 4.56,
+     "b": 1.28,
+     "h": 1.26,
+     "usikker": "målt i v5 mot fløyplanet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.13,
+     "z": 1.33,
+     "b": 1.27,
+     "h": 1.69,
+     "usikker": "som over"
+    }
+   ]
+  },
+  {
+   "navn": "østfløy nord",
+   "vender": "N, mot Bjarne Aas gate",
+   "venstre": [
+    -437.0,
+    260.95
+   ],
+   "hoyre": [
+    -442.17,
+    261.74
+   ],
+   "bilde": "v1",
+   "merknad": "målt 23.11 (PAG-1791) med homografi fra veggens fire hjørner (homo.py, L = omrisset, H = takfot 6,7 over gata) i v1 (mai 2024, pano -k-bWkM3raHSfFB9kuS09Q): LB 525,510; LT 525,227; RT 775,195; RB 775,540. Foten står bak hekken",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.77,
+     "z": 4.38,
+     "b": 1.29,
+     "h": 1.41,
+     "usikker": "foten bak hekken, ±0,4 i høyden"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.77,
+     "z": 1.92,
+     "b": 1.42,
+     "h": 0.75,
+     "usikker": "som over"
+    }
+   ]
+  },
+  {
+   "navn": "midtparti nord",
+   "vender": "N, mot Bjarne Aas gate (trukket inn ca. 1 m)",
+   "venstre": [
+    -442.3,
+    260.88
+   ],
+   "hoyre": [
+    -444.83,
+    261.26
+   ],
+   "bilde": "v1",
+   "merknad": "målt 23.11 (PAG-1791) med homografi fra veggens fire hjørner (homo.py, L = omrisset, H = takfot 6,7 over gata) i v1: LB 765,600; LT 765,205; RT 1000,195; RB 1000,605. Inngangen med balkong over",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 0.34,
+     "z": 4.03,
+     "b": 0.4,
+     "h": 1.1,
+     "merknad": "smalt vindu ved balkongdøra"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.06,
+     "z": 3.71,
+     "b": 0.6,
+     "h": 1.47,
+     "merknad": "balkongdør med ruter"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.83,
+     "z": 4.11,
+     "b": 0.5,
+     "h": 1.12,
+     "merknad": "smalt vindu ved balkongdøra"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 1.4,
+     "z": 0.79,
+     "b": 1.57,
+     "h": 2.49,
+     "farge": [
+      62,
+      40,
+      34
+     ],
+     "merknad": "mørkebrun tofløyet hoveddør med fyllinger"
+    },
+    {
+     "form": "trapp",
+     "u": 1.4,
+     "z": 0.79,
+     "b": 2.4,
+     "dyp": 1.1,
+     "trinn": 3,
+     "farge": [
+      150,
+      146,
+      140
+     ],
+     "merknad": "steintrapp i tre trinn foran hoveddøra (v1)",
+     "usikker": "bredde og dybde lest med øyet"
+    }
+   ]
+  },
+  {
+   "navn": "vestfløy nord",
+   "vender": "N, mot Bjarne Aas gate",
+   "venstre": [
+    -444.67,
+    262.29
+   ],
+   "hoyre": [
+    -449.87,
+    263.08
+   ],
+   "bilde": "v9",
+   "merknad": "målt 23.11 (PAG-1791) med homografi fra veggens fire hjørner (homo.py, L = omrisset, H = takfot 6,7 over gata) i v9 (mai 2024, pano IJzWUOktme6bHPPeKaFylA): LB 572,560; LT 572,250; RT 772,190; RB 784,610",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.52,
+     "z": 4.62,
+     "b": 1.34,
+     "h": 1.24
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.51,
+     "z": 2.63,
+     "b": 1.37,
+     "h": 0.6,
+     "merknad": "lavt liggende vindu"
+    }
+   ]
+  },
+  {
+   "navn": "vestgavl",
+   "bilde": "v8h",
+   "venstre": [
+    -449.87,
+    263.08
+   ],
+   "hoyre": [
+    -451.54,
+    252.18
+   ],
+   "lengde": 11.03,
+   "lest_u": [
+    0,
+    11.03
+   ],
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.99,
+     "z": 4.28,
+     "b": 1.31,
+     "h": 1.72,
+     "usikker": "lest i v8h (mai 2024, czqch0, ca. 16–20 m, 50° på gavlen) med ståstedet regnet fra de to gavlhjørnene (Googles posisjon 20 m feil); u fra strålen mot veggplanet (±0,3), z skalert fra takfoten 6,7 (±0,3)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.89,
+     "z": 4.18,
+     "b": 1.31,
+     "h": 1.72,
+     "usikker": "lest i v8h (mai 2024, czqch0, ca. 16–20 m, 50° på gavlen) med ståstedet regnet fra de to gavlhjørnene (Googles posisjon 20 m feil); u fra strålen mot veggplanet (±0,3), z skalert fra takfoten 6,7 (±0,3)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.91,
+     "z": 0.75,
+     "b": 1.31,
+     "h": 1.62,
+     "usikker": "lest i v8h (mai 2024, czqch0, ca. 16–20 m, 50° på gavlen) med ståstedet regnet fra de to gavlhjørnene (Googles posisjon 20 m feil); u fra strålen mot veggplanet (±0,3), z skalert fra takfoten 6,7 (±0,3)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.76,
+     "z": 0.64,
+     "b": 1.3,
+     "h": 1.65,
+     "usikker": "lest i v8h (mai 2024, czqch0, ca. 16–20 m, 50° på gavlen) med ståstedet regnet fra de to gavlhjørnene (Googles posisjon 20 m feil); u fra strålen mot veggplanet (±0,3), z skalert fra takfoten 6,7 (±0,3)"
+    }
+   ],
+   "merknad": "PAG-1960: vestgavlen (kalkylens V 11,0) mot naboen. To vinduer i hver etasje, hvite karmer, rød tegl. Under ca. 1,5 m står plankegjerdet og hekken foran i alle år; ingen dør ses over gjerdet. Skråfoto 2024 mot Ø viser en mørk dør nede i nordre ende (u ca. 1–2): den er ikke ført inn, fordi den ikke ses i Street View og skråfotoets mål er for usikre (se ikke_uttrykt)."
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "risalitten med trekantgavl (fronton) og balkong over inngangen",
+   "hvorfor": "husarket har ikke fronton eller balkong som felt; risalittens gesims ligger lavere enn fløyenes takfot"
+  },
+  {
+   "hva": "takvinduene og arken med rundt vindu på vestsida (v8)",
+   "hvorfor": "lest bare på avstand, ikke målt"
+  },
+  {
+   "hva": "to piper",
+   "hvorfor": "SEFRAK 2 skorsteiner, ses i v5; pipe er ikke felt i husarket"
+  },
+  {
+   "hva": "balkongen med jernrekkverk over hoveddøra (nord)",
+   "hvorfor": "husarket har ikke balkong som form"
+  },
+  {
+   "hva": "kjellervindu nederst på vestfløyens nordvegg (v9, z ca. −0,4)",
+   "hvorfor": "står delvis under gatenivå; kjellervindu er ikke en vindustype"
+  },
+  {
+   "hva": "kontrollbildet mot sør (v3h, v5h, v7h)",
+   "hvorfor": "Strandpromenaden ligger ca. 3 m under kartets nullplan (bakke −3,0 til −4,3), så gatekameraet i øye 2,5 tegner ingenting. Modellbildet er laget med øye 7 og pitch 84 (r-…-o7)"
+  },
+  {
+   "hva": "fargene i kontrollarket",
+   "hvorfor": "huset ligger utenfor festningsbyen, og kartet tegner hus der bleke. Rød tegl og grønngrått tak blir lys mauve og beige i modellbildet; det er tegnestilen, ikke arkets farge"
+  },
+  {
+   "hva": "papirtoningen",
+   "hvorfor": "kartet toner husene utenfor ca. 380 m mot papirhvitt (src/01_etterbehandling.js), så teglen ser lys beige ut i kartet uansett arkets farge. Det er kode, ikke husark (PAG-1889)"
+  },
+  {
+   "hva": "mulig dør nede i nordre ende av vestgavlen (skråfoto 2024 mot Ø, mørk, rundbuet), og vinduenes form i skråfotoet (det venstre øvre ser smalere ut)",
+   "hvorfor": "PAG-1960: bak plankegjerdet og hekken i alle Street View-år (2009–2024, 9 skudd); skråfotoet gir ikke mål nok til å føre den inn uten å gjette"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "sokkel",
+   "hvorfor": "hekken og muren mot promenaden skjuler foten i v5"
+  },
+  {
+   "felt": "takmaterialet",
+   "hvorfor": "SEFRAK oppgir ikke taktekking; fotoet viser bare fargen"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana/NB 0 treff"
+  },
+  {
+   "felt": "vestgavlen (v8)",
+   "hvorfor": "ikke lest 23.11: fra 35 m og 23° ses 2 + 2 vinduer på den sørlige delen, og i v9 en dør med trapp og lykt i nordenden; ikke målt, modellen tegner veggen blank"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "omriss",
+   "tak",
+   "takform",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "ukjent",
+    "kilde": "grunndata"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (rød/brun tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-13416435",
+   "p": [
+    [
+     -442.3,
+     260.88
+    ],
+    [
+     -442.17,
+     261.74
+    ],
+    [
+     -437.0,
+     260.95
+    ],
+    [
+     -438.65,
+     250.18
+    ],
+    [
+     -442.93,
+     250.83
+    ],
+    [
+     -443.25,
+     248.78
+    ],
+    [
+     -447.42,
+     249.42
+    ],
+    [
+     -447.1,
+     251.5
+    ],
+    [
+     -451.54,
+     252.18
+    ],
+    [
+     -449.87,
+     263.08
+    ],
+    [
+     -444.67,
+     262.29
+    ],
+    [
+     -444.83,
+     261.26
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -444.42,
+    255.57,
+    13.05,
+    13.21,
+    -8.7
+   ],
+   "rf": 0.87,
+   "tk": [
+    [
+     -443.82,
+     256.39,
+     14.0,
+     11.0,
+     -8.7
+    ]
+   ],
+   "tak": null,
+   "vegg": [
+    176,
+    74,
+    62
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 0,
+   "sk": [
+    [
+     [
+      -442.92,
+      250.85,
+      0.0
+     ],
+     [
+      -444.65,
+      253.25,
+      2.1
+     ],
+     [
+      -445.0,
+      251.18,
+      2.11
+     ],
+     [
+      -443.27,
+      248.71,
+      0.0
+     ]
+    ],
+    [
+     [
+      -438.65,
+      250.16,
+      0.0
+     ],
+     [
+      -442.18,
+      255.01,
+      4.22
+     ],
+     [
+      -444.65,
+      253.25,
+      2.1
+     ],
+     [
+      -442.92,
+      250.85,
+      0.0
+     ]
+    ],
+    [
+     [
+      -437.0,
+      260.96,
+      0.0
+     ],
+     [
+      -439.96,
+      258.78,
+      2.6
+     ],
+     [
+      -440.1,
+      257.83,
+      2.59
+     ],
+     [
+      -442.81,
+      255.89,
+      4.98
+     ],
+     [
+      -442.18,
+      255.03,
+      4.22
+     ],
+     [
+      -442.18,
+      255.01,
+      4.22
+     ],
+     [
+      -438.65,
+      250.16,
+      0.0
+     ]
+    ],
+    [
+     [
+      -442.18,
+      261.74,
+      0.0
+     ],
+     [
+      -439.96,
+      258.78,
+      2.6
+     ],
+     [
+      -437.0,
+      260.96,
+      0.0
+     ]
+    ],
+    [
+     [
+      -442.3,
+      260.85,
+      0.0
+     ],
+     [
+      -440.1,
+      257.83,
+      2.59
+     ],
+     [
+      -439.96,
+      258.78,
+      2.6
+     ],
+     [
+      -442.18,
+      261.74,
+      0.0
+     ]
+    ],
+    [
+     [
+      -444.8,
+      261.29,
+      0.0
+     ],
+     [
+      -447.76,
+      259.07,
+      2.7
+     ],
+     [
+      -445.82,
+      256.38,
+      5.01
+     ],
+     [
+      -442.81,
+      255.89,
+      4.98
+     ],
+     [
+      -440.1,
+      257.83,
+      2.59
+     ],
+     [
+      -442.3,
+      260.85,
+      0.0
+     ]
+    ],
+    [
+     [
+      -444.69,
+      262.3,
+      0.0
+     ],
+     [
+      -447.63,
+      260.03,
+      2.68
+     ],
+     [
+      -447.76,
+      259.07,
+      2.7
+     ],
+     [
+      -444.8,
+      261.29,
+      0.0
+     ]
+    ],
+    [
+     [
+      -449.88,
+      263.07,
+      0.0
+     ],
+     [
+      -447.63,
+      260.03,
+      2.68
+     ],
+     [
+      -444.69,
+      262.3,
+      0.0
+     ]
+    ],
+    [
+     [
+      -451.53,
+      252.17,
+      0.0
+     ],
+     [
+      -445.82,
+      256.38,
+      5.01
+     ],
+     [
+      -447.76,
+      259.07,
+      2.7
+     ],
+     [
+      -447.63,
+      260.03,
+      2.68
+     ],
+     [
+      -449.88,
+      263.07,
+      0.0
+     ]
+    ],
+    [
+     [
+      -447.08,
+      251.5,
+      0.0
+     ],
+     [
+      -442.18,
+      255.03,
+      4.22
+     ],
+     [
+      -442.81,
+      255.89,
+      4.98
+     ],
+     [
+      -445.82,
+      256.38,
+      5.01
+     ],
+     [
+      -451.53,
+      252.17,
+      0.0
+     ]
+    ],
+    [
+     [
+      -447.43,
+      249.49,
+      0.0
+     ],
+     [
+      -445.0,
+      251.18,
+      2.11
+     ],
+     [
+      -444.65,
+      253.25,
+      2.1
+     ],
+     [
+      -442.18,
+      255.01,
+      4.22
+     ],
+     [
+      -442.18,
+      255.03,
+      4.22
+     ],
+     [
+      -447.08,
+      251.5,
+      0.0
+     ]
+    ],
+    [
+     [
+      -443.27,
+      248.71,
+      0.0
+     ],
+     [
+      -445.0,
+      251.18,
+      2.11
+     ],
+     [
+      -447.43,
+      249.49,
+      0.0
+     ]
+    ]
+   ],
+   "tak2": [
+    [
+     [
+      -442.3,
+      260.88,
+      0.0
+     ],
+     [
+      -442.17,
+      261.74,
+      0.0
+     ],
+     [
+      -439.59,
+      261.35,
+      2.615
+     ],
+     [
+      -440.11,
+      257.9,
+      2.615
+     ]
+    ],
+    [
+     [
+      -444.83,
+      261.26,
+      0.0
+     ],
+     [
+      -442.3,
+      260.88,
+      0.0
+     ],
+     [
+      -440.11,
+      257.9,
+      2.615
+     ],
+     [
+      -442.83,
+      255.9,
+      5.0
+     ],
+     [
+      -445.84,
+      256.36,
+      4.999
+     ],
+     [
+      -447.82,
+      259.06,
+      2.63
+     ]
+    ],
+    [
+     [
+      -444.67,
+      262.29,
+      0.0
+     ],
+     [
+      -444.83,
+      261.26,
+      0.0
+     ],
+     [
+      -447.82,
+      259.06,
+      2.63
+     ],
+     [
+      -447.27,
+      262.68,
+      2.631
+     ]
+    ],
+    [
+     [
+      -451.54,
+      252.18,
+      0.0
+     ],
+     [
+      -449.87,
+      263.08,
+      0.0
+     ],
+     [
+      -447.27,
+      262.68,
+      2.631
+     ],
+     [
+      -447.82,
+      259.06,
+      2.63
+     ],
+     [
+      -445.84,
+      256.36,
+      4.999
+     ]
+    ],
+    [
+     [
+      -447.1,
+      251.5,
+      0.0
+     ],
+     [
+      -451.54,
+      252.18,
+      0.0
+     ],
+     [
+      -445.84,
+      256.36,
+      4.999
+     ],
+     [
+      -442.83,
+      255.9,
+      5.0
+     ],
+     [
+      -442.23,
+      255.08,
+      4.279
+     ]
+    ],
+    [
+     [
+      -447.42,
+      249.42,
+      0.0
+     ],
+     [
+      -447.1,
+      251.5,
+      0.0
+     ],
+     [
+      -442.23,
+      255.08,
+      4.279
+     ],
+     [
+      -442.23,
+      255.05,
+      4.279
+     ],
+     [
+      -444.7,
+      253.24,
+      2.11
+     ],
+     [
+      -445.33,
+      249.1,
+      2.11
+     ]
+    ],
+    [
+     [
+      -442.93,
+      250.83,
+      0.0
+     ],
+     [
+      -443.25,
+      248.78,
+      0.0
+     ],
+     [
+      -445.33,
+      249.1,
+      2.11
+     ],
+     [
+      -444.7,
+      253.24,
+      2.11
+     ]
+    ],
+    [
+     [
+      -438.65,
+      250.18,
+      0.0
+     ],
+     [
+      -442.93,
+      250.83,
+      0.0
+     ],
+     [
+      -444.7,
+      253.24,
+      2.11
+     ],
+     [
+      -442.23,
+      255.05,
+      4.279
+     ]
+    ],
+    [
+     [
+      -437.0,
+      260.95,
+      0.0
+     ],
+     [
+      -438.65,
+      250.18,
+      0.0
+     ],
+     [
+      -442.23,
+      255.05,
+      4.279
+     ],
+     [
+      -442.23,
+      255.08,
+      4.279
+     ],
+     [
+      -442.83,
+      255.9,
+      5.0
+     ],
+     [
+      -440.11,
+      257.9,
+      2.615
+     ],
+     [
+      -439.59,
+      261.35,
+      2.615
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -449.87,
+      263.08,
+      0.0
+     ],
+     [
+      -447.27,
+      262.68,
+      2.631
+     ]
+    ],
+    [
+     [
+      -447.27,
+      262.68,
+      2.631
+     ],
+     [
+      -444.67,
+      262.29,
+      0.0
+     ]
+    ],
+    [
+     [
+      -443.25,
+      248.78,
+      0.0
+     ],
+     [
+      -445.33,
+      249.1,
+      2.11
+     ]
+    ],
+    [
+     [
+      -445.33,
+      249.1,
+      2.11
+     ],
+     [
+      -447.42,
+      249.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      -442.17,
+      261.74,
+      0.0
+     ],
+     [
+      -439.59,
+      261.35,
+      2.615
+     ]
+    ],
+    [
+     [
+      -439.59,
+      261.35,
+      2.615
+     ],
+     [
+      -437.0,
+      260.95,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 13416435,
+     "uuid": "953a3afe-e884-5f7d-a88c-d176ecbf938b",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17854169"
+     ],
+     "matrikkelenheter": [
+      "17385273"
+     ]
+    }
+   ],
+   "veggs": null,
+   "vegg_kilde": "Street View 2024 (rød/brun tegl)",
+   "vegg_aar": 2024
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View n3 nov. 2020 (overskyet, solfri gavl mot Cicignongata): tegl 141/114/100 (median, felt mellom vinduene). Arkets 140/112/97 ble tegnet 123/91/68 (for lite blått, oransjebrun). Rettet i PAG-1968 (DØRER 5, del B) i tre runder: 140/116/120 → 121/95/106, 158/135/117 → 138/114/86, 160/134/125 → 140/112/101. Tidligere: k11a nov. 2020 (PAG-1889)",
+  "listverk": "Street View mai 2024 v5, lest med øyet",
+  "tak": "Street View mai 2024 v5, median (560,165,740,200)",
+  "takfot": "Street View v8 (vestgavlen 6,7 m fra gata til takfoten) og v5 (9,75 m over promenaden), usikker ±0,5 m",
+  "mone": "Street View v5, takets topp regnet tilbake halve SEFRAK-bredden (5,25 m), usikker ±0,7 m",
+  "takform": "SEFRAK 0106-0301-050 takform 22 Helvalmtak; ses i v5 og v8",
+  "etasjer": "SEFRAK etasjetall 2; to vindusrader i v5",
+  "vestgavl": "Street View v8h mai 2024 (ståsted rettet), kontroll skråfoto 2024 mot Ø (PAG-1960)"
+ }
+}

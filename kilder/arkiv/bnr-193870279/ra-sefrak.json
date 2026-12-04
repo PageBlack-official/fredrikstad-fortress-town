@@ -1,0 +1,122 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.949881477350432,59.2010757585676,10.953131841094033,59.202431236960635",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "kilder/arkiv/_sefrak-kodeliste.json (SOSI produktspesifikasjon 20160503)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": "116956-7",
+    "bredde": null,
+    "bygningsendring": null,
+    "bygningsnummer": 193870279,
+    "bygningstype": "311",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "44",
+    "feltregistrert": "SARPSBORG 20-12-1995 E.S. MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "271",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "21",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": null,
+    "lokaltNavn": null,
+    "objektnavn": "TØIHUSET, TØIHUSGT. 41",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-271",
+    "takform": "22",
+    "taktekking": null,
+    "tidsangivelse": "174",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "17"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-271",
+    "objektnavn": "TØIHUSET, TØIHUSGT. 41",
+    "feltregistrert": "SARPSBORG 20-12-1995 E.S. MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": null,
+    "bredde_m": null,
+    "takform": {
+     "kode": "22",
+     "betyr": "Helvalmtak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "17",
+     "betyr": "Bindingsverk"
+    },
+    "fasade": {
+     "kode": "44",
+     "betyr": "Keramiske fliser, teglstein mv."
+    },
+    "tidsangivelse": {
+     "kode": "174",
+     "betyr": "Mellom årene 1775-1799"
+    },
+    "kjeller": {
+     "kode": "21",
+     "betyr": "Ganghøyde. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "311"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 13.5,
+   "sefrakId": "0106-1105-313",
+   "objektnavn": "LAGERBYGNING, TØIHUSGT. VED KIRKEN",
+   "bygningsnummer": 193868576
+  },
+  {
+   "avstand_m": 16.2,
+   "sefrakId": "0106-1105-272",
+   "objektnavn": "LYSTHUS, LABORATORIEGT. 102 (MYNSTERHUSET)",
+   "bygningsnummer": 193870287
+  },
+  {
+   "avstand_m": 25.5,
+   "sefrakId": "0106-1105-270",
+   "objektnavn": "BAKERIBYGNINGEN",
+   "bygningsnummer": 193870295
+  },
+  {
+   "avstand_m": 25.6,
+   "sefrakId": "0106-1105-279",
+   "objektnavn": "EKDERSERHUSET, KIRKEGT. 24 (RIDEHUSET)",
+   "bygningsnummer": 193867510
+  },
+  {
+   "avstand_m": 34.8,
+   "sefrakId": "0106-1105-029",
+   "objektnavn": "GARASJE, VOLDGT. 1",
+   "bygningsnummer": 193870201
+  }
+ ]
+}

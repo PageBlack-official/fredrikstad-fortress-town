@@ -1,0 +1,214 @@
+{
+ "tegning": "Kvartal4BITMP",
+ "par": {
+  "az": -11.24,
+  "el": 45.46,
+  "s": 5.1219,
+  "K": 3.5317,
+  "kz": 0.983,
+  "K_kilde": "tegnede vegger"
+ },
+ "A": [
+  [
+   4.95428227488568,
+   0.9848016838093486,
+   0.0,
+   -48.71048007401833
+  ],
+  [
+   1.2966024314136102,
+   -3.5166106914823234,
+   -3.5317022718192534,
+   554.0743758213646
+  ]
+ ],
+ "forskyvning": {
+  "bnr-193868363": [
+   -25.62,
+   7.5
+  ],
+  "bnr-194006187": [
+   -25.62,
+   7.5
+  ],
+  "bnr-193868339": [
+   0.0,
+   0.0
+  ],
+  "bnr-193868525": [
+   0.0,
+   0.0
+  ],
+  "bnr-193971202": [
+   0.0,
+   0.0
+  ],
+  "bnr-193971946": [
+   0.0,
+   0.0
+  ],
+  "bnr-193971954": [
+   -0.8,
+   12.5
+  ],
+  "bnr-193971989": [
+   -0.8,
+   12.5
+  ]
+ },
+ "blokker": [
+  {
+   "ids": [
+    "bnr-193868363",
+    "bnr-194006187"
+   ],
+   "d": [
+    -25.62,
+    7.5
+   ],
+   "kant_for": 5.05,
+   "kant_etter": 3.87
+  },
+  {
+   "ids": [
+    "bnr-193868339",
+    "bnr-193868525",
+    "bnr-193971202",
+    "bnr-193971946"
+   ],
+   "d": [
+    0.0,
+    0.0
+   ],
+   "kant_for": 3.85,
+   "kant_etter": 3.85
+  },
+  {
+   "ids": [
+    "bnr-193971954",
+    "bnr-193971989"
+   ],
+   "d": [
+    -0.8,
+    12.5
+   ],
+   "kant_for": 3.32,
+   "kant_etter": 2.62
+  }
+ ],
+ "maal": {
+  "bunn": 6.0,
+  "topp": 16.0,
+  "iou": 0.40676383849956504,
+  "bare": 16,
+  "kant": 3.110966920852661,
+  "omriss": 37.50970755602751
+ },
+ "bygg": [
+  "bnr-193868363",
+  "bnr-193868339",
+  "bnr-193971954",
+  "bnr-193868525",
+  "bnr-193971946",
+  "bnr-194006187",
+  "bnr-193971989",
+  "bnr-193971202"
+ ],
+ "utenfor_tegningen": [
+  "bnr-193868428",
+  "bnr-193868371",
+  "bnr-193971970",
+  "bnr-193868398",
+  "bnr-193971962",
+  "bnr-193868401"
+ ],
+ "enhet": "PDF-punkt (tegningens side), y ned; [x, y, z, 1] modellmeter -> punkt; forskyvning i pt per bygg",
+ "hus_forskyvning": {
+  "bnr-193868363": {
+   "median_pt": 2.91,
+   "median_px": 8.7,
+   "andel_innen_2pt": 0.42,
+   "beste_forskyvning_pt": [
+    -10.0,
+    -6.0
+   ],
+   "median_etter_pt": 1.98
+  },
+  "bnr-193868339": {
+   "median_pt": 1.46,
+   "median_px": 4.4,
+   "andel_innen_2pt": 0.59,
+   "beste_forskyvning_pt": [
+    -3.5,
+    -6.0
+   ],
+   "median_etter_pt": 1.24
+  },
+  "bnr-193971954": {
+   "median_pt": 1.44,
+   "median_px": 4.3,
+   "andel_innen_2pt": 0.61,
+   "beste_forskyvning_pt": [
+    0.0,
+    1.5
+   ],
+   "median_etter_pt": 1.42
+  },
+  "bnr-193868525": {
+   "median_pt": 2.34,
+   "median_px": 7.0,
+   "andel_innen_2pt": 0.46,
+   "beste_forskyvning_pt": [
+    8.5,
+    9.0
+   ],
+   "median_etter_pt": 1.93
+  },
+  "bnr-193971946": {
+   "median_pt": 2.22,
+   "median_px": 6.7,
+   "andel_innen_2pt": 0.48,
+   "beste_forskyvning_pt": [
+    0.0,
+    -1.0
+   ],
+   "median_etter_pt": 2.05
+  },
+  "bnr-194006187": {
+   "median_pt": 3.3,
+   "median_px": 9.9,
+   "andel_innen_2pt": 0.34,
+   "beste_forskyvning_pt": [
+    -6.0,
+    10.0
+   ],
+   "median_etter_pt": 1.91
+  },
+  "bnr-193971989": {
+   "median_pt": 1.19,
+   "median_px": 3.6,
+   "andel_innen_2pt": 0.64,
+   "beste_forskyvning_pt": [
+    -8.0,
+    6.0
+   ],
+   "median_etter_pt": 1.21
+  },
+  "bnr-193971202": {
+   "median_pt": 1.94,
+   "median_px": 5.8,
+   "andel_innen_2pt": 0.51,
+   "beste_forskyvning_pt": [
+    -0.5,
+    -5.5
+   ],
+   "median_etter_pt": 1.06
+  }
+ },
+ "registrering": {
+  "median_pt": 2.08,
+  "median_px": 6.2,
+  "andel_under_3pt": 0.88,
+  "R": 3.0
+ }
+}

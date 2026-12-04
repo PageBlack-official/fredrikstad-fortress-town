@@ -1,0 +1,78 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråbilder (Blom/Terratec Urbex, kommunekartet), opptak 02.05.2024 og 10.05.2024, fire retninger (N, Ø, S, V) per hus, hentet 22.11 med ~/sot-maskin/hus8b-verktoy/urbex.mjs. Brukt til takform og takfarge. Bildene committes ikke (lisensen er ikke avklart)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt; HUS 11 22.11: api.nb.no på Heibergs gate, General Ohmes vei, Carsten Ankers gate, Lammers gate, Toldbodgaten 36, Voldgaten 1, sprøitehus og Kommisjonsgården gav 0 treff, Cicignongata 1 (Katolske Sykehus, ikke husene), Sindinggården 2 (RA, hovedbygningen i tegl)"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene; HUS 11 22.11: filnavnsøk i «Page Black Dropbox» og «Dropbox (Page Black)» på Heibergs, General Ohme, Carsten Anker, Lammers, Cicignon, Sinding, Kommisjonsg, Voldgate 1 og sprøite/sprøyte: ingen treff"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "fire uthus på Toldbodgata 36 A (-048, -049, -050, -051), alle saltak; -049 uthus 4 (laft, 1½ etasje, 11,2 × 9,2 m) er kalkylens kobling"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "Kvartal10, vegg 9 (SV, 15,7 m) uten elementer; modellens fasade_tegning vegg 10 er Street View mai 2024 med én dør"
+  },
+  {
+   "dor": "lokalhistoriewiki",
+   "hva": "treff «Sindinggården» (gården, ikke uthuset)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke hentet i denne kjøringen"
+  },
+  {
+   "dor": "gamle foto (NB, Riksantikvaren)",
+   "hva": "«Østre Fredrikstad, Sindinggården» bilde 087 og 088 (URN:NBN:no-nb_digifoto_AE0000036535_0087/0088): viser hovedbygningen i tegl (2 etasjer, saltak, arker) og et lavt trebygg med tegltak og port til høyre. Det er ikke sikkert at trebygget er dette omrisset; ikke brukt som kilde"
+  },
+  {
+   "dor": "Street View 2019+ (PAG-1795, kk4.py)",
+   "hva": "S- og SV-veggene: nov. 2020 og mai 2024 fra Kasernegata (IrWe4Q0KPb19TcP2GEL14w, bIkSL0QpfMT08jL8BXDNzA, jsrCNgmQqJOtEAw0_2P4Hw, U_gcOZ92PG0f97PPv3KiJg), 26–34 m; hentet g3a–d, g5a–d, g7a–d. Huset ses delvis over plankegjerde. NV: CIHM0ogKEICAgIDu-OuqxgE (aug. 2022) gir svart bilde (std 9 i midtfeltet)"
+  },
+  {
+   "dor": "skråfoto 2024 (Urbex, fire retninger, 2024-05-02)",
+   "hva": "minst tre takkropper over omrisset (rød tegl, lys oransje tegl, brungrå tegl) og et beige hus med hvit dør; et hvitt verandabygg i N"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox (PAG-1795)",
+   "hva": "kilder/arkiv/_dropbox-indeks.json søkt på kirkegat, toldbod, sinding, tamburen, galleri: to treff på «Kirkegata» (julegatebilder 2011, uten GPS). Forsøk på å laste «Julegate Kirkegata foto WSchøffthaler.jpg» fra CloudStorage 23.11 04:02 ga «Operation timed out»; ikke åpnet"
+  },
+  {
+   "dor": "kvartaltegning (PAG-1795)",
+   "hva": "strektegninger/Kvartal10.tif (Vegar Bakken 2015); tegnut.py H_F5_BJ.npy Kvartal10 (blokk BJ, registrert for bnr-193867553 ca. 30 m østover); utsnitt godkj4-verktoy/tegE/t-972411.jpg (bare lokalt). Omrisset dekker i tegningen dels et toetasjes saltakhus med to vindusrekker (fem vinduer oppe, fire vinduer og en dør nede på langveggen mot tegneren), dels en åpen gårdsplass innenfor et plankegjerde. Det samsvarer med at omrisset slår sammen flere bygg. Identitet lav: registreringen er laget for en annen blokk."
+  },
+  {
+   "dor": "Vegars bilder i Dropbox, nytt forsøk (PAG-1795, 23.11 04:07)",
+   "hva": "«Julegate Kirkegata foto WSchøffthaler.jpg» (eneste treff på Kirkegata i _dropbox-indeks.json) lest fra ~/Library/CloudStorage/Dropbox-PageBlack med 60 s grense (perl alarm; `timeout` finnes ikke på maskinen): 0 byte etter 60 s. Fila er ikke åpnet. Ingen treff i indeksen på Toldbodgata, Sindinggården eller Tamburen"
+  },
+  {
+   "dor": "Street View rev5",
+   "hva": "Rev5 23.11 (PAG-1798): pano.py 45 m: Toldbodgata NV for huset uten omriss i siktlinja: 8To8r_V0HDAwQauUGzQMwg og PFhltyhjrKPLlTnDhgB9hQ (mai 2024), B_2BFbHEBKqwRY9gsqC4iA (nov. 2020), nmvke5kK_9AjlCxkdumO_Q (aug. 2010, svart/tomt i to retninger) og d7WHileTVX--ZBa0lRKarw/P0sZKMN0xpo3sH-WRhQukQ/vjANvxGV6rah7VWubabxCA (2010, ikke hentet); NV-veggen ses i 2020 og 2024 fra 1,6–2,5 m (p20, p24, p24b, c10a–c, c6a–c)"
+  }
+ ],
+ "oppdatert": "2026-11-23 (PAG-1795)"
+}

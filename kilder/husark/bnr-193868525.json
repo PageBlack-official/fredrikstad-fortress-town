@@ -1,0 +1,411 @@
+{
+ "id": "bnr-193868525",
+ "navn": "Voldportgaten 69 A",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Vegar",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1749: Vegars godkjente lesing 22.11 11:10 («Høres korrekt ut. Send.»). Mål fra HUS 10-arket (PAG-1746, Studio), rettet etter lesingen. Montert og kontrollert av Studio 22.11 (ark foto | modell v1k2h, v1bh, v1kh)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v1c, v1k, v1k2, mål med verktoy/husark_maal.py); rettet etter Vegars lesing 22.11 (PAG-1749)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "langsida mot NØ (Voldportgata), mai 2024, 63°, 8,6 m: svært skrått langs gata",
+   "pano": "kUI9GOeBqYMEp1oN2ieaoA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (63° fra normalen, 8,6 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme, aug. 2010, 20°, 4,9 m: u 8–21 med porten i høyre ende",
+   "pano": "7hHrGvZ9R4DdK6E0qIaBAA",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (20° fra normalen, 4,9 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme, apr. 2010, 25°, 4,8 m: u 3–16",
+   "pano": "Fs9a8C8qo60_Wcj_HFeP2A",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (25° fra normalen, 4,8 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "samme, mai 2024, 30°, 3,5 m: venstre ende og døra ved hjørnet",
+   "pano": "70aEOlQXsN8cNZZh0iC_GQ",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (30° fra normalen, 3,5 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, okt. 2018, 0°, 4,0 m: midtpartiet u 4–17 rett forfra; lest og målt",
+   "pano": "vOOhWr2me7mPEoMsPkNuww",
+   "dato": "okt. 2018",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (0° fra normalen, 4,0 m)"
+  },
+  {
+   "fasade": "kontrollbilde, samme panorama vannrett (pitch 88,5) for ark foto | modell",
+   "pano": "vOOhWr2me7mPEoMsPkNuww",
+   "dato": "okt. 2018",
+   "valgt_av": "PAG-1749",
+   "del": "v1k2h"
+  },
+  {
+   "fasade": "kontrollbilde, samme panorama vannrett (pitch 88,5) for ark foto | modell",
+   "pano": "7hHrGvZ9R4DdK6E0qIaBAA",
+   "dato": "aug. 2010",
+   "valgt_av": "PAG-1749",
+   "del": "v1bh"
+  },
+  {
+   "fasade": "kontrollbilde, samme panorama vannrett (pitch 88,5) for ark foto | modell",
+   "pano": "70aEOlQXsN8cNZZh0iC_GQ",
+   "dato": "mai 2024",
+   "valgt_av": "PAG-1749",
+   "del": "v1kh"
+  }
+ ],
+ "maalt_mot": "v1k2: bakken (u 10,3, z 0,02), sokkelen (0,97) og takfoten (7,37, blikket bratt opp). v1b: høyre hjørne ved bakken (u 18,76, +1,4 = 20,2; modellens 21,5). Geometrien i v1k er ubrukelig langt ute (vinduer får u < 0), så derfra er bare rekkefølgen brukt.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-112 (kilder/arkiv/bnr-193868525/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, VOLDPORTGT. 69 A, 111 - Enebolig, Hus i 1 1/2 etasje, Pulttak, Trekonstruksjon, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 20.0 × 8.4 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-111 (kilder/arkiv/bnr-193868525/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, VOLDPORTGT. 69 A, 111 - Enebolig, Hus i 1 etasje, Vanlig saltak, Lafteverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1800-1899, 22.0 × 7.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 7.52 m, p90 9.08 m, sikkerhet lav (stor rest etter tilpasning (2.1 m): takform, trær eller nabobygg i omrisset)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   200,
+   138,
+   78
+  ],
+  "vegg_merknad": "oransje-oker liggende panel med profil. Vegars dom 22.11: «oransje». Målt i solbelyst felt i v1k mai 2024: bordenes lyse del 148–161/117–127/88–110 rått; hvitbalansert mot den hvite plata i samme bilde (182/181/182 -> 235) 191–208/151–165/112–142. Tonen (rød over blå, ca. 28°) er beholdt og mettet til oransje slik veggen leses i kartet ved siden av Bullgården. HUS 10-arkets 145/105/75 var målt i skygge.",
+  "listverk": [
+   93,
+   112,
+   144
+  ],
+  "listverk_merknad": "blågrå karmer (v1k2 56–93/82–105/119–131); modellens #5d7090 står",
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "tak_merknad": "modellens (ortofoto 2024)",
+  "takfot": 7.3,
+  "takfot_merknad": "7,37 (v1k2, 4 m unna med blikket bratt opp); ±0,5. Modellen hadde 7,19",
+  "sokkel": {
+   "h": 1.3,
+   "type": "naturstein",
+   "farge": [
+    180,
+    166,
+    160
+   ],
+   "skygge": [
+    122,
+    112,
+    110
+   ]
+  },
+  "sokkel_merknad": "høy grå natursteinsmur, ujevne steiner (Fable 22.11: som Bullgården-sokkelen; v1bh viser samme mur under begge husene, farge og skygge som Bullgården-arket). Fotoet v1k2: muren går fra bakken (0,24 under arkets null) til 0,91, ca. 1,15 m synlig midt på; høyere mot porten. Kartets gate ligger ved veggen 0,3-0,7 m over den bakken fotoet viser (DTM 2 m: -0,22 i venstre ende, -0,96 ved porten), så 1,3 i arket gir ca. 0,7 m synlig i venstre ende, 1,0 midt på og 1,5 ved porten. Toppen står 0,45 under vinduene (fotoet: 0,84)",
+  "baand": {
+   "z": 7.1,
+   "h": 0.2,
+   "farge": [
+    244,
+    244,
+    244
+   ],
+   "merknad": "hvit list/gesims under takfoten (Vegars lesing; v1k2, v1k)"
+  },
+  "etasjer": 2,
+  "fot": -0.79,
+  "fot_merknad": "husfoten = kameraets bakke i v1k2 (DTM under panoramaet, -0,79), som arkets z er målt over (Fable 22.11, punkt 1). Kartets gatefot tok laveste bakke langs gavlen mot Bullgården (-0,99), fordi gatelinja for Voldportgata ligger 12 m fra fasaden (regelen ser bare veier innen 8 m); vinduene stod 0,2 m for lavt og gata dekket sokkelen"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NØ, mot Voldportgata",
+   "venstre": [
+    16.26,
+    114.49
+   ],
+   "hoyre": [
+    -3.41,
+    123.06
+   ],
+   "bilde": "v1k2 (mål), v1b (høyre ende), v1k (venstre ende og farge)",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 0.75,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "merknad": "2. etasje: 9 vinduer i jevn rad (talt i v1k + v1k2 + v1b; Vegar «ca. 8»), tofløyet, tre ruter per fløy, hvite rammer, gråblå karm og foring",
+     "usikker": "bare i v1k mai 2024 (30°, svært skrått): plassering ±0,5 m fra rekkefølgen; flyttet inn fra 0,3/2,0 så vinduet ikke står i hjørnet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 2.4,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "bare i v1k mai 2024 (30°, svært skrått): plassering ±0,5 m fra rekkefølgen; flyttet inn fra 0,3/2,0 så vinduet ikke står i hjørnet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 4.09,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 6.41,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 8.49,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 11.26,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 14.47,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 17.09,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m); bredden satt 1,2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 19.8,
+     "z": 4.6,
+     "b": 1.2,
+     "h": 1.8,
+     "usikker": "bare i v1b aug. 2010 (20°), over porten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 2.6,
+     "z": 1.75,
+     "b": 1.2,
+     "h": 1.65,
+     "merknad": "1. etasje: 3 vinduer, den tettede åpningen, 2 vinduer",
+     "usikker": "bare i v1k mai 2024 (30°): ±0,5 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 5.24,
+     "z": 1.75,
+     "b": 1.2,
+     "h": 1.65,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 7.92,
+     "z": 1.75,
+     "b": 1.2,
+     "h": 1.65,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 13.45,
+     "z": 1.75,
+     "b": 1.2,
+     "h": 1.65,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser_hvit_ramme",
+     "u": 16.3,
+     "z": 1.75,
+     "b": 1.2,
+     "h": 1.65,
+     "usikker": "u fra v1k2 okt. 2018 (0°, 4 m)"
+    },
+    {
+     "form": "tettet",
+     "u": 10.8,
+     "z": 1.35,
+     "b": 2.9,
+     "h": 1.62,
+     "farge": [
+      176,
+      112,
+      60
+     ],
+     "merknad": "bred tettet åpning: hvit flat plate i okerfarget ramme, mellom vanlige vinduer (fasadens kjennetegn; alle år 2010–2024)",
+     "usikker": "bredden målt 3,5 (v1k2) og 3,05 (v1b)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 0.7,
+     "z": 0.95,
+     "b": 0.9,
+     "h": 2.3,
+     "farge": [
+      93,
+      112,
+      144
+     ],
+     "merknad": "dør ved venstre hjørne, gråblå omramming, over steintrappa",
+     "usikker": "bare i v1k mai 2024 (30°): u ±0,4, underkant (trappas topp) lest mot sokkelen og vinduene ±0,2"
+    },
+    {
+     "form": "trapp",
+     "u": 0.7,
+     "z": 0.95,
+     "b": 1.2,
+     "dyp": 1.3,
+     "trinn": 5,
+     "farge": "sokkel",
+     "rekkverk": [
+      32,
+      32,
+      34
+     ],
+     "merknad": "steintrapp med svart jernrekkverk opp til døra",
+     "usikker": "trappa går langs veggen i fotoet; formen tegner den ut fra veggen"
+    },
+    {
+     "form": "nedlop",
+     "u": 0.1,
+     "z": 0.3,
+     "b": 0.1,
+     "h": 6.9,
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "svart nedløp i venstre hjørne (v1k)"
+    },
+    {
+     "form": "nedlop",
+     "u": 18.95,
+     "z": 0.0,
+     "b": 0.1,
+     "h": 7.2,
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "svart nedløp ved porten i høyre ende (v1b, v1k2)",
+     "usikker": "u ±0,3 (v1b)"
+    },
+    {
+     "form": "lykt",
+     "u": 20.0,
+     "z": 3.0,
+     "b": 0.9,
+     "h": 1.1,
+     "farge": [
+      24,
+      24,
+      26
+     ],
+     "merknad": "svart lykt på arm over porten (v1bh, aug. 2010); står ut fra veggen, tegnet som to plater på tvers av veggen",
+     "usikker": "bare i v1b aug. 2010: u ±0,4",
+     "ut": true
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1k mai 2024 i sol (hvitbalansert) og Vegars dom «oransje» 22.11; SEFRAK -111: liggende høvlet panel",
+  "listverk": "Street View v1k2",
+  "tak": "ortofoto 2024 (modellens), Vegar: behold til ny kilde",
+  "takfot": "Street View v1k2, målt",
+  "sokkel": "Street View v1k2 (høyde) og v1k (farge); SEFRAK -111: tørrmur",
+  "takform": "modellens (vinkel saltak); SEFRAK -111 vanlig saltak. Saltak i tegl etter Vegars lesing; hus.takform ikke satt, modellens tak står",
+  "vinduer_dorer": "Street View v1k2 okt. 2018, v1b aug. 2010 og v1k mai 2024",
+  "baand": "Vegars lesing 22.11, v1k2",
+  "etasjer": "bildene (2 fulle etasjer mot gata); SEFRAK sier 1, bildene vinner (Vegar 22.11)",
+  "piper": "modellens to piper (Vegars lesing: to piper, én rød tegl, én mindre)"
+ },
+ "ukjent": [
+  "de seks veggene mot gården og nabotomtene (v3, v5, v6, v7, v8, v13): ingen panorama i noe år; modellens elementer står",
+  "venstre ende (u 0–3): bare svært skrått i v1k",
+  "takform (SEFRAK pulttak/saltak, modellen vinkel saltak)",
+  "møne (DOM p90 9,1, lav sikkerhet)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "profilen i panelet",
+   "hvorfor": "veggen tegnes som flate; bordlinjene er under det kartet viser"
+  },
+  {
+   "hva": "trappa går langs veggen mot venstre",
+   "hvorfor": "trappeformen går ut fra veggen"
+  },
+  {
+   "hva": "lykta ved døra i venstre ende (v1k)",
+   "hvorfor": "ikke i Vegars lesing; usikkert om den står på dette huset eller naboen"
+  },
+  {
+   "hva": "pipene i hver sin farge (én rød tegl, én mindre)",
+   "hvorfor": "to piper står på mønet i byens pipefarge; plassen er lest av skyggene i ortofoto 2024 (u ca. 9 og 13), ikke målt"
+  },
+  {
+   "hva": "sokkelens topp 0,45 under vinduene, ikke 0,84 som i fotoet",
+   "hvorfor": "kartets gate ligger høyere ved veggen enn fotoet viser (DTM 2 m); sokkelen er gjort høyere så ca. 1 m står over gata"
+  }
+ ],
+ "endret_fra_hus10": "PAG-1749: veggfarge (oransje målt i sol), vinduene sprosser med hvit ramme (tre ruter per fløy), de to venstre vinduene oppe flyttet inn fra hjørnet, den tettede åpningen egen form, porten tatt ut (står i Bullgårdens ark), dør med trapp, nedløp i begge ender, lykt over porten, hvit list, sokkel grå"
+}

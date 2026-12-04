@@ -1,0 +1,88 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "lokalhistoriewiki",
+   "hva": "«Rosinggården» finnes (treff for bnr-193868312 i kilder/dok/lokalhistoriewiki.json); ingen fasadedata hentet derfra"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "NB «Kirkegaten, Frediksstad Ø.» og «Voldportgaten» viser gatene; huset er ikke sikkert identifisert"
+  },
+  {
+   "dor": "Street View alle år",
+   "hva": "kk4: 11 kontrollskudd 2019+ (g2a, g4a, g6a/b, g7a–d, g8a–c), alle hentet vannrett og åpnet. SV- og S-veggen bak teglmuren i alle",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Urbex 2024 N/Ø/S/V; S viser hele langsida mot NØ og valmen mot NV: sju akser, seks kjellervinduer, to piper",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "tak_dom: helvalm, møne 10,0, takfot 6,5; DTM langs langsida 7,68 → 7,50, langs kortveggen 7,50 → 7,72",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "Kvartal8BITMAP (kilder/fasade-tegning): ikke brukt i rettingen",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "-131 hovedbygning, helvalm, 28,0 × 11,2 m, 2 piper (støtter at kortveggen er ca. 11,2–11,7, ikke 13,0)",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "Vegars Dropbox",
+   "hva": "_dropbox-indeks.json: ingen filer med Rosinggården/Kirkegata 29",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  },
+  {
+   "dor": "usett",
+   "hva": "SV- og S-veggen (gården) bak teglmuren i alle år; modellens elementer står",
+   "sak": "PAG-1795",
+   "dato": "2026-11-23"
+  }
+ ],
+ "proevd": [
+  "Rev5 (PAG-1798, 23.11): alle panoramaer innen 40 m, alle år: langsida rett forfra i xLczt1 (mai 2024, 6 m, 1°); kortveggen fra NiiGhzq3 (18 m, 21°) står bak hjørnet til nabohuset, ikke brukt",
+  "DOM − DTM 1 m langs kortveggen, to profiler (rev5-verktoy/B/prof.py): takflaten 12,7–13,0 m inkl. utstikk, veggen ca. 12,1–12,4 m; teglmuren 3,4 m rett inntil",
+  "Dropbox-indeksen: 2 treff på Kirkegat (Julegate Kirkegata 2011, WSchøffthaler); fila ga tidsavbrudd etter 60 s i CloudStorage, ikke åpnet"
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "id": "pb-49",
+ "navn": "drivhus i hagen bak gjerdet ved Kasernegata 46 / Toldbodgata 36B (ved Vennehaabet)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1754 (HUS 14): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: drivhus, ikke et hus, og usett (CEO 12:59 pkt. 4–5).",
+  "forslag": false,
+  "grunn": "PAG-1883: usett. Drivhus av glass bak plankegjerdet ved Kasernegata 46 / Toldbodgata 36B; i nov. 2020 ses bare toppen av et buet glasstak over gjerdet, mai 2024 og aug. 2010 dekker porten og gjerdet. Kartet tegner tette vegger (ikke_uttrykt)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3b, v3c, v3k, v3k2, v2, v2b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "mot SV fra Kasernegata, mai 2024, 13°, 12,9 m: rutenettet står over den 2,2 m høye hvite porten i plankegjerdet; over den ses bare busker",
+   "pano": "U_gcOZ92PG0f97PPv3KiJg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (13° fra normalen, 12,9 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "aug. 2010, 3°, 12,4 m: gjerdet med klatreplanter",
+   "pano": "DlBrGOSeOV-WZyzJ2DUGSg",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (3° fra normalen, 12,4 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "apr. 2010, 13°, 13 m: gjerdet; et espalier over",
+   "pano": "0w5B9jsNgosxzGUdPJkkkg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (13° fra normalen, 13,0 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "nov. 2020, 24°, 12 m: gjerdet",
+   "pano": "rxjHTrFXWJri7z0YQ3kyyg",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (24° fra normalen, 12,0 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "apr. 2010, 22°, 14 m: gjerdet",
+   "pano": "C3mx0Tff_aSdcemYidyeQg",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (22° fra normalen, 14,1 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "mot SØ, mai 2024, 33°, 25 m: bak gjerdet",
+   "pano": "NEi_29JsVUo7_VkRigAskw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (33° fra normalen, 24,8 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "nov. 2020, 25°, 24,5 m: bak gjerdet",
+   "pano": "Q39GrowxEwvSxOlWyzi0lw",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (25° fra normalen, 24,5 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt: drivhuset står bak et 2,2 m høyt plankegjerde i alle panoramaer",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.09 m, p90 2.12 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.6 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 5 piksler; krympet bare 0.5 m; rest 1.0 m; 40 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   226,
+   222,
+   212
+  ],
+  "vegg_merknad": "modellens; skråfoto viser et drivhus av glass med hvite profiler",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "tak_merknad": "modellens (ortofoto 2024); skråfoto: glasstak",
+  "takfot": 2.2,
+  "takfot_merknad": "modellens, ikke lest; DOM p50 2,09 (5 piksler)"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "modellens, ikke lest",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "modellens, ikke lest",
+  "takform": "ikke avgjort i arket (se takform_merknad)",
+  "takform_merknad": "skråfoto mai 2024 (N og V): lite drivhus med glasstak, saltak som modellen"
+ },
+ "ukjent": [
+  "alle fasader: drivhuset står i hagen bak det hvite plankegjerdet langs Kasernegata; ingen panorama ser over gjerdet (2010, 2020, 2024). USETT. Tegnes nøkternt etter modellen"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "objektet er et drivhus av glass",
+   "hvorfor": "kartet tegner det med tette vegger i modellens farge"
+  },
+  {
+   "hva": "glasstaket er buet (sett over gjerdet i nov. 2020)",
+   "hvorfor": "husarkveien har ingen buet takform; et drivhus av glass finnes ikke som form"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-49/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (9 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "Q39GrowxEwvSxOlWyzi0lw",
+    "dato": "11.2020",
+    "vinkel": 25,
+    "avstand": 24.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 3.0,
+   "beste": {
+    "pano": "rxjHTrFXWJri7z0YQ3kyyg",
+    "dato": "11.2020",
+    "vinkel": 24,
+    "avstand": 12.0,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193867596 (Vennehaabet, 1.5 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-49",
+   "p": [
+    [
+     -81.24,
+     17.43
+    ],
+    [
+     -79.81,
+     19.97
+    ],
+    [
+     -77.12,
+     19.28
+    ],
+    [
+     -78.57,
+     16.0
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    -79.06,
+    18.29,
+    3.02,
+    3.57,
+    -28.2
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     -79.06,
+     18.29,
+     3.02,
+     3.57,
+     -28.2
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -77.84,
+      17.64,
+      1.793
+     ],
+     [
+      -80.46,
+      18.82,
+      1.793
+     ],
+     [
+      -81.24,
+      17.43,
+      0.209
+     ],
+     [
+      -78.57,
+      16.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      -80.46,
+      18.82,
+      1.793
+     ],
+     [
+      -77.84,
+      17.64,
+      1.793
+     ],
+     [
+      -77.12,
+      19.28,
+      0.0
+     ],
+     [
+      -79.81,
+      19.97,
+      0.474
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -81.24,
+      17.43,
+      0.209
+     ],
+     [
+      -80.46,
+      18.82,
+      1.793
+     ]
+    ],
+    [
+     [
+      -80.46,
+      18.82,
+      1.793
+     ],
+     [
+      -79.81,
+      19.97,
+      0.474
+     ]
+    ],
+    [
+     [
+      -79.81,
+      19.97,
+      0.474
+     ],
+     [
+      -77.12,
+      19.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      -77.84,
+      17.64,
+      1.793
+     ],
+     [
+      -78.57,
+      16.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      -77.12,
+      19.28,
+      0.0
+     ],
+     [
+      -77.85,
+      17.64,
+      1.793
+     ]
+    ],
+    [
+     [
+      -78.57,
+      16.0,
+      0.0
+     ],
+     [
+      -81.24,
+      17.43,
+      0.209
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193867596 (Vennehaabet, 1.5 m unna); tak: ortofoto 2024 (mørk grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 261: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193867596 (Vennehaabet, 1.5 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193867596 (Vennehaabet, 1.5 m unna))",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ },
+ "felt": {}
+}

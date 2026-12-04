@@ -1,0 +1,33 @@
+Du har skrevet verktoy/bygg_maalt.py (vedlagt slik den er nå, med DØR BEHOLDT og VINDU-NORM). Vi har sett resultatet for alle husene i Torvgaten, og fem ting må rettes. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), datalag.py, og maal.py (se godkjente(): slik hentes godkjente husark).
+
+Bakgrunn: I en tvunget gate (MAALT_TVING) erstatter målte vegger også vegger på hus som ellers er låst (godkjent husark, dom, kvartaltegning, gatevandring, streetview). Det ble bedre på noen hus og dårligere på andre: der målingen fant færre vinduer enn kartet hadde, forsvant riktige vinduer.
+
+Endring 1, ANTALLSREGEL (bare for hus som ellers er låst og bare røres fordi de står i MAALT_TVING):
+- Før en målt fasade erstatter veggen: tell vinduene kartet har på den veggen i dag (alle vinduer i x['vind'] på veggen, uten dører og porter, uten det som sitter i ark eller på taket) og tell de målte vinduene på fasaden (form 'vindu', alle typer, etter at de som hoppes over er tatt bort).
+- Har målingen færre vinduer enn kartet minus 1 (målt < kart - 1), erstattes veggen IKKE. Kartets vegg står urørt: vinduer, dører og porter. Målte trapper på fasaden legges fortsatt inn etter reglene som finnes.
+- Hus som ikke er låst (antatt eller tom vegg) følger reglene som før, uten antallsregel.
+- Ny linje i oppsummeringen rett før DØR BEHOLDT-linja: VEGG BEHOLDT: <n> vegger på <n> hus (målt hadde færre vinduer enn kartet).
+
+Endring 2, TRAPP PÅ BEHOLDT VEGG (bare hus i MAALT_TVING):
+- På en vegg som beholdes etter endring 1, får hver dør kartet har på veggen en steintrapp under seg hvis det ikke finnes en trapp i x['trapper'] innenfor 0,8 m sideveis på samme vegg (også etter at målte trapper er lagt inn): 2 trinn, øverste trinn 0,34 m over bakken, bredde = dørbredden + 0,4 m, samme format og samme løft av døra som regel 1d bruker i dag. Tell dem med i tallet for trapper lagt under i DØR BEHOLDT-linja.
+
+Endring 3, DØRA ARVER UTSEENDET:
+- Når en målt dør erstatter en av kartets dører på samme vegg (nærmeste gamle dør innenfor 2,0 m fra den målte dørens midte), arver den målte døra alle utseendefeltene den gamle hadde (farge, type, stil og lignende felt i elementet). Plassering og størrelse kommer fra målingen. Samme for port.
+
+Endring 4, ARK OG TAKVINDUER STÅR:
+- Målte ark og takvinduer tegnes ikke (som i dag). Derfor skal det kartet har fra før i ark eller på taket over en vegg som erstattes, ikke tas bort når veggen erstattes. Bare det som sitter i selve veggflaten under takfoten byttes ut.
+
+Endring 5, VINDU-NORM:
+- Sist ga normen «0 vinduer fra husark», og reserven 1,20 x 1,60 ble brukt. Finn feilen: godkjente() i maal.py finner husarkene og vinduene (107 målte par), så dataene finnes. Normen skal regnes fra vanlige vinduer i godkjente husark og antallet skal stå i linja.
+- Høyderegelen skal bare gå én vei: er høyden mer enn 25 % over normhøyden, settes den til normhøyden. Vinduer som er lavere enn normen står som målt (lave vinduer under takfoten er ekte).
+
+Ny kontrollinje helt til slutt i oppsummeringen, etter MAALT-linja: TVUNGET GATE: <n> hus, <n> dører på behandlede vegger, <n> av dem har trapp. Behandlet vegg betyr en vegg med målt fasade, enten den ble erstattet eller beholdt.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

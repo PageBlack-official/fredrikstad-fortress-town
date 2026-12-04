@@ -1,0 +1,458 @@
+{
+ "id": "pb-10",
+ "navn": "Kommandantporten («Kongeporten»), strandporten i Søndre redang ved Toldbodgata (RA 116956-54)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1766 (HUS 20): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2, v2c, v1, v1b, v3, v3c, v3k, v3b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "portalen mot byen (SØ), mai 2024, 2°, 14,4 m: hvitpusset portal med rundbuet gjennomgang, mørke kvadersteiner i buen, bruddsteinspilarer opp til vederlaget, tegltekket pyramidetak med fløystang; redangmuren av bruddstein på begge sider. Rutenettet treffer takskjegget (0–4,9 m); bakken ved porten ligger 0,95 m under kameraets bakke (bildet; DTM sier 1,22)",
+   "pano": "qmWpUGrpEM_KLWPYu7d6Zw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (2° fra normalen, 14,4 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme portal, nov. 2020, 5°, 27,7 m, overskyet: hvit puss, rød tegl (118/78/70), samme form",
+   "pano": "GDU4-Oqmvmr8zIKKtJ1yTQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (5° fra normalen, 27,7 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "mot NØ, mai 2024, 10°, 36 m fra Toldbodgata: portalen langt unna til høyre bak trærne",
+   "pano": "Ep_bt0rbatml_82Xz60jxw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (10° fra normalen, 36,5 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "apr. 2010, 7°, 43 m: som v1",
+   "pano": "KeHCkLgLu9MYjyuefJ1syg",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (7° fra normalen, 43,0 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "mot SV, mai 2024, 56°, 36 m: portalen langt unna bak kanonene",
+   "pano": "woAGT-rlqz0hRnwS6Hqvuw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (56° fra normalen, 35,6 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "apr. 2010, 51°, 38 m: som v3",
+   "pano": "MVMg6aWYcGKzLSDAspKlGA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (51° fra normalen, 37,7 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "nov. 2020, 50°, 49 m (kalkylens valg): for langt unna",
+   "pano": "8i0R3NbAwALpfNb4ZOJU1w",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (50° fra normalen, 48,6 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "aug. 2019 (CIHM0ogKEICAgIDU0aKDyQE): «Ingen Street View-bilder», svart bilde; panoramaet er borte",
+   "pano": "CIHM0ogKEICAgIDU0aKDyQE",
+   "dato": "aug. 2019",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (28° fra normalen, 27,6 m)"
+  }
+ ],
+ "maalt_mot": "v2 (2°, 14,4 m): rutenettet treffer takskjegget i begge ender (bredde 5,05 mot omrisset 4,9). Bakken ved porten leses 0,95 m under kameraets bakke; alle z og høyder i arket er over bakken ved porten. Kontroll: pyramidetoppen 6,1 m over bakken ved porten, DOM − DTM p50 6,3 (9 piksler, lav sikkerhet)",
+ "dokumentasjon": [
+  "Askeladden 116956-54 Kommandantporten",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.32 m, p90 7.86 m, sikkerhet lav (bare 9 piksler; krympet bare 0.5 m; tegnet_h 2.8 gir 1.6 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "Riksantikvaren, Askeladden 116956-54 Kommandantporten (kilder/dok/askeladden.json)",
+   "klasse": "dokument",
+   "sier": "Inventar nr. 1080. Port mot elven, festningens første murte port, en av tre strandporter, 1600-tallets fjerde kvartal. Murt, hvelvet gjennomgang i Søndre redang syd for Platte batteri. Portbuen mot elven av hugne steiner, trykket bue; mot byen høyere og videre portal med tilnærmet halvsirkelformet bue. Stabler ute og under hvelvet, portbladene fjernet; slisse for skyveport. Tegltekket pyramidetak med fløystang og fløy på karnissprofilert gesims. Murverket av pusset tegl (hollandske klinker), unntatt portbuen mot elven (huggenstein) og portgjennomgangen opp til og med vederlaget (bruddstein). Askeladden-punktet ligger inne i omrisset til pb-10"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (~/Library/CloudStorage/Dropbox-PageBlack/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom indeksen (986 filer, 147 foto fra Gamlebyen 2010–2015, ingen med GPS) og åpnet de som kunne vise huset ut fra sted: 0 bilder viser porten. Åpnet: 0199 (port med valmet/pyramidetak og rundbue, men pussede pilastre, gesims og våpenskjold, og ingen fløystang; ikke bysiden av Kommandantporten i v2, trolig en annen strandport), 0492 (lite steinhus med pyramidetak og rød dør, ikke puss; ikke porten), 0359 (hvelvet gjennomgang, ikke stedfestet)",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  },
+  {
+   "kilde": "Vegars kvartaltegninger (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif, 2015), lesing i kilder/arkiv/pb-10/dropbox-tegning.json",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "svart_ISOgmlbyen: ikke tegnet (sikkert nok). ISO-kartet projisert med den globale H_F5_core (bommer 4–15 m): på stedet er det bare trekroner og redangen; ingen port kan skilles ut. Porten er ikke med i kvartaltegningene",
+   "utsnitt": "hus27-verktoy/syn/C-iso-pb-10.jpg",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   236,
+   230
+  ],
+  "vegg_merknad": "hvitpusset tegl (Askeladden). v2 mai 2024 leser 124–143 grå i skygge (motlys), v2c nov. 2020 overskyet 171/174/189 blålig; tolket som hvit kalkpuss, lik modellens",
+  "listverk": [
+   120,
+   70,
+   60
+  ],
+  "listverk_merknad": "mørk rødbrun gesims/takskjegg (v2 75/56/53 i skygge, v2c rødbrun)",
+  "tak": [
+   176,
+   98,
+   80
+  ],
+  "tak_merknad": "rød tegl: v2c nov. 2020 118/78/70 overskyet, lysnet ca. 1,5; skråfoto W 2024 rødbrun. Modellens 244/120/104 er for lys",
+  "takfot": 4.25,
+  "takfot_merknad": "v2 (2°, 14,4 m): underkant takskjegg 4,25 over bakken ved porten (boks.py, z −0,95 lagt til)",
+  "mone": 6.1,
+  "mone_merknad": "v2: pyramidetoppen (uten fløystangen) 6,1 over bakken ved porten; DOM − DTM p50 6,3, p90 7,9 (9 piksler, stang og trær)",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "portalen mot byen",
+   "vender": "SØ, mot Toldbodgata",
+   "venstre": [
+    -156.88,
+    -45.77
+   ],
+   "hoyre": [
+    -153.7,
+    -42.06
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "u": 2.5,
+     "z": 0.0,
+     "b": 1.97,
+     "h": 2.76,
+     "merknad": "rundbuet gjennomgang (Askeladden: tilnærmet halvsirkel mot byen); portbladene fjernet, åpen gjennom til elvesiden; bruddsteinspilarer opp til vederlaget ca. 1,9 m, buen med mørke kvadersteiner i hvit puss (ytre bue ca. 3,2 m bred, topp ca. 3,3)",
+     "usikker": "±0,1 (2°, 14 m)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Askeladden (pusset tegl) og Street View v2/v2c",
+  "listverk": "Street View v2 og v2c",
+  "tak": "Street View v2c og skråfoto 2024",
+  "takfot": "Street View v2, bakken ved porten målt i bildet",
+  "mone": "Street View v2, kontroll DOM",
+  "takform": "pyramide",
+  "takform_merknad": "Askeladden og v2: pyramidetak; arket tegner valm (husarkveien har ikke pyramide), på omrisset 4,9 × 3,4 gir det et kort møne",
+  "vinduer_dorer": "Street View v2 (2°, 14,4 m)"
+ },
+ "ukjent": [
+  "elvesiden (NV): ingen panorama ser den (vannet); skråfoto E 2024 viser en hvit front med buet åpning i skygge. Formen etter Askeladden (huggenstein, trykket bue), ikke målt",
+  "fløystangen og fløyen (ikke eget felt)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser porten (0199 og 0492 er andre bygg); Vegars ISO-kart: ikke tegnet så den kan skilles fra trærne; ikke i kvartaltegningene",
+  "SEFRAK (PAG-1788): ingen post for porten; nærmeste er Toldbodgt. 34 (-274/-275/-276) 32 m unna. Askeladden 116956-54 står i dokumentasjonen"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pyramidetak",
+   "hvorfor": "husarkveien (tak_enkel.FORMER) har ikke pyramide; valm på et 4,9 × 3,4 m omriss gir et møne på ca. 1,5 m der portalen har spiss"
+  },
+  {
+   "hva": "fløystang med fløy over pyramidetoppen (ca. 3 m)",
+   "hvorfor": "ikke eget felt"
+  },
+  {
+   "hva": "bakken ved porten ligger 0,95 m under Toldbodgata (v2; DTM 1,22)",
+   "hvorfor": "z i arket er over bakken ved porten; hus.fot er ikke satt"
+  },
+  {
+   "hva": "identitet: Askeladden-punktet for 116956-54 Kommandantporten ligger inne i omrisset; OSM-navnet er også Kommandantporten. Omrisset (4,9 m) stemmer med takskjegget (5,05 m) i v2 og tar ikke med redangmuren",
+   "hvorfor": "modellnavnet «Kongeporten» er et annet navn på samme port"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pyramide",
+   "kilde": "Askeladden 116956-54 («tegltekket pyramidetak … fløystang og fløy») og Street View v2 mai 2024",
+   "dato": "2008-12-11"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-10/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "10 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 4.9,
+   "beste": null,
+   "stopper": "ingen pano"
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 3.4,
+   "beste": null,
+   "stopper": "voll"
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 4.9,
+   "beste": null,
+   "stopper": "voll"
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 3.4,
+   "beste": {
+    "pano": "8i0R3NbAwALpfNb4ZOJU1w",
+    "dato": "11.2020",
+    "vinkel": 50,
+    "avstand": 48.6,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "tegnet_h/1,72"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 7"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-10",
+   "p": [
+    [
+     -159.44,
+     -43.57
+    ],
+    [
+     -156.27,
+     -39.87
+    ],
+    [
+     -153.7,
+     -42.06
+    ],
+    [
+     -156.88,
+     -45.77
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    -156.57,
+    -42.82,
+    3.39,
+    4.88,
+    -40.6
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     -155.78,
+     -42.76,
+     4.5,
+     6.0,
+     -40.6
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": "Kongeporten",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    192,
+    196,
+    196
+   ],
+   "tegnet_h": 2.8,
+   "tak2": [
+    [
+     [
+      -159.44,
+      -43.57,
+      0.0
+     ],
+     [
+      -156.27,
+      -39.87,
+      0.0
+     ],
+     [
+      -154.98,
+      -40.97,
+      1.688
+     ],
+     [
+      -158.16,
+      -44.67,
+      1.688
+     ]
+    ],
+    [
+     [
+      -153.7,
+      -42.06,
+      0.0
+     ],
+     [
+      -156.88,
+      -45.77,
+      0.0
+     ],
+     [
+      -158.16,
+      -44.67,
+      1.688
+     ],
+     [
+      -154.98,
+      -40.97,
+      1.688
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -156.88,
+      -45.77,
+      0.0
+     ],
+     [
+      -158.16,
+      -44.67,
+      1.688
+     ]
+    ],
+    [
+     [
+      -158.16,
+      -44.67,
+      1.688
+     ],
+     [
+      -159.44,
+      -43.57,
+      0.0
+     ]
+    ],
+    [
+     [
+      -156.27,
+      -39.87,
+      0.0
+     ],
+     [
+      -154.98,
+      -40.97,
+      1.688
+     ]
+    ],
+    [
+     [
+      -154.98,
+      -40.97,
+      1.688
+     ],
+     [
+      -153.7,
+      -42.06,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "osm_navn": "Kommandantporten",
+   "nr": 11,
+   "tekst": "Bygget i 1684. Over porten Christian V´s monogram.",
+   "fasade_kilde": "antatt",
+   "dor_farge": "#5a3a28",
+   "takform_lest": "valm",
+   "register_ukjent": [
+    "vinduer (7 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

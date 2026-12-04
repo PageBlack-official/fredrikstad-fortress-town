@@ -1,0 +1,650 @@
+{
+ "id": "pb-44",
+ "navn": "bod i hagen til Heibergs gate 41",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1973",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1753 (HUS 13): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett, og omrisset ligger ca. 1 m forskjøvet.",
+  "forslag": false,
+  "grunn": "GODKJENN G1 (PAG-1973): ikke godkjent: ingen lest fasade (alle vegger ikke sett etter TEGN USETT); et godkjent ark uten lest fasade stopper byggingen. Skråfoto | modell i ark 9-skraa. | PAG-1970 (GEOMETRI 1, verktoy/omriss_dom.py): ingen endring fra DOM/DTM; areal 10.9 → 10.9 m². bakke ved veggene -1.69…-1.53 (DTM), kartets fot -1.57 mot DTM-median -1.63. Kan ikke avgjøres fra DOM/DTM: DOM − DTM over 1.8 m i 1 av 11 ruter inne i omrisset (p90 1.77): bygget er for lavt eller for lite for 1 m-rutene. Ikke godkjent: ingen lest fasade (usett etter TEGN USETT). | PAG-1968 (DØRER 5): ingen lest fasade og omrisset ca. 1 m forskjøvet (geometri), kan ikke godkjennes. NV, SØ og SV usett i Street View etter alle dørene (alle panoramaår 2010–2026: hekken); skråfoto 2024 N/E/S/W viser hvit bod med mørkt saltak og en åpning i SV-gavlen (ikke målbart); DOM 2,2, ingen SEFRAK, Askeladden 0, kvartaltegning 0, Vegars bilder 0, Dropbox 0. Blank etter TEGN USETT (behold_ulest false) | PAG-1883: usett. Bod med saltak i hagen til Heibergs gate 41; den høye hekken langs Heibergs gate dekker den fra alle tre standpunktene i sep. 2026 (21–26 m), og fra 2020/2024 i HUS 13. Form og farge er fra skråfoto 2024. Omrisset ligger ca. 1 m forskjøvet (ikke_uttrykt)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0b, v0c, v0k, v0k2, v2, v2b, v2c, v3, v3b, v3c, v3k, v3k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "veggen mot NV fra enden av Hultfeldts gate, mai 2024, 10°, 31 m: bak høy hekk; ikke lesbar",
+   "pano": "1rSni9QFd6_cyNAZt-l4Nw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (10° fra normalen, 31,1 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, mai 2024, 18°, 22 m: bak hekken; over hekken ses toppen av en hvit gavl med lys vindski til høyre i rutenettet, trolig bodens; ikke målbar",
+   "pano": "afFSmnOOrjtUMs9b5prISQ",
+   "dato": "mai 2024",
+   "valgt_av": "mest vinkelrett, alle år (18° fra normalen, 21,7 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "samme, apr. 2010, 16°, 22 m: bak hekk og et tre; ikke lesbar",
+   "pano": "iGzv5iWu-_KeYGCrt32auw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (16° fra normalen, 21,7 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "samme fra General Ohmes vei 30, nov. 2020, 4°, 43 m: bak hekk; ikke lesbar",
+   "pano": "q-96hnRnTzdU9B1ibrc-5w",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (4° fra normalen, 42,9 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "samme, apr. 2010, 4°, 40 m: samme",
+   "pano": "baeDxmPo-dlC1RGMA4FtAg",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (4° fra normalen, 39,6 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "veggen mot SØ fra Heibergs gate, sep. 2026, 10°, 21 m: bak høy hekk og en bil; ikke lesbar",
+   "pano": "3GPnVNO1rggHip8tzLWQzw",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (10° fra normalen, 21,1 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "samme, apr. 2024, 13°, 15 m: bak hekken; ikke lesbar",
+   "pano": "KQaHl05GZLsOQeF-wppKyQ",
+   "dato": "apr. 2024",
+   "valgt_av": "mest vinkelrett, alle år (13° fra normalen, 14,6 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme, nov. 2020, 19°, 15 m: bak hekken; ikke lesbar",
+   "pano": "Wy3PWzL1pNvul7ap-2jpng",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (19° fra normalen, 14,7 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "veggen mot SV, sep. 2026, 27°, 40 m: bak hekken; ikke lesbar",
+   "pano": "GoTr43IPcJ8jCfnpkrqM_Q",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (27° fra normalen, 40,2 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, apr. 2024, 34°, 26 m: samme",
+   "pano": "Q5pgG2JZ_wH_74rLhQd-vQ",
+   "dato": "apr. 2024",
+   "valgt_av": "mest vinkelrett, alle år (34° fra normalen, 26,1 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, apr. 2010, 29°, 30 m: samme",
+   "pano": "3V6z0Vyj6UHhDEEGk1yusA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (29° fra normalen, 29,6 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "samme fra Heibergs gate 22, apr. 2024, 17°, 44 m: samme",
+   "pano": "DkUR4plEKv0qASm6TfUeYg",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (17° fra normalen, 43,6 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme, apr. 2010, 7°, 78 m: samme",
+   "pano": "yNLWtDxQOgyv0lQxWKL6EA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (7° fra normalen, 78,0 m)"
+  }
+ ],
+ "maalt_mot": "ingen fasade er målt: boden står innenfor en høy hekk i hjørnet av hagen og ses ikke fra noe panorama (2010–2026, fem standpunkter). Skråfoto 2024 (retning N og E) og ortofoto 2024 viser en liten hvit bod med mørkt saltak.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 0.46 m, p90 1.33 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt -0.5 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 5 piksler; krympet bare 0.5 m; 100 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   232,
+   232,
+   226
+  ],
+  "vegg_merknad": "hvit vegg i skråfoto 2024 retning N (se dokumentasjon); modellens 226/222/212 var gjettet fra nabohuset",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite vindskier (skråfoto 2024)",
+  "tak": [
+   80,
+   82,
+   86
+  ],
+  "tak_merknad": "mørk grå takstein eller papp (skråfoto 2024); modellens 150/144/138 var for lys",
+  "takfot": 2.0,
+  "takfot_merknad": "modellens 2,2 ikke lest; satt 2,0, usikker (DOM p50 0,46, p90 1,33: for lite til å måles)"
+ },
+ "behold_ulest": false,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex, retning N, 02.05.24)",
+  "listverk": "skråfoto 2024",
+  "tak": "skråfoto 2024",
+  "takfot": "ikke lest",
+  "vinduer_dorer": "skråfoto 2024: åpning (dør) i gavlen mot NØ; ikke målt",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (for lite (11 m²)). Dokumentet: sal (skråfoto 2024 retning N og E: to takflater med møne, gavl i hver ende)",
+  "vegger_ikke_sett": "ikke sett i Street View: 317° (NV, 3,8 m), 128° (SØ, 3,4 m), 218° (SV, 3,3 m): den høye hekken langs Heibergs gate og General Ohmes vei dekker boden i alle år 2010–2026 (43–80 panoramaer per vegg). Skråfoto 2024: hvit bod, mørkt saltak, mørk åpning i SV-gavlen (mot N og E), blank hvit langside (mot W); ikke målbart"
+ },
+ "ukjent": [
+  "alle fasader: innenfor høy hekk, ikke synlig fra gata i noe år",
+  "høyder: DOM kan ikke måle (11 m²)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset ligger ca. 1 m forskjøvet mot NØ i forhold til boden i ortofoto 2024 (boden stikker ut av omrisset mot SV)",
+   "hvorfor": "lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (for lite (11 m²)); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 2024 retning N og E: to takflater med møne, gavl i hver ende"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-44/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (11 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 3.8,
+   "beste": {
+    "pano": "q-96hnRnTzdU9B1ibrc-5w",
+    "dato": "11.2020",
+    "vinkel": 4,
+    "avstand": 42.9,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 3.4,
+   "beste": {
+    "pano": "Wy3PWzL1pNvul7ap-2jpng",
+    "dato": "11.2020",
+    "vinkel": 19,
+    "avstand": 14.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 3.3,
+   "beste": {
+    "pano": "DkUR4plEKv0qASm6TfUeYg",
+    "dato": "04.2024",
+    "vinkel": 17,
+    "avstand": 43.6,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "tak",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-6276520 (house, 2.8 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "utfylling",
+    "kilde": "nøytral farge for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-44",
+   "p": [
+    [
+     331.41,
+     -200.35
+    ],
+    [
+     334.19,
+     -197.72
+    ],
+    [
+     336.1,
+     -199.74
+    ],
+    [
+     334.05,
+     -202.39
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    333.89,
+    -199.87,
+    3.34,
+    3.78,
+    -37.7
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     333.89,
+     -199.87,
+     3.34,
+     3.78,
+     -37.7
+    ]
+   ],
+   "tak": [
+    150,
+    144,
+    138
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "taks": [
+    112,
+    108,
+    104
+   ],
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      335.13,
+      -198.72,
+      1.663
+     ],
+     [
+      332.73,
+      -201.37,
+      1.663
+     ],
+     [
+      334.05,
+      -202.39,
+      0.0
+     ],
+     [
+      336.1,
+      -199.74,
+      0.257
+     ]
+    ],
+    [
+     [
+      332.73,
+      -201.37,
+      1.663
+     ],
+     [
+      335.13,
+      -198.72,
+      1.663
+     ],
+     [
+      334.19,
+      -197.72,
+      0.298
+     ],
+     [
+      331.41,
+      -200.35,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      331.41,
+      -200.35,
+      0.0
+     ],
+     [
+      334.19,
+      -197.72,
+      0.298
+     ]
+    ],
+    [
+     [
+      335.13,
+      -198.72,
+      1.663
+     ],
+     [
+      336.1,
+      -199.74,
+      0.257
+     ]
+    ],
+    [
+     [
+      334.19,
+      -197.72,
+      0.298
+     ],
+     [
+      335.13,
+      -198.72,
+      1.663
+     ]
+    ],
+    [
+     [
+      336.1,
+      -199.74,
+      0.257
+     ],
+     [
+      334.05,
+      -202.39,
+      0.0
+     ]
+    ],
+    [
+     [
+      334.05,
+      -202.39,
+      0.0
+     ],
+     [
+      332.73,
+      -201.37,
+      1.663
+     ]
+    ],
+    [
+     [
+      332.73,
+      -201.37,
+      1.663
+     ],
+     [
+      331.41,
+      -200.35,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-6276520 (house, 2.8 m unna); tak: som før",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 375: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "vegg_kilde": "nabohuset bnr-6276520 (house, 2.8 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-6276520 (house, 2.8 m unna))",
+    "takfarge (arvet, ikke lest: nøytral farge for nytt bygg: kommunekart FKB 29.10: mangler )",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "for lite (11 m²)",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "geometri_dom": {
+  "id": "pb-44",
+  "areal_for": 10.9,
+  "kan_ikke": [
+   {
+    "hva": "omriss og kropper",
+    "hvorfor": "DOM − DTM over 1.8 m i 1 av 11 ruter inne i omrisset (p90 1.77): bygget er for lavt eller for lite for 1 m-rutene"
+   }
+  ],
+  "inne_over_terskel": 0.09,
+  "p90_inne": 1.77,
+  "kropper": [],
+  "vegger": [
+   {
+    "a": [
+     331.41,
+     -200.35
+    ],
+    "b": [
+     334.19,
+     -197.72
+    ],
+    "L": 3.83,
+    "retn": 317,
+    "mot": "NV",
+    "punkter": 5,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 5 punkter",
+    "bakke": {
+     "median": -1.53,
+     "min": -1.62,
+     "maks": -1.38,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.53,
+     "median": 0.56,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 72.6
+   },
+   {
+    "a": [
+     334.19,
+     -197.72
+    ],
+    "b": [
+     336.1,
+     -199.74
+    ],
+    "L": 2.78,
+    "retn": 47,
+    "mot": "NØ",
+    "punkter": 3,
+    "maalt": 3,
+    "tak_fortsetter": 0,
+    "d_dom": 1.08,
+    "D0": 0.59,
+    "d": 0.49,
+    "n": [
+     0.7266,
+     0.687
+    ],
+    "spredning": 0.11,
+    "status": "stemmer",
+    "bakke": {
+     "median": -1.6,
+     "min": -1.64,
+     "maks": -1.56,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.33,
+     "median": 0.9,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 103.2
+   },
+   {
+    "a": [
+     336.1,
+     -199.74
+    ],
+    "b": [
+     334.05,
+     -202.39
+    ],
+    "L": 3.35,
+    "retn": 128,
+    "mot": "SØ",
+    "punkter": 4,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 4 punkter",
+    "bakke": {
+     "median": -1.69,
+     "min": -1.72,
+     "maks": -1.66,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.38,
+     "median": 0.7,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 18.0
+   },
+   {
+    "a": [
+     334.05,
+     -202.39
+    ],
+    "b": [
+     331.41,
+     -200.35
+    ],
+    "L": 3.34,
+    "retn": 218,
+    "mot": "SV",
+    "punkter": 4,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 4 punkter",
+    "bakke": {
+     "median": -1.69,
+     "min": -1.7,
+     "maks": -1.65,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.17,
+     "median": 0.54,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 10.8
+   }
+  ],
+  "terreng": {
+   "min": -1.69,
+   "maks": -1.53,
+   "spenn": 0.16,
+   "kilde": "dtm2015",
+   "merknad": "kartets bakke er DTM (data/bakke.json, 2 m), og src/07 regner bakken foran hver lest fasade fra den; tallene per vegg er DTM 1 m 0,5–2 m ut"
+  },
+  "forslag": {
+   "deler": [],
+   "kan_ikke": []
+  },
+  "fot": {
+   "kart": -1.57,
+   "hvordan": "høyeste kartbakke langs veggene med vei innenfor 8 m",
+   "dtm_vegg": {
+    "median": -1.63,
+    "min": -1.71,
+    "maks": -1.53
+   },
+   "kilde": "dtm2015 (veggene), data/bakke.json (kartet)"
+  },
+  "kalibrering": {
+   "D0": 0.21,
+   "sx": 0.19,
+   "sy": 0.35,
+   "rest_p25": -0.26,
+   "rest_p75": 0.21,
+   "n": 288,
+   "hus": 103,
+   "grunn": "kanten i DOM mot veggen på godkjente husark (frie vegger ≥ 4 m, spredning < 0,6 m): d = D0 + sx·sin(retn) + sy·cos(retn) (minste kvadrater). D0 = takutstikk + 1 m-uskarphet; (sx, sy) = DOM 2015 forskjøvet mot modellen (m mot Ø, N)"
+  },
+  "verktoy": "omriss_dom 1 (PAG-1970)",
+  "kilder": {
+   "dom2015": "rapport/hoyder/kilder/dom1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "dtm2015": "rapport/hoyder/kilder/dtm1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "ortofoto2024": "kilder/ortofoto-2024 (kontroll: orto_kant)"
+  }
+ }
+}

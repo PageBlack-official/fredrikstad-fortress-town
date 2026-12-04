@@ -1,0 +1,498 @@
+{
+ "id": "bnr-193972306",
+ "navn": "sidebygning til Kirkegata 32A, gavlen mot Smedjegata ved nr. 91 (SEFRAK 0106-1105-246, galleri)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v4k, v4, v4c, v4b, v3, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v4k",
+   "fasade": "gavlen mot NØ (Smedjegata), okt. 2019, 42°, 4,1 m: rødbrun/gammelrosa stående panel, stort vindu nede og ett vindu oppe med hvite karmer; takkanten faller fra venstre (SØ) mot høyre (NV): pulttak; målt",
+   "pano": "_lIuYPUF2hsOLzuVI5gtXQ",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (42° fra normalen, 4,1 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "samme gavl, mai 2024, 64°, 5,7 m: samme farge i skygge, for skrått til å måle",
+   "pano": "Co9G-qtA4WpHwVbk2Ix_8A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (64° fra normalen, 5,7 m)"
+  },
+  {
+   "del": "v4c",
+   "fasade": "samme, nov. 2020, 57°: samme",
+   "pano": "0qRKLDhsD0gQ7IzOd9VAbA",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (57° fra normalen, 6,2 m)"
+  },
+  {
+   "del": "v4b",
+   "fasade": "aug. 2010, 23°, 5,6 m: rutenettet treffer en grå plankevegg med tegl på toppen til høyre for gavlen (gjerdet mot hagen), ikke huset",
+   "pano": "9jMw8PQU6l1ooZ-hKYHm_A",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (23° fra normalen, 5,6 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "langsida mot NV (hagen til Kirkegata 32A), okt. 2019, 50°, 15 m: bak høyt plankegjerde og et paviljongtelt; bare takflaten ses",
+   "pano": "EkkOzTr3DSlccVVoEpuRsQ",
+   "dato": "okt. 2019",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (50° fra normalen, 14,7 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "samme langside, nov. 2020, 44°, 17 m: bak plankegjerdet",
+   "pano": "At4gYu5-ys4savMYzSjv8Q",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (44° fra normalen, 16,6 m)"
+  }
+ ],
+ "maalt_mot": "v4k: bakken ved foten z 0,10 (DTM: lik kameraets, −0,04); høyre (NV) hjørne øverst 4,9 over bakken = DOM-takfoten 5,1. Venstre hjørne er ved bildekanten",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-246 SIDEBYGNING, KIRKEGT. 32A",
+  {
+   "kilde": "SEFRAK 0106-1105-246 (kilder/arkiv/bnr-193972306/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, KIRKEGT. 32A, 641 - Museum, kunstgalleri, Hus i 1 1/2 etasje, Pulttak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 1 piper, 1950-1974, 9.6 × 4.8 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.91 m, p90 6.51 m, sikkerhet middels (25 piksler)"
+  },
+  {
+   "kilde": "Kartverket DOM − DTM, kilder/husregister/tak_dom.json",
+   "sier": "møne 7,2, takfot 5,1, profilet stiger jevnt tvers over: pult"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   164,
+   131,
+   123
+  ],
+  "vegg_merknad": "rødbrun/gammelrosa stående panel: v4k okt. 2019 overskyet 164/131/123, v4 mai 2024 i skygge 145/119/116 (samme kulør). Modellens grå (Street View 2010) er plankegjerdet ved siden av",
+  "listverk": [
+   240,
+   240,
+   238
+  ],
+  "listverk_merknad": "hvite karmer (v4k 157/150/147 i skygge)",
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, falmet tegl); skråfoto viser brun tegl",
+  "takfot": 5.0,
+  "takfot_merknad": "lav side mot NV: v4k 4,9 over bakken, DOM 5,1",
+  "mone": 7.2,
+  "mone_merknad": "høy side mot SØ (inntil bnr-193972373): DOM 7,2 (tak_dom.json)",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     159.44,
+     189.05
+    ],
+    "b": [
+     153.34,
+     180.36
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl mot Smedjegata",
+   "vender": "NØ, mot Smedjegata",
+   "venstre": [
+    159.36,
+    189.09
+   ],
+   "hoyre": [
+    156.14,
+    192.5
+   ],
+   "bilde": "v4k",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.5,
+     "z": 0.55,
+     "b": 1.5,
+     "h": 2.1,
+     "merknad": "stort vindu nede (galleriet), hvite karmer, sprosser øverst, persienner",
+     "usikker": "v4k okt. 2019, 42°, 4,1 m: plassering ±0,3, bredden kan være for stor (tett skudd); målt b 1,68, satt 1,5"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.5,
+     "z": 3.85,
+     "b": 1.0,
+     "h": 1.6,
+     "merknad": "vindu oppe, to rammer med sprosser",
+     "usikker": "v4k okt. 2019, 42°, 4,1 m: plassering ±0,3, bredden kan være for stor (tett skudd)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v4k okt. 2019 og v4 mai 2024",
+  "listverk": "Street View v4k",
+  "tak": "ortofoto 2024 (modellens), skråfoto",
+  "takfot": "Street View v4k (4,9) og DOM (5,1)",
+  "mone": "DOM − DTM (tak_dom.json)",
+  "takform": "pult (SEFRAK 0106-1105-246 (pulttak); Street View v4k (takkanten på gavlen) og DOM-profilet: høy side mot SØ)",
+  "vinduer_dorer": "Street View v4k (gavlen)",
+  "takform_merknad": "SEFRAK -246: pulttak (dokument); v4k viser takkanten fallende fra SØ mot NV på gavlen; DOM-profilet stiger jevnt tvers over (5,0 → 6,9). DOM-klassen «valm» i tak_dom.json er feil her"
+ },
+ "ukjent": [
+  "langsida mot NV (hagen): bak plankegjerde og telt i 2019 og 2020 (v3, v3k); ingen panorama fra hagen",
+  "enden mot SV og langsida mot SØ: inntil nabobygg/hage, ingen panorama",
+  "døra: ikke sett på gavlen; inngangen er trolig fra hagen"
+ ],
+ "ikke_uttrykt": [],
+ "felt": {
+  "takform": {
+   "verdi": "pult",
+   "klasse": "dokument",
+   "kilde": "SEFRAK 0106-1105-246 (pulttak); Street View v4k (takkanten på gavlen) og DOM-profilet: høy side mot SØ"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972306/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "valm (hel eller halv)",
+   "ender": [
+    "valm",
+    "halvvalm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 7.2,
+   "takfot": 5.1
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 11.4,
+   "beste": {
+    "pano": "At4gYu5-ys4savMYzSjv8Q",
+    "dato": "11.2020",
+    "vinkel": 44,
+    "avstand": 16.6,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NØ",
+   "lengde": 4.7,
+   "beste": {
+    "pano": "_lIuYPUF2hsOLzuVI5gtXQ",
+    "dato": "10.2019",
+    "vinkel": 42,
+    "avstand": 4.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 5.8 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2010 (grå (ubehandlet/gråbeiset) stående panel); eldre enn tegningen, men tegningen har ikke huset",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.44))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 2"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193972306",
+   "p": [
+    [
+     159.36,
+     189.09
+    ],
+    [
+     153.85,
+     181.38
+    ],
+    [
+     153.1,
+     180.66
+    ],
+    [
+     149.24,
+     183.48
+    ],
+    [
+     156.14,
+     192.5
+    ]
+   ],
+   "h": 4.7,
+   "r": [
+    154.65,
+    186.49,
+    11.36,
+    4.94,
+    52.6
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     154.65,
+     186.49,
+     11.36,
+     4.94,
+     52.6
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    176,
+    176,
+    172
+   ],
+   "navn": null,
+   "type": "civic",
+   "adr": null,
+   "cov": 0.92,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.0,
+   "tak2": [
+    [
+     [
+      153.85,
+      181.38,
+      5.086
+     ],
+     [
+      159.36,
+      189.09,
+      4.64
+     ],
+     [
+      156.14,
+      192.5,
+      0.0
+     ],
+     [
+      149.24,
+      183.48,
+      0.166
+     ],
+     [
+      153.1,
+      180.66,
+      4.943
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      159.36,
+      189.09,
+      4.64
+     ],
+     [
+      153.85,
+      181.38,
+      5.086
+     ]
+    ],
+    [
+     [
+      153.85,
+      181.38,
+      5.086
+     ],
+     [
+      153.1,
+      180.66,
+      4.943
+     ]
+    ],
+    [
+     [
+      153.1,
+      180.66,
+      4.943
+     ],
+     [
+      149.24,
+      183.48,
+      0.166
+     ]
+    ],
+    [
+     [
+      149.24,
+      183.48,
+      0.166
+     ],
+     [
+      156.14,
+      192.5,
+      0.0
+     ]
+    ],
+    [
+     [
+      156.14,
+      192.5,
+      0.0
+     ],
+     [
+      159.36,
+      189.09,
+      4.64
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     152.98,
+     180.89,
+     7.1,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     157.88,
+     190.65,
+     1.78,
+     0.6866,
+     -0.7271,
+     0.7271,
+     0.6866,
+     1.7,
+     2.24,
+     0,
+     0,
+     1
+    ],
+    [
+     157.86,
+     190.68,
+     4.34,
+     0.6866,
+     -0.7271,
+     0.7271,
+     0.6866,
+     1.16,
+     0.41,
+     0,
+     0,
+     1
+    ]
+   ],
+   "skjul": null,
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972306,
+     "uuid": "78f1ab98-8ac7-5a00-92cd-ddadaca2786a",
+     "type": 641,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391139"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "pult",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.44))",
+   "tak_aar": 2024,
+   "vegg_kilde": "Street View 2010 (grå (ubehandlet/gråbeiset) stående panel); eldre enn tegningen, men tegningen har ikke huset",
+   "vegg_aar": 2010,
+   "farge_kilde": "vegg: Street View 2010 (grå (ubehandlet/gråbeiset) stående panel); eldre enn tegningen, men tegningen har ikke huset; tak: ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.44))",
+   "fasade_rett": [
+    4
+   ]
+  }
+ }
+}

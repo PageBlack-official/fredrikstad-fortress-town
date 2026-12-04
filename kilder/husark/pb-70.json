@@ -1,0 +1,564 @@
+{
+ "id": "pb-70",
+ "navn": "",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Registerark (PAG-1738). Ingen fasade er lest i arket ennå. Kartet tegner huset fra modellen med utfyllingen tatt ut; felt uten kilde står som ukjent i registeret."
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": null,
+ "dokumentasjon": [],
+ "arkiv": "kilder/arkiv/pb-70/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 10.0,
+   "takfot": 7.3
+  }
+ },
+ "street_view": [],
+ "kilder": [],
+ "fasader": [
+  {
+   "navn": "langside teglhuset (fra bnr-193867936 u 0–14,8)",
+   "vender": "NV, mot Rådhusgata",
+   "venstre": [
+    109.44,
+    44.29
+   ],
+   "hoyre": [
+    100.82,
+    32.26
+   ],
+   "bilde": "v6k2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 0.8,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.7,
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.6,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.7,
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.84,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.7,
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.87,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.7,
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.63,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.7,
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.0,
+     "z": 0.5,
+     "b": 1.6,
+     "h": 2.0,
+     "merknad": "butikkvindu under grønn markise",
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.0,
+     "z": 0.4,
+     "b": 1.2,
+     "h": 2.0,
+     "merknad": "butikkvindu",
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "dor",
+     "type": "glassdor",
+     "u": 10.47,
+     "z": 0.0,
+     "b": 1.0,
+     "h": 2.3,
+     "merknad": "butikkdør",
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.55,
+     "z": 0.2,
+     "b": 1.6,
+     "h": 2.3,
+     "merknad": "stort butikkvindu",
+     "usikker": "teglhuset (eget hus i samme omriss), fra v6k2 apr. 2010, 47° skrått: plassering ±1 m, størrelse satt"
+    }
+   ],
+   "lengde": 14.8,
+   "delt": "PAG-1976 flytt_fasade.py: u 0.00–14.80 av «langside (teglhuset u 0–14,75 og det gule huset u 14,75–29,5)» i bnr-193867936, på omrisset til pb-70; u regnet fra den nye venstre"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-27",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: PAG-1738 22.11 (HUS 10, PAG-1746): omrisset slår sammen to hus, det gule murhuset på hjørnet (Rådhusgt. 16) og det røde teglhuset ved",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.3 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Street View (hovedagenten 29.10) + ortofoto 2024: den røde teglgården ved siden av Raadhusgaten 16 (PAG-1738 22.1",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59)) (arvet ved husdeling etter tegningen: PAG-1738 22.1)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: PAG-1738 22.11 (HUS 10, PAG-1746): omrisset slår sammen to hus, det gule murhuset på hjørnet (Rådhusgt. 16) og det røde teglhuset ved",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 8"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "pb-70",
+   "p": [
+    [
+     109.44,
+     44.29
+    ],
+    [
+     100.84,
+     32.28
+    ],
+    [
+     108.85,
+     26.53
+    ],
+    [
+     117.91,
+     39.49
+    ]
+   ],
+   "h": 8.3,
+   "r": [
+    109.34,
+    35.83,
+    15.82,
+    9.86,
+    55.0
+   ],
+   "rf": 0.96,
+   "tk": [
+    [
+     109.34,
+     35.83,
+     15.82,
+     9.86,
+     55.0
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    184,
+    98,
+    78
+   ],
+   "type": "residential",
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.5,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.357,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59))",
+   "tak_aar": 2024,
+   "vegg_kilde": "merknad: Street View (hovedagenten 29.10) + ortofoto 2024",
+   "vegg_aar": 2024,
+   "farge_kilde": "vegg: merknad: Street View (hovedagenten 29.10) + ortofoto 2024; tak: ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59))",
+   "dor_farge": "#3a5a4a",
+   "karm_farge": "#2e5a54",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [
+    [
+     116.76,
+     37.85,
+     1.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.24,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     115.44,
+     35.96,
+     1.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     113.92,
+     33.78,
+     1.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     111.94,
+     30.95,
+     1.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     116.8,
+     37.9,
+     4.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     115.12,
+     35.5,
+     4.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     111.9,
+     30.9,
+     4.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     113.63,
+     33.36,
+     4.6,
+     -0.573,
+     -0.8196,
+     0.8196,
+     -0.573,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "piper": [
+    [
+     110.6,
+     37.25,
+     9.97,
+     -125.4
+    ],
+    [
+     105.2,
+     30.2,
+     9.97,
+     -125.4
+    ]
+   ],
+   "fasade_fra": "bnr-193867936",
+   "tak2": [
+    [
+     [
+      113.69,
+      41.88,
+      4.93
+     ],
+     [
+      104.84,
+      29.41,
+      4.93
+     ],
+     [
+      108.85,
+      26.53,
+      0.0
+     ],
+     [
+      117.91,
+      39.49,
+      0.113
+     ]
+    ],
+    [
+     [
+      104.84,
+      29.41,
+      4.93
+     ],
+     [
+      113.69,
+      41.88,
+      4.93
+     ],
+     [
+      109.44,
+      44.29,
+      0.061
+     ],
+     [
+      100.84,
+      32.28,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      113.69,
+      41.88,
+      4.93
+     ],
+     [
+      117.91,
+      39.49,
+      0.113
+     ]
+    ],
+    [
+     [
+      109.44,
+      44.29,
+      0.061
+     ],
+     [
+      113.69,
+      41.88,
+      4.93
+     ]
+    ],
+    [
+     [
+      117.91,
+      39.49,
+      0.113
+     ],
+     [
+      108.85,
+      26.53,
+      0.0
+     ]
+    ],
+    [
+     [
+      108.85,
+      26.53,
+      0.0
+     ],
+     [
+      104.84,
+      29.41,
+      4.93
+     ]
+    ],
+    [
+     [
+      104.84,
+      29.41,
+      4.93
+     ],
+     [
+      100.84,
+      32.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      100.84,
+      32.28,
+      0.0
+     ],
+     [
+      109.44,
+      44.29,
+      0.061
+     ]
+    ]
+   ],
+   "sk": null,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "Kvartal9",
+     "rader": [
+      4,
+      4
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "takakse": -1.12
+  }
+ },
+ "felt_kilder": {
+  "fasader_deling": "PAG-1976 geometri3-verktoy/D/flytt_fasade.py: fasadene lagt på omrisset de ligger langs (bnr-193867936 / pb-70, husdeling.json)"
+ },
+ "ikke_uttrykt": [
+  {
+   "hva": "fasade flyttet hit",
+   "hvorfor": "fasaden «langside teglhuset» flyttet hit fra bnr-193867936 (u 0–14,8) av PAG-1976 (flytt_fasade.py). Arket er ikke godkjent; husfeltene (vegg, tak, takfot) er ikke lest i denne saken"
+  }
+ ]
+}

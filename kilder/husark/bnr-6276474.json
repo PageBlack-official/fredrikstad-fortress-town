@@ -1,0 +1,708 @@
+{
+ "id": "bnr-6276474",
+ "navn": "Heibergs gate 30 (Google), toetasjes bolig med valmtak og hjørnevinduer",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1741 (HUS 5): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0k, v0, v0b, v0c, v0k2, v3, v3c, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0k",
+   "fasade": "gatefasaden mot NV, nov. 2020 (kalkylens valg), 10°, 17 m: hele veggen fra bakken til takfot, lest og målt; en bil og en hekk dekker foten til høyre",
+   "pano": "dYLrmW8cxsH7T9Oru0cHmg",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (10° fra normalen, 17,2 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "samme fasade, sep. 2026, 54°: skrått; huset er nå malt grågrønt med hvite rammer, brukt til farge",
+   "pano": "Im0bCwc8n_M1eXAZy5iRfQ",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (54° fra normalen, 30,2 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, apr. 2024, 49°: skrått; kremhvit panel, samme hjørnevinduer",
+   "pano": "W6jCY1Aup9BHEsweTLlOIw",
+   "dato": "apr. 2024",
+   "valgt_av": "mest vinkelrett, alle år (49° fra normalen, 34,4 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "samme, nov. 2020, 59°: skrått",
+   "pano": "AKV_KwAbS_y8LOScXS6uXQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (59° fra normalen, 32,4 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "samme, apr. 2010: bak en høy hekk og et grantre",
+   "pano": "CTS8qwYReE_tPQakib4lvQ",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (6° fra normalen, 23,3 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "endeveggen mot SV, sep. 2026, 51°: grågrønn vegg over hekken, ikke målt",
+   "pano": "3GPnVNO1rggHip8tzLWQzw",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (51° fra normalen, 30,3 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, apr. 2010: bak trær",
+   "pano": "PFUm2LKuda8uS6_T_iQ58w",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (59° fra normalen, 34,1 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "samme, apr. 2024, 49°, 40 m: for skrått",
+   "pano": "KQaHl05GZLsOQeF-wppKyQ",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (49° fra normalen, 39,7 m)"
+  }
+ ],
+ "maalt_mot": "v0k: hjørnene ved takfoten (u 1,3 og 11,3), takfoten (z 5,8 over kameraets bakke) og bakken ved venstre hjørne (z 0,2); alle z i arket er trukket 0,2. Veggen er 10,0 m mellom hjørnene i bildet, modellens 12,2.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 7.16 m, p90 8.04 m, sikkerhet høy (tegnet_h 1.9 gir 1.1 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   96,
+   106,
+   92
+  ],
+  "vegg_merknad": "grågrønn liggende panel i sep. 2026 (v0, overskyet 94/103/87 og 89/100/93; hvite rammer i samme bilde 229/233/231). Huset var kremhvitt i apr. 2024 (v0b 156/155/150) og nov. 2020 (v0k 163/161/156): malt om mellom 2024 og 2026. Nyeste foto gjelder",
+  "listverk": [
+   232,
+   234,
+   232
+  ],
+  "listverk_merknad": "hvite vindusrammer (v0 sep. 2026)",
+  "tak": [
+   70,
+   73,
+   64
+  ],
+  "tak_merknad": "mørk grønngrå takstein (v0k 70/73/62); modellens 104/104/102",
+  "takfot": 5.6,
+  "takfot_merknad": "underkant av takutstikket, z 5,8 over kameraets bakke minus 0,2 (v0k). DOM-kanten 3,8 (blandingspiksler); DOM-mønet 8,4",
+  "mone": 8.4,
+  "takform": {
+   "form": "valm",
+   "ender": [
+    {
+     "xy": [
+      383.82,
+      -211.03
+     ],
+     "form": "valm"
+    },
+    {
+     "xy": [
+      392.07,
+      -202.05
+     ],
+     "form": "valm"
+    }
+   ]
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "NV, mot Heibergs gate",
+   "venstre": [
+    388.4,
+    -198.67
+   ],
+   "hoyre": [
+    380.15,
+    -207.65
+   ],
+   "bilde": "v0k",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.64,
+     "z": 4.23,
+     "b": 2.21,
+     "h": 1.15,
+     "merknad": "2. etasje, hjørnevindu (går rundt venstre hjørne)"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 9.0,
+     "z": 4.18,
+     "b": 2.47,
+     "h": 1.21,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.62,
+     "z": 1.6,
+     "b": 2.21,
+     "h": 1.16,
+     "merknad": "1. etasje, hjørnevindu"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 9.08,
+     "z": 1.55,
+     "b": 2.32,
+     "h": 1.23,
+     "merknad": "1. etasje",
+     "usikker": "underkanten bak hekken"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 sep. 2026 (nyeste); v0b/v0k viser forrige farge",
+  "listverk": "Street View v0",
+  "tak": "Street View v0k",
+  "takfot": "Street View v0k nov. 2020, målt",
+  "takform": "Street View v0 og v0b: helvalm",
+  "vinduer_dorer": "Street View v0k nov. 2020, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 8.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.8 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: valm (hel eller halv) (endefall [0.45, 0.55]; under 0,20 = gavl). Endene uten gavl har dokumentets form (valm: Street View v0 sep. 2026 og v0b apr. 2024: fire takflater, pipe midt på)"
+ },
+ "ukjent": [
+  "inngangsdøra (ikke på gatefasaden)",
+  "endeveggen mot SV (bare skrått over hekk) og veggene mot gården",
+  "sokkelen (bak bil og hekk)",
+  "mønet (DOM 8,4)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "hjørnevinduer som går rundt hjørnet",
+   "hvorfor": "kartet tegner vinduet bare på den leste fasaden"
+  },
+  {
+   "hva": "veggen er 10,0 m mellom hjørnene i bildet, modellens 12,2",
+   "hvorfor": "omrisset er ikke rettet i denne saken"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "helvalm",
+   "kilde": "Street View v0 sep. 2026 og v0b apr. 2024: fire takflater, pipe midt på"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-6276474/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "valm (hel eller halv)",
+   "ender": [
+    "halvvalm",
+    "valm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 8.4,
+   "takfot": 3.8
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 12.2,
+   "beste": {
+    "pano": "dYLrmW8cxsH7T9Oru0cHmg",
+    "dato": "11.2020",
+    "vinkel": 10,
+    "avstand": 17.2,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 11.3,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 10.0,
+   "beste": {
+    "pano": "KQaHl05GZLsOQeF-wppKyQ",
+    "dato": "04.2024",
+    "vinkel": 49,
+    "avstand": 39.7,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (kremhvit/lys beige)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 4"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-6276474",
+   "p": [
+    [
+     380.15,
+     -207.65
+    ],
+    [
+     388.4,
+     -198.67
+    ],
+    [
+     395.46,
+     -205.51
+    ],
+    [
+     387.96,
+     -213.91
+    ]
+   ],
+   "h": 5.4,
+   "r": [
+    387.95,
+    -206.54,
+    12.2,
+    9.98,
+    47.4
+   ],
+   "rf": 0.95,
+   "tk": [
+    [
+     387.95,
+     -206.54,
+     12.2,
+     9.98,
+     47.4
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 1.9,
+   "tak2": [
+    [
+     [
+      387.21,
+      -207.26,
+      4.997
+     ],
+     [
+      380.15,
+      -207.65,
+      0.0
+     ],
+     [
+      380.15,
+      -207.65,
+      0.0
+     ],
+     [
+      387.56,
+      -213.59,
+      0.514
+     ]
+    ],
+    [
+     [
+      388.29,
+      -198.79,
+      0.159
+     ],
+     [
+      388.67,
+      -205.62,
+      4.997
+     ],
+     [
+      395.2,
+      -205.26,
+      0.376
+     ],
+     [
+      388.4,
+      -198.67,
+      0.0
+     ]
+    ],
+    [
+     [
+      387.21,
+      -207.26,
+      4.997
+     ],
+     [
+      387.56,
+      -213.59,
+      0.514
+     ],
+     [
+      387.96,
+      -213.91,
+      0.0
+     ],
+     [
+      395.46,
+      -205.51,
+      0.011
+     ],
+     [
+      395.2,
+      -205.26,
+      0.376
+     ],
+     [
+      388.67,
+      -205.62,
+      4.997
+     ]
+    ],
+    [
+     [
+      388.67,
+      -205.62,
+      4.997
+     ],
+     [
+      388.29,
+      -198.79,
+      0.159
+     ],
+     [
+      380.15,
+      -207.65,
+      0.0
+     ],
+     [
+      387.21,
+      -207.26,
+      4.997
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      388.29,
+      -198.79,
+      0.159
+     ],
+     [
+      388.4,
+      -198.67,
+      0.0
+     ]
+    ],
+    [
+     [
+      380.15,
+      -207.65,
+      0.0
+     ],
+     [
+      388.29,
+      -198.79,
+      0.159
+     ]
+    ],
+    [
+     [
+      388.4,
+      -198.67,
+      0.0
+     ],
+     [
+      395.2,
+      -205.26,
+      0.376
+     ]
+    ],
+    [
+     [
+      395.2,
+      -205.26,
+      0.376
+     ],
+     [
+      395.46,
+      -205.51,
+      0.011
+     ]
+    ],
+    [
+     [
+      387.56,
+      -213.59,
+      0.514
+     ],
+     [
+      380.15,
+      -207.65,
+      0.0
+     ]
+    ],
+    [
+     [
+      387.96,
+      -213.91,
+      0.0
+     ],
+     [
+      387.56,
+      -213.59,
+      0.514
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     387.81,
+     -206.41,
+     8.62,
+     47.4
+    ]
+   ],
+   "vind": [
+    [
+     380.73,
+     -207.02,
+     1.6,
+     0.6765,
+     0.7364,
+     -0.7364,
+     0.6765,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     387.82,
+     -199.3,
+     1.6,
+     0.6765,
+     0.7364,
+     -0.7364,
+     0.6765,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     380.73,
+     -207.02,
+     4.4,
+     0.6765,
+     0.7364,
+     -0.7364,
+     0.6765,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     387.82,
+     -199.3,
+     4.4,
+     0.6765,
+     0.7364,
+     -0.7364,
+     0.6765,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 6276474,
+     "uuid": "fab8f763-af6d-5272-93d6-b2353d1f191e",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17860329"
+     ],
+     "matrikkelenheter": [
+      "17392807"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "valm",
+   "th": 0.66,
+   "fasade_sv": {
+    "kilde": "Street View nov. 2024",
+    "sikkerhet": "høy",
+    "side": "NV (gatefasade)",
+    "vegg": [
+     384.27,
+     -203.16
+    ],
+    "n": [
+     -0.7364,
+     0.6765
+    ],
+    "kamera": [
+     364.9,
+     -190.9
+    ],
+    "heading": 132.0,
+    "rader": [
+     2,
+     2
+    ],
+    "dorer": 0
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (kremhvit/lys beige)",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (kremhvit/lys beige); tak: ortofoto 2024 (mørk grå)",
+   "karm_farge": "#f2f2f0",
+   "takform_lest": "valm"
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "valm (hel eller halv)",
+  "ender": [
+   "halvvalm",
+   "valm"
+  ],
+  "endefall": [
+   0.45,
+   0.55
+  ],
+  "mone": 8.4,
+  "takfot": 3.8,
+  "ende_xy": [
+   [
+    383.82,
+    -211.03
+   ],
+   [
+    392.07,
+    -202.05
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

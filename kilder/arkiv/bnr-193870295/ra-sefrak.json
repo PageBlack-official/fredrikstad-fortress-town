@@ -1,0 +1,99 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.949701463516769,59.201495288382056,10.950830787070167,59.202242137726785",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 3,
+    "askeladdenId": "116956-6",
+    "bredde": 900,
+    "bygningsendring": null,
+    "bygningsnummer": 193870295,
+    "bygningstype": "669",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 EDITH SAND MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "270",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "14",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 3720,
+    "lokaltNavn": null,
+    "objektnavn": "BAKERIBYGNINGEN",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-270",
+    "takform": "23",
+    "taktekking": null,
+    "tidsangivelse": "174",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-270",
+    "objektnavn": "BAKERIBYGNINGEN",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 EDITH SAND MELUMSVIK",
+    "etasjetall": "1",
+    "lengde_m": 37.2,
+    "bredde_m": 9.0,
+    "takform": {
+     "kode": "23",
+     "betyr": "Halvvalmtak"
+    },
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "174",
+     "betyr": "Mellom årene 1775-1799"
+    },
+    "kjeller": {
+     "kode": "14",
+     "betyr": "Tregolv mindre enn ca. 50 cm over grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 3,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "669"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 10.6,
+   "sefrakId": "0106-1105-268",
+   "objektnavn": "OFFISERSVAKTEN",
+   "bygningsnummer": 193870309
+  },
+  {
+   "avstand_m": 24.6,
+   "sefrakId": "0106-1105-265",
+   "objektnavn": "DET GAMLE SLAVERI, W. COUCHERONSV. 104",
+   "bygningsnummer": 193870325
+  }
+ ]
+}

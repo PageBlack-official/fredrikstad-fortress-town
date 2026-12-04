@@ -1,0 +1,922 @@
+{
+ "id": "bnr-193870198",
+ "navn": "Laboratoriet (Sykestua)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio, PAG-1976",
+  "dato": "2026-11-27",
+  "gjelder": "Bare data (PAG-1741). Godkjenning og fletting: PAG-1738 (Fable/Vegar).",
+  "forslag": true,
+  "grunn": "Hovedløpet PAG-1976 har lest ark 1 og godtar forslaget. GEOMETRI 3 (PAG-1976, løp E): alle fire vegger er lest (N: v3 + v0h mai 2024, vestre del også E1c nov. 2020; Ø: v0h; S: skråfoto 2024 mot N; V: E1c nov. 2020, fargen fra E1b mai 2024). Halvvalm i begge ender (foto, DOM tak_dom, SEFRAK) med gavl_til 6,0 og møne 8,6 fra DOM. Vegg rød tegl og tak brun tegl satt etter modellbildet (E1b: tak 113/99/92 mot fotoets 120/105/83, N-vegg 129/89/71 mot 143/123/104); S-veggen og V-gavlen er lyse felt (232/226/218 i arket; V-gavlen tegnes 223/215/203 mot fotoets 224/222/220, varm nok til S-veggens krem i skråfotoet). Modellens to vinduer i vestre del (u 21,75/24,72) er byttet med de leste (18,83/22,62); behold_ulest false. 44/48/52 grønne godkjent i kopi (regel 52-feilen fra DØRER 6 var modellvinduet u 24,72 = utfylling-v39). Ark 3-E1c og 4-E1b stemmer; i 1-v0h og 2-v3h klipper nærplanet/kameraet øvre panel."
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py, kalibrert per bilde mot hjørne og DOM-høyde)",
+ "kilder": [
+  {
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "id": "116956-8",
+   "navn": "Laboratoriet (Sykestua)",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-8",
+   "kulturminnesok": "https://kulturminnesok.no/ra/lokalitet/116956",
+   "datering": "1802",
+   "hovedmateriale": "Murstein",
+   "vern": "FOR KML 22a (Fredning av byggverk og anlegg i statens eie) (2008-12-11)",
+   "arkiv": "kilder/arkiv/bnr-193870198/ra-freda-bygning.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "dokument": "SEFRAK (Riksantikvaren)",
+   "arkiv": "kilder/arkiv/bnr-193870198/ra-sefrak.json",
+   "hentet": "2026-11-22",
+   "bruk": "kontroll av lengde/bredde (cm), etasjetall og skorsteiner"
+  },
+  {
+   "del": "v3",
+   "fasade": "langside mot gata (nord)",
+   "pano": "NOSUaLap8gpuzE6fTCbtiQ",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py"
+  },
+  {
+   "del": "v0",
+   "fasade": "gavl mot øst",
+   "pano": "g-q3kU_ClfxfTpYTbq_TbA",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py"
+  }
+ ],
+ "maalt_mot": "Hvert bilde er kalibrert: u=0 i hjørnet og husfot→takfot skalert til takfoten Kartverkets DOM gir (modellens h). Googles posisjon kan ligge 1–3 m feil; plassene langs veggen er usikre ±0,5 m.",
+ "hus": {
+  "vegg": [
+   150,
+   108,
+   92
+  ],
+  "tak": [
+   118,
+   108,
+   104
+  ],
+  "listverk": [
+   58,
+   54,
+   52
+  ],
+  "takfot": 3.4,
+  "listverk_merknad": "grønngrå karmer i fotoet; nærmeste eksisterende mørke listverkfarge (Provianthuset)",
+  "vegg_merknad": "rød tegl på N-veggen og Ø-gavlen (v0h mai 2024 rå 127/111/102 i skygge, v3h 115/87/62 i sol); S-veggen og V-gavlen er lyse i 2024 og står som felt",
+  "tak_merknad": "brun teglpanne: E1b mai 2024 i sol 120/105/83, E1c nov. 2020 overskyet 96/77/65 (v0h-utsnittet 115/115/121 tok med himmel). Modellen hadde 170/108/92",
+  "mone": 8.6,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      -6.9,
+      -214.78
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      17.68,
+      -207.66
+     ],
+     "form": "halvvalm"
+    }
+   ],
+   "gavl_til": 6.0
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside mot gata (nord)",
+   "vender": "N, mot Laboratoriegaten",
+   "venstre": [
+    15.99,
+    -201.85
+   ],
+   "hoyre": [
+    -8.58,
+    -208.96
+   ],
+   "bilde": "v3",
+   "maalt_mot": "hjørnet (venstre) u=0 og høyden husfot→takfot = 3.4 m (Kartverket DOM, modellens h) i samme bilde; skala 0.81",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.97,
+     "z": 1.13,
+     "b": 1.1,
+     "h": 1.3,
+     "kilde": "v3 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.05,
+     "z": 1.2,
+     "b": 0.9,
+     "h": 1.3,
+     "kilde": "v3 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.83,
+     "z": 1.27,
+     "b": 0.9,
+     "h": 1.3,
+     "kilde": "v3 mai 2024"
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 11.79,
+     "z": 0.0,
+     "b": 1.6,
+     "h": 2.0,
+     "maalt_z": 0.49,
+     "merknad_z": "døra står på bakken/trappa i bildet; målt z er perspektivavvik",
+     "farge": [
+      112,
+      118,
+      92
+     ],
+     "merknad": "grønngrå tofløyet fyllingsdør, rampe foran",
+     "kilde": "v3 mai 2024",
+     "kilde_u": "v0h mai 2024 (E/fit0.py): 11,79; v3 sa 10,73 (nært vidvinkelbilde, 110°), E1c nov. 2020 12,51"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 15.34,
+     "z": 1.25,
+     "b": 1.3,
+     "h": 1.4,
+     "merknad": "småruta vindu, grønngrå karm",
+     "kilde": "v3 mai 2024",
+     "kilde_u": "v0h mai 2024 (E/fit0.py): 15,34; v3 sa 13,39 (nært vidvinkelbilde, 110°, perspektivet strekker), i E1c bak trærne"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 18.83,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.4,
+     "kilde": "E1c nov. 2020 (poQQW6JCLiCOWXLafFwfEA, 54 m, løv av): kameraet tilpasset tre hjørner (geometri3-verktoy/E/fit.py)",
+     "usikker": "u ± 0,5 (rammen på de lest i v3 ligger 0,7–1,8 m lenger øst i E1c; nær V-hjørnet, som er festepunkt, er feilen minst); z og h ± 0,3",
+     "kilde_u": "v0h mai 2024 (E/fit0.py) 18,83; E1c nov. 2020 19,44"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 22.62,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.4,
+     "kilde": "E1c nov. 2020 (poQQW6JCLiCOWXLafFwfEA, 54 m, løv av): kameraet tilpasset tre hjørner (geometri3-verktoy/E/fit.py)",
+     "usikker": "u ± 0,5 (rammen på de lest i v3 ligger 0,7–1,8 m lenger øst i E1c; nær V-hjørnet, som er festepunkt, er feilen minst); z og h ± 0,3",
+     "kilde_u": "v0h mai 2024 (E/fit0.py) 22,62; E1c nov. 2020 22,67"
+    }
+   ],
+   "merknad": "kameraet står i vestenden og ser østover langs veggen; u=0 er østhjørnet (venstre sett utenfra). Vestre del (u > 19,5) er utenfor bildet: modellens elementer står der, merket ulest. PAG-1976 løp E: vestre del (u > 19,5) lest i E1c nov. 2020: to vinduer (u 19,4 og 22,7), ingen ved 24,7 der modellen hadde ett; ett vindu mellom u ca. 15 og 18 kan stå bak trærne i E1c Kontroll: v0h mai 2024 med kameraet tilpasset tre hjørner (geometri3-verktoy/E/fit0.py): w1–w3 2,10/5,08/8,26 mot v3 1,97/5,05/7,83 (± 0,4). Rekkefølgen fra øst er tre vinduer, døra og tre vinduer i både v0h 2024 og E1c 2020."
+  },
+  {
+   "navn": "gavl mot øst",
+   "vender": "Ø, mot plassen",
+   "venstre": [
+    19.36,
+    -213.48
+   ],
+   "hoyre": [
+    15.99,
+    -201.85
+   ],
+   "bilde": "v0",
+   "maalt_mot": "hjørnet (hoyre) u=12.11 og høyden husfot→takfot = 3.4 m (Kartverket DOM, modellens h) i samme bilde; skala 1.01",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.67,
+     "z": 1.56,
+     "b": 1.1,
+     "h": 0.9,
+     "usikker": "halvt bak bilen",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 8.74,
+     "z": 1.18,
+     "b": 1.2,
+     "h": 1.3,
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.37,
+     "z": 4.34,
+     "b": 1.2,
+     "h": 1.2,
+     "merknad": "i gavlfeltet over takfoten",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.86,
+     "z": 4.36,
+     "b": 1.2,
+     "h": 1.2,
+     "merknad": "i gavlfeltet",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "oval_gitter",
+     "u": 9.7,
+     "z": 4.39,
+     "b": 0.9,
+     "h": 0.7,
+     "merknad": "rombeformet vindu (stående kvadrat) i gavlfeltet",
+     "usikker": "tegnes som ovalt gittervindu, nærmeste form",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "oval_gitter",
+     "u": 3.48,
+     "z": 4.42,
+     "b": 0.8,
+     "h": 0.6,
+     "merknad": "lite rombevindu ved venstre hjørne",
+     "usikker": "tegnes som ovalt gittervindu",
+     "kilde": "v0 mai 2024"
+    }
+   ]
+  },
+  {
+   "navn": "langside mot vollen (sør)",
+   "vender": "S, mot vollen",
+   "venstre": [
+    -5.22,
+    -220.59
+   ],
+   "hoyre": [
+    19.36,
+    -213.48
+   ],
+   "bilde": "skråfoto 2024 mot N",
+   "maalt_mot": "hjørnene ved takfoten og (skjult) bakke, homografi (dorer6-verktoy/hom.py); u=0 er vesthjørnet (venstre sett utenfra)",
+   "merknad": "DØRER 6 (PAG-1975): ingen Street View-panorama står innen 128 m foran veggen (vollen og vollgraven); bare skråfotoet ser den",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.17,
+     "z": 1.55,
+     "b": 1.25,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.12,
+     "z": 1.55,
+     "b": 1.25,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 11.01,
+     "z": 1.55,
+     "b": 1.65,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 14.91,
+     "z": 1.55,
+     "b": 1.21,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 18.68,
+     "z": 1.55,
+     "b": 1.15,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 22.48,
+     "z": 1.55,
+     "b": 1.1,
+     "h": 1.0,
+     "kilde": "skråfoto 2024 mot N (Urbex 02.05.2024), homografi fra veggens fire hjørner (L 25,6 m fra omrisset, takfot 3,4 m fra arket)",
+     "usikker": "u ± 0,3; z og h er snittet av de seks (z 1,39–1,81, h 0,83–1,21), ± 0,5: veggfoten er skjult av busker"
+    },
+    {
+     "form": "felt",
+     "navn": "S-veggen lys kremhvit i skråfoto 2024 mot N (som V-gavlen i E1b mai 2024)",
+     "u0": 0.0,
+     "u1": 25.59,
+     "z0": 0.0,
+     "z1": 3.4,
+     "farge": [
+      232,
+      226,
+      218
+     ]
+    }
+   ]
+  },
+  {
+   "navn": "gavl mot vest",
+   "vender": "V (254°), mot plenen og vollen",
+   "venstre": [
+    -8.58,
+    -208.96
+   ],
+   "hoyre": [
+    -5.22,
+    -220.59
+   ],
+   "lengde": 12.11,
+   "bilde": "E1c",
+   "merknad": "E1c nov. 2020 (poQQW6JCLiCOWXLafFwfEA, 54 m, 62° på gavlen, løv av): hjørnet mot N ved x 600 og mot S ved x ca. 668; u regnet med kameraet (fov 50 loddrett) med posisjonen tilpasset de to hjørnene (geometri3-verktoy/E/gavl.py); høydene mot N-hjørnets takfot 3,4 (56 px), skalert med avstanden. Halvvalm i toppen (gavlen opp til ca. 5,5–6,0). Fargen fra E1b mai 2024 (40 m): gavlen er lys (224/222/220 i sol, nøytral), mens N-veggen i samme bilde er rød tegl; i 2020 og 2010 var gavlen rød tegl",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.72,
+     "z": 4.33,
+     "b": 1.1,
+     "h": 1.3,
+     "merknad": "øvre vindu til venstre, hvite rammer",
+     "usikker": "u ± 0,5 (62° skrått, 54 m); bredden fra E-gavlens vinduer; z ± 0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.87,
+     "z": 4.34,
+     "b": 1.1,
+     "h": 1.3,
+     "merknad": "øvre vindu til høyre",
+     "usikker": "u ± 0,5 (62° skrått, 54 m); bredden fra E-gavlens vinduer; z ± 0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.72,
+     "z": 1.28,
+     "b": 1.1,
+     "h": 1.28,
+     "merknad": "nedre vindu til venstre",
+     "usikker": "u ± 0,5 (62° skrått, 54 m); bredden fra E-gavlens vinduer; z ± 0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 8.9,
+     "z": 1.29,
+     "b": 1.1,
+     "h": 1.29,
+     "merknad": "nedre vindu til høyre",
+     "usikker": "u ± 0,5 (62° skrått, 54 m); bredden fra E-gavlens vinduer; z ± 0,3"
+    },
+    {
+     "form": "felt",
+     "navn": "gavlen lys (kalket/pusset) i mai 2024",
+     "u0": 0.0,
+     "u1": 12.11,
+     "z0": 0.0,
+     "z1": 3.4,
+     "farge": [
+      232,
+      226,
+      218
+     ]
+    },
+    {
+     "form": "felt",
+     "navn": "gavltrekanten under halvvalmen, samme lyse flate",
+     "gavl": true,
+     "z0": 3.4,
+     "farge": [
+      232,
+      226,
+      218
+     ]
+    }
+   ]
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "tegning",
+   "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+   "dato": "2015"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+   "dato": "2026-10-24"
+  },
+  "takform": {
+   "klasse": "foto",
+   "kilde": "Gatevandring (gatekamera + Street View med dato)",
+   "dato": "2026-11-16"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "kilde": "kvartaltegningen sistekvartal (skygge side, IoU 0.74)",
+   "dato": "2026-10-30"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.74))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "v0 og v3 mai 2024: ingen sokkel, teglveggen går ned til bakken",
+   "dato": "2024"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "SEFRAK 0106-1105 «SYKEHUSET (LABORATORIET)»: 2 skorsteiner (modellen har 3); v0 og v3 mai 2024 viser 2 piper på mønet",
+   "dato": "1993/2024"
+  },
+  "vinduer": {
+   "klasse": "husark",
+   "kilde": "lest i v0, v3 (fasadene i arket); fasader uten bilde: modellens elementer står (behold_ulest)",
+   "dato": "2024"
+  }
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "rombeformede vinduer i østgavlen",
+   "hvorfor": "ingen romben-form i modellen; tegnes som ovalt gittervindu"
+  },
+  {
+   "hva": "vestre del av nordveggen og sørsida",
+   "hvorfor": "ingen bilde i dette arket; modellens elementer står (ulest)"
+  },
+  {
+   "hva": "piper: SEFRAK og bildene viser 2, modellen har 3",
+   "hvorfor": "pipene eies ikke av husarket (datalag); avviket står i felt.piper for registeret"
+  },
+  {
+   "hva": "to lave åpninger ved foten av S-veggen (u ca. 6,9 og 12,6, ca. 1,2–1,5 m brede): kjellerlysgraver eller luker",
+   "hvorfor": "står under/ved bakken bak busker; ingen kjellervindu-type i VINDU_TYPE"
+  },
+  {
+   "hva": "to lykter på S-veggen (u ca. 5,0 og 20,5, ca. 2 m over bakken)",
+   "hvorfor": "små, bare sett ovenfra"
+  },
+  {
+   "hva": "kvartaltegningen (sistekvartal, vegg 1) har seks vinduer i S-veggen, men samlet i u 8,0–22,9 med ca. 3 m mellom; skråfotoet viser seks vinduer jevnt fordelt i u 3,2–22,5 (ca. 3,9 m mellom)",
+   "hvorfor": "skråfotoet er ført (fotoet vinner; tegningen er forvrengt); tegningens høyder (underkant ca. 0,75, høyde ca. 1,6 ved takfot 3,4) avviker også fra skråfotoets snitt (z 1,55, h 1,0) og avgjøres i en senere runde med bedre bilde"
+  },
+  {
+   "hva": "når S-veggen og V-gavlen ble lyse (rød tegl i 2010 og nov. 2020, lys i mai 2024), og om det er kalk eller puss",
+   "hvorfor": "bare fargen i 2024 er sett; overflaten kan ikke leses på 40–54 m"
+  },
+  {
+   "hva": "modellens/v39-elementer",
+   "hvorfor": "alle fire veggene er lest (N v3h, Ø v0h, S skråfoto 2024, V E1c 2020); behold_ulest false, så ingen gjettede elementer står igjen (ett v39-vindu ved NV-hjørnet ga regel 52 FEIL i DØRER 6)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen sistekvartal (skygge side, IoU 0.74)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.74))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 6"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193870198",
+   "p": [
+    [
+     15.99,
+     -201.85
+    ],
+    [
+     19.36,
+     -213.48
+    ],
+    [
+     -5.22,
+     -220.59
+    ],
+    [
+     -8.58,
+     -208.96
+    ]
+   ],
+   "h": 3.4,
+   "r": [
+    5.42,
+    -211.21,
+    12.1,
+    25.65,
+    -73.9
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     5.95,
+     -211.53,
+     13.0,
+     26.5,
+     -73.9
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    246,
+    147,
+    129
+   ],
+   "navn": "Labratoriet",
+   "type": "office",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 2.4,
+   "tak2": [
+    [
+     [
+      -8.58,
+      -208.96,
+      0.0
+     ],
+     [
+      15.99,
+      -201.85,
+      0.0
+     ],
+     [
+      17.68,
+      -207.66,
+      6.052
+     ],
+     [
+      -6.9,
+      -214.78,
+      6.052
+     ]
+    ],
+    [
+     [
+      19.36,
+      -213.48,
+      0.0
+     ],
+     [
+      -5.22,
+      -220.59,
+      0.0
+     ],
+     [
+      -6.9,
+      -214.78,
+      6.052
+     ],
+     [
+      17.68,
+      -207.66,
+      6.052
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      15.99,
+      -201.85,
+      0.0
+     ],
+     [
+      17.68,
+      -207.66,
+      6.052
+     ]
+    ],
+    [
+     [
+      17.68,
+      -207.66,
+      6.052
+     ],
+     [
+      19.36,
+      -213.48,
+      0.0
+     ]
+    ],
+    [
+     [
+      -5.22,
+      -220.59,
+      0.0
+     ],
+     [
+      -6.9,
+      -214.78,
+      6.052
+     ]
+    ],
+    [
+     [
+      -6.9,
+      -214.78,
+      6.052
+     ],
+     [
+      -8.58,
+      -208.96,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     12.11,
+     -209.01,
+     8.85,
+     -163.8
+    ],
+    [
+     5.18,
+     -211.54,
+     8.85,
+     -163.8
+    ],
+    [
+     -2.18,
+     -213.67,
+     8.86,
+     -163.8
+    ]
+   ],
+   "vind": [
+    [
+     8.18,
+     -216.72,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     5.31,
+     -217.54,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     13.87,
+     -215.07,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     16.75,
+     -214.23,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     10.86,
+     -215.94,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     2.43,
+     -218.38,
+     1.6,
+     -0.9606,
+     -0.2779,
+     0.2779,
+     -0.9606,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "osm_navn": "Laboratoriet (sykestua)",
+   "nr": 21,
+   "tekst": "Her ble festningens krutt fremstilt. Benyttes nå som privat sykehus. Bygningen er fra 1802. Benyttes i dag til legekontorer.",
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870198,
+     "uuid": "66ddba05-49e3-5e1e-86f7-56f4eafdbe56",
+     "type": 311,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17863375"
+     ],
+     "matrikkelenheter": [
+      "17391149"
+     ]
+    }
+   ],
+   "th": 0.94,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "sistekvartal",
+     "rader": [
+      6
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.74))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen sistekvartal (skygge side, IoU 0.74)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen sistekvartal (skygge side, IoU 0.74); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.74))",
+   "dor_farge": "#8a8468",
+   "karm_farge": "#8a8670",
+   "takform_lest": "sal"
+  }
+ },
+ "felt_kilder": {
+  "fasade_sor": "skråfoto 2024 mot N (02.05.2024), lest i DØRER 6 (PAG-1975)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 8.6 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.8 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: halvvalm (endefall [0.21, 0.29]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: SEFRAK (bygningsnummeret): «Halvvalmtak»)",
+  "vegg": "foto v0h/v3h mai 2024 (N-vegg og Ø-gavl); S og V som felt (skråfoto 2024 mot N, E1b mai 2024)",
+  "tak": "foto v0h mai 2024",
+  "takform": "foto: halvvalm i begge ender (Ø: v0h mai 2024 og skråfoto 2024 mot W; V: E1c nov. 2020); DOM tak_dom halvvalm (endefall 0,21/0,29); SEFRAK «Halvvalmtak»",
+  "fasade_vest": "E1c nov. 2020 (poQQW6JCLiCOWXLafFwfEA) for elementene, E1b mai 2024 (AkPN6SsG2E7DR0npy2IbuA) for fargen (PAG-1976 løp E)"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "halvvalm",
+  "ender": [
+   "halvvalm",
+   "halvvalm"
+  ],
+  "endefall": [
+   0.21,
+   0.29
+  ],
+  "mone": 8.6,
+  "takfot": 3.8,
+  "ende_xy": [
+   [
+    -6.9,
+    -214.78
+   ],
+   [
+    17.68,
+    -207.66
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

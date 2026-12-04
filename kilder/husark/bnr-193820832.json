@@ -1,0 +1,592 @@
+{
+ "id": "bnr-193820832",
+ "navn": "Uthuset i Cicignongata 7 (SEFRAK: uthus)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Studio, PAG-1978",
+  "grunn": "GODKJENT i GEOMETRI 5 (PAG-1978, Studio): GEOMETRI 5 (PAG-1978): Ø-langsida målt hver for seg i ua mai 2024 (18,3 m, 11°) og uc sep. 2023 (17,8 m, 7°): døra u 3,23, vinduet u 5,46 b 0,82, det lille vinduet u 1,45, det åpne dørbladet (hvit innside, u 2,26 b 0,89) og én vindusskodde (u 4,70 b 0,71), begge flate mot veggen; de fire skoddene fra GEOMETRI 4 er erstattet. Sett = modell i ark 1-ua (mai 2024); 2-uc viser tilstanden sep. 2023 (okerbrun vegg, lukket grønt). V-langsida står 0,1 m fra bnr-193820824 og er ingen fri vegg.",
+  "forrige": "PAG-1744: lest av Studio 22.11, ikke mottakskontrollert (ark foto | modell ikke laget i denne saken, bare data).",
+  "dato": "2026-11-28"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v0, v1, k0, k1 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "langsida mot Cicignongata (Ø), bak plankegjerdet",
+   "pano": "E2jzpwTGtZS_ZQYG2YejyA",
+   "dato": "mai 2024",
+   "adresse": "8 Cicignongata",
+   "valgt_av": "verktoy/husark_bilde.py (11° fra normalen, 18,3 m, hele bredden)"
+  },
+  {
+   "del": "v1",
+   "fasade": "gavlen mot sør, bare toppen over gjerdet (45 m, bak garasjen i nr. 5)",
+   "pano": "iJUYkpm655_G9XJgkwYy9A",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (57° fra normalen, 22,5 m, hele bredden)"
+  },
+  {
+   "del": "k0",
+   "fasade": "langsida mot Cicignongata (Ø), sep. 2022, kontroll av døra og takfoten",
+   "pano": "1fyr6npV_qovhIQVuD7fVA",
+   "dato": "sep. 2022",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 3° fra normalen, 16,7 m)"
+  },
+  {
+   "del": "k1",
+   "fasade": "gavlen mot sør fra Ove Ramms gate: hekk og hus foran, ikke sett",
+   "pano": "xMMHp7q9JqmXR27L9vmY9g",
+   "dato": "mai 2024",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 24° fra normalen, 45,3 m)"
+  }
+ ],
+ "maalt_mot": "v0 (16,7 m, 3° fra normalen i kalkylen): takrenna over hele langsida z 3,14; k0 sep. 2022: takrenna 3,08, døras overkant 2,54. Gjerdet (ca. 1,2 m) skjuler alt under vindusbrystningene.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-0301-020 (kilder/arkiv/bnr-193820832/sefrak.json)",
+   "sier": "UTHUS, CICIGNONGATA 7, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Vanlig saltak, Bindingsverk, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1875-1899, 7.0 × 4.0 m"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "mønet 10,52 moh, takfot (plan forlenget til veggen) 9,19 moh, bakken ved veggene 6,02–6,14 moh: flatt terreng"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   250,
+   234,
+   218
+  ],
+  "vegg_merknad": "GEOMETRI 3 (PAG-1976): 250/234/218, tegnes 231/212/182 mot fotoets 248/237/211 og 252/225/194 (v0h mai 2024, sol); runder: 232/193/170 → 230/164/111 (laks), 250/238/220 → 226/216/181, 250/232/220 → 231/208/188 (rosa), 250/234/206 → 232/212/151 (gul), 250/234/218 → 231/212/182. Før: oransjeoker stående panel. PAG-1889: k0a sep. 2022 (skygge) 113/77/45 og 105/66/37 = 1 : 0,68 : 0,40; v0h mai 2024 (sol) 245/232/206 er overeksponert (de hvite skoddene 254/254/253 er klippet), så sola gir ikke kuløren. Verdien er satt slik at modellbildet blir oransjeoker som fotoet; før 237/212/181 (tegnet gul-oker 226/188/111), registerets tegning 248/224/204 (lys rosa)",
+  "listverk": [
+   254,
+   252,
+   246
+  ],
+  "listverk_merknad": "hvite karmer og skodder (v0)",
+  "tak": [
+   124,
+   120,
+   113
+  ],
+  "tak_merknad": "mørk grå tegl (krummet takstein) med enkelte rødlige steiner (k0 124/120/113, v0 182/174/157 i sol). Modellen hadde rød 244/120/104",
+  "takfot": 3.1,
+  "takfot_merknad": "takrenna 3,08–3,14 (k0 og v0). Modellen hadde h 3,1",
+  "mone": 4.4,
+  "mone_merknad": "DOM 10,52 moh på mønet (tverrprofil midt på huset) minus bakken ved langsida mot gata 6,08 (DTM-celle E611085,5 N6564644,5)",
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "Ø, mot Cicignongata",
+   "venstre": [
+    -422.06,
+    385.62
+   ],
+   "hoyre": [
+    -421.33,
+    393.25
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.45,
+     "z": 1.76,
+     "b": 0.7,
+     "h": 0.96,
+     "merknad": "lite vindu, hvit karm",
+     "u_kilde": "GEOMETRI 5 (PAG-1978): målt hver for seg i Street View ua mai 2024 (E2jzpwTGtZS_, 18,3 m, 11° skrått, åpent) og uc sep. 2023 (GGSiHdpU0l8s, 17,8 m, 7°, lukket); u fra veggens hjørner (S-hjørnet u 0, N-hjørnet u 7,66: 432 og 440 px, 56,4 og 57,4 px/m), z fra dørens overkant 2,56 (v0/k0): lite vindu u 1,09–1,80, z 1,76–2,72 i ua mai 2024; i uc sep. 2023 står det ikke et vindu der (bord i veggfargen), så mai 2024 (nyest) er ført"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 3.23,
+     "z": 0.2,
+     "b": 0.91,
+     "h": 2.38,
+     "merknad": "døra står åpen i mai 2024 med hvite skodder på begge sider; i sep. 2022 (k0) en grønn plankedør (59/70/58) på samme sted. Farge fra k0 sep. 2022 (lukket dør), PAG-1976",
+     "usikker": "underkant skjult av gjerdet (synlig fra z 1,2); overkant 2,54–2,58 i v0 og k0",
+     "farge": [
+      52,
+      46,
+      40
+     ],
+     "farge_kilde": "v0h mai 2024: døra står åpen (mørk åpning), hvite skodder på begge sider; sep. 2022 grønn plankedør",
+     "u_kilde": "GEOMETRI 5 (PAG-1978): målt hver for seg i Street View ua mai 2024 (E2jzpwTGtZS_, 18,3 m, 11° skrått, åpent) og uc sep. 2023 (GGSiHdpU0l8s, 17,8 m, 7°, lukket); u fra veggens hjørner (S-hjørnet u 0, N-hjørnet u 7,66: 432 og 440 px, 56,4 og 57,4 px/m), z fra dørens overkant 2,56 (v0/k0): døra u 2,75–3,77 i ua (åpen, med karm) og 2,80–3,61 i uc (lukket grønn dør)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.46,
+     "z": 1.21,
+     "b": 0.82,
+     "h": 1.42,
+     "merknad": "stort vindu med hvite skodder",
+     "usikker": "underkant skjult av gjerdet; z er gjerdets overkant",
+     "u_kilde": "GEOMETRI 5 (PAG-1978): målt hver for seg i Street View ua mai 2024 (E2jzpwTGtZS_, 18,3 m, 11° skrått, åpent) og uc sep. 2023 (GGSiHdpU0l8s, 17,8 m, 7°, lukket); u fra veggens hjørner (S-hjørnet u 0, N-hjørnet u 7,66: 432 og 440 px, 56,4 og 57,4 px/m), z fra dørens overkant 2,56 (v0/k0): vinduet u 5,05–5,87 i ua og 5,03–5,87 i uc (lukket skodde), overkant z 2,63"
+    },
+    {
+     "form": "skodde",
+     "ut": false,
+     "u": 2.26,
+     "z": 1.2,
+     "b": 0.89,
+     "h": 1.52,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "dørbladet står åpent 180° inntil veggen (hvit innside) i ua mai 2024, u 1,82–2,70, overkant z 2,72; underkant skjult av gjerdet (z 1,2). I uc sep. 2023 er døra lukket (grønn). Ligger flatt mot veggen (åpnet 180°), derfor ut: false",
+     "kilde": "GEOMETRI 5 (PAG-1978): målt hver for seg i Street View ua mai 2024 (E2jzpwTGtZS_, 18,3 m, 11° skrått, åpent) og uc sep. 2023 (GGSiHdpU0l8s, 17,8 m, 7°, lukket); u fra veggens hjørner (S-hjørnet u 0, N-hjørnet u 7,66: 432 og 440 px, 56,4 og 57,4 px/m), z fra dørens overkant 2,56 (v0/k0)"
+    },
+    {
+     "form": "skodde",
+     "ut": false,
+     "u": 4.7,
+     "z": 1.2,
+     "b": 0.71,
+     "h": 1.61,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "én hvit vindusskodde åpen til venstre for vinduet i ua mai 2024, u 4,34–5,05, overkant z 2,81; i uc sep. 2023 lukket over vinduet (grønn utside, 0,84 bred). Til høyre for vinduet står ingen skodde (okervegg fra u 6,0). Ligger flatt mot veggen (åpnet 180°), derfor ut: false",
+     "kilde": "GEOMETRI 5 (PAG-1978): målt hver for seg i Street View ua mai 2024 (E2jzpwTGtZS_, 18,3 m, 11° skrått, åpent) og uc sep. 2023 (GGSiHdpU0l8s, 17,8 m, 7°, lukket); u fra veggens hjørner (S-hjørnet u 0, N-hjørnet u 7,66: 432 og 440 px, 56,4 og 57,4 px/m), z fra dørens overkant 2,56 (v0/k0)"
+    }
+   ],
+   "kilder_nyere": [
+    "Street View ua mai 2024 E2jzpwTGtZS_ZQYG2YejyA og uc sep. 2023 GGSiHdpU0l8surtTm-luWw (GEOMETRI 5)"
+   ]
+  },
+  {
+   "navn": "gavl_s",
+   "vender": "S, mot gården",
+   "venstre": [
+    -426.9,
+    386.1
+   ],
+   "hoyre": [
+    -422.1,
+    385.6
+   ],
+   "bilde": "skråfoto Urbex 02.05.2024 mot N (dorer6-verktoy/syn/A-u7-N.jpg)",
+   "lest_u": [
+    0.0,
+    4.9
+   ],
+   "kilde": "DØRER 6 (PAG-1975): skråfoto 2024 mot N, gavlen i sol, 34 px/m vannrett (gavlbredden 4,9 m), 31 px/m loddrett (takfot 3,1 → møne 4,4)",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 1.78,
+     "z": 0.0,
+     "b": 1.03,
+     "h": 2.45,
+     "farge": [
+      96,
+      110,
+      84
+     ],
+     "merknad": "grønn plankedør/luke",
+     "usikker": "underkanten skjult av ting foran; ± 0,3 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.93,
+     "z": 1.52,
+     "b": 0.8,
+     "h": 0.87,
+     "merknad": "lite vindu med mørk rute",
+     "usikker": "± 0,3 m"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 4.09,
+     "z": 0.0,
+     "b": 0.94,
+     "h": 2.07,
+     "farge": [
+      236,
+      232,
+      220
+     ],
+     "merknad": "hvit dør",
+     "usikker": "± 0,3 m"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_n",
+   "vender": "N, mot gården og Cicignongata 7",
+   "venstre": [
+    -421.3,
+    393.2
+   ],
+   "hoyre": [
+    -426.2,
+    393.7
+   ],
+   "bilde": "skråfoto Urbex 02.05.2024 mot S (dorer6-verktoy/syn/A-u7-S.jpg)",
+   "lest_u": [
+    0.0,
+    4.9
+   ],
+   "kilde": "DØRER 6 (PAG-1975): skråfoto 2024 mot S; den nedre delen ligger i skygge, høydene ± 0,5 m",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 2.1,
+     "z": 0.0,
+     "b": 1.44,
+     "h": 2.1,
+     "farge": [
+      236,
+      234,
+      226
+     ],
+     "merknad": "hvit glassdør i to fløyer (to ruter i høyden), nær midten av gavlen",
+     "usikker": "underkant i skygge; høyde ± 0,5 m, kan være et høyt vindu"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0h mai 2024 i sol (lys beige, PAG-1976), satt etter modellbildet; skyggen (k0a sep. 2022, 113/77/45) er samme maling",
+  "listverk": "Street View v0 mai 2024",
+  "tak": "Street View k0 sep. 2022 og v0 mai 2024 (farge); takformen fra SEFRAK (vanlig saltak), gavlen synlig i v1",
+  "takfot": "Street View v0 og k0, målt",
+  "vinduer_dorer": "Street View v0 mai 2024 (Ø-langsida mot gata, over gjerdet); S-gavlen og N-gavlen: skråfoto Urbex 02.05.2024 mot N og mot S (DØRER 6, PAG-1975)",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 10,52 − 6,08 moh",
+  "takform": "DOM: mønet går langs langsida og holder høyden helt ut til begge ender (gavler, ikke valm); takfoten i DOM 9,19 moh = 3,11 over bakken, som Street View (3,1)",
+  "vegger_ikke_sett": "GEOMETRI 5 (PAG-1978) dører V 276° (7,7 m): 66 panoramaer ≤ 60 m 2009–2024, 0 frie i alle år; veggen står 0,1 m fra uthuset bnr-193820824 (omrissene), så den kan ikke ses fra noe sted; skråfoto 2024 N/E/S/W: bare takflaten mellom de to takene; ortofoto 2024 og DOM-DTM: ingen glippe mellom husene. Felles dører (GEOMETRI 5): SEFRAK (felles-dorer6.json, mål og takform, ingen bilder), Askeladden/kulturminnesøk 0 treff, kvartaltegning 0, Commons/RA-fotoarkivet geosearch 60 m 0 bilder (geometri5-verktoy/commons-mine.json), digitaltmuseum: Cloudflare-avkrysning, lukket for automatikk (GAMLEBYEN PAG-1922), ikke prøvd i nettleser | DØRER 6 (PAG-1975): ikke sett: V-langsida 276° (7,7 m) står 0,1 m fra uthuset bnr-193820824 og er ikke en fri vegg"
+ },
+ "ukjent": [
+  "alt under gjerdets overkant (ca. 1,2 m) på langsida: sokkel og vinduenes underkant",
+  "gavlen mot sør (v1: bare toppen over gjerdet, 45 m; k1: hekk)",
+  "gavlen mot nord og veggen mot gården (ingen panorama ser dem)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "stående panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "plankegjerdet med port foran uthuset mot Cicignongata",
+   "hvorfor": "mangler i modellen; dekker vegg, dør og vindu under ca. 1,2 m i alle panoramaene (PAG-1889)"
+  },
+  {
+   "hva": "utfyllingsvinduer på de uleste veggene når arket godkjennes",
+   "hvorfor": "prøvebygging med arket godkjent: regel 52 FEIL «godkjent, men tegner 4 elementer utfylling-v39». Uthuset står ikke i vegglesning.UNNTATT_GARASJER. Gavlene og baksida må leses, eller huset tas inn i unntaket (kode), før godkjenning (PAG-1889)"
+  },
+  {
+   "hva": "ventil/luke i toppen av begge gavlene (skråfoto 2024 mot N og S)",
+   "hvorfor": "DØRER 6 (PAG-1975): for liten til å måles (ca. 0,8 × 0,6 m)"
+  },
+  {
+   "hva": "hvite skodder ved døra og det store vinduet på Ø-langsida (v0 mai 2024)",
+   "hvorfor": "sett, men ikke målt (døra står åpen i mai 2024, nedre halvdel bak gjerdet); skodde-formen finnes, men bredde og plass er ikke lest (PAG-1976)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 3.2 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 7"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193820832",
+   "p": [
+    [
+     -421.33,
+     393.25
+    ],
+    [
+     -422.06,
+     385.62
+    ],
+    [
+     -426.94,
+     386.09
+    ],
+    [
+     -426.2,
+     393.73
+    ]
+   ],
+   "h": 3.1,
+   "r": [
+    -424.13,
+    389.67,
+    4.9,
+    7.67,
+    -5.6
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     -423.54,
+     390.03,
+     6.0,
+     8.5,
+     -5.6
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    248,
+    224,
+    204
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -426.36,
+      386.04,
+      0.005
+     ],
+     [
+      -426.94,
+      386.09,
+      0.0
+     ],
+     [
+      -426.6,
+      389.62,
+      3.546
+     ],
+     [
+      -425.26,
+      389.5,
+      3.554
+     ],
+     [
+      -422.06,
+      385.62,
+      0.0
+     ]
+    ],
+    [
+     [
+      -421.32,
+      393.25,
+      0.0
+     ],
+     [
+      -422.06,
+      385.62,
+      0.0
+     ],
+     [
+      -425.26,
+      389.5,
+      3.554
+     ],
+     [
+      -424.05,
+      390.5,
+      2.449
+     ],
+     [
+      -423.76,
+      393.49,
+      2.449
+     ]
+    ],
+    [
+     [
+      -426.25,
+      393.16,
+      0.0
+     ],
+     [
+      -426.2,
+      393.73,
+      0.0
+     ],
+     [
+      -423.76,
+      393.49,
+      2.449
+     ],
+     [
+      -424.05,
+      390.5,
+      2.449
+     ]
+    ],
+    [
+     [
+      -426.25,
+      393.16,
+      0.0
+     ],
+     [
+      -424.05,
+      390.5,
+      2.449
+     ],
+     [
+      -425.26,
+      389.5,
+      3.554
+     ],
+     [
+      -426.6,
+      389.62,
+      3.555
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -426.2,
+      393.73,
+      0.0
+     ],
+     [
+      -423.76,
+      393.49,
+      2.449
+     ]
+    ],
+    [
+     [
+      -423.76,
+      393.49,
+      2.449
+     ],
+     [
+      -421.32,
+      393.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      -426.94,
+      386.09,
+      0.0
+     ],
+     [
+      -426.6,
+      389.62,
+      3.546
+     ]
+    ],
+    [
+     [
+      -426.6,
+      389.62,
+      3.555
+     ],
+     [
+      -426.25,
+      393.16,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    224,
+    204,
+    188
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193820832,
+     "uuid": "62ddbdf7-4672-59bc-a7d0-fd4dd0552c7c",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17385967"
+     ]
+    },
+    {
+     "bygningsnummer": 301199764,
+     "uuid": "52e9b6f3-be5c-5a7e-8c4a-9d156b486c2d",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17385967"
+     ]
+    }
+   ],
+   "th": 0.51,
+   "register_ukjent": [
+    "vinduer (7 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

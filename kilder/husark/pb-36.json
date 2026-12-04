@@ -1,0 +1,427 @@
+{
+ "id": "pb-36",
+ "navn": "drivhus i hagen bak General Ohmes vei 24/26",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1753 (HUS 13): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett (drivhus av glass).",
+  "forslag": false,
+  "grunn": "PAG-1883: usett. Drivhus av glass med mørke rammer i hagen bak General Ohmes vei 24/26. Ingen fasade ses fra gata i noe år: apr. 2024 (løv av) og okt. 2022 fra General Ohmes vei og Carsten Ankers gate viser frukttrær, busker og stakitt. Skråfoto 2024 viser drivhuset. Kartet tegner et lukket hus (ikke_uttrykt)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0b, v0k, v0k2, v1k, v1k2, v2k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "veggen mot N fra innkjørselen til General Ohmes vei 24, apr. 2024, 32°, 30 m: bak et tre og busker i hagen; ikke lesbar",
+   "pano": "UcaPQWWze0TWtUT9YEkgRw",
+   "dato": "apr. 2024",
+   "valgt_av": "nyeste (32° fra normalen, 30,5 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, nov. 2020, 32°, 30 m: bak greiner; ikke lesbar",
+   "pano": "iZ0DdTe4snmTuzsyYTSxNQ",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (32° fra normalen, 30,1 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "samme fra General Ohmes vei 26, apr. 2024, 13°, 28 m: bak busker og et tre; ikke lesbar",
+   "pano": "4sVLKKtmjlro4d4EpuxIxg",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (13° fra normalen, 28,4 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "samme, apr. 2010, 6°, 28 m: mellom to hus, langt inne i hagen; ikke lesbar",
+   "pano": "DsAd52-DIcrcwkkSCK_r4w",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (6° fra normalen, 27,7 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "veggen mot Ø fra Heibergs gate 35, apr. 2024, 64°, 61 m: bak hekk og hus; ikke lesbar",
+   "pano": "yx-oWZ-ndnfMJBXtXIMhJg",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (64° fra normalen, 61,3 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "fra Hultfeldts gate 30, apr. 2010, 3°, 78 m: bak garasjen; ikke lesbar",
+   "pano": "znsmbVghRzqxCfpmNsRLSw",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (3° fra normalen, 77,9 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "veggen mot SØ fra Heibergs gate 33, nov. 2020, 7°, 75 m: bak husene; ikke lesbar",
+   "pano": "TNJJtJ0WzKpkWyTsKY7huA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (7° fra normalen, 74,5 m)"
+  }
+ ],
+ "maalt_mot": "ingen fasade er målt: huset står inne i hagen og ses ikke fra noe panorama (2010–2024, fire standpunkter). Skråfoto 2024 (retning N og S) og ortofoto 2024 viser et lite drivhus med glassvegger og glasstak.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 0.14 m, p90 0.23 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt -0.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler; 100 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   150,
+   156,
+   150
+  ],
+  "vegg_merknad": "glassvegger med mørk ramme (skråfoto 2024); fargen er gjennomsyn og refleks, ikke maling. Modellens 226/222/212 var gjettet fra nabohuset",
+  "listverk": [
+   70,
+   72,
+   70
+  ],
+  "listverk_merknad": "mørke rammer (skråfoto 2024)",
+  "tak": [
+   150,
+   156,
+   150
+  ],
+  "tak_merknad": "glasstak (skråfoto 2024 og ortofoto 2024: lyst, refleks)",
+  "takfot": 2.0,
+  "takfot_merknad": "modellens 2,2 er ikke lest; satt 2,0 for et drivhus, usikker. DOM p50 0,14 (DOM 2015 ser ikke huset: glass eller ikke bygd)"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex, retning N og S)",
+  "listverk": "skråfoto 2024",
+  "tak": "skråfoto 2024 og ortofoto 2024",
+  "takfot": "ikke lest (DOM ser ikke bygget)",
+  "vinduer_dorer": "ikke sett",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (9 piksler). Dokumentet: sal (skråfoto 2024 retning S: glasstak med møne på langs; usikker i nærutsnittet)"
+ },
+ "ukjent": [
+  "alle fasader: inne i hagen, ikke synlig fra gata i noe år",
+  "høyder: DOM 2015 viser ingenting (p50 0,14)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "huset er et drivhus av glass; kartet tegner det som et lukket hus",
+   "hvorfor": "lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (9 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 2024 retning S: glasstak med møne på langs; usikker i nærutsnittet"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-36/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "9 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 3.4,
+   "beste": {
+    "pano": "4sVLKKtmjlro4d4EpuxIxg",
+    "dato": "04.2024",
+    "vinkel": 13,
+    "avstand": 28.4,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "Ø",
+   "lengde": 4.2,
+   "beste": {
+    "pano": "yx-oWZ-ndnfMJBXtXIMhJg",
+    "dato": "04.2024",
+    "vinkel": 64,
+    "avstand": 61.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 3.0,
+   "beste": {
+    "pano": "TNJJtJ0WzKpkWyTsKY7huA",
+    "dato": "11.2020",
+    "vinkel": 7,
+    "avstand": 74.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-6275990 (apartments, 2.6 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-36",
+   "p": [
+    [
+     258.29,
+     -210.79
+    ],
+    [
+     261.63,
+     -210.27
+    ],
+    [
+     262.87,
+     -214.24
+    ],
+    [
+     260.13,
+     -215.51
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    260.75,
+    -212.55,
+    5.07,
+    3.3,
+    -68.8
+   ],
+   "rf": 0.87,
+   "tk": [
+    [
+     260.75,
+     -212.55,
+     5.07,
+     3.3,
+     -68.8
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    176,
+    74,
+    62
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      261.41,
+      -214.92,
+      1.667
+     ],
+     [
+      259.96,
+      -210.53,
+      1.667
+     ],
+     [
+      258.29,
+      -210.79,
+      0.0
+     ],
+     [
+      260.13,
+      -215.51,
+      0.261
+     ]
+    ],
+    [
+     [
+      259.96,
+      -210.53,
+      1.667
+     ],
+     [
+      261.41,
+      -214.92,
+      1.667
+     ],
+     [
+      262.87,
+      -214.24,
+      0.072
+     ],
+     [
+      261.63,
+      -210.27,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      258.29,
+      -210.79,
+      0.0
+     ],
+     [
+      259.96,
+      -210.53,
+      1.667
+     ]
+    ],
+    [
+     [
+      259.96,
+      -210.53,
+      1.667
+     ],
+     [
+      261.63,
+      -210.27,
+      0.0
+     ]
+    ],
+    [
+     [
+      261.63,
+      -210.27,
+      0.0
+     ],
+     [
+      262.87,
+      -214.24,
+      0.072
+     ]
+    ],
+    [
+     [
+      261.41,
+      -214.92,
+      1.667
+     ],
+     [
+      260.13,
+      -215.51,
+      0.261
+     ]
+    ],
+    [
+     [
+      262.87,
+      -214.24,
+      0.072
+     ],
+     [
+      261.41,
+      -214.92,
+      1.667
+     ]
+    ],
+    [
+     [
+      260.13,
+      -215.51,
+      0.261
+     ],
+     [
+      258.29,
+      -210.79,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-6275990 (apartments, 2.6 m unna); tak: ortofoto 2024 (mørk grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 315: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-6275990 (apartments, 2.6 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-6275990 (apartments, 2.6 m unna))",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "9 piksler",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

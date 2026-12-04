@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.955177322920871,59.203933400228955,10.956201024322352,59.2044505358875",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": null,
+    "bredde": 640,
+    "bygningsendring": null,
+    "bygningsnummer": 193868088,
+    "bygningstype": "111",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "38",
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "256",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "31",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1200,
+    "lokaltNavn": "HUSET",
+    "objektnavn": "HOVEDBYGNING, RAADHUSGT. 22/23",
+    "opprinneligSosialtMiljø": null,
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-256",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "174",
+    "underbyggingsKonstr": "12",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "15"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-256",
+    "objektnavn": "HOVEDBYGNING, RAADHUSGT. 22/23",
+    "lokalt_navn": "HUSET",
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "etasjetall": "2",
+    "lengde_m": 12.0,
+    "bredde_m": 6.4,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "15",
+     "betyr": "Lafteverk"
+    },
+    "fasade": {
+     "kode": "38",
+     "betyr": "Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "174",
+     "betyr": "Mellom årene 1775-1799"
+    },
+    "kjeller": {
+     "kode": "31",
+     "betyr": "Kryperom. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "12",
+     "betyr": "Grunnmur. Naturstein med bindemiddel og fuging"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "111"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 5.3,
+   "sefrakId": "0106-1105-252",
+   "objektnavn": "HOVEDBYGNING, FÆRGEPORTGT. 81",
+   "bygningsnummer": 193868096
+  },
+  {
+   "avstand_m": 9.8,
+   "sefrakId": "0106-1105-254",
+   "objektnavn": "UTHUS II, FÆRGEPORTGT. 81",
+   "bygningsnummer": 193972349
+  },
+  {
+   "avstand_m": 9.8,
+   "sefrakId": "0106-1105-253",
+   "objektnavn": "UTHUS I, FÆRGEPORTGATEN 81",
+   "bygningsnummer": 193972349
+  },
+  {
+   "avstand_m": 9.8,
+   "sefrakId": "0106-1105-255",
+   "objektnavn": "UTHUS III, FÆRGEPORTG. 81",
+   "bygningsnummer": 193972349
+  },
+  {
+   "avstand_m": 10.3,
+   "sefrakId": "0106-1105-257",
+   "objektnavn": "SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET)",
+   "bygningsnummer": 193868673
+  }
+ ]
+}

@@ -1,0 +1,840 @@
+{
+ "vindu": {
+  "W": 2048,
+  "H": 927,
+  "DPR": 2
+ },
+ "filer": [
+  "/tmp/pag1737/index-foer.html",
+  "/tmp/pag1737/index-etter.html"
+ ],
+ "maal": {
+  "index-foer:dra": [
+   {
+    "bilder_s": 44.1,
+    "ms_med": 20.7,
+    "ms_p90": 32.2,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 2,
+      "f": 0.75,
+      "gulv": 4,
+      "med": 18.8,
+      "vinduer": 11,
+      "hvorfor": "median 23.3 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 36.3,
+      "startCpu": 4.5,
+      "logg": [
+       {
+        "t": 7361,
+        "trinn": 1,
+        "med": 25.7,
+        "hvorfor": "median 25.7 ms > 22"
+       },
+       {
+        "t": 8999,
+        "trinn": 2,
+        "med": 23.3,
+        "hvorfor": "median 23.3 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 46.9,
+    "ms_med": 20.1,
+    "ms_p90": 31.3,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 2,
+      "f": 0.75,
+      "gulv": 4,
+      "med": 18.5,
+      "vinduer": 12,
+      "hvorfor": "median 23.3 ms > 22",
+      "livKutt": 0,
+      "opp": true,
+      "gode": 2,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.3,
+      "startCpu": 4.3,
+      "logg": [
+       {
+        "t": 6987,
+        "trinn": 1,
+        "med": 25.6,
+        "hvorfor": "median 25.6 ms > 22"
+       },
+       {
+        "t": 8470,
+        "trinn": 2,
+        "med": 23.3,
+        "hvorfor": "median 23.3 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 35.8,
+    "ms_med": 25.8,
+    "ms_p90": 42.3,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 0,
+      "f": 1,
+      "gulv": 4,
+      "med": 31.1,
+      "vinduer": 9,
+      "hvorfor": "median 31.1 ms > 22: pikslene hjelper ikke, liv hjelper ikke",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 22,
+        "n": 1,
+        "under": 0
+       },
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 33,
+      "startCpu": 4,
+      "logg": [
+       {
+        "t": 6978,
+        "trinn": 1,
+        "med": 24.6,
+        "hvorfor": "median 24.6 ms > 22"
+       },
+       {
+        "t": 7726,
+        "trinn": 0,
+        "med": 22.3,
+        "hvorfor": "trinn 1 ga 9 % (< 10 %): ikke pikselbundet, tilbake til 0"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "index-foer:pass": [
+   {
+    "bilder_s": 17.1,
+    "ms_med": 55.9,
+    "ms_p90": 77.8,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 50.2,
+      "vinduer": 4,
+      "hvorfor": "median 50.2 ms, men pikslene koster lite her: prøver skarpere",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": {
+       "fra": 2,
+       "med": 50.19999999925494
+      },
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 23,
+        "n": 1,
+        "under": 2
+       },
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33,
+      "startCpu": 3.8,
+      "logg": [
+       {
+        "t": 8222,
+        "trinn": 2,
+        "med": 77.5,
+        "hvorfor": "median 77.5 ms > 22"
+       },
+       {
+        "t": 9931,
+        "trinn": 4,
+        "med": 50.2,
+        "hvorfor": "median 50.2 ms > 22"
+       },
+       {
+        "t": 11473,
+        "trinn": 2,
+        "med": 48,
+        "hvorfor": "trinn 3 ga 4 % (< 10 %): ikke pikselbundet, tilbake til 2"
+       },
+       {
+        "t": 13177,
+        "trinn": 1,
+        "med": 50.2,
+        "hvorfor": "median 50.2 ms, men pikslene koster lite her: prøver skarpere"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 54.7,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 21.4,
+     "b": 17.6,
+     "f": 10.6,
+     "kall": 426,
+     "n": 137
+    }
+   },
+   {
+    "bilder_s": 17.3,
+    "ms_med": 55.4,
+    "ms_p90": 76.1,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 49.9,
+      "vinduer": 4,
+      "hvorfor": "median 49.9 ms, men pikslene koster lite her: prøver skarpere",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": {
+       "fra": 2,
+       "med": 49.900000002235174
+      },
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 23,
+        "n": 1,
+        "under": 2
+       },
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 32.6,
+      "startCpu": 3.8,
+      "logg": [
+       {
+        "t": 8366,
+        "trinn": 2,
+        "med": 75.7,
+        "hvorfor": "median 75.7 ms > 22"
+       },
+       {
+        "t": 10055,
+        "trinn": 4,
+        "med": 49.7,
+        "hvorfor": "median 49.7 ms > 22"
+       },
+       {
+        "t": 11622,
+        "trinn": 2,
+        "med": 47.4,
+        "hvorfor": "trinn 3 ga 5 % (< 10 %): ikke pikselbundet, tilbake til 2"
+       },
+       {
+        "t": 13290,
+        "trinn": 1,
+        "med": 49.9,
+        "hvorfor": "median 49.9 ms, men pikslene koster lite her: prøver skarpere"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 54.2,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 21.6,
+     "b": 17.5,
+     "f": 10.7,
+     "kall": 426,
+     "n": 138
+    }
+   },
+   {
+    "bilder_s": 17,
+    "ms_med": 55.4,
+    "ms_p90": 77.8,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 50.9,
+      "vinduer": 4,
+      "hvorfor": "median 50.9 ms, men pikslene koster lite her: prøver skarpere",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": {
+       "fra": 2,
+       "med": 50.899999998509884
+      },
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 23,
+        "n": 1,
+        "under": 2
+       },
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 34,
+      "startCpu": 4.3,
+      "logg": [
+       {
+        "t": 8192,
+        "trinn": 2,
+        "med": 75.6,
+        "hvorfor": "median 75.6 ms > 22"
+       },
+       {
+        "t": 9890,
+        "trinn": 4,
+        "med": 50.7,
+        "hvorfor": "median 50.7 ms > 22"
+       },
+       {
+        "t": 11453,
+        "trinn": 2,
+        "med": 49.2,
+        "hvorfor": "trinn 3 ga 3 % (< 10 %): ikke pikselbundet, tilbake til 2"
+       },
+       {
+        "t": 13223,
+        "trinn": 1,
+        "med": 50.9,
+        "hvorfor": "median 50.9 ms, men pikslene koster lite her: prøver skarpere"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 54.5,
+     "o": 0.1,
+     "sp": 0,
+     "sk": 0,
+     "s": 21.9,
+     "b": 17.8,
+     "f": 10.7,
+     "kall": 426,
+     "n": 136
+    }
+   }
+  ],
+  "index-etter:dra": [
+   {
+    "bilder_s": 45.9,
+    "ms_med": 20.8,
+    "ms_p90": 31.2,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 2,
+      "f": 0.75,
+      "gulv": 4,
+      "med": 19.9,
+      "vinduer": 12,
+      "hvorfor": "median 24.2 ms > 22",
+      "livKutt": 0,
+      "opp": true,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 34.8,
+      "startCpu": 5.8,
+      "logg": [
+       {
+        "t": 6959,
+        "trinn": 1,
+        "med": 25.5,
+        "hvorfor": "median 25.5 ms > 22"
+       },
+       {
+        "t": 9175,
+        "trinn": 2,
+        "med": 24.2,
+        "hvorfor": "median 24.2 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 47.6,
+    "ms_med": 19.2,
+    "ms_p90": 30.2,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 2,
+      "f": 0.75,
+      "gulv": 4,
+      "med": 18.5,
+      "vinduer": 12,
+      "hvorfor": "median 22.1 ms > 22",
+      "livKutt": 0,
+      "opp": true,
+      "gode": 1,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.1,
+      "startCpu": 4.1,
+      "logg": [
+       {
+        "t": 6803,
+        "trinn": 1,
+        "med": 25,
+        "hvorfor": "median 25 ms > 22"
+       },
+       {
+        "t": 7552,
+        "trinn": 2,
+        "med": 22.1,
+        "hvorfor": "median 22.1 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 46.8,
+    "ms_med": 20.6,
+    "ms_p90": 29.7,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 2,
+      "f": 0.75,
+      "gulv": 4,
+      "med": 19.4,
+      "vinduer": 12,
+      "hvorfor": "median 24.6 ms > 22",
+      "livKutt": 0,
+      "opp": true,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.1,
+      "startCpu": 4.3,
+      "logg": [
+       {
+        "t": 6912,
+        "trinn": 1,
+        "med": 26,
+        "hvorfor": "median 26 ms > 22"
+       },
+       {
+        "t": 8413,
+        "trinn": 2,
+        "med": 24.6,
+        "hvorfor": "median 24.6 ms > 22"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "index-etter:pass": [
+   {
+    "bilder_s": 18.4,
+    "ms_med": 50.8,
+    "ms_p90": 75.6,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 43.1,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 6 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 32.7,
+      "startCpu": 3.8,
+      "logg": [
+       {
+        "t": 8346,
+        "trinn": 2,
+        "med": 75.6,
+        "hvorfor": "median 75.6 ms > 22"
+       },
+       {
+        "t": 10012,
+        "trinn": 4,
+        "med": 50.9,
+        "hvorfor": "median 50.9 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 49.7,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 20.6,
+     "b": 13.7,
+     "f": 10.3,
+     "kall": 426,
+     "n": 147
+    }
+   },
+   {
+    "bilder_s": 17.3,
+    "ms_med": 55.3,
+    "ms_p90": 76.9,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 49.9,
+      "vinduer": 4,
+      "hvorfor": "median 49.9 ms, men pikslene koster lite her: prøver skarpere",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": {
+       "fra": 2,
+       "med": 49.899999998509884
+      },
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 23,
+        "n": 1,
+        "under": 2
+       },
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.2,
+      "startCpu": 4.1,
+      "logg": [
+       {
+        "t": 8163,
+        "trinn": 2,
+        "med": 75.5,
+        "hvorfor": "median 75.5 ms > 22"
+       },
+       {
+        "t": 9857,
+        "trinn": 4,
+        "med": 50.7,
+        "hvorfor": "median 50.7 ms > 22"
+       },
+       {
+        "t": 11389,
+        "trinn": 2,
+        "med": 47.2,
+        "hvorfor": "trinn 3 ga 7 % (< 10 %): ikke pikselbundet, tilbake til 2"
+       },
+       {
+        "t": 13057,
+        "trinn": 1,
+        "med": 49.9,
+        "hvorfor": "median 49.9 ms, men pikslene koster lite her: prøver skarpere"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 54.3,
+     "o": 0.1,
+     "sp": 0,
+     "sk": 0,
+     "s": 21.5,
+     "b": 17.3,
+     "f": 10.5,
+     "kall": 426,
+     "n": 138
+    }
+   },
+   {
+    "bilder_s": 17.3,
+    "ms_med": 52.6,
+    "ms_p90": 76.1,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 49.5,
+      "vinduer": 4,
+      "hvorfor": "median 49.5 ms, men pikslene koster lite her: prøver skarpere",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": {
+       "fra": 2,
+       "med": 49.5
+      },
+      "provde": false,
+      "sperre": {
+       "px": {
+        "til": 23,
+        "n": 1,
+        "under": 2
+       },
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 32.7,
+      "startCpu": 3.8,
+      "logg": [
+       {
+        "t": 8219,
+        "trinn": 2,
+        "med": 75.8,
+        "hvorfor": "median 75.8 ms > 22"
+       },
+       {
+        "t": 9914,
+        "trinn": 4,
+        "med": 51.6,
+        "hvorfor": "median 51.6 ms > 22"
+       },
+       {
+        "t": 11476,
+        "trinn": 2,
+        "med": 49,
+        "hvorfor": "trinn 3 ga 5 % (< 10 %): ikke pikselbundet, tilbake til 2"
+       },
+       {
+        "t": 13144,
+        "trinn": 1,
+        "med": 49.5,
+        "hvorfor": "median 49.5 ms, men pikslene koster lite her: prøver skarpere"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 53.7,
+     "o": 0.1,
+     "sp": 0,
+     "sk": 0,
+     "s": 22.1,
+     "b": 17.7,
+     "f": 10.7,
+     "kall": 426,
+     "n": 138
+    }
+   }
+  ]
+ }
+}

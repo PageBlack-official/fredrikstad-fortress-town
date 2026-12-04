@@ -1,0 +1,38 @@
+{
+ "hentet": "2026-11-23",
+ "dorer": [],
+ "pag1795": {
+  "dato": "2026-11-23",
+  "av": "Studio",
+  "dorer": [
+   {
+    "dor": "Street View, alle år 2019+",
+    "hva": "PAG-1795: alle panoramaer i kilder/gate/sv_tid.json + sv_lager* (minus sv_borte) fra 2019, 6–40 m fra veggens midte, ≤ 50° fra normalen, fri sikt i modellen (godkj4-verktoy/kk4.py), pluss kalkylens «idag»; hentet vannrett (pitch 88,5) og lest som ark foto | modell med arket godkjent i kopi"
+   },
+   {
+    "dor": "skråfoto",
+    "hva": "Fredrikstad kommunes skråbilder (Blom/Terratec Urbex) 02.05.2024, fire retninger (N, Ø, S, V), hentet 23.11 med hus8b-verktoy/urbex.mjs; brukt til takfarge, takform og identitet. Committes ikke (lisens ikke avklart)"
+   },
+   {
+    "dor": "DOM/DTM",
+    "hva": "Kartverket DOM1 − DTM1, 1 m-ruter over omrisset (godkj4-verktoy/B_domkart.py) og rapport/hoyder/hoyder.json"
+   },
+   {
+    "dor": "Dropbox",
+    "hva": "kilder/arkiv/_dropbox-indeks.json (986 filer, PAG-1786): filnavn og stedfesting søkt på gatenavnet; ingen foto er stedfestet til dette huset"
+   },
+   {
+    "dor": "SEFRAK",
+    "hva": "kilder/arkiv/<id>/sefrak.json (api.ra.no)"
+   },
+   {
+    "dor": "kvartaltegning",
+    "hva": "kvartal5: ikke ført i kilder/fasade-tegning for dette huset"
+   },
+   {
+    "dor": "panoramaer brukt",
+    "hva": "g2b mai 2024 (32°, 7,0 m), g2a okt. 2019 (21°, 7,1 m), g2c/g2d mai 2024 og okt. 2019 (45–49°); hjørnehøydene projisert fra kameraet i g2b"
+   }
+  ]
+ }
+}

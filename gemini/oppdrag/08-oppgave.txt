@@ -1,0 +1,19 @@
+Du skrev verktoy/bygg_maalt.py i dag (vedlagt slik den er nå). Den virker, men den slipper for lite gjennom: av 806 målte elementer ble bare 228 lagt inn. Målefilene har også fått et nytt og enklere format. Rett fila. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), maal.py (lager målefilene, se formatet i funksjonen maal) og en målefil som eksempel.
+
+Nytt format i ../gemini-test/maalt/<id>.json: {"id": ..., "fasader": [{"vegg": j, "a": [x, y], "b": [x, y], "L": meter, "bilde": "...", "trygg": true, "elementer": [{"form", "type", "etasje", "u", "z", "b", "h", "x", "y"}]}], "bilder": {...}}. Hver fasade er nå én vegg i husets omriss slik kartet har det: a = x['p'][j], b = x['p'][j+1]. u er meter fra veggens venstre hjørne sett utenfra, z er underkant over bakken. x og y er elementets midtpunkt på veggen i kartets koordinater.
+
+Endringer:
+1. Veggens ramme tas rett fra fasaden i målefila (a, b og vegg). Ikke slå opp i skudd-alle.json lenger. Finnes ikke a og b i fasaden, hoppes fasaden over.
+2. To vinduer i samme etasje slås bare sammen når de overlapper mer enn halve bredden av det smaleste. I dag slås de sammen ved den minste berøring, og da blir en rekke vinduer til ett.
+3. Et vindu som stikker litt over takfoten skal ikke kastes: ligger midten av vinduet under takfoten, kortes høyden så det slutter 5 cm under takfoten. Ligger midten over takfoten, hoppes det over.
+4. Skriv en oppsummering til slutt, én linje: HOPPET: ark/takvindu <n>, for smalt eller lavt <n>, for bredt <n>, over takfot <n>, slått sammen <n>, fasader uten ramme <n>, hus som ikke kan røres <n>. Linja MAALT: <hus> hus, <vegger> vegger, <elementer> elementer skal fortsatt komme helt sist.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

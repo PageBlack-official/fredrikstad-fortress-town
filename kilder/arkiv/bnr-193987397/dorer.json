@@ -1,0 +1,74 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json); i HUS 22 også alle frie vegger mot gård og hage (alle_vegger.py: hele veggen fri, 4–45 m, ≤ 65°) og løs sikt (los.py: ett av fem punkter langs veggen fritt, 3–60 m, ≤ 80°), bare hus som hinder"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene; 22.11 (HUS 22) filnavnsøk i begge Dropbox-mappene på Mellomporten, Voldportgaten, Kirkegaten, Raadhusgaten/Rådhusgaten, Voldgaten, Tøihusgaten og Færgeportgaten: ingen treff"
+  },
+  {
+   "dor": "Askeladden",
+   "hva": "kilder/dok/askeladden.json: fredningsteksten per enkeltminne (kompleks 116956) der huset er fredet"
+  },
+  {
+   "dor": "Street View, alle vegger",
+   "hva": "alle_vegger.py: ingen; los.py: v0 og v1 delvis fra ett panorama (okt. 2019, gården ved Færgeportgaten 82)"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger; SØ-fasadene, takene og delingen lest i V og S"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "kvartal5 vegg 1 (SØ), 12 elementer"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "ingen post på bygningsnummeret (matrikkelen: sefrak nei)"
+  },
+  {
+   "dor": "Matrikkelen",
+   "hva": "punktet for 193987397 (type 181) står i NØ-delen"
+  },
+  {
+   "dor": "Street View alle år og alle standpunkter innen 60 m (sv_tid + sv_lager, uten sv_borte; fri siktlinje mot hver vegg ≥ 2 m, ≤ 80°; USETT 1 velg.py)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "skråfoto 2024 alle fire retninger (Urbex, zoom 19)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "Vegars bilder i hus-2011/rapport/vegar-foto/ (20 filer: Proviant, Isegran, Krutthuset, Tøihuset, Bullgården, øya): ingen av husene",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  }
+ ],
+ "usett1": {
+  "brukbar": "ja",
+  "dor": "skråfoto 2024 mot N og mot W (Urbex); 02.05/10.05.2024; ca. 45° ovenfra, ca. 40 px/m",
+  "grunn": "SV-veggen (hvit puss, vinduer under oransje tegl) og den røde panelveggen mot NØ ses hele; Street View har bare én fri siktlinje (okt. 2019, 76°)"
+ }
+}

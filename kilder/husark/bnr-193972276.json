@@ -1,0 +1,695 @@
+{
+ "id": "bnr-193972276",
+ "navn": "Færgeportgata 77, uthus I (ved Gamlebyen skole)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1745). Fasadene er lest og talt i Street View, ikke målt i meter. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1745): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (alle år og nabogater i kalkylen)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/bnr-193972276/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen (registeret)",
+   "resultat": "1 SEFRAK-post(er) på bygningsnummeret",
+   "arkiv": [
+    "kilder/arkiv/bnr-193972276/ra-sefrak.json",
+    "kilder/arkiv/bnr-193972276/kulturminneplan.json",
+    "kilder/arkiv/bnr-193972276/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, lokalhistoriewiki, Vegars Dropbox)",
+   "resultat": "0 bilder sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193972276/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View, alle år og nabogater",
+   "resultat": "1 bilde(r) lest",
+   "arkiv": "kilder/arkiv/bnr-193972276/street-view.json",
+   "hentet": "2026-11-22"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-227 UTHUS I, FÆRGEPORTGT. 77",
+   "klasse": "dokument",
+   "sier": "Hus i 2 etasjer, 11.6 × 10.8 m, Vanlig saltak, Mur av teglstein, Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 skorsteiner",
+   "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193972276/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "sett": [
+  {
+   "fasade": "langsida mot Toldbodgata (NV, 11,7 m)",
+   "bilde": "k3",
+   "pano": "hfPvTxfVq1TS5uIcJvlDlg",
+   "dato": "mai 2024",
+   "avstand_m": 3.3,
+   "skraa": 33,
+   "lest": "okergul/sennepsgul stående panel; oksblodrøde vindusomramminger; to etasjer med store sprossevinduer, høye vinduer i 1. etasje; profilerte lister mellom etasjene og pilastre. Bildet er tatt 3 m unna og skrått; antall vinduer kan ikke telles sikkert"
+  }
+ ],
+ "usett": [
+  "v1 (SØ, mot plassen): skjult av hus"
+ ],
+ "maalt_mot": "Ingenting målt i meter i bilde. Farger er median RGB i en rute i Street View-bildet; antall vinduer er talt. Mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   164,
+   144,
+   115
+  ],
+  "tak": [
+   246,
+   122,
+   106
+  ],
+  "takfot": 6.3,
+  "merknad": "vegg fra Street View (fotoet vinner på farge); tak og takfot fra modellen der ikke annet står",
+  "vegg_merknad": "okergul stående panel; Street View k3 mai 2024 (skygge); SEFRAK 0106-1105-227: «Vertikalt trepanel, høvlet, pløyd»",
+  "listverk": [
+   142,
+   102,
+   100
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-227: 11.6 × 10.8 m; modellen 13.2 × 12.0 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.3 m",
+   "dato": "2026-10-30",
+   "etasjer": "2 etasjer",
+   "etasjer_kilde": "SEFRAK 0106-1105-227 og Street View k3"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-227: «Vanlig saltak», 2 etasjer, 11,6 × 10,8 m",
+   "registeret_hadde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "verdi": "okergul stående panel",
+   "farge": [
+    164,
+    144,
+    115
+   ],
+   "kilde": "Street View k3 mai 2024 (skygge); SEFRAK 0106-1105-227: «Vertikalt trepanel, høvlet, pløyd»",
+   "registeret_hadde": "registeret: Street View 2010 (sennepsgul/okergul stående panel); eldre enn tegningen, men tegningen har ikke huset"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (rød tegl)",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "registeret: sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+   "dato": "2026-11-02"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "verdi": "2 skorsteiner",
+   "kilde": "SEFRAK 0106-1105-227",
+   "registeret_hadde": "registeret: Street View-fasader (Vegars Chrome 29.10.2026)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "registeret: foto 10",
+   "dato": null
+  },
+  "listverk": {
+   "klasse": "foto",
+   "verdi": "oksblodrøde vindusomramminger",
+   "farge": [
+    142,
+    102,
+    100
+   ],
+   "kilde": "Street View k3 mai 2024"
+  }
+ },
+ "ukjent": [],
+ "usett_felt": [],
+ "ikke_lest": [
+  "vindusplassering i meter: ingen fasade målt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omriss_dom foreslår en lav del (7,1 m², takfot 2,3, pult) ved Ø-hjørnet mot gården",
+   "hvorfor": "GEOMETRI 8 (PAG-1982): ortofoto 2024 viser tegl der, ikke en tydelig lav kropp; ikke skrevet. Tverrfløyen mot gården i skråfoto mot N er ikke uttrykt i omrisset"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   13.2,
+   12.0
+  ],
+  "h": 6.3,
+  "vinduer_dorer": 10,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b"
+ },
+ "tegning": {
+  "lest": "2026-11-28",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.3 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2010 (sennepsgul/okergul stående panel); eldre enn tegningen, men tegningen har ikke huset",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 10"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)",
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-193972276",
+   "p": [
+    [
+     77.8,
+     231.17
+    ],
+    [
+     86.25,
+     225.63
+    ],
+    [
+     82.82,
+     221.8
+    ],
+    [
+     78.12,
+     216.64
+    ],
+    [
+     68.36,
+     223.57
+    ],
+    [
+     75.87,
+     232.57
+    ]
+   ],
+   "h": 7.9,
+   "r": [
+    77.31,
+    224.6,
+    13.4,
+    12.04,
+    -35.3
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     77.31,
+     224.6,
+     13.4,
+     12.04,
+     -35.3
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "university",
+   "adr": null,
+   "cov": 0.91,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.8,
+   "tak2": [
+    [
+     [
+      80.58,
+      229.35,
+      6.785
+     ],
+     [
+      73.89,
+      219.64,
+      6.785
+     ],
+     [
+      78.12,
+      216.64,
+      1.598
+     ],
+     [
+      82.82,
+      221.8,
+      0.654
+     ],
+     [
+      86.25,
+      225.63,
+      0.001
+     ]
+    ],
+    [
+     [
+      73.89,
+      219.64,
+      6.785
+     ],
+     [
+      80.58,
+      229.35,
+      6.785
+     ],
+     [
+      77.8,
+      231.17,
+      3.466
+     ],
+     [
+      75.87,
+      232.57,
+      1.082
+     ],
+     [
+      68.36,
+      223.57,
+      0.001
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      80.58,
+      229.35,
+      6.785
+     ],
+     [
+      86.25,
+      225.63,
+      0.001
+     ]
+    ],
+    [
+     [
+      77.8,
+      231.17,
+      3.466
+     ],
+     [
+      80.58,
+      229.35,
+      6.785
+     ]
+    ],
+    [
+     [
+      86.25,
+      225.63,
+      0.001
+     ],
+     [
+      82.82,
+      221.8,
+      0.654
+     ]
+    ],
+    [
+     [
+      82.82,
+      221.8,
+      0.654
+     ],
+     [
+      78.12,
+      216.64,
+      1.598
+     ]
+    ],
+    [
+     [
+      78.12,
+      216.64,
+      1.598
+     ],
+     [
+      73.89,
+      219.64,
+      6.785
+     ]
+    ],
+    [
+     [
+      73.89,
+      219.64,
+      6.785
+     ],
+     [
+      68.36,
+      223.57,
+      0.001
+     ]
+    ],
+    [
+     [
+      68.36,
+      223.57,
+      0.001
+     ],
+     [
+      75.87,
+      232.57,
+      1.082
+     ]
+    ],
+    [
+     [
+      75.87,
+      232.57,
+      1.082
+     ],
+     [
+      77.8,
+      231.17,
+      3.466
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [
+    [
+     82.2,
+     221.12,
+     1.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.19,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     82.2,
+     221.12,
+     4.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.19,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     80.45,
+     219.19,
+     1.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.64,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     80.45,
+     219.19,
+     4.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.64,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     78.69,
+     217.27,
+     1.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.04,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     78.69,
+     217.27,
+     4.6,
+     -0.6734,
+     -0.7393,
+     0.7393,
+     -0.6734,
+     1.04,
+     2.92,
+     0,
+     0,
+     1
+    ],
+    [
+     74.74,
+     231.21,
+     3.74,
+     0.6407,
+     0.7678,
+     -0.7678,
+     0.6407,
+     1.71,
+     3.49,
+     0,
+     0,
+     1
+    ],
+    [
+     73.34,
+     229.54,
+     3.73,
+     0.6407,
+     0.7678,
+     -0.7678,
+     0.6407,
+     1.69,
+     3.43,
+     0,
+     0,
+     1
+    ],
+    [
+     72.03,
+     227.96,
+     3.61,
+     0.6407,
+     0.7678,
+     -0.7678,
+     0.6407,
+     1.59,
+     3.27,
+     0,
+     0,
+     1
+    ],
+    [
+     70.81,
+     226.51,
+     3.46,
+     0.6407,
+     0.7678,
+     -0.7678,
+     0.6407,
+     1.59,
+     2.9,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972276,
+     "uuid": "72095881-c332-5605-8748-7416d474cd51",
+     "type": 629,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391123"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.446,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024, lest 07.11; standpunkt sv-bnr-193972276-0 (mai 2024)",
+    "vegg": [
+     72.12,
+     228.07
+    ],
+    "n": [
+     -0.7678,
+     0.6407
+    ],
+    "rader": [],
+    "dorer": 0
+   },
+   "arker": [],
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "Street View 2010 (sennepsgul/okergul stående panel); eldre enn tegningen, men tegningen har ikke huset",
+   "vegg_aar": 2010,
+   "farge_kilde": "vegg: Street View 2010 (sennepsgul/okergul stående panel); eldre enn tegningen, men tegningen har ikke huset; tak: ortofoto 2024 (rød tegl)",
+   "sokkel": {
+    "h": 1.2,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#7a3a3a",
+   "takakse": 3.18
+  }
+ },
+ "felt_kilder": {
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): Geometrigrunnen stod alt i arket (felt.omriss.kontroll: SEFRAK 11,6 × 10,8 mot modellens 13,2 × 12,0). omriss_dom.py 28.11 (uten --skriv): NØ d +0,35, SØ −0,05, NV −0,17 stemmer; SV kan ikke måles (nabotak). Hovedkropp sal, takfot 7,9, møne 11,1. Verktøyet foreslår en del (hus, 7,1 m², takfot 2,3, møne 7,9, pult) inne i omrisset ved Ø-hjørnet mot gården; ortofoto 2024 viser teglflate der og ingen tydelig lav kropp, så den er IKKE skrevet (huset har ingen geometri_kutt, og ortofotoet er sperre mot DOM). SØ k1 132° (12,1 m): dorer8.py (alle år 2010–2024, voll, gjerder/murer, husets omriss): 77 panoramaer ≤ 60 m, 0 frie (bnr-193868444, bnr-193868436, bnr-193867359). f6c mai 2024 (46 m, 3°) åpnet: Kirkegt. 33 (bnr-193868444) fyller bildet. Skråfoto 2024 alle fire retninger åpnet: mot N ses en kremhvit vegg med dør og vinduer og en tverrfløy med gavl mot gården, men det er ikke avgjort om veggen er k1 eller nabofløyen; mot E: tak og frukthage. Ikke målt. NØ k0 33° (10,1 m): 53 panoramaer, 0 frie (bnr-193867332, bnr-193974686). f6b mai 2024 (Toldbodgt. 40, 15 m, 0 fri) åpnet: over det røde uthuset bnr-193867332 og et løvtre ses en høy grå pusset gavl med pipe i mønet og ingen vinduer i gavltrekanten; nedre del er skjult. Skråfoto mot S: samme grå vegg, blank i det som ses. Stemmer med SEFRAK (mur av teglstein, 2 skorsteiner). Ikke målt. SV k2 215° (12,0 m): 93 panoramaer, 0 frie (bnr-24218023, bnr-193868452, bnr-16312916). Skråfoto: bare tak. NV k3 (gata, 11,7 m): 19 frie, k3 fra 22.11 (3,3 m, 33°), for nær til å telle sikkert. k4 36° (2,4 m): 14 frie; f6a mai 2024 åpnet: Toldbodgt. 40 dekker venstre halvdel, resten er trær og vollen. Gårdsrom: ingen panoramaer i gården. Kvartaltegning: har ikke huset (registeret). SEFRAK 0106-1105-227: 2 etg, saltak, teglmur + vertikalt panel, 2 skorsteiner, 11,6 × 10,8. Askeladden: askeladdenId null; ra-lokaliteter.json gir bare fjerne lokaliteter (Innerneset, Hystad vestre …), så bbox-spørringen 22.11 traff ikke Gamlebyen. Kulturminneplan: ingen punkt ≤ 30 m. Digitaltmuseum: 17 lokale bilder (rapport/geometri7/digitaltmuseum/LESMEG.md) gjennomgått på tittel; ingen gjelder Færgeportgt. 77 / Gamlebyen skole. Søkeord: rapport/geometri8/digitaltmuseum-sok-F6.md. Resultat: SØ og SV usett, NØ delvis sett (grå gavl, ikke målt). | GEOMETRI 9 (PAG-1986): digitaltmuseum:011015154423 (udatert, Gamlebyen skole fra Kirkegata, Toldbodgt. 39 tv), :021017339975 (udatert, skolen fra hjørnet Kirkegt./Voldportgt.) og :021017982521 (udatert postkort, Færgeportgata mot Balaklava) åpnet: alle viser skolebygningen og gatehusene fra gata; uthuset i gården ses ikke i noen av dem. Ingen fasade lest."
+ }
+}

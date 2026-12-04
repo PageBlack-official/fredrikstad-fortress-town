@@ -1,0 +1,469 @@
+{
+ "id": "bnr-193868541",
+ "navn": "Uthus II i gården, Torvgata 62 (SEFRAK: uthus II)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1966",
+  "grunn": "PAG-1966 (DØRER 4): NV-veggen (299°) er usett etter alle dørene; SV-gavlen (207°) ses bare i skråfoto mot N og er for uklar til å måles. Ikke godkjent: arket har ingen lest fasade (et godkjent ark uten fasade stopper byggingen) | ingen gatefasade kan leses: huset står inne i gården bak portbygget og plankegjerdet langs Torvgata i alle panoramaer som er prøvd (okt. 2019, nov. 2020, apr. 2010, mai 2024). Farge, pulttak og høyder er satt fra skråfoto 2024 og DOM. Et godkjent ark uten lest fasade stopper byggingen",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1792"
+ },
+ "lest_av": "Studio 22.11 (PAG-1745): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (alle år og nabogater i kalkylen)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/bnr-193868541/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen (registeret)",
+   "resultat": "1 SEFRAK-post(er) på bygningsnummeret",
+   "arkiv": [
+    "kilder/arkiv/bnr-193868541/ra-sefrak.json",
+    "kilder/arkiv/bnr-193868541/kulturminneplan.json",
+    "kilder/arkiv/bnr-193868541/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, lokalhistoriewiki, Vegars Dropbox)",
+   "resultat": "0 bilder sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193868541/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View, alle år og nabogater",
+   "resultat": "1 bilde(r) lest",
+   "arkiv": "kilder/arkiv/bnr-193868541/street-view.json",
+   "hentet": "2026-11-22"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-137 UTHUS II, TORVGT. 62",
+   "klasse": "dokument",
+   "sier": "Hus i 2 etasjer, 5.0 × 3.8 m, Pulttak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1 skorsteiner, Mellom årene 1800-1899",
+   "feltregistrert": "SARPSBORG 20-12-1995 EDITH S. MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193868541/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "sett": [],
+ "usett": [
+  "v3 (SV, 4,5 m mot Torvgata): k3 okt. 2019 / v3k nov. 2020 viser portbygget ved gata (brun fiskebeinsport og smal dør). Rutenettet for omrisset av dette huset står 8–10 m bak porten (70 px mot portens 265 px i k3), så porten er ikke dette husets vegg. k3d apr. 2010 og k3e mai 2024 (ved gavlen til hovedhuset) ser bare gavlen og portbygget",
+  "v0 (NV, 5,9 m mot gården): bak plankegjerdet langs Torvgata i k0 okt. 2019, k0n apr. 2010 og v0k nov. 2020"
+ ],
+ "maalt_mot": "Ingenting målt i meter i bilde. Farger er median RGB i en rute i Street View-bildet; antall vinduer er talt. Mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   232,
+   228,
+   214
+  ],
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "takfot": 4.4,
+  "merknad": "usett fra gata; farge, takform og høyder fra skråfoto 2024 og DOM−DTM",
+  "vegg_merknad": "kremhvit (skråfoto 02.05.2024 N og V: 165/165/151 i dis, hvit kant leses 135/136/130 i dis); tidligere 155/156/167 var portbyggets vegg mot Torvgata, ikke dette huset",
+  "mone": 5.9,
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     74.34,
+     42.71
+    ],
+    "b": [
+     77.2,
+     47.92
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-137: 5.0 × 3.8 m; modellen 5.7 × 4.1 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+   "dato": "2026-10-30",
+   "etasjer": "2 etasjer (SEFRAK)",
+   "etasjer_kilde": "SEFRAK 0106-1105-137"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pulttak",
+   "kilde": "SEFRAK 0106-1105-137: «Pulttak», 2 etasjer, 5,0 × 3,8 m; Street View k3: rett takkant mot gata",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "verdi": "lys gråblå liggende panel",
+   "farge": [
+    155,
+    156,
+    167
+   ],
+   "kilde": "Street View k3 okt. 2019 (overskyet). SEFRAK 0106-1105-137 sier «Vertikalt over- og underliggerpanel»: panelet er skiftet eller posten gjelder en annen vegg",
+   "registeret_hadde": "registeret: Street View 2024 (gråbeige/sand liggende panel (huset ved gata))"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (brungrå)",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-137",
+   "registeret_hadde": "registeret: sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "verdi": "1 skorstein (SEFRAK); ikke sett",
+   "kilde": "SEFRAK 0106-1105-137"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "verdi": "SV: tofløyet port og én dør, ingen vinduer",
+   "kilde": "Street View k3 okt. 2019"
+  }
+ },
+ "ukjent": [],
+ "usett_felt": [],
+ "ikke_lest": [
+  "alle fasader: huset står inne i gården bak portbygget og gjerdet; modellens elementer står"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "plankegjerdet langs Torvgata og portbygget ved gata mangler i modellen",
+   "hvorfor": "hindre uten eget omriss; kalkylens «sett» kom av at de ikke finnes i modellen"
+  },
+  {
+   "hva": "identiteten: forrige ark (PAG-1745) kalte portbygget ved gata for dette huset (porthus)",
+   "hvorfor": "omrisset bnr-193868541 er det kremhvite pulttakhuset med pipe inne i gården (skråfoto, ortofoto, DOM 4,2–5,8, SEFRAK -137 5,0 × 3,8 m, 1 pipe); portbygget har ikke omriss"
+  },
+  {
+   "hva": "NV-veggen (299°, høy side) er usett",
+   "hvorfor": "PAG-1966: 103 panoramaer ≤ 60 m 2010–2024, 9 med fri linje (q0a mai 2024, q0c/q0d nov. 2020, q0e okt. 2019, q0f aug. 2010, 25–31 m): alle viser plankegjerdet langs Torvgata og over det tak og den røde gavlen til nabouthuset; skråfoto mot E viser veggen i full slagskygge (svart også med autokontrast); DOM, SEFRAK -137 (bindingsverk, over-/underliggerpanel, pult, 5,0 × 3,8), Askeladden 0, Vegars bilder ingen, Dropbox-indeksen ingen. TEGN USETT"
+  },
+  {
+   "hva": "SV-gavlen (207°) er sett, men ikke lest",
+   "hvorfor": "PAG-1966: skråfoto 2024 mot N viser kremhvit panelgavl med skrå takkant (pultfall mot SØ), et liggende vindu oppe ved NV-hjørnet og et vindu eller en dør nede midt på, og en lav hvit mur/terrasse ut fra V-hjørnet; åpningene er for uklare (ca. 28 px/m, ± 0,8 m) til å telles og måles. Street View: 15 frie panoramaer (q1a–g, 2010–2024, 19–24 m) viser bare plankegjerdet og porten nr. 62. Ikke tegnet (ingen gjettede vinduer)"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   5.7,
+   4.1
+  ],
+  "h": 3.2,
+  "vinduer_dorer": 8,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (gråbeige/sand liggende panel (huset ved gata))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 8"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193868541",
+   "p": [
+    [
+     74.34,
+     42.71
+    ],
+    [
+     77.2,
+     47.92
+    ],
+    [
+     80.46,
+     45.86
+    ],
+    [
+     78.34,
+     40.63
+    ]
+   ],
+   "h": 4.82,
+   "r": [
+    77.71,
+    44.31,
+    4.51,
+    5.94,
+    -27.5
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     77.71,
+     44.31,
+     4.51,
+     5.94,
+     -27.5
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 5.4,
+   "tak2": [
+    [
+     [
+      78.98,
+      46.79,
+      2.254
+     ],
+     [
+      76.34,
+      41.67,
+      2.254
+     ],
+     [
+      78.34,
+      40.63,
+      0.0
+     ],
+     [
+      80.46,
+      45.86,
+      0.512
+     ]
+    ],
+    [
+     [
+      76.34,
+      41.67,
+      2.254
+     ],
+     [
+      78.98,
+      46.79,
+      2.254
+     ],
+     [
+      77.2,
+      47.92,
+      0.155
+     ],
+     [
+      74.34,
+      42.71,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      74.34,
+      42.71,
+      0.0
+     ],
+     [
+      77.2,
+      47.92,
+      0.155
+     ]
+    ],
+    [
+     [
+      78.98,
+      46.79,
+      2.254
+     ],
+     [
+      80.46,
+      45.86,
+      0.512
+     ]
+    ],
+    [
+     [
+      77.2,
+      47.92,
+      0.155
+     ],
+     [
+      78.98,
+      46.79,
+      2.254
+     ]
+    ],
+    [
+     [
+      80.46,
+      45.86,
+      0.512
+     ],
+     [
+      78.34,
+      40.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      78.34,
+      40.63,
+      0.0
+     ],
+     [
+      76.34,
+      41.67,
+      2.254
+     ]
+    ],
+    [
+     [
+      76.34,
+      41.67,
+      2.254
+     ],
+     [
+      74.34,
+      42.71,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "skjul": null,
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868541,
+     "uuid": "b25d3f15-23d4-52b2-89da-821cd2f1a6e3",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391103"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "vegg_kilde": "Street View 2024 (gråbeige/sand liggende panel (huset ved gata))",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (brungrå)",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (gråbeige/sand liggende panel (huset ved gata)); tak: ortofoto 2024 (brungrå)",
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     140,
+     134,
+     128
+    ],
+    "skygge": [
+     96,
+     92,
+     88
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#6e6a64",
+   "takform_lest": "sal",
+   "register_ukjent": [
+    "vinduer (8 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (N, V): kremhvit panel (dokument/foto, ikke Street View)",
+  "tak": "skråfoto 2024: grå takflate med hvit vindski, tegnet med byens takfarge 104/104/102 (var modellens rød)",
+  "takfot": "DOM−DTM 1 m (B_domkart): lav side 4,2–4,7 mot hovedhuset i SØ",
+  "mone": "DOM−DTM 1 m: høy side 5,4–5,8 mot NV, +0,1 for kantpikselen",
+  "takform": "pult",
+  "takform_merknad": "SEFRAK -137 «Pulttak»; DOM faller jevnt fra NV-kanten (5,6–5,8) mot SØ (4,2–4,7); skråfoto mot V viser takflaten falle mot hovedhuset med pipa ved den høye kanten",
+  "listverk": "skråfoto 2024: hvite vindski og hjørner",
+  "vegger_ikke_sett": "ikke sett: 299°, 207°, 112°, 32°"
+ }
+}

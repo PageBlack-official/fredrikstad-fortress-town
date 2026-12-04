@@ -1,0 +1,1074 @@
+{
+ "id": "bnr-193868207",
+ "navn": "Gamlebyen Hotell, Voldportgaten 72 (SEFRAK: hovedbygning)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "OMRISS 4 (PAG-1896): fløyas takark (hvit front, u 5,24) og takvindu (u 3,54) er nå tegnet på delen (deler[].takarker / takvinduer, ny kode i husark_deler). I 1-k4a står takarken i samme andel langs fløya som i fotoet (0,78 mot 0,75). Hinder 7 fra OMRISS 2 står: fløyas tak følger ikke mone_langs_xy på det skjeve omrisset, så takflaten mot Rådhusgaten tegnes skjev. Ark: 1-k4a, 2-k6b (rapport/flett11/ark). | OMRISS 2 (PAG-1893): knekken i fløyas mansard er målt i k4a (2,25 m over takfoten, z 5,5; d 0,8), og fløyas vegg har fått egen farge 142/123/108, som tegnes 117/104/88 i k6b mot fotoets 117/104/91 (før sandgul som hovedhuset). Forslag false fordi (1) takarken med vindu og takvinduet i fløyas tak fortsatt ikke tegnes (deler[] har ikke feltene takarker/takvinduer), og (2) takgeneratoren legger mønet på skrå i fløyas skjeve firkant (sidene 7,3 og 9,2 m er ikke parallelle) og tegner langveggene som gavler opp til knekken, så fløya ser ut som en vegg på ca. 5,5 m i k4a og k6b, ikke en lav vegg på 3,3 m med bratt teglak. | OMRISS 1 (PAG-1892): omrisset er delt med deler[]: den lave fløya i 1½ etasje er østenden mot Rådhusgaten (2,4–3,2 m bred, takfot 3,3, mansard med møne 6,0; skråfoto 02.05.2024 mot N). Ark 1 (k4a mai 2024) viser nå den lave fløya med bratt tak der kartet før tegnet en hel toetasjes vegg. Forslag false fordi fløyas takark med vindu og takvinduet ikke tegnes (deler[] har ingen takarker), knekken er anslått fra fotoet og ikke målt, og veggen tegnes gulere (sandgul) enn fotoets brungrå panel i k4a. Langsida mot Voldportgaten stemmer som før (ark 2 v6h). | Før omriss1: REVISJON 7 (PAG-1890): ark k6b (mai 2024) viser fortsatt den lave fløya i 1½ etasje med mansardtak og takark mot Rådhusgaten, som kartet tegner som en hel toetasjes vegg med takfot 6,0; k4a viser det samme fra Rådhusgaten. Langsida mot Voldportgaten (v6h) stemmer som før. Omrisset må deles (PAG-1738), uendret i de1e3dd. Forslag false. | Før rev7: Langsida mot Voldportgaten stemmer (v6h mai 2024, 6 m, og g6b okt. 2019: 5 vinduer oppe, 4 + tofløyet dør med trapp nede, sandgul panel, naturstein, takfot 6,0). Rettet i rev5: helvalm (skråfoto 2024 mot N og W, DOM uten fri gavl), så vestenden ikke lenger tegnes med gavl. Forslag false fordi den lave fløya i 1½ etasje med mansardtak og takark mot Rådhusgaten (g4b) ligger i samme omriss og tegnes som toetasjes vegg med takfot 6,0. Omrisset må deles i PAG-1738.",
+  "dato": "2026-11-25"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v4, v6, v8 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v6",
+   "fasade": "langsida mot Voldportgaten (S)",
+   "pano": "dURLTjSK8TIk53k37NgLMg",
+   "dato": "mai 2024",
+   "adresse": "71 Voldportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (35° fra normalen, 6,8 m, ikke hele bredden)"
+  },
+  {
+   "del": "v4",
+   "fasade": "gavlsida mot Rådhusgaten (SØ)",
+   "pano": "5YXEHsoERsCPNZke6SdssA",
+   "dato": "mai 2024",
+   "adresse": "73 Voldportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (40° fra normalen, 13,2 m, hele bredden)"
+  },
+  {
+   "del": "v8",
+   "fasade": "kort vegg mot sør-vest (SV)",
+   "pano": "p2rDOyP-FAMV_Y0YZwZeRA",
+   "dato": "mai 2024",
+   "adresse": "72 Voldportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (1° fra normalen, 13,4 m)"
+  }
+ ],
+ "maalt_mot": "v6: venstre hjørne (u 0,08 ved bakken) og fagdelingen; vindusbredder fra 3,8–9,7 m avstand og 35° skrått, ytterste vindu til høyre er fortegnet (bredde trolig for liten). v4: takrenna ved hjørnet og ved naboveggen (z 3,3 og 3,4).",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-187 (kilder/arkiv/bnr-193868207/sefrak.json)",
+   "sier": "Hovedbygning, Voldportgt. 72. Butikkbygning, hus i 1 1/2 etasje, mansardtak, lafteverk med horisontalt trepanel, tørrmur av naturstein, 1825–1849. 12,0 × 9,2 m, én skorstein."
+  },
+  {
+   "kilde": "Riksantikvarens fredningsliste (kompleks 116956)",
+   "sier": "ikke funnet: bygget er sivilt, ikke blant de 58 militære objektene; Matrikkelen: kulturminne false"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   246,
+   226,
+   188
+  ],
+  "vegg_merknad": "sandgul liggende panel. v6 i sol 248/230/195 og 251/228/187; modellen hadde 249/236/225 (nesten hvit, fra kvartaltegningen)",
+  "listverk": [
+   190,
+   168,
+   145
+  ],
+  "listverk_merknad": "brune karmer og hjørnebord (v6 208/189/166 i sol, v4 187/178/165 og 191/170/151); rammene i vinduene er hvite",
+  "tak": [
+   120,
+   98,
+   84
+  ],
+  "tak_merknad": "forvitret brun tegl med mose. g8b nov. 2020 (overskyet) rå 76/72/65, hvitbalansert mot hvite vindusrammer (176/183/191 → 245) ca. 106/96/83; i sol (v6h mai 2024) er steinene oransjerøde med grå mose. Middel satt varmere enn den gamle kalde grå (86/84/89, målt i skygge)",
+  "takfot": 6.0,
+  "takfot_merknad": "langsida mot Voldportgaten: 6,0 m over bakken ved u 7,0 (v6, 6,7 m unna). Gavlsida mot Rådhusgaten har takfot 3,3 m (v4) med bratt tak over: mansard etter SEFRAK. Modellen hadde 4,8.",
+  "sokkel": {
+   "h": 0.6,
+   "type": "naturstein",
+   "farge": [
+    236,
+    221,
+    188
+   ],
+   "usikker": "høyden er lest i v6 som avstanden fra bakken til underkant panel ved døra (z 0,95 under døra, trapp i tre trinn); ved venstre hjørne er sokkelen lavere. Fargen er naturstein i sol"
+  },
+  "mone": 8.0,
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "S, mot Voldportgaten",
+   "venstre": [
+    111.4,
+    86.66
+   ],
+   "hoyre": [
+    122.46,
+    82.29
+   ],
+   "bilde": "v6",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.98,
+     "z": 1.45,
+     "b": 1.1,
+     "h": 1.66,
+     "merknad": "målt 1,5 m bredt, men ses svært skrått; bredden satt lik nabovinduene",
+     "usikker": "bredde"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.97,
+     "z": 1.47,
+     "b": 1.4,
+     "h": 1.7
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.99,
+     "z": 1.52,
+     "b": 1.26,
+     "h": 1.68
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 8.08,
+     "z": 0.95,
+     "b": 1.39,
+     "h": 2.21,
+     "farge": [
+      150,
+      132,
+      114
+     ],
+     "merknad": "brun tofløyet fyllingsdør med glass øverst, steintrapp i tre trinn foran"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.27,
+     "z": 1.51,
+     "b": 1.6,
+     "h": 1.66,
+     "merknad": "bredt tofløyet vindu (g6b okt. 2019, 20° fra normalen: 135 px mot døra 117 px/1,39 m); var 1,14",
+     "usikker": "bredde"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.09,
+     "z": 4.06,
+     "b": 0.9,
+     "h": 1.25
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.99,
+     "z": 4.05,
+     "b": 1.4,
+     "h": 1.85
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.98,
+     "z": 4.02,
+     "b": 1.36,
+     "h": 1.94
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.08,
+     "z": 4.05,
+     "b": 1.34,
+     "h": 1.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.12,
+     "z": 4.01,
+     "b": 0.9,
+     "h": 1.52,
+     "merknad": "øverst til høyre, under takutspringet mot hjørnet",
+     "usikker": "bredde"
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "SØ, mot Rådhusgaten",
+   "venstre": [
+    124.47,
+    83.58
+   ],
+   "hoyre": [
+    128.7,
+    89.49
+   ],
+   "bilde": "v4",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.05,
+     "z": 1.22,
+     "b": 1.1,
+     "h": 1.68,
+     "merknad": "g4b mai 2024 (8° fra normalen, 7,5 m): to fløyer"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.45,
+     "z": 1.3,
+     "b": 1.0,
+     "h": 1.6,
+     "merknad": "g4b mai 2024; delvis bak klatreplanten"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v6 mai 2024 (farge i sol)",
+  "listverk": "Street View v4/v6 mai 2024",
+  "tak": "Street View g8b nov. 2020 (overskyet, hvitbalansert) og v6h mai 2024 (sol)",
+  "takfot": "Street View v6 mai 2024, målt (langsida); gavlsida 3,3 m målt i v4, ikke uttrykt",
+  "sokkel": "Street View v6 mai 2024 (type naturstein bekreftet av SEFRAK: tørrmur av naturstein)",
+  "vinduer_dorer": "langsida: Street View v6 mai 2024, høyre vindu rettet i g6b okt. 2019; gavlsida (SØ): g4b mai 2024; øvrige vegger: modellens elementer (behold_ulest)",
+  "mone": "Kartverket DOM1 − DTM1, høyeste rute over hovedkroppen (B_domkart, 1 m): 8,0; ikke korrigert",
+  "takform": "valm",
+  "takform_merknad": "Rev5 (PAG-1798): skråfoto Urbex 02.05.2024 mot N og W viser valm i vestenden (ned mot plankegjerdet, g8b nov. 2020) og valm mot SØ over hovedkroppen. DOM − DTM (1 m) langs hovedkroppen: 4,2 → 8,0 → 4,9 m fra vest til SØ, mønet 8,0 midt, uten fri gavl i noen ende. Endene er ikke målt hver for seg."
+ },
+ "ukjent": [
+  "vegg v8 (SV): skjult bak hvitt plankegjerde, ingen elementer lest"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "vindu i den korte veggen 7 (ca. u 1,2, mot SV) mellom langsida og fløya",
+   "hvorfor": "veggen er ikke gatefasade i skuddlista; ikke målt"
+  },
+  {
+   "hva": "liggende panel og brune hjørnebord",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "vegg v8 (SV, 4,4 m)",
+   "hvorfor": "står bak et 2,5 m høyt hvitt/grått plankegjerde i v8 (mai 2024) og g8a–d (okt. 2022, nov. 2020, mai 2024)"
+  },
+  {
+   "hva": "veggen var lysere krem i okt. 2019 (g6b) enn sandgul i mai 2024",
+   "hvorfor": "nyeste foto gjelder; ikke en feil"
+  },
+  {
+   "hva": "fløyas mansardtak: mønet går på skrå og langveggene tegnes som gavler opp til knekken (vegg til ca. 5,5 m i k4a/k6b)",
+   "hvorfor": "OMRISS 2: fløyas omriss er en skjev firkant (sidene 7,27 og 9,15 m, 21° mellom sør- og østsida); tak_enkel/knekktak velger egen akse og ser bort fra mone_langs_xy for denne delen (samme tak med og uten mone_langs_xy, både knekk og valm). Krever kode eller et rektangulært deleomriss som avviker fra matrikkelen"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 8.6 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen kvartal5 (lys side, IoU 0.73)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 12, tegning 1"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868207",
+   "p": [
+    [
+     110.85,
+     93.2
+    ],
+    [
+     113.59,
+     94.47
+    ],
+    [
+     114.26,
+     96.42
+    ],
+    [
+     114.98,
+     95.78
+    ],
+    [
+     128.7,
+     89.49
+    ],
+    [
+     124.47,
+     83.58
+    ],
+    [
+     122.46,
+     82.29
+    ],
+    [
+     111.4,
+     86.66
+    ],
+    [
+     112.82,
+     89.21
+    ]
+   ],
+   "h": 4.8,
+   "r": [
+    118.55,
+    88.79,
+    17.7,
+    10.04,
+    -25.7
+   ],
+   "rf": 0.78,
+   "tk": [
+    [
+     118.55,
+     88.79,
+     17.7,
+     10.04,
+     -25.7
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    249,
+    236,
+    225
+   ],
+   "navn": null,
+   "type": "hotel",
+   "adr": null,
+   "cov": 0.89,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.8,
+   "tak2": [
+    [
+     [
+      122.82,
+      82.52,
+      1.83
+     ],
+     [
+      121.4,
+      87.34,
+      5.379
+     ],
+     [
+      115.53,
+      90.54,
+      5.379
+     ],
+     [
+      112.59,
+      89.67,
+      3.216
+     ],
+     [
+      112.82,
+      89.21,
+      2.919
+     ],
+     [
+      111.4,
+      86.66,
+      0.0
+     ],
+     [
+      122.46,
+      82.29,
+      1.45
+     ]
+    ],
+    [
+     [
+      121.4,
+      87.34,
+      5.379
+     ],
+     [
+      128.7,
+      89.49,
+      0.0
+     ],
+     [
+      128.7,
+      89.49,
+      0.0
+     ],
+     [
+      114.98,
+      95.78,
+      1.036
+     ],
+     [
+      114.26,
+      96.42,
+      0.818
+     ],
+     [
+      114.01,
+      95.68,
+      1.585
+     ],
+     [
+      115.53,
+      90.54,
+      5.379
+     ]
+    ],
+    [
+     [
+      128.7,
+      89.49,
+      0.0
+     ],
+     [
+      121.4,
+      87.34,
+      5.379
+     ],
+     [
+      122.82,
+      82.52,
+      1.83
+     ],
+     [
+      124.47,
+      83.58,
+      0.889
+     ]
+    ],
+    [
+     [
+      112.59,
+      89.67,
+      3.216
+     ],
+     [
+      115.53,
+      90.54,
+      5.379
+     ],
+     [
+      114.01,
+      95.68,
+      1.585
+     ],
+     [
+      113.59,
+      94.47,
+      1.799
+     ],
+     [
+      110.85,
+      93.2,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      110.85,
+      93.2,
+      0.0
+     ],
+     [
+      113.59,
+      94.47,
+      1.799
+     ]
+    ],
+    [
+     [
+      114.01,
+      95.68,
+      1.585
+     ],
+     [
+      114.26,
+      96.42,
+      0.818
+     ]
+    ],
+    [
+     [
+      113.59,
+      94.47,
+      1.799
+     ],
+     [
+      114.01,
+      95.68,
+      1.585
+     ]
+    ],
+    [
+     [
+      114.26,
+      96.42,
+      0.818
+     ],
+     [
+      114.98,
+      95.78,
+      1.036
+     ]
+    ],
+    [
+     [
+      114.98,
+      95.78,
+      1.036
+     ],
+     [
+      128.7,
+      89.49,
+      0.0
+     ]
+    ],
+    [
+     [
+      128.7,
+      89.49,
+      0.0
+     ],
+     [
+      124.47,
+      83.58,
+      0.889
+     ]
+    ],
+    [
+     [
+      122.82,
+      82.52,
+      1.83
+     ],
+     [
+      122.46,
+      82.29,
+      1.45
+     ]
+    ],
+    [
+     [
+      124.47,
+      83.58,
+      0.889
+     ],
+     [
+      122.82,
+      82.52,
+      1.83
+     ]
+    ],
+    [
+     [
+      122.46,
+      82.29,
+      1.45
+     ],
+     [
+      111.4,
+      86.66,
+      0.0
+     ]
+    ],
+    [
+     [
+      111.4,
+      86.66,
+      0.0
+     ],
+     [
+      112.82,
+      89.21,
+      2.919
+     ]
+    ],
+    [
+     [
+      112.82,
+      89.21,
+      2.919
+     ],
+     [
+      112.59,
+      89.67,
+      3.216
+     ]
+    ],
+    [
+     [
+      112.59,
+      89.67,
+      3.216
+     ],
+     [
+      110.85,
+      93.2,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     119.38,
+     88.16,
+     7.42,
+     157.5
+    ]
+   ],
+   "vind": [
+    [
+     123.3,
+     82.83,
+     1.38,
+     -0.8416,
+     -0.5401,
+     0.5401,
+     -0.8416,
+     0.6,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     112.4,
+     86.27,
+     1.57,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.4,
+     1.45,
+     0,
+     0,
+     1
+    ],
+    [
+     114.21,
+     85.55,
+     1.52,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.45,
+     1.45,
+     0,
+     0,
+     1
+    ],
+    [
+     116.17,
+     84.78,
+     1.47,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.45,
+     1.5,
+     0,
+     0,
+     1
+    ],
+    [
+     118.4,
+     83.89,
+     1.15,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.85,
+     2.1,
+     1,
+     0,
+     1
+    ],
+    [
+     120.77,
+     82.96,
+     1.41,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.65,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     112.12,
+     86.38,
+     3.58,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     0.75,
+     0.95,
+     0,
+     0,
+     1
+    ],
+    [
+     113.94,
+     85.65,
+     3.76,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.43,
+     1.23,
+     0,
+     0,
+     1
+    ],
+    [
+     115.93,
+     84.87,
+     3.77,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.45,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     118.13,
+     84.0,
+     3.82,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.52,
+     1.27,
+     0,
+     0,
+     1
+    ],
+    [
+     120.4,
+     83.1,
+     3.65,
+     -0.93,
+     0.3675,
+     -0.3675,
+     -0.93,
+     1.05,
+     1.1,
+     0,
+     0,
+     1
+    ],
+    [
+     125.56,
+     85.1,
+     3.16,
+     -0.582,
+     -0.8132,
+     0.8132,
+     -0.582,
+     1.14,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     127.58,
+     87.93,
+     3.0,
+     -0.582,
+     -0.8132,
+     0.8132,
+     -0.582,
+     1.3,
+     2.6,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    3,
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868207,
+     "uuid": "61a7d5ad-28ba-542e-ae90-dc7f7df8b7fa",
+     "type": 322,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876054"
+     ],
+     "matrikkelenheter": [
+      "486065223"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: kvartaltegningen kvartal5 (lys side, IoU 0.73); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (2019-trykket (dømt))",
+   "takform": "valm",
+   "th": 0.51,
+   "fasade_tegning": {
+    "6": {
+     "tegning": "kvartal5",
+     "rader": [
+      4,
+      4
+     ],
+     "dorer": 1,
+     "notat": []
+    },
+    "4": {
+     "tegning": "kvartal5",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "5": {
+     "tegning": "kvartal5",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen kvartal5 (lys side, IoU 0.73)",
+   "vegg_aar": 2015,
+   "dor_farge": "#8a7a6a",
+   "karm_farge": "#7a5e48",
+   "takform_lest": "vinkel",
+   "fasade_rett": [
+    4,
+    6
+   ]
+  }
+ },
+ "deler": [
+  {
+   "navn": "lav fløy i 1½ etasje med mansardtak mot Rådhusgaten (østenden)",
+   "type": "hus",
+   "omriss": [
+    [
+     122.46,
+     82.29
+    ],
+    [
+     124.47,
+     83.58
+    ],
+    [
+     128.7,
+     89.49
+    ],
+    [
+     125.83,
+     90.8
+    ]
+   ],
+   "takfot": 3.3,
+   "mone": 6.0,
+   "takform": {
+    "form": "knekk",
+    "mone_langs_xy": [
+     [
+      124.47,
+      83.58
+     ],
+     [
+      128.7,
+      89.49
+     ]
+    ]
+   },
+   "knekk": {
+    "d": 0.8,
+    "z": 5.5
+   },
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset delt vinkelrett på langsida der den slutter (122,46/82,29) og rett inn til nordkanten (125,83/90,80): fløya er østenden mot Rådhusgaten, 2,4–3,2 m bred (skråfoto 02.05.2024 mot N: hovedhuset i to etasjer har alle fem vinduene oppe på langsida, den lave fløya med takark står på hjørnet og langs østsida; ortofoto 2024)",
+    "takfot": "fotoet k4a/k6b (mai 2024): én etasje under takfoten, ca. 3,3 m (rev5)",
+    "mone": "DOM − DTM (domkart 1 m): 5,4–6,0 over fløya, 6,0–6,5 i rev5",
+    "takform": "skråfoto 2024 mot N og fotoet k4a: bratt mansardtak med takark mot Rådhusgaten; SEFRAK -187 (1½ etg., mansard)",
+    "knekk": "målt i k4a mai 2024 (OMRISS 2): knekken (beslaget) står 138 px over takfoten, med veggen 3,3 m = 202 px som målestokk: 2,25 m over takfoten, z ca. 5,5; d 0,8 gir det bratte nedre takfallet ca. 70° som i fotoet. DOM er for grov (fløya 2,4–3,2 m bred i 1 m-ruter)",
+    "vegg": "OMRISS 2: fløyas panel er mørkere og mer brungrått enn hovedhusets: k6b mai 2024 (samme vegglinje, samme lys) fløya 117/104/91 mot hovedhuset 219/207/187; k4a 109/96/87. Satt etter modellbildet (renderen tar ned blått og løfter metningen). Runde 1: 150/136/124 ble tegnet 124/116/105 i k4a/k6b (litt for grå); satt 142/123/108 mot fotoets 117/104/91 (k6b)",
+    "tak": "husets",
+    "takarker": "OMRISS 4 (PAG-1896): k4a mai 2024: én takark med hvit front og hvitt vindu i det bratte nedre takfallet mot Rådhusgaten, midten i bildekolonne 462 av veggen 175–560 (bildet 794 px bredt); projisert langs veggen fra Googles kamera gir u 5,24 fra SV-hjørnet (124,47; 83,58). Bredde ca. 1,3 m og front ca. 1,4 m (32 px/m ved takfoten, veggen 3,3 m = 105 px)",
+    "takvinduer": "OMRISS 4 (PAG-1896): k4a mai 2024: ett lite takvindu over knekken, kolonne 375, u 3,54; ca. 0,5 × 0,7 m (anslått fra bildet, lite)"
+   },
+   "vegg": [
+    142,
+    123,
+    108
+   ],
+   "takarker": [
+    {
+     "kant": [
+      [
+       124.47,
+       83.58
+      ],
+      [
+       128.7,
+       89.49
+      ]
+     ],
+     "u": 5.24,
+     "inn": 0.4,
+     "b": 1.3,
+     "h": 1.4,
+     "farge": [
+      236,
+      234,
+      226
+     ]
+    }
+   ],
+   "takvinduer": [
+    {
+     "kant": [
+      [
+       124.47,
+       83.58
+      ],
+      [
+       128.7,
+       89.49
+      ]
+     ],
+     "u": 3.54,
+     "inn": 1.2,
+     "b": 0.5,
+     "h": 0.7
+    }
+   ]
+  }
+ ]
+}

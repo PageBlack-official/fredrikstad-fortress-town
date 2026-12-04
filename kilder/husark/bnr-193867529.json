@@ -1,0 +1,1661 @@
+{
+ "id": "bnr-193867529",
+ "navn": "Østre Fredrikstad kirke (Gamlebyen kirke)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-23",
+  "grunn": "Ark foto | modell for alle 14 gatefasader (g0–g15, Street View 2020/2024) lest 23.11 (PAG-1790). Kirka tegnes av src/06, ikke av husarket: arkets høyder, takform og farger gir ingen endring, og en godkjenning legger arkets dør og to vinduer oppå src/06s tre høye vinduer i nordgavlen (dobbelt). Bare 1 av 14 gatefasader (nordarm_gavl) er lest. Mangler: kode som lar husarket erstatte kirke.vinduer, og lesing av de 13 andre fasadene."
+ },
+ "lest_av": "Studio 22.11 (PAG-1741), verktoy/husark_maal.py på lesebildet v0",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "N mot gate (14.2 m)",
+   "pano": "dxGW7h1Jkl8P-BAKBzuk4Q",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (26° fra normalen, 24.5 m, hele bredden)"
+  },
+  {
+   "del": "v1",
+   "fasade": "Ø mot gate (9.1 m)",
+   "pano": "eTkVjQ-_ebsIUgea7W7Cbw",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (38° fra normalen, 25.9 m, hele bredden)"
+  },
+  {
+   "del": "v2",
+   "fasade": "N mot gate (9.0 m)",
+   "pano": "eTkVjQ-_ebsIUgea7W7Cbw",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (38° fra normalen, 25.9 m, hele bredden)"
+  },
+  {
+   "del": "v7",
+   "fasade": "V mot gate (8.8 m)",
+   "pano": "__Lc7c7Q9No8i97TGZPe-w",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (53° fra normalen, 22.7 m, hele bredden)"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "Riksantikvaren, Freda bygninger 85918-1 (Østre Fredrikstad kirke 5), kilder/arkiv/bnr-193867529/ra-freda.json",
+   "fredet": "LIST KIR  2001-04-03",
+   "datering": "1779",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=85918-1"
+  },
+  {
+   "kilde": "gamle foto, kilder/arkiv/bnr-193867529/foto-sok.json",
+   "sier": "27 bilder i Nasjonalbiblioteket; 4 i det fri lagt i arkivet: foto-nb-2df4946870.jpg, foto-nb-0017bc40f1.jpg, foto-nb-8ac5e055b9.jpg, foto-nb-d5666b28f4.jpg"
+  }
+ ],
+ "maalt_mot": "Gavlveggen på nordarmen i v0 (26° fra normalen, 21–26 m): hjørnene ga 12,7 m mot 14,2 m i fotavtrykket, u skalert med 1,12. Høydene i v0 er usikre: bildet har pitch 115 og de to hjørnepunktene på samme bildelinje gir 4,3 og 3,7 m, dvs. veggplanet heller i målingen. Takfoten 7,2–7,8 over døras terskel (to punkter), samme som tegnet_h 7,5. Ikke i SEFRAK (listeført kirke, ikke fredet etter KML).",
+ "hus": {
+  "vegg": [
+   238,
+   242,
+   242
+  ],
+  "vegg_merknad": "hvitpusset (v0 i skygge 181/184/198); byens eksisterende hvite (modellens farge)",
+  "listverk": [
+   242,
+   242,
+   238
+  ],
+  "tak": [
+   106,
+   110,
+   110
+  ],
+  "tak_merknad": "mørk blågrå glasert takstein (v0 70/81/107); nærmeste eksisterende takfarge er grå 106/110/110 (2 hus): den blå tonen er ikke uttrykt",
+  "takfot": 7.5,
+  "takfot_usikker": "7,2–7,8 i v0 (pitch 115, 21–27 m unna)",
+  "takform": {
+   "form": "valm",
+   "kilde": "Street View v0/v1/v2: korsarmene har valm (helvalm) mot gavlene; tårn med lanterne over krysset"
+  },
+  "sokkel": {
+   "h": 0.5,
+   "type": "naturstein",
+   "farge": [
+    150,
+    146,
+    140
+   ],
+   "merknad": "lav grå natursteinsokkel (v0, v2)",
+   "usikker": "h lest ved døra, ±0,2 m"
+  },
+  "mone": 14.5
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "nordarm_gavl",
+   "vender": "N, mot Kasernegaten",
+   "venstre": [
+    -1.55,
+    -44.19
+   ],
+   "hoyre": [
+    -15.65,
+    -42.69
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.11,
+     "z": 3.1,
+     "b": 1.2,
+     "h": 2.4,
+     "merknad": "rundbuet vindu med småruter, ett på hver side av døra",
+     "usikker": "z og h ±0,4 m (se maalt_mot)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.69,
+     "z": 3.1,
+     "b": 1.2,
+     "h": 2.4,
+     "usikker": "z og h ±0,4 m"
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_overlys",
+     "u": 7.64,
+     "z": 0.0,
+     "b": 1.4,
+     "h": 2.3,
+     "farge": [
+      70,
+      72,
+      78
+     ],
+     "merknad": "tofløyet mørk dør i rundbuet åpning med pusset omramming, midt i gavlen",
+     "usikker": "h ±0,3 m"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 (hvitpusset)",
+  "tak": "Street View v0/v2 mai 2024 (blågrå glasert stein)",
+  "takfot": "Street View v0 mai 2024, usikker; samme som modellens tegnet_h 7,5",
+  "takform": "Street View v0/v1/v2 mai 2024",
+  "datering": "Freda 85918-1: 1779 (listeført kirke, kirkeloven)",
+  "vinduer_dorer": "nordarmens gavl: Street View v0; resten: ikke lest",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 14,5 m over bakken (p90; fløyene måles hver for seg, formen ikke lest), PAG-1790"
+ },
+ "ukjent": [
+  "møne og tårnhøyde",
+  "vinduer og dører på øst-, vest- og sørarmen (v1, v2, v7 for skrå/bak trær til å lese element for element)",
+  "sokkelhøyden (usikker)",
+  "vegg- og takfarge som byens farge: blåtonen i taket mangler i paletten"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "tårnet med lanterne og spir",
+   "hvorfor": "tegnes av src/06_kirka-bygget-etter-2017.js, ikke av husarket"
+  },
+  {
+   "hva": "ovale vinduer (oksøyer) høyt i armene (v0, v7)",
+   "hvorfor": "ikke lest i denne saken"
+  },
+  {
+   "hva": "blå glasur i takstein",
+   "hvorfor": "ingen eksisterende takfarge er blå"
+  },
+  {
+   "hva": "kirkas form, høyder og farger (armene, valmtakene, tårnet)",
+   "hvorfor": "tegnes av src/06 (bygKirke fra bygg.kirke); husarkets takfot 7,5, mone 14,5, takform og farger brukes ikke (src/07 setter h = 0,01 for kirka). Kontrollert 23.11 (PAG-1790): modellen er lik før og etter godkjenning i kopien, bortsett fra vinduene i nordgavlen"
+  },
+  {
+   "hva": "dobbelt sett vinduer i nordgavlen når arket godkjennes",
+   "hvorfor": "arkets dør og to rundbuevinduer (u 5,11 / 7,64 / 9,69) legges oppå src/06s tre høye vinduer (bygg.kirke.vinduer, z 5,1, 1,55 × 5,0), som står igjen. Fotoet (v0/g0 mai 2024) har to rundbuevinduer og en dør i rundbuet omramming, ikke tre høye vinduer. Krever kode (husarket må erstatte kirke.vinduer på lest fasade) eller ny data i kirke.vinduer (utenfor denne sakens filer)"
+  },
+  {
+   "hva": "tårnet bredere og høyere enn i fotoet",
+   "hvorfor": "bevisst: bygg.kirke.visning skala 1,6 og tårnfoten skalert 1,3 («landemerke: dramatisk, ikke korrekt», Vegar 30.10). Står slik"
+  },
+  {
+   "hva": "armene ser mindre og lavere ut i modellen enn i fotoet fra samme ståsted (g0, g2, g3, g12, g14)",
+   "hvorfor": "ikke målt i denne saken; kan være ståstedet eller src/06-geometrien (WH 8,8 fra DOM mot arkets takfot 7,5 fra Street View)"
+  },
+  {
+   "hva": "uret og ovale vinduer i tårnet, oksøyer i armene, vindusrekkene på armenes langsider",
+   "hvorfor": "13 av 14 gatefasader er ikke lest som elementer; de tegnes av src/06, og et husark kan ikke uttrykke dem uten kode"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "tegning",
+    "kilde": "former fra tegningen (verktoy/fasade_former.py, 30.10): kirka (DOM−DTM + kirke.ai)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "former fra tegningen (verktoy/fasade_former.py, 30.10): kirka (DOM−DTM + kirke.ai)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "src/06: hvit puss som kirke.ai og Street View 2024",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "src/06: skifer som kirke.ai og ortofoto 2024",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193867529",
+   "p": [
+    [
+     -15.65,
+     -42.69
+    ],
+    [
+     -1.55,
+     -44.19
+    ],
+    [
+     -2.52,
+     -53.22
+    ],
+    [
+     6.39,
+     -54.16
+    ],
+    [
+     4.88,
+     -68.32
+    ],
+    [
+     -4.02,
+     -67.38
+    ],
+    [
+     -4.95,
+     -76.07
+    ],
+    [
+     -19.04,
+     -74.58
+    ],
+    [
+     -18.11,
+     -65.87
+    ],
+    [
+     -26.76,
+     -64.95
+    ],
+    [
+     -26.55,
+     -62.88
+    ],
+    [
+     -35.79,
+     -61.89
+    ],
+    [
+     -34.72,
+     -51.84
+    ],
+    [
+     -25.48,
+     -52.83
+    ],
+    [
+     -25.26,
+     -50.79
+    ],
+    [
+     -16.61,
+     -51.71
+    ]
+   ],
+   "h": 8.8,
+   "r": [
+    -14.8,
+    -58.9,
+    41.12,
+    32.07,
+    -6.1
+   ],
+   "rf": 0.0,
+   "tk": [],
+   "tak": [
+    128,
+    128,
+    132
+   ],
+   "vegg": [
+    252,
+    252,
+    252
+   ],
+   "navn": "Kirken",
+   "type": "church",
+   "adr": null,
+   "cov": 0.69,
+   "gml": 1,
+   "deler": [
+    {
+     "p": [
+      [
+       -29.64,
+       -56.04
+      ],
+      [
+       -28.92,
+       -56.9
+      ],
+      [
+       -29.01,
+       -58.02
+      ],
+      [
+       -29.86,
+       -58.73
+      ],
+      [
+       -30.98,
+       -58.64
+      ],
+      [
+       -31.69,
+       -57.79
+      ],
+      [
+       -31.6,
+       -56.68
+      ],
+      [
+       -30.75,
+       -55.96
+      ]
+     ],
+     "h": 33.0,
+     "mh": 28.0,
+     "roof": "pyramidal"
+    },
+    {
+     "p": [
+      [
+       -29.13,
+       -55.05
+      ],
+      [
+       -27.87,
+       -56.58
+      ],
+      [
+       -28.05,
+       -58.55
+      ],
+      [
+       -29.57,
+       -59.82
+      ],
+      [
+       -31.54,
+       -59.63
+      ],
+      [
+       -32.8,
+       -58.12
+      ],
+      [
+       -32.63,
+       -56.15
+      ],
+      [
+       -31.11,
+       -54.88
+      ]
+     ],
+     "h": 30.0,
+     "mh": 20.0,
+     "roof": "pyramidal"
+    },
+    {
+     "p": [
+      [
+       -34.72,
+       -51.84
+      ],
+      [
+       -25.48,
+       -52.83
+      ],
+      [
+       -26.55,
+       -62.88
+      ],
+      [
+       -35.79,
+       -61.89
+      ]
+     ],
+     "h": 25.0,
+     "mh": 0,
+     "roof": "pyramidal"
+    },
+    {
+     "p": [
+      [
+       6.39,
+       -54.16
+      ],
+      [
+       4.88,
+       -68.32
+      ],
+      [
+       -4.02,
+       -67.38
+      ],
+      [
+       -18.11,
+       -65.87
+      ],
+      [
+       -26.76,
+       -64.95
+      ],
+      [
+       -26.55,
+       -62.88
+      ],
+      [
+       -25.48,
+       -52.83
+      ],
+      [
+       -25.26,
+       -50.79
+      ],
+      [
+       -16.61,
+       -51.71
+      ],
+      [
+       -2.52,
+       -53.22
+      ]
+     ],
+     "h": 16.0,
+     "mh": 0,
+     "roof": "gabled"
+    },
+    {
+     "p": [
+      [
+       -19.04,
+       -74.58
+      ],
+      [
+       -18.11,
+       -65.87
+      ],
+      [
+       -16.61,
+       -51.71
+      ],
+      [
+       -15.65,
+       -42.69
+      ],
+      [
+       -1.55,
+       -44.19
+      ],
+      [
+       -2.52,
+       -53.22
+      ],
+      [
+       -4.95,
+       -76.07
+      ]
+     ],
+     "h": 16.0,
+     "mh": 0,
+     "roof": "gabled"
+    }
+   ],
+   "kirke": {
+    "torn": [
+     [
+      -34.72,
+      -51.84
+     ],
+     [
+      -25.48,
+      -52.83
+     ],
+     [
+      -26.55,
+      -62.88
+     ],
+     [
+      -35.79,
+      -61.89
+     ]
+    ],
+    "skip": [
+     [
+      -4.03,
+      -67.38
+     ],
+     [
+      -4.95,
+      -76.07
+     ],
+     [
+      -19.04,
+      -74.58
+     ],
+     [
+      -18.11,
+      -65.87
+     ],
+     [
+      -26.76,
+      -64.95
+     ],
+     [
+      -25.26,
+      -50.79
+     ],
+     [
+      -16.61,
+      -51.71
+     ],
+     [
+      -15.65,
+      -42.69
+     ],
+     [
+      -1.55,
+      -44.19
+     ],
+     [
+      -2.52,
+      -53.22
+     ],
+     [
+      6.39,
+      -54.16
+     ],
+     [
+      4.88,
+      -68.32
+     ]
+    ],
+    "skiptak": [
+     [
+      [
+       -4.02579,
+       -67.3794,
+       0.0
+      ],
+      [
+       -10.3188,
+       -59.5944,
+       7.08093
+      ],
+      [
+       -11.2445,
+       -68.2821,
+       7.08278
+      ],
+      [
+       -4.95,
+       -76.07,
+       0.0
+      ]
+     ],
+     [
+      [
+       4.88,
+       -68.32,
+       0.0
+      ],
+      [
+       -1.44539,
+       -60.4926,
+       7.11972
+      ],
+      [
+       -10.2766,
+       -59.5604,
+       7.1192
+      ],
+      [
+       -10.3188,
+       -59.5944,
+       7.08093
+      ],
+      [
+       -4.02579,
+       -67.3794,
+       0.0
+      ]
+     ],
+     [
+      [
+       6.39,
+       -54.16,
+       0.0
+      ],
+      [
+       -1.44539,
+       -60.4926,
+       7.11972
+      ],
+      [
+       4.88,
+       -68.32,
+       0.0
+      ]
+     ],
+     [
+      [
+       -2.52,
+       -53.22,
+       0.0
+      ],
+      [
+       -10.3512,
+       -59.5442,
+       7.11092
+      ],
+      [
+       -10.284,
+       -59.5513,
+       7.11094
+      ],
+      [
+       -10.2766,
+       -59.5604,
+       7.1192
+      ],
+      [
+       -1.44539,
+       -60.4926,
+       7.11972
+      ],
+      [
+       6.39,
+       -54.16,
+       0.0
+      ]
+     ],
+     [
+      [
+       -1.55,
+       -44.19,
+       0.0
+      ],
+      [
+       -9.35341,
+       -50.4861,
+       7.08631
+      ],
+      [
+       -10.3173,
+       -59.5011,
+       7.08188
+      ],
+      [
+       -10.3589,
+       -59.5346,
+       7.11961
+      ],
+      [
+       -10.3512,
+       -59.5442,
+       7.11092
+      ],
+      [
+       -2.52,
+       -53.22,
+       0.0
+      ]
+     ],
+     [
+      [
+       -15.65,
+       -42.69,
+       0.0
+      ],
+      [
+       -9.35341,
+       -50.4861,
+       7.08631
+      ],
+      [
+       -1.55,
+       -44.19,
+       0.0
+      ]
+     ],
+     [
+      [
+       -16.61,
+       -51.71,
+       0.0
+      ],
+      [
+       -10.3173,
+       -59.5011,
+       7.08188
+      ],
+      [
+       -9.35341,
+       -50.4861,
+       7.08631
+      ],
+      [
+       -15.65,
+       -42.69,
+       0.0
+      ]
+     ],
+     [
+      [
+       -25.26,
+       -50.79,
+       0.0
+      ],
+      [
+       -18.9303,
+       -58.623,
+       7.11961
+      ],
+      [
+       -10.3589,
+       -59.5346,
+       7.11961
+      ],
+      [
+       -10.3173,
+       -59.5011,
+       7.08188
+      ],
+      [
+       -16.61,
+       -51.71,
+       0.0
+      ]
+     ],
+     [
+      [
+       -26.76,
+       -64.95,
+       0.0
+      ],
+      [
+       -18.9303,
+       -58.623,
+       7.11961
+      ],
+      [
+       -25.26,
+       -50.79,
+       0.0
+      ]
+     ],
+     [
+      [
+       -18.11,
+       -65.87,
+       0.0
+      ],
+      [
+       -10.284,
+       -59.5513,
+       7.11094
+      ],
+      [
+       -10.3512,
+       -59.5442,
+       7.11092
+      ],
+      [
+       -10.3589,
+       -59.5346,
+       7.11961
+      ],
+      [
+       -18.9303,
+       -58.623,
+       7.11961
+      ],
+      [
+       -26.76,
+       -64.95,
+       0.0
+      ]
+     ],
+     [
+      [
+       -19.04,
+       -74.58,
+       0.0
+      ],
+      [
+       -11.2445,
+       -68.2821,
+       7.08278
+      ],
+      [
+       -10.3188,
+       -59.5944,
+       7.08093
+      ],
+      [
+       -10.2766,
+       -59.5604,
+       7.1192
+      ],
+      [
+       -10.284,
+       -59.5513,
+       7.11094
+      ],
+      [
+       -18.11,
+       -65.87,
+       0.0
+      ]
+     ],
+     [
+      [
+       -4.95,
+       -76.07,
+       0.0
+      ],
+      [
+       -11.2445,
+       -68.2821,
+       7.08278
+      ],
+      [
+       -19.04,
+       -74.58,
+       0.0
+      ]
+     ]
+    ],
+    "hoyder": {
+     "WH": 8.8,
+     "RISE": 5.6,
+     "SH": 18.5,
+     "SK1": 22.8,
+     "OV1": 26.9,
+     "LA0": 28.0,
+     "LA1": 30.5,
+     "KU1": 32.0,
+     "SP1": 36.7,
+     "TS": 0.7,
+     "kilde": "DOM−DTM (Kartverket) for skip, murkrone og lanterne; kirke.ai for spiret"
+    },
+    "visning": {
+     "skala": 1.6,
+     "detalj": 1.3,
+     "grunn": "landemerke: dramatisk, ikke korrekt (Vegar 30.10)"
+    },
+    "vinduer": [
+     [
+      -4.72,
+      -73.9,
+      5.1,
+      -0.1053,
+      -0.9944,
+      0.9944,
+      -0.1053,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -4.26,
+      -69.55,
+      5.1,
+      -0.1053,
+      -0.9944,
+      0.9944,
+      -0.1053,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -16.22,
+      -74.88,
+      5.1,
+      -0.9945,
+      0.1052,
+      -0.1052,
+      -0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -8.47,
+      -75.7,
+      5.1,
+      -0.9945,
+      0.1052,
+      -0.1052,
+      -0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -12.98,
+      -75.22,
+      2.15,
+      -0.9945,
+      0.1052,
+      -0.1052,
+      -0.9945,
+      2.3,
+      4.3,
+      2,
+      1,
+      0
+     ],
+     [
+      -18.34,
+      -68.05,
+      5.1,
+      0.1062,
+      0.9943,
+      -0.9943,
+      0.1062,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -18.81,
+      -72.4,
+      5.1,
+      0.1062,
+      0.9943,
+      -0.9943,
+      0.1062,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -24.6,
+      -65.18,
+      5.1,
+      -0.9944,
+      0.1058,
+      -0.1058,
+      -0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -20.27,
+      -65.64,
+      5.1,
+      -0.9944,
+      0.1058,
+      -0.1058,
+      -0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -18.77,
+      -51.48,
+      5.1,
+      0.9944,
+      -0.1058,
+      0.1058,
+      0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -23.1,
+      -51.02,
+      5.1,
+      0.9944,
+      -0.1058,
+      0.1058,
+      0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -15.89,
+      -44.95,
+      5.1,
+      0.1058,
+      0.9944,
+      -0.9944,
+      0.1058,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -16.37,
+      -49.45,
+      5.1,
+      0.1058,
+      0.9944,
+      -0.9944,
+      0.1058,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -3.9,
+      -43.94,
+      5.1,
+      0.9944,
+      -0.1058,
+      0.1058,
+      0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -8.6,
+      -43.44,
+      5.1,
+      0.9944,
+      -0.1058,
+      0.1058,
+      0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -13.3,
+      -42.94,
+      5.1,
+      0.9944,
+      -0.1058,
+      0.1058,
+      0.9944,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -2.28,
+      -50.96,
+      5.1,
+      -0.1068,
+      -0.9943,
+      0.9943,
+      -0.1068,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -1.79,
+      -46.45,
+      5.1,
+      -0.1068,
+      -0.9943,
+      0.9943,
+      -0.1068,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      4.16,
+      -53.92,
+      5.1,
+      0.9945,
+      -0.1049,
+      0.1049,
+      0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      -0.29,
+      -53.45,
+      5.1,
+      0.9945,
+      -0.1049,
+      0.1049,
+      0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      5.35,
+      -63.93,
+      5.1,
+      -0.106,
+      -0.9944,
+      0.9944,
+      -0.106,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      5.98,
+      -57.98,
+      5.1,
+      -0.106,
+      -0.9944,
+      0.9944,
+      -0.106,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      5.76,
+      -60.11,
+      1.6,
+      -0.106,
+      -0.9944,
+      0.9944,
+      -0.106,
+      1.6,
+      3.2,
+      2,
+      0,
+      0
+     ],
+     [
+      -1.8,
+      -67.61,
+      5.1,
+      -0.9945,
+      0.1049,
+      -0.1049,
+      -0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ],
+     [
+      2.65,
+      -68.08,
+      5.1,
+      -0.9945,
+      0.1049,
+      -0.1049,
+      -0.9945,
+      1.55,
+      5.0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "taks": [
+    68,
+    68,
+    72
+   ],
+   "veggs": [
+    192,
+    196,
+    196
+   ],
+   "tegnet_h": 7.5,
+   "osm_navn": "Østre Fredrikstad kirke",
+   "nr": 7,
+   "tekst": "Nåværende kirkehus innviet i 1779 (gjenoppbygget etter brannen i 1764). Kirkeklokkene, den ene fra 1300-årene, den andre fra 1515, ble skjenket kirken av enkedronning Juliane Marie. Alterbilde fra 1779 av J. S. Brøgger. Glassmaleriene utført av Per Vigeland. Kirken har 650 sitteplasser.",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867529,
+     "uuid": "d3f381dc-1e2a-557d-835d-0a7ff7fae645",
+     "type": 671,
+     "kulturminne": true,
+     "sefrak": false,
+     "adresser": [
+      "17862538"
+     ],
+     "matrikkelenheter": [
+      "17391061"
+     ]
+    }
+   ],
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "th": 1.0,
+   "tak2": [
+    [
+     [
+      -4.95,
+      -76.08,
+      0.0
+     ],
+     [
+      -1.56,
+      -44.19,
+      0.0
+     ],
+     [
+      -9.35,
+      -50.48,
+      5.6
+     ],
+     [
+      -11.24,
+      -68.28,
+      5.6
+     ]
+    ],
+    [
+     [
+      -19.04,
+      -74.57,
+      0.0
+     ],
+     [
+      -11.24,
+      -68.28,
+      5.6
+     ],
+     [
+      -9.35,
+      -50.48,
+      5.6
+     ],
+     [
+      -15.64,
+      -42.69,
+      0.0
+     ]
+    ],
+    [
+     [
+      -19.04,
+      -74.57,
+      0.0
+     ],
+     [
+      -4.95,
+      -76.08,
+      0.0
+     ],
+     [
+      -11.24,
+      -68.28,
+      5.6
+     ]
+    ],
+    [
+     [
+      -1.56,
+      -44.19,
+      0.0
+     ],
+     [
+      -15.64,
+      -42.69,
+      0.0
+     ],
+     [
+      -9.35,
+      -50.48,
+      5.6
+     ]
+    ],
+    [
+     [
+      -26.76,
+      -64.95,
+      0.0
+     ],
+     [
+      4.88,
+      -68.32,
+      0.0
+     ],
+     [
+      -1.44,
+      -60.49,
+      5.6
+     ],
+     [
+      -18.93,
+      -58.62,
+      5.6
+     ]
+    ],
+    [
+     [
+      -25.26,
+      -50.79,
+      0.0
+     ],
+     [
+      -18.93,
+      -58.62,
+      5.6
+     ],
+     [
+      -1.44,
+      -60.49,
+      5.6
+     ],
+     [
+      6.39,
+      -54.16,
+      0.0
+     ]
+    ],
+    [
+     [
+      -25.26,
+      -50.79,
+      0.0
+     ],
+     [
+      -26.76,
+      -64.95,
+      0.0
+     ],
+     [
+      -18.93,
+      -58.62,
+      5.6
+     ]
+    ],
+    [
+     [
+      4.88,
+      -68.32,
+      0.0
+     ],
+     [
+      6.39,
+      -54.16,
+      0.0
+     ],
+     [
+      -1.44,
+      -60.49,
+      5.6
+     ]
+    ],
+    [
+     [
+      -37.33,
+      -50.04,
+      -8.8
+     ],
+     [
+      -25.32,
+      -51.32,
+      -8.8
+     ],
+     [
+      -25.32,
+      -51.32,
+      9.7
+     ],
+     [
+      -37.33,
+      -50.04,
+      9.7
+     ]
+    ],
+    [
+     [
+      -25.32,
+      -51.32,
+      -8.8
+     ],
+     [
+      -26.71,
+      -64.39,
+      -8.8
+     ],
+     [
+      -26.71,
+      -64.39,
+      9.7
+     ],
+     [
+      -25.32,
+      -51.32,
+      9.7
+     ]
+    ],
+    [
+     [
+      -26.71,
+      -64.39,
+      -8.8
+     ],
+     [
+      -38.72,
+      -63.1,
+      -8.8
+     ],
+     [
+      -38.72,
+      -63.1,
+      9.7
+     ],
+     [
+      -26.71,
+      -64.39,
+      9.7
+     ]
+    ],
+    [
+     [
+      -38.72,
+      -63.1,
+      -8.8
+     ],
+     [
+      -37.33,
+      -50.04,
+      -8.8
+     ],
+     [
+      -37.33,
+      -50.04,
+      9.7
+     ],
+     [
+      -38.72,
+      -63.1,
+      9.7
+     ]
+    ],
+    [
+     [
+      -37.33,
+      -50.04,
+      9.7
+     ],
+     [
+      -25.32,
+      -51.32,
+      9.7
+     ],
+     [
+      -30.35,
+      -55.74,
+      23.2
+     ],
+     [
+      -33.35,
+      -55.42,
+      23.2
+     ]
+    ],
+    [
+     [
+      -25.32,
+      -51.32,
+      9.7
+     ],
+     [
+      -26.71,
+      -64.39,
+      9.7
+     ],
+     [
+      -30.69,
+      -59.01,
+      23.2
+     ],
+     [
+      -30.35,
+      -55.74,
+      23.2
+     ]
+    ],
+    [
+     [
+      -26.71,
+      -64.39,
+      9.7
+     ],
+     [
+      -38.72,
+      -63.1,
+      9.7
+     ],
+     [
+      -33.7,
+      -58.68,
+      23.2
+     ],
+     [
+      -30.69,
+      -59.01,
+      23.2
+     ]
+    ],
+    [
+     [
+      -38.72,
+      -63.1,
+      9.7
+     ],
+     [
+      -37.33,
+      -50.04,
+      9.7
+     ],
+     [
+      -33.35,
+      -55.42,
+      23.2
+     ],
+     [
+      -33.7,
+      -58.68,
+      23.2
+     ]
+    ],
+    [
+     [
+      -32.42,
+      -57.17,
+      23.2
+     ],
+     [
+      -31.62,
+      -57.25,
+      23.2
+     ],
+     [
+      -32.02,
+      -57.21,
+      27.9
+     ]
+    ]
+   ],
+   "tak_kilde": "src/06: skifer som kirke.ai og ortofoto 2024",
+   "tak_aar": 2024,
+   "vegg_kilde": "src/06: hvit puss som kirke.ai og Street View 2024",
+   "vegg_aar": 2024,
+   "dor_farge": "#5a6a4a",
+   "karm_farge": "#ffffff"
+  }
+ }
+}

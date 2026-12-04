@@ -1,0 +1,389 @@
+{
+ "id": "pb-47",
+ "navn": "Bod med flatt tak i bakgården til Torvgaten 58 (nord for bnr-193971369, vest for bnr-6251765)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1783 (HUS 24): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene n1, n2, n3, n4, n5, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "n1",
+   "fasade": "nov. 2020, 13 m, fra Torvgaten foran nr. 58: rød teglfasade på bnr-193971369; boden står bak huset og ses ikke",
+   "pano": "qtLRiN5ot0OUg0tQvsrPyg",
+   "dato": "nov. 2020",
+   "valgt_av": "Studio HUS 24: færrest hus i siktlinja; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193971369) (19° fra normalen, 13,2 m)"
+  },
+  {
+   "del": "n2",
+   "fasade": "aug. 2010, 15 m: villvinfasaden på bnr-193971369; boden ses ikke",
+   "pano": "UxMBUV2jXhX1Lt3s2lAI3g",
+   "dato": "aug. 2010",
+   "valgt_av": "Studio HUS 24: nærmest; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193971369) (15° fra normalen, 14,9 m)"
+  },
+  {
+   "del": "n3",
+   "fasade": "mai 2024, 19 m, fra Torvgaten ved nr. 60: teglhuset og det gule panelhuset mot gata; boden ses ikke",
+   "pano": "Ne2PK8BBRJC_N3aMvBzziA",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: nyeste; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193971369) (46° fra normalen, 19,4 m)"
+  },
+  {
+   "del": "n4",
+   "fasade": "apr. 2010, 28 m, fra Toldbodgaten ved nr. 37: gul pusset fasade på bnr-193867618; boden ses ikke",
+   "pano": "npGtwFUOa8ijQqoma3LQYw",
+   "dato": "apr. 2010",
+   "valgt_av": "Studio HUS 24: løv av (nov.–apr.); blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193867618) (25° fra normalen, 27,5 m)"
+  },
+  {
+   "del": "n5",
+   "fasade": "mai 2024, 41 m, Toldbodgaten 37: hvit fasade på bnr-193868320; boden ses ikke",
+   "pano": "2J-C2vhXb4x5KxS0JOxPVQ",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: færrest hindre, nyest; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193868320) (15° fra normalen, 41,2 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyde fra DOM − DTM (1 m-ruter over omrisset: 1,6–2,0 m, flatt; p90 2,02) og skråfoto 2024 (fire retninger): flatt tak med lys kant.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 1.88 m, p90 2.02 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler; krympet bare 0.5 m; 75 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal7 og ISO-kartet (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet som eget hus: boden bak Torvgaten 58 er skjult bak forhusene",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   95,
+   90,
+   85
+  ],
+  "vegg_merknad": "veggene står i skygge i alle fire skråfoto (S/V 50/60/71); en hvit vegg i skygge i samme bilde leser 80–87/91–97/98–100, så boden er tydelig mørkere enn hvit, tolket som mørk grå/brun. Usikker, ingen veggflate i sol",
+  "tak": [
+   140,
+   125,
+   112
+  ],
+  "tak_merknad": "flat tekking i sol: skråfoto S 145/132/116, V 139/127/116, Ø 124/113/105; brungrå/rødbrun papp eller plater",
+  "listverk": [
+   215,
+   215,
+   210
+  ],
+  "listverk_merknad": "lys (hvit/lysgrå) kant rundt hele taket i skråfoto Ø og V; i bildet leses den 123/122/120 i dis",
+  "takfot": 2.0,
+  "takfot_merknad": "DOM − DTM 1,8–2,0 inne i omrisset (rutene 72,1 og 71,1); flatt tak, takfot = møne",
+  "mone": 2.0,
+  "mone_merknad": "flatt tak: lik takfoten (DOM p90 2,02)",
+  "takform": {
+   "form": "flatt"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (skygge, tolket; usikker)",
+  "tak": "skråfoto 2024 (S, V, Ø)",
+  "listverk": "skråfoto 2024 (Ø, V)",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "flatt"
+ },
+ "ukjent": [
+  "alle fasadeelementer (dører, vinduer): ingen vegg ses fra noe panorama (n1–n5, 2010–2024) og veggene står i skygge i skråfotoet",
+  "veggfargen er tolket fra skygge, ikke sett i sol",
+  "alt: kvartal7: ikke tegnet/skjult; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning kvartal7: ikke tegnet som eget hus"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-47 er ikke i Matrikkelen og har ingen SEFRAK-post",
+   "hvorfor": "identiteten er bare ortofoto/skråfoto: en liten bod på ca. 3,4 × 3,6 m i bakgården; omrisset stemmer med skråfotoet og tar ikke med naboen"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "flatt",
+   "kilde": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex) 2024, retning N/Ø/S/V (hus24-verktoy/skraa, ikke committet): flatt tak med lys kant, ingen gavl",
+   "dato": "2024"
+  }
+ },
+ "usett": true,
+ "takform_merknad": "Skråfoto 2024 viser et flatt tak med lys kant rundt; DOM er flat (1,6–2,0). Modellens saltak og h 2,2 hadde ingen kilde.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "usett, tegnes etter nabohus",
+ "arkiv": "kilder/arkiv/pb-47/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (10 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 3.4,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193971369 (retail, 0.6 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-47",
+   "p": [
+    [
+     -30.73,
+     71.57
+    ],
+    [
+     -29.91,
+     74.13
+    ],
+    [
+     -26.61,
+     73.42
+    ],
+    [
+     -28.06,
+     70.14
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    -28.85,
+    72.45,
+    3.58,
+    3.31,
+    66.2
+   ],
+   "rf": 0.84,
+   "tk": [
+    [
+     -28.85,
+     72.45,
+     3.58,
+     3.31,
+     66.2
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    173,
+    100,
+    86
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -28.26,
+      73.78,
+      1.67
+     ],
+     [
+      -29.36,
+      70.84,
+      1.67
+     ],
+     [
+      -28.06,
+      70.14,
+      0.209
+     ],
+     [
+      -26.61,
+      73.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      -29.36,
+      70.84,
+      1.67
+     ],
+     [
+      -28.26,
+      73.78,
+      1.67
+     ],
+     [
+      -29.91,
+      74.13,
+      0.0
+     ],
+     [
+      -30.73,
+      71.57,
+      0.129
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -30.73,
+      71.57,
+      0.129
+     ],
+     [
+      -29.91,
+      74.13,
+      0.0
+     ]
+    ],
+    [
+     [
+      -28.26,
+      73.78,
+      1.67
+     ],
+     [
+      -26.61,
+      73.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      -29.91,
+      74.13,
+      0.0
+     ],
+     [
+      -28.26,
+      73.77,
+      1.67
+     ]
+    ],
+    [
+     [
+      -26.61,
+      73.42,
+      0.0
+     ],
+     [
+      -28.06,
+      70.14,
+      0.209
+     ]
+    ],
+    [
+     [
+      -28.06,
+      70.14,
+      0.209
+     ],
+     [
+      -29.36,
+      70.84,
+      1.67
+     ]
+    ],
+    [
+     [
+      -29.36,
+      70.84,
+      1.67
+     ],
+     [
+      -30.73,
+      71.57,
+      0.129
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193971369 (retail, 0.6 m unna); tak: ortofoto 2024 (falmet tegl)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 263: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (falmet tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193971369 (retail, 0.6 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193971369 (retail, 0.6 m unna))",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ }
+}

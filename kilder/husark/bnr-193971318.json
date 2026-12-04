@@ -1,0 +1,570 @@
+{
+ "id": "bnr-193971318",
+ "navn": "Sidebygning, Rådhusgt. 18 (langs Raadhusgaten, Google: Raadhusgaten 19)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1741 (HUS 5): lest og målt av Studio 22.11, bare data. Fasaden er sett, men ikke målt (veggplanet i modellen stemmer ikke med bildet). Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: sett, men ikke målt; ingen fasade i arket (CEO 11:19)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v4b, v4, v4k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v4b",
+   "fasade": "langsida mot NV (Raadhusgaten), apr. 2010, 21°, 4,4 m: venstre del av veggen med et lite vindu, en høy glassdør, en vertikal hjørnelist (skjøt) og et stort vindu med hvit omramming til høyre; okergult liggende panel, rød tegl. Rutenettet treffer hjørnet, men målene henger ikke sammen (vinduet blir 1,7 m bredt, døra 2,8 m høy), så veggplanet ligger feil; ikke målt",
+   "pano": "GagpsYaVPbvZgr5JzvQXDQ",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (21° fra normalen, 4,4 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "samme langside, mai 2024, 53°: samme okergule panel, hvite omramminger, grønn dør med trapp; for skrått til mål",
+   "pano": "6O5NKSOCsGhEaCSz753MYg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (53° fra normalen, 6,6 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "samme, okt. 2019 (kalkylens valg), 62°: samme, for skrått",
+   "pano": "GUapbkLIN4krZXrhv4iRuw",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (62° fra normalen, 9,5 m)"
+  }
+ ],
+ "maalt_mot": "Ingenting målt. v4b (2010) er tatt 4,4 m fra veggen og gir mål som ikke henger sammen; v4 og v4k er over 50° skrå.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-207 SIDEBYGNING, RAADHUSGT. 18",
+  "kvartaltegning kvartal6",
+  {
+   "kilde": "SEFRAK 0106-1105-207 (kilder/arkiv/bnr-193971318/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, RAADHUSGT. 18, 311 - Kontor- og administrasjonsbygning, rådhus, Hus i 1 1/2 etasje, Vanlig saltak, Mur av teglstein, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1800-1899, 12.0 × 4.8 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.24 m, p90 6.87 m, sikkerhet middels (39 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   180,
+   136,
+   68
+  ],
+  "vegg_merknad": "okergult liggende panel: sol apr. 2010 123/98/54, okt. 2019 129/95/47, skygge mai 2024 101/70/38; hvite omramminger i samme bilde 228/227/224 (2024). Tolket som okergul. Modellen hadde 252/188/144 (2019-trykket, dømt). SEFRAK: horisontalt trepanel (stemmer)",
+  "listverk": [
+   230,
+   230,
+   226
+  ],
+  "listverk_merknad": "hvite vindusomramminger og hjørnelister (v4, v4b)",
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, falmet tegl); rød tegl i v4b",
+  "takfot": 4.8,
+  "takfot_merknad": "modellens, ikke lest (DOM-kanten over sammensatt omriss 4,8)",
+  "mone": 6.7
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "Street View v4 mai 2024, v4b apr. 2010 og v4k okt. 2019 (farge); SEFRAK -207: horisontalt trepanel",
+  "listverk": "Street View v4 og v4b",
+  "tak": "ortofoto 2024 (modellens); v4b rød tegl",
+  "takfot": "modellens, ikke lest",
+  "takform": "SEFRAK -207: vanlig saltak; v4b viser én takflate mot gata (stemmer)",
+  "vinduer_dorer": "sett, ikke målt (v4b: lite vindu, høy glassdør, stort vindu; v4: grønn dør med trapp)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.7 m over bakken (mønet og takfoten over hele omrisset (p90 / p20 i kantbåndet); formen er ikke lest); takfot i DOM 4.8 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (sammensatt fotavtrykk (57%), ingen fløy kan måles). Dokumentet: sal (husarket: SEFRAK -207: vanlig saltak; v4b viser én takflate mot gata (stemmer))"
+ },
+ "ukjent": [
+  "alle mål på langsida mot Raadhusgaten (sett i tre år, men bare tett/skrått)",
+  "takfoten og mønet (DOM over sammensatt omriss: 4,8 og 6,7)",
+  "veggene mot gården (inntil hus)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "okergul farge og hvite omramminger er lest, men vinduene og døra er ikke ført inn",
+   "hvorfor": "ingen brukbar måling; modellens elementer står"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (sammensatt fotavtrykk (57%), ingen fløy kan måles); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971318/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (57%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 4,
+   "vender": "NV",
+   "lengde": 12.3,
+   "beste": {
+    "pano": "GUapbkLIN4krZXrhv4iRuw",
+    "dato": "10.2019",
+    "vinkel": 62,
+    "avstand": 9.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 6,
+   "vender": "SØ",
+   "lengde": 8.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 7,
+   "vender": "NØ",
+   "lengde": 3.9,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 3.3 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 2"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-193971318",
+   "p": [
+    [
+     149.66,
+     82.86
+    ],
+    [
+     144.46,
+     85.71
+    ],
+    [
+     141.71,
+     84.44
+    ],
+    [
+     139.17,
+     85.86
+    ],
+    [
+     139.82,
+     87.07
+    ],
+    [
+     147.36,
+     96.82
+    ],
+    [
+     151.93,
+     93.37
+    ],
+    [
+     147.07,
+     86.87
+    ],
+    [
+     150.33,
+     84.8
+    ]
+   ],
+   "h": 5.0,
+   "r": [
+    147.27,
+    88.32,
+    10.4,
+    13.68,
+    -37.0
+   ],
+   "rf": 0.57,
+   "tk": [
+    [
+     147.27,
+     88.32,
+     10.4,
+     13.68,
+     -37.0
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "office",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 5.7,
+   "tak2": [
+    [
+     [
+      151.07,
+      94.02,
+      5.238
+     ],
+     [
+      145.04,
+      85.39,
+      5.238
+     ],
+     [
+      149.66,
+      82.86,
+      0.0
+     ],
+     [
+      150.33,
+      84.8,
+      0.563
+     ],
+     [
+      147.07,
+      86.87,
+      4.421
+     ],
+     [
+      151.93,
+      93.37,
+      4.164
+     ]
+    ],
+    [
+     [
+      145.04,
+      85.39,
+      5.238
+     ],
+     [
+      151.07,
+      94.02,
+      5.238
+     ],
+     [
+      147.36,
+      96.82,
+      0.59
+     ],
+     [
+      139.82,
+      87.07,
+      0.0
+     ],
+     [
+      139.17,
+      85.86,
+      0.161
+     ],
+     [
+      141.71,
+      84.44,
+      3.056
+     ],
+     [
+      144.46,
+      85.71,
+      4.582
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      149.66,
+      82.86,
+      0.0
+     ],
+     [
+      145.04,
+      85.39,
+      5.238
+     ]
+    ],
+    [
+     [
+      145.04,
+      85.39,
+      5.238
+     ],
+     [
+      144.46,
+      85.71,
+      4.582
+     ]
+    ],
+    [
+     [
+      144.46,
+      85.71,
+      4.582
+     ],
+     [
+      141.71,
+      84.44,
+      3.056
+     ]
+    ],
+    [
+     [
+      141.71,
+      84.44,
+      3.056
+     ],
+     [
+      139.17,
+      85.86,
+      0.161
+     ]
+    ],
+    [
+     [
+      139.17,
+      85.86,
+      0.161
+     ],
+     [
+      139.82,
+      87.07,
+      0.0
+     ]
+    ],
+    [
+     [
+      139.82,
+      87.07,
+      0.0
+     ],
+     [
+      147.36,
+      96.82,
+      0.59
+     ]
+    ],
+    [
+     [
+      151.07,
+      94.02,
+      5.238
+     ],
+     [
+      151.93,
+      93.37,
+      4.164
+     ]
+    ],
+    [
+     [
+      147.36,
+      96.82,
+      0.59
+     ],
+     [
+      151.07,
+      94.02,
+      5.238
+     ]
+    ],
+    [
+     [
+      151.93,
+      93.37,
+      4.164
+     ],
+     [
+      147.07,
+      86.87,
+      4.421
+     ]
+    ],
+    [
+     [
+      147.07,
+      86.87,
+      4.421
+     ],
+     [
+      150.33,
+      84.8,
+      0.563
+     ]
+    ],
+    [
+     [
+      150.33,
+      84.8,
+      0.563
+     ],
+     [
+      149.66,
+      82.86,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [
+    [
+     140.34,
+     87.74,
+     1.6,
+     0.6117,
+     0.7911,
+     -0.7911,
+     0.6117,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     146.84,
+     96.15,
+     1.6,
+     0.6117,
+     0.7911,
+     -0.7911,
+     0.6117,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971318,
+     "uuid": "3415666d-cb2d-5514-bfb9-11f1465222cb",
+     "type": 311,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391054"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "takform": "sal",
+   "th": 0.51,
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010",
+    "sikkerhet": "middels",
+    "side": "NV (gatefasade, den lave delen)",
+    "vegg": [
+     143.59,
+     91.94
+    ],
+    "n": [
+     -0.7911,
+     0.6117
+    ],
+    "kamera": [
+     138.2,
+     90.8
+    ],
+    "heading": 125.0,
+    "rader": [
+     2
+    ],
+    "dorer": 0
+   },
+   "arker": [],
+   "piper": [],
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "karm_farge": "#f0f0ee",
+   "takform_lest": "sal"
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "sammensatt fotavtrykk (57%), ingen fløy kan måles",
+  "mone": 6.7,
+  "takfot": 4.8,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

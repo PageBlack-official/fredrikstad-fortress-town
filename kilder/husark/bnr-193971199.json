@@ -1,0 +1,700 @@
+{
+ "id": "bnr-193971199",
+ "navn": "Sanitærhuset på kaia under vollmuren ved Toldbodgaten 37 (SEFRAK -311): lite teglhus med saltak, gavler mot NØ og SV",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1780 (HUS 21): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": false,
+  "grunn": "MÅL USETT 2 (PAG-1898): alle fire veggene er lest (to dører i hver gavl, én dør i SØ-veggen, fire små vinduer høyt i NV-veggen), men bare i Street View apr. 2010. Det nyeste bildet som viser huset, er skråfoto 2024. Det viser samme teglhus og et forvitret, mørkt tak, men ikke dørene og vinduene. NV-veggen er lest på 46° og u er ± 0,3. Mai 2024-panoramaet fra Toldbodgata (u0) ser bare en bu og et tre. Forslaget er false til et bilde etter 2019 viser fasadene."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v1, v0, v2k2, v1k2, v2, v2b, v2c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "SV-gavlen fra kaia, apr. 2010, 16°, 14 m: rød tegl med mørke tannsnitt-mønstre langs gavlen, to røde dører, lampe mellom dørene; rutenettet treffer venstre hjørne og bakken, høyre hjørne ca. 0,4 m utenfor",
+   "pano": "fzaFfkWQKxg4OKOLimSKHQ",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (16° fra normalen, 14,3 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "NØ-gavlen fra stien langs vollen, apr. 2010, 35°, 9 m: to røde dører til venstre, lampe, samme tannsnitt; i skygge. Rutenettet bommer ca. 0,6 m på venstre hjørne, ikke målt",
+   "pano": "fFbRwYvqsnNIHvPyncX8qg",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (35° fra normalen, 8,8 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "NV-langveggen fra kaia, apr. 2010, 46°, 18 m: tegl, dør og lampe; skrått, ikke målt",
+   "pano": "ajl4Da5FSPbVpEFHTGELpA",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (46° fra normalen, 18,4 m)"
+  },
+  {
+   "del": "v2k2",
+   "fasade": "SØ-langveggen, apr. 2010, 10°, 3,4 m: tegl, dør i midten med lampe til høyre, teglsaltak; for nært til rutenettet",
+   "pano": "k_lPpwiRiR7MhH8jrDOzIQ",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (10° fra normalen, 3,4 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "NØ, apr. 2010, 41 m langs stien: for langt unna",
+   "pano": "-JmF8KnVzHZvBIw0i9PH0A",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (5° fra normalen, 40,7 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "SØ fra Toldbodgaten, mai 2024, 53°, 34 m: bare taket bak vollmuren og løvet",
+   "pano": "2J-C2vhXb4x5KxS0JOxPVQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (53° fra normalen, 34,1 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "SØ fra vollen, juli 2017, 1°, 13 m: bare taket (huset står under vollmuren)",
+   "pano": "JwzT7Ohqep91kk4S3KPY-Q",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (1° fra normalen, 12,9 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "SØ fra vollen, nov. 2020, 10°, 14 m: bare taket, rødbrun tegl",
+   "pano": "5GokZGOntiBTmcZJbIDkHw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (10° fra normalen, 14,4 m)"
+  }
+ ],
+ "maalt_mot": "SV-gavlen målt i v3 (boks.py): takfot 2,7 ved venstre hjørne, gavltopp 4,45. DOM − DTM 4,5–4,7 langs mønet (B_domkart.py).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-311 SANITÆRHUS, GAMLEBYEN",
+  {
+   "kilde": "SEFRAK 0106-1105-311 (kilder/arkiv/bnr-193971199/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SANITÆRHUS, GAMLEBYEN, 840 - Offentlig toalett, Hus i 1 etasje, Vanlig saltak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Betong, 1900-1999, 7.0 × 5.5 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.33 m, p90 4.61 m, sikkerhet middels (17 piksler; tegnet_h 2.2 gir 1.3 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   185,
+   103,
+   87
+  ],
+  "vegg_merknad": "rød tegl: v3 apr. 2010 i sol 185/103/87 (fuger og lys gir 213/150/117 over større flate); skråfoto 2024 rød tegl. Modellen hadde gul 252/228/156 fra 2015-trykkfila (ikke dømt)",
+  "tak": [
+   104,
+   72,
+   66
+  ],
+  "tak_merknad": "MÅL USETT 2 (PAG-1898): teglsaltaket er forvitret og mørkt i skråfoto 02.05.2024 (alle fire retninger 73–81/75–83/80–86 med dis). Disen er tatt ut med veggen som nøkkel: teglveggen leses 142/119/107 i samme skråfoto mot 185/103/87 i Street View (×1,30/×0,87/×0,81), som gir taket ca. 100/69/67. I apr. 2010 var taket lyst oransje (nytt tegl, v3/k2n). Før: 170/108/92 (modellens)",
+  "listverk": [
+   185,
+   103,
+   87
+  ],
+  "listverk_merknad": "ingen malt listverk: vindskier i tegl/murt avslutning (v3); grå avdekning på gavlene i skråfoto",
+  "takfot": 2.7,
+  "takfot_merknad": "v3: takfoten ved SV-gavlens venstre hjørne 2,68 over bakken",
+  "mone": 4.5,
+  "mone_merknad": "v3: gavltoppen 4,45; DOM − DTM 4,5–4,7",
+  "takform": {
+   "form": "sal"
+  },
+  "piper": [],
+  "piper_merknad": "MÅL USETT 2 (PAG-1898): ingen pipe; Street View apr. 2010 (k0n, k2n) og skråfoto 2024 viser to ventilasjonshatter av metall på takflaten mot NV (står i ikke_uttrykt). Modellens pipe er tatt ut"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "SV-gavlen",
+   "vender": "SV, mot kaia",
+   "venstre": [
+    -67.59,
+    98.34
+   ],
+   "hoyre": [
+    -63.12,
+    95.63
+   ],
+   "bilde": "v3",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 2.27,
+     "z": 0.05,
+     "b": 1.02,
+     "h": 2.05,
+     "merknad": "rød dør med skilt (v3, boks.py)",
+     "farge": [
+      160,
+      70,
+      62
+     ]
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 4.5,
+     "z": 0.09,
+     "b": 1.0,
+     "h": 2.07,
+     "merknad": "rød dør med grafitti (v3); høyre hjørne står ca. 0,4 m utenfor rutenettet, u kan ligge 0,2–0,4 m lavt",
+     "farge": [
+      160,
+      70,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "navn": "NV-langveggen",
+   "vender": "NV, mot kaia og fyllingen",
+   "venstre": [
+    -64.08,
+    104.88
+   ],
+   "hoyre": [
+    -67.59,
+    98.34
+   ],
+   "lengde": 7.42,
+   "bilde": "k0n (apr. 2010, ajl4Da5FSPbVpEFHTGELpA, 16 m, 46°)",
+   "z_over": "fot",
+   "merknad": "MÅL USETT 2 (PAG-1898): u fra kamera tilpasset begge hjørnene (x 535 og 723); høydene som andel av teglveggen takfot → teglfoten (323 → 418 px = 2,7 m). Under teglen står en betongsokkel mot den lavere kaia; z er over husets fot (z_over fot)",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 1.49,
+     "z": 1.51,
+     "b": 1.05,
+     "h": 0.62,
+     "merknad": "lite liggende vindu høyt i veggen, rødbrun ramme (x 552–575)",
+     "usikker": "± 0,3 m langs veggen (skrått bilde 46°)"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.85,
+     "z": 1.51,
+     "b": 1.05,
+     "h": 0.62,
+     "merknad": "x 582–607",
+     "usikker": "± 0,3 m"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.92,
+     "z": 1.51,
+     "b": 1.3,
+     "h": 0.62,
+     "merknad": "x 628–668, til høyre for pilasteren midt på veggen",
+     "usikker": "± 0,3 m; bredden 1,1–1,4"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 6.57,
+     "z": 1.51,
+     "b": 1.05,
+     "h": 0.62,
+     "merknad": "x 682–712",
+     "usikker": "± 0,3 m"
+    }
+   ]
+  },
+  {
+   "navn": "NØ-gavlen",
+   "vender": "NØ, mot stien under vollmuren",
+   "venstre": [
+    -59.61,
+    102.17
+   ],
+   "hoyre": [
+    -64.08,
+    104.88
+   ],
+   "lengde": 5.23,
+   "bilde": "u2 (apr. 2010, 7–16 m, kamera tilpasset hjørnene x 667 og 1048)",
+   "merknad": "MÅL USETT 2 (PAG-1898): to røde dører side om side på en treplatting, lampe til høyre",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 0.96,
+     "z": 0.15,
+     "b": 0.83,
+     "h": 2.0,
+     "farge": [
+      160,
+      70,
+      62
+     ],
+     "merknad": "rød dør (x 712–778); høyden som andel av veggen takfot → plattingen (240 px = 2,7 m)",
+     "usikker": "± 0,15 m"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 2.04,
+     "z": 0.15,
+     "b": 0.83,
+     "h": 2.0,
+     "farge": [
+      160,
+      70,
+      62
+     ],
+     "merknad": "rød dør med grafitti (x 798–860)",
+     "usikker": "± 0,15 m"
+    },
+    {
+     "form": "lykt",
+     "u": 3.96,
+     "z": 2.0,
+     "b": 0.3,
+     "h": 0.4,
+     "farge": [
+      40,
+      45,
+      42
+     ],
+     "ut": true,
+     "merknad": "lampe på arm (x 965)"
+    }
+   ]
+  },
+  {
+   "navn": "SØ-langveggen",
+   "vender": "SØ, mot vollmuren",
+   "venstre": [
+    -63.12,
+    95.63
+   ],
+   "hoyre": [
+    -59.61,
+    102.17
+   ],
+   "lengde": 7.42,
+   "bilde": "k2n (apr. 2010, k_lPpwiRiR7MhH8jrDOzIQ, 3,4 m, 10°; kamera tilpasset hjørnene x 335 og 1262)",
+   "merknad": "MÅL USETT 2 (PAG-1898): én dør (toalettskilt) og en lampe ved NØ-enden",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 3.83,
+     "z": 0.0,
+     "b": 0.98,
+     "h": 1.95,
+     "farge": [
+      160,
+      70,
+      62
+     ],
+     "merknad": "rødbrun dør med skilt (x 648–765)",
+     "usikker": "høyden ± 0,2 (nært bilde, fov 100)"
+    },
+    {
+     "form": "lykt",
+     "u": 5.87,
+     "z": 2.0,
+     "b": 0.3,
+     "h": 0.4,
+     "farge": [
+      40,
+      45,
+      42
+     ],
+     "ut": true,
+     "merknad": "lampe på arm (x 985)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View apr. 2010 v3",
+  "tak": "skråfoto 2024, fire retninger (dis tatt ut mot teglveggen); Street View apr. 2010 viste nytt, lyst tegl",
+  "listverk": "Street View apr. 2010 v3",
+  "takfot": "Street View apr. 2010 v3 (målt)",
+  "mone": "Street View apr. 2010 v3 (målt), DOM − DTM",
+  "takform": "saltak",
+  "vinduer_dorer": "MÅL USETT 2 (PAG-1898): alle fire veggene fra Street View apr. 2010 (k0n NV, u2 NØ, k2n SØ, v3 SV), u fra kamera tilpasset hjørnene"
+ },
+ "ukjent": [
+  "dørene på NØ-gavlen og SØ- og NV-langveggen: sett (v1, v2k2, v0), men ikke målbare (35–46° eller 3,4 m)",
+  "fargen på veggene i dag: nyeste bilde av veggene er apr. 2010; skråfoto 2024 viser rød tegl"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "mørke tannsnitt-/sikksakkmønstre i teglen langs begge gavlene og små mønstre i hjørnene (v1, v3)",
+   "hvorfor": "ingen form i arket"
+  },
+  {
+   "hva": "to ventilasjonshatter på taket (skråfoto 2024)",
+   "hvorfor": "ingen form i arket"
+  },
+  {
+   "hva": "platting av tre foran NØ-gavlen",
+   "hvorfor": "ingen form i arket"
+  },
+  {
+   "hva": "betongsokkelen under NV-veggen mot den lavere kaia",
+   "hvorfor": "sett i k0n, ikke målt"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "Street View apr. 2010 (v1, v3: gavler mot NØ og SV) og skråfoto (Blom/Terratec Urbex) 02.05.2024, fire retninger; SEFRAK -311 sier også vanlig saltak",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": false,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193971199/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 4.5,
+   "takfot": 3.6,
+   "grunn": "møne − takfot 1.0 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 7.4,
+   "beste": {
+    "pano": "ajl4Da5FSPbVpEFHTGELpA",
+    "dato": "04.2010",
+    "vinkel": 46,
+    "avstand": 18.4,
+    "tre": "løv av",
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 5.2,
+   "beste": {
+    "pano": "-JmF8KnVzHZvBIw0i9PH0A",
+    "dato": "04.2010",
+    "vinkel": 5,
+    "avstand": 40.7,
+    "tre": "løv av",
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 7.4,
+   "beste": {
+    "pano": "k_lPpwiRiR7MhH8jrDOzIQ",
+    "dato": "04.2010",
+    "vinkel": 10,
+    "avstand": 3.4,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 5.2,
+   "beste": {
+    "pano": "fzaFfkWQKxg4OKOLimSKHQ",
+    "dato": "04.2010",
+    "vinkel": 16,
+    "avstand": 14.3,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.0 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 10"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971199",
+   "p": [
+    [
+     -67.59,
+     98.34
+    ],
+    [
+     -64.08,
+     104.88
+    ],
+    [
+     -59.61,
+     102.17
+    ],
+    [
+     -63.12,
+     95.63
+    ]
+   ],
+   "h": 3.3,
+   "r": [
+    -63.6,
+    100.25,
+    7.7,
+    5.22,
+    61.8
+   ],
+   "rf": 0.96,
+   "tk": [
+    [
+     -63.6,
+     100.25,
+     7.7,
+     5.22,
+     61.8
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    252,
+    228,
+    156
+   ],
+   "navn": null,
+   "type": "toilets",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 2.2,
+   "tak2": [
+    [
+     [
+      -61.78,
+      103.48,
+      2.693
+     ],
+     [
+      -65.42,
+      97.03,
+      2.693
+     ],
+     [
+      -63.12,
+      95.63,
+      0.0
+     ],
+     [
+      -59.61,
+      102.17,
+      0.161
+     ]
+    ],
+    [
+     [
+      -65.42,
+      97.03,
+      2.693
+     ],
+     [
+      -61.78,
+      103.48,
+      2.693
+     ],
+     [
+      -64.08,
+      104.88,
+      0.0
+     ],
+     [
+      -67.59,
+      98.34,
+      0.161
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -67.59,
+      98.34,
+      0.161
+     ],
+     [
+      -64.08,
+      104.88,
+      0.0
+     ]
+    ],
+    [
+     [
+      -61.78,
+      103.48,
+      2.693
+     ],
+     [
+      -59.61,
+      102.17,
+      0.161
+     ]
+    ],
+    [
+     [
+      -64.08,
+      104.88,
+      0.0
+     ],
+     [
+      -61.78,
+      103.48,
+      2.693
+     ]
+    ],
+    [
+     [
+      -59.61,
+      102.17,
+      0.161
+     ],
+     [
+      -63.12,
+      95.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      -63.12,
+      95.63,
+      0.0
+     ],
+     [
+      -65.42,
+      97.03,
+      2.693
+     ]
+    ],
+    [
+     [
+      -65.42,
+      97.03,
+      2.693
+     ],
+     [
+      -67.59,
+      98.34,
+      0.161
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -63.45,
+     100.23,
+     4.6,
+     60.1
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971199,
+     "uuid": "c43df823-b7c2-536d-bd9a-ba1e7fdffda2",
+     "type": 840,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391143"
+     ]
+    }
+   ],
+   "bekreftet": true,
+   "sk": null,
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (falmet tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (falmet tegl)",
+   "register_ukjent": [
+    "vinduer (10 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

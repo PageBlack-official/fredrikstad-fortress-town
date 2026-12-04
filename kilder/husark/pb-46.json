@@ -1,0 +1,410 @@
+{
+ "id": "pb-46",
+ "navn": "murport i teglmuren langs Rådhusgata ved nr. 13 (Infanterikasernens gård, ved Kasernegata 47)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: murport i teglmuren, ikke et hus; kartet kan ikke tegne en port i muren ennå (CEO 12:59 pkt. 4).",
+  "grunn": "PAG-1883: Rådhusgata-fasaden lest i mai 2024 (SpVSDGsC, 7,0 m, 29°), nov. 2020 (k5t7dkpF, 6,5 m) og okt. 2019 (WKt2SVdd). Arkets mål og farger for porten stemmer med fotoet (rundbue ca. 2,2 × 2,05 m, olivengrønn tofløyet port, tegl), men i kontrollbildet med arket godkjent i kopi synes porten ikke: gårdsmuren mu-1 tegnes tvers gjennom den, og mu-1 tegner en høy portpilar 8 m lenger NØ som ikke finnes i fotoet. Begge ligger i data/teglmurer.json, ikke i arket (se ikke_uttrykt). Ikke grunnlag for true før muren er rettet."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2b, v2, v0k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2b",
+   "fasade": "porten mot SØ (Rådhusgata), apr. 2010, 13°, 5,6 m: rød teglmur, rundbuet åpning med teglbue, porten står åpen; muren er hevet over porten og tekket med rød tegl; målt",
+   "pano": "PhruSurA7NGdnDQiR2P7Qw",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (13° fra normalen, 5,6 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "samme, mai 2024, 29°, 7 m: åpningen lukket med en mørk olivengrønn tofløyet fyllingsport",
+   "pano": "SpVSDGsCtOlGaKd8UHyGPQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (29° fra normalen, 7,0 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "enden mot NV fra Kasernegata, nov. 2020, 49°, 57 m: langs muren, for langt unna",
+   "pano": "mHHpbdT6K_utaKDnJs8YjA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (49° fra normalen, 57,2 m)"
+  }
+ ],
+ "maalt_mot": "v2b: hjørnene u −0,10 og 5,26 (omrisset 5,2–5,4); bakken ved muren 0,17 under kameraet (DTM). Takskjegget over porten 2,64 + 0,17 = 2,8, mønet 3,13 + 0,17 = 3,3; muren ellers 2,6",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.52 m, p90 4.65 m, sikkerhet lav (bare 10 piksler; krympet bare 0 m; rest 1.1 m; 30 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   196,
+   128,
+   114
+  ],
+  "vegg_merknad": "rød tegl; modellens teglfarge står (bildet: 97/65/53 i v2b, 123/80/64 i v2 2024, samme tegl som kasernemuren)",
+  "listverk": [
+   196,
+   128,
+   114
+  ],
+  "listverk_merknad": "teglbue over åpningen, ingen karmer",
+  "tak": [
+   196,
+   92,
+   72
+  ],
+  "tak_merknad": "rød tegl (v2b, v2, skråfoto); modellens (ortofoto 2024) står",
+  "takfot": 2.8,
+  "takfot_merknad": "v2b: 2,64 over kameraet + 0,17 (DTM) = 2,8",
+  "mone": 3.3,
+  "mone_merknad": "v2b: 3,13 + 0,17 = 3,3; DOM p50 3,5 (10 piksler, lav sikkerhet)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "port mot Rådhusgata",
+   "vender": "SØ, mot Rådhusgata",
+   "venstre": [
+    56.23,
+    -13.71
+   ],
+   "hoyre": [
+    59.67,
+    -9.87
+   ],
+   "bilde": "v2b",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "tre",
+     "u": 2.3,
+     "z": 0.0,
+     "b": 2.2,
+     "h": 2.05,
+     "farge": [
+      93,
+      80,
+      52
+     ],
+     "merknad": "rundbuet portåpning med teglbue; mørk olivengrønn tofløyet fyllingsport (v2 mai 2024, 62/53/35 i skygge × 1,5); stod åpen i 2010",
+     "usikker": "v2b apr. 2010, 13°, 5,6 m: ±0,15"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2b og v2 (modellens teglfarge)",
+  "tak": "Street View v2b og v2, ortofoto 2024",
+  "takfot": "Street View v2b med DTM-korreksjon",
+  "mone": "Street View v2b med DTM-korreksjon",
+  "takform": "ikke avgjort i arket (se takform_merknad)",
+  "vinduer_dorer": "Street View v2b (åpningen) og v2 (porten)",
+  "takform_merknad": "Street View og skråfoto mai 2024: muren er hevet over porten med et lite saltak av tegl (som modellens saltak)"
+ },
+ "ukjent": [
+  "sida mot gården (NV): ingen panorama inne i kasernegården ved porten"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "objektet er en murport i teglmuren, ikke et hus",
+   "hvorfor": "omrisset (pb-46, 10 m²) tegnes som et lite hus; muren på hver side er ikke en del av det"
+  },
+  {
+   "hva": "teglmuren mu-1 (data/teglmurer.json) tegnes tvers gjennom porten",
+   "hvorfor": "mu-1 har ingen «aapninger» for pb-46, så muren (0,5 m tykk, h 3,0) står i veggplanet k2 og dekker portbuen og fløyene i alle kontrollbildene (pb-46-1-a, -2-b). Må rettes i teglmurer.json/verktoy/kaserna.py (PAG-1738), ikke i husarket"
+  },
+  {
+   "hva": "portpilaren «Porten inn til gården» i mu-1 (s 0,235, ca. x 63,7 y −4,1: 5,4 m bred, 5,0 m høy, rundbue 3,4 × 4,0) finnes ikke i fotoet",
+   "hvorfor": "Street View mai 2024 (XiU325y5, 14,8 m, ark pb-46-3-e), nov. 2020 og okt. 2019 viser glatt teglmur der; den eneste porten i muren mot Rådhusgata ved nr. 13 er pb-46 (grønn tofløyet port i rundbue). Kvartal11-tolkningen i verktoy/kaserna.py (PORT_MU1_S) bør vurderes av PAG-1738/Vegar"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-46/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (10 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 5.4,
+   "beste": {
+    "pano": "mHHpbdT6K_utaKDnJs8YjA",
+    "dato": "11.2020",
+    "vinkel": 49,
+    "avstand": 57.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 5.2,
+   "beste": {
+    "pano": "SpVSDGsCtOlGaKd8UHyGPQ",
+    "dato": "05.2024",
+    "vinkel": 29,
+    "avstand": 7.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "ukjent",
+    "kilde": "portbygg og skur i Kasernens gårdsmur: murens tegl (verktoy/kaserna.py, avvik A2 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-46",
+   "p": [
+    [
+     54.9,
+     -13.06
+    ],
+    [
+     57.74,
+     -8.46
+    ],
+    [
+     59.67,
+     -9.87
+    ],
+    [
+     56.23,
+     -13.71
+    ]
+   ],
+   "ph": [],
+   "h": 2.5,
+   "r": [
+    57.11,
+    -11.34,
+    2.39,
+    5.38,
+    -36.2
+   ],
+   "rf": 0.79,
+   "tk": [
+    [
+     57.11,
+     -11.34,
+     2.39,
+     5.38,
+     -36.2
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    196,
+    128,
+    114
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      58.7,
+      -9.17,
+      1.195
+     ],
+     [
+      55.66,
+      -13.43,
+      1.195
+     ],
+     [
+      56.23,
+      -13.71,
+      0.571
+     ],
+     [
+      59.67,
+      -9.87,
+      0.0
+     ]
+    ],
+    [
+     [
+      55.66,
+      -13.43,
+      1.195
+     ],
+     [
+      58.7,
+      -9.17,
+      1.195
+     ],
+     [
+      57.74,
+      -8.46,
+      0.0
+     ],
+     [
+      54.9,
+      -13.06,
+      0.358
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      54.9,
+      -13.06,
+      0.358
+     ],
+     [
+      57.74,
+      -8.46,
+      0.0
+     ]
+    ],
+    [
+     [
+      58.7,
+      -9.16,
+      1.195
+     ],
+     [
+      59.67,
+      -9.87,
+      0.0
+     ]
+    ],
+    [
+     [
+      57.74,
+      -8.46,
+      0.0
+     ],
+     [
+      58.71,
+      -9.17,
+      1.195
+     ]
+    ],
+    [
+     [
+      59.67,
+      -9.87,
+      0.0
+     ],
+     [
+      56.23,
+      -13.71,
+      0.571
+     ]
+    ],
+    [
+     [
+      56.23,
+      -13.71,
+      0.571
+     ],
+     [
+      55.66,
+      -13.43,
+      1.195
+     ]
+    ],
+    [
+     [
+      55.66,
+      -13.43,
+      1.195
+     ],
+     [
+      54.9,
+      -13.06,
+      0.358
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193867782 (house, 9.9 m unna); tak: ortofoto 2024 (rød tegl)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 224: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193867782 (house, 9.9 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ }
+}

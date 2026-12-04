@@ -1,0 +1,382 @@
+{
+ "id": "pb-4",
+ "navn": null,
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1742). Ingen fasade er lest fra bilde med mål. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1742): dokumentene i rekkefølge fredningsdokument → SEFRAK/kulturminneplan → gamle foto → Street View",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/pb-4/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren) og kulturminneplanen",
+   "resultat": "0 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/pb-4/ra-sefrak.json",
+    "kilder/arkiv/pb-4/kulturminneplan.json",
+    "kilder/arkiv/pb-4/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/pb-4/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View",
+   "resultat": "ingen brukbar gatefasade (kalkylen)",
+   "arkiv": "kilder/arkiv/pb-4/street-view.json"
+  }
+ ],
+ "dokumentasjon": [],
+ "foto": [],
+ "maalt_mot": "Ingenting målt i bilde. Feltverdiene er dokumentenes ord; mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   252,
+   188,
+   144
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "takfot": 5.9,
+  "merknad": "modellens verdier, uendret; se felt for hva kildene sier"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "ukjent",
+   "kilde": "registeret: DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning) (utfylling, ikke kilde)"
+  },
+  "takform": {
+   "klasse": "tegning",
+   "kilde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+   "dato": "2026-10-30"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "kilde": "registeret: 2015-trykkfila (ikke dømt)",
+   "dato": "2015"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (mørk grå)",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "ukjent",
+   "kilde": "ingen kilde"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+   "dato": "2015"
+  },
+  "vinduer": {
+   "klasse": "ukjent",
+   "kilde": "registeret: ingen vinduer i modellen (utfylling, ikke kilde)"
+  }
+ },
+ "ukjent": [
+  "hoyde",
+  "sokkel",
+  "vinduer"
+ ],
+ "ikke_lest": [
+  "ikke i matrikkelen (pb-id), ingen post i RA eller kulturminneplanen, ingen navn, ingen gamle foto. Alt utenom omriss er ukjent"
+ ],
+ "ikke_uttrykt": [],
+ "modell": {
+  "takform": "valm (ingen gavler i modellen)",
+  "fotavtrykk_m": [
+   10.9,
+   7.1
+  ],
+  "h": 5.9,
+  "vinduer_dorer": 0,
+  "kilde": "data/bygg.json (fotavtrykk, h) og ut/server/data/by.json (vinduer/dører) i hus-2011 2b47869"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-4",
+   "p": [
+    [
+     -297.06,
+     14.3
+    ],
+    [
+     -289.62,
+     20.73
+    ],
+    [
+     -283.17,
+     13.9
+    ],
+    [
+     -290.61,
+     7.6
+    ]
+   ],
+   "h": 2.3,
+   "r": [
+    -290.11,
+    14.1,
+    10.25,
+    9.38,
+    40.8
+   ],
+   "rf": 0.95,
+   "tk": [
+    [
+     -290.11,
+     14.1,
+     10.25,
+     9.38,
+     40.8
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.2,
+   "tak2": [
+    [
+     [
+      -287.0,
+      10.65,
+      5.023
+     ],
+     [
+      -293.26,
+      17.59,
+      5.023
+     ],
+     [
+      -297.06,
+      14.3,
+      0.0
+     ],
+     [
+      -290.61,
+      7.6,
+      0.301
+     ]
+    ],
+    [
+     [
+      -293.26,
+      17.59,
+      5.023
+     ],
+     [
+      -287.0,
+      10.65,
+      5.023
+     ],
+     [
+      -283.17,
+      13.9,
+      0.0
+     ],
+     [
+      -289.62,
+      20.73,
+      0.214
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -297.06,
+      14.3,
+      0.0
+     ],
+     [
+      -293.26,
+      17.59,
+      5.023
+     ]
+    ],
+    [
+     [
+      -293.26,
+      17.58,
+      5.023
+     ],
+     [
+      -289.62,
+      20.73,
+      0.214
+     ]
+    ],
+    [
+     [
+      -289.62,
+      20.73,
+      0.214
+     ],
+     [
+      -283.17,
+      13.9,
+      0.0
+     ]
+    ],
+    [
+     [
+      -287.0,
+      10.65,
+      5.023
+     ],
+     [
+      -290.61,
+      7.6,
+      0.301
+     ]
+    ],
+    [
+     [
+      -283.17,
+      13.9,
+      0.0
+     ],
+     [
+      -287.01,
+      10.65,
+      5.023
+     ]
+    ],
+    [
+     [
+      -290.61,
+      7.6,
+      0.301
+     ],
+     [
+      -297.06,
+      14.3,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -291.5,
+     16.01,
+     6.21,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (mørk grå)",
+   "fort": {
+    "cx": -296,
+    "cy": 8,
+    "ro": 16.7,
+    "ri": 14.2,
+    "h": 4.5,
+    "aapning": 214,
+    "aapning_m": 3.4,
+    "elveside": 335
+   },
+   "register_ukjent": [
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

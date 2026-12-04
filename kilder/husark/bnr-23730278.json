@@ -1,0 +1,418 @@
+{
+ "id": "bnr-23730278",
+ "navn": "Garasje ved General Ohmes vei 28",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Fable",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1740: lest og målt av Studio 22.11, ikke mottakskontrollert (ark foto | modell ikke laget i denne saken, bare data).",
+  "forslag": true,
+  "grunn": "GODKJENN 8 (PAG-1884): gateveggen (N, eneste gatefasade) er lest i k0a okt. 2019 (2°, 8,2 m, fri sikt) og v0h apr. 2024. Én hvit leddport i én del nesten over hele veggen (tegnes som tettet flate med vannrette bordlinjer, ingen fløyer og ingen gangdør), ingen vinduer. Helvalm i mørk grå betongtakstein (foto 88/86/87 overskyet, modell 93/94/89), hvit kledning, sokkel i betong. Møne hevet fra 3,17 til 3,4 etter fotoet. Ikke uttrykt: takutstikket med takrenne (kartet har ikke utstikk) og leddportens lameller (bordlinjer). + Fable mottak 25.11 17:40: ark 1 lest"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v0 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "garasjeporten mot innkjørselen (N)",
+   "pano": "Fo__MlooQDIAwx7qdCeVsg",
+   "dato": "apr. 2024",
+   "adresse": "28 General Ohmes vei",
+   "valgt_av": "verktoy/husark_bilde.py (18° fra normalen, 9,0 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "v0 (apr. 2024, 9 m unna, 18° fra normalen): garasjens hjørner ved bakken står ved u 0,47 og 3,87 (3,4 m bred) i en fasade som er 4,16 m i modellen, så fotavtrykket er 0,7 m for bredt eller forskjøvet. Takrenna 2,43, mønet 3,17 over midten av porten.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK (kilder/arkiv/sefrak-gamlebyen-22112026.json)",
+   "sier": "ingen post for bygningsnummeret"
+  },
+  {
+   "kilde": "Matrikkelen (modellens data)",
+   "sier": "bygningstype 181 (garasje/uthus), ikke SEFRAK, ikke kulturminne"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   242,
+   240,
+   232
+  ],
+  "vegg_merknad": "hvit liggende kledning. Fotoet er overskyet (150/150/145 i skygge); modellens hvite fra Street View 2024 står",
+  "listverk": [
+   242,
+   240,
+   232
+  ],
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "tak_merknad": "mørk grå betongtakstein (v0 94/93/90); modellens 104/104/102 fra ortofoto 2024 står, de er nær hverandre",
+  "takfot": 2.43,
+  "takfot_merknad": "takrenna over porten (v0). Modellen hadde 2,3",
+  "mone": 3.4,
+  "takform": {
+   "form": "valm",
+   "ende": "gatevegg",
+   "andre_ende": "valm",
+   "merknad": "valmtak: taket faller også mot porten (v0). Modellen hadde saltak"
+  },
+  "mone_merknad": "GODKJENN 8: takflaten over takrenna er 0,41–0,45 av veggen fra takrenna til bakken i k0a (okt. 2019) og v0h (apr. 2024), med kameraøyet omtrent i takfotens høyde: ca. 1,0 m over takfoten. Før 3,17 (HUS-arket). DOM (1 m) leser 2,7 på det høyeste og er for grov for et tak på 4 × 7 m"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatevegg",
+   "vender": "N, mot innkjørselen fra General Ohmes vei",
+   "venstre": [
+    270.9,
+    -187.29
+   ],
+   "hoyre": [
+    266.93,
+    -188.53
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "tettet",
+     "u": 2.1,
+     "z": 0.05,
+     "b": 3.2,
+     "h": 2.2,
+     "farge": [
+      236,
+      238,
+      240
+     ],
+     "merknad": "hvit leddport i én del med vannrette lameller, nesten hele veggbredden (k0a okt. 2019, 2°, 8,2 m: porten 0,79 av veggen og 0,91 av takfoten; v0h apr. 2024: 0,78 og 0,91). Tegnes som tettet flate (hvit plate med vannrette bordlinjer i hvit ramme): `port` ville tegnet to fløyer og en gangdør som fotoet ikke har. GODKJENN 8"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View 2024 (modellens hvite), bekreftet i v0 apr. 2024",
+  "listverk": "Street View v0 apr. 2024",
+  "tak": "ortofoto 2024 (modellens), bekreftet i v0",
+  "takfot": "Street View v0 apr. 2024, målt",
+  "mone": "Street View k0a okt. 2019 og v0h apr. 2024, målt som andel av veggen (GODKJENN 8)",
+  "takform": "Street View v0 apr. 2024",
+  "vinduer_dorer": "Street View k0a okt. 2019 og v0h apr. 2024: én hvit leddport, b og h målt som andel av veggen; ingen vinduer eller dører på gateveggen (GODKJENN 8). Øvrige vegger: modellen hadde ingen elementer"
+ },
+ "ukjent": [
+  "fotavtrykkets bredde (fotoet gir 3,4 m, modellen 4,2)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "leddport med vannrette lameller i én del",
+   "hvorfor": "husarket har ingen leddport-form; tegnet som tettet flate med bordlinjer (nærmeste form uten fløyer og gangdør)"
+  },
+  {
+   "hva": "takutstikk ca. 0,3–0,4 m med takrenne og nedløp rundt hele valmtaket",
+   "hvorfor": "kartet tegner taket uten utstikk; taket ser derfor lavere og mindre ut enn i fotoet"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 1"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-23730278",
+   "p": [
+    [
+     266.93,
+     -188.53
+    ],
+    [
+     270.9,
+     -187.29
+    ],
+    [
+     273.41,
+     -194.0
+    ],
+    [
+     269.32,
+     -195.24
+    ]
+   ],
+   "h": 2.3,
+   "r": [
+    270.17,
+    -191.26,
+    7.33,
+    4.27,
+    -70.4
+   ],
+   "rf": 0.96,
+   "tk": [
+    [
+     270.17,
+     -191.26,
+     7.33,
+     4.27,
+     -70.4
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      271.33,
+      -194.63,
+      2.175
+     ],
+     [
+      269.01,
+      -187.88,
+      2.175
+     ],
+     [
+      266.93,
+      -188.53,
+      0.0
+     ],
+     [
+      269.32,
+      -195.24,
+      0.08
+     ]
+    ],
+    [
+     [
+      269.01,
+      -187.88,
+      2.175
+     ],
+     [
+      271.33,
+      -194.63,
+      2.175
+     ],
+     [
+      273.41,
+      -194.0,
+      0.0
+     ],
+     [
+      270.9,
+      -187.29,
+      0.193
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      266.93,
+      -188.53,
+      0.0
+     ],
+     [
+      269.01,
+      -187.88,
+      2.176
+     ]
+    ],
+    [
+     [
+      269.01,
+      -187.88,
+      2.176
+     ],
+     [
+      270.9,
+      -187.29,
+      0.193
+     ]
+    ],
+    [
+     [
+      270.9,
+      -187.29,
+      0.193
+     ],
+     [
+      273.41,
+      -194.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      271.33,
+      -194.63,
+      2.176
+     ],
+     [
+      269.32,
+      -195.24,
+      0.08
+     ]
+    ],
+    [
+     [
+      273.41,
+      -194.0,
+      0.0
+     ],
+     [
+      271.33,
+      -194.63,
+      2.176
+     ]
+    ],
+    [
+     [
+      269.32,
+      -195.24,
+      0.08
+     ],
+     [
+      266.93,
+      -188.53,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 23730278,
+     "uuid": "359fe2f2-1fdf-5852-a8bd-4e8bdd5995b2",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392039"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "vind": [
+    [
+     268.93,
+     -187.91,
+     1.07,
+     0.9545,
+     0.2981,
+     -0.2981,
+     0.9545,
+     3.47,
+     2.15,
+     1,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "fasade_sv": {
+    "kilde": "Street View nov. 2024",
+    "sikkerhet": "høy",
+    "side": "N (garasjeport mot innkjørselen)",
+    "vegg": [
+     268.91,
+     -187.91
+    ],
+    "n": [
+     -0.2981,
+     0.9545
+    ],
+    "kamera": [
+     269.0,
+     -178.9
+    ],
+    "heading": 164.0,
+    "rader": [],
+    "dorer": 1
+   },
+   "arker": [],
+   "piper": [],
+   "veggs": null,
+   "vegg_kilde": "Street View 2024 (hvit)",
+   "vegg_aar": 2024,
+   "taks": null,
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvit); tak: ortofoto 2024 (mørk grå)",
+   "fasade_rett": [
+    0
+   ],
+   "register_ukjent": [
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

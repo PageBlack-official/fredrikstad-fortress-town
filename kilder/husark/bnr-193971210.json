@@ -1,0 +1,4214 @@
+{
+ "id": "bnr-193971210",
+ "navn": "Kommisjonsgårdens uthus, Færgeportgaten 76 (Askeladden 116956-18, forskriftsfredet; SEFRAK 0106-1105-295 UTHUS, FÆRGEPORTGT. 76)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1973",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1751 (HUS 11): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: vinkelbygg med valm over hjørnet og saltak på SV-fløyen; takformen er ikke satt i arket, og SEFRAK sier pulttak.",
+  "forslag": false,
+  "grunn": "GODKJENN G1 (PAG-1973): ikke godkjent. Ark 1-v5h: fotoet viser plankegjerde på naturstein foran uthuset, som mangler i modellen; ark 1-v6h: uthuset er skjult bak trær og muren. Takformen per fløy kan ikke uttrykkes (DØRER 4), og GEOMETRI 1 endret ingenting. | PAG-1970 (GEOMETRI 1, verktoy/omriss_dom.py): ingen endring fra DOM/DTM; areal 91.3 → 91.3 m². bakke ved veggene -0.65…0.74 (DTM), kartets fot 0.04 mot DTM-median 0.46. Ikke godkjent: geometrien er ikke rettet der fotoet sier feil (se kan_ikke), så husets hinder står. | DØRER 4 (PAG-1966): de tre uleste gatefasadene mot Kommisjonsgårdens hage (293°, 294°, 310°) er usett etter alle dører (alle panoramaår 2010–2024, skråfoto 2024 N/E/S/W, ortofoto, DOM, SEFRAK -295, Askeladden 116956-18, Matrikkel, Vegars bilder, Dropbox) og er satt usett-blanke. Ikke godkjent (geometri): vinkelbygget har valm over hjørnet og (trolig) saltak på SV-fløyen, og takformen per fløy kan ikke uttrykkes i arket; veggene 28° og 208° er ikke lest. Fredet: oppmålingskartoteket er ikke prøvd."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v6c, v6, v6b, v6k, v5, v5c, v1, v1b, v1k, v4, v4c, v2k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v6c",
+   "fasade": "langveggen mot SØ (plassen ved Kirkegaten/parkeringen), apr. 2010, 57°, 16 m: hele veggen, lys panelvegg med naturstein under i NØ-enden, brun tredør i SV-delen, takflatene over; lest (døra), skrått",
+   "pano": "KFsfyqSQjVRcOZ-97shItg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (57° fra normalen, 16,0 m)"
+  },
+  {
+   "del": "v6",
+   "fasade": "samme vegg, mai 2024, 25°, 36 m: samme, langt unna",
+   "pano": "qfgmRpFqdxXuE67CsYVhKQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (25° fra normalen, 36,4 m)"
+  },
+  {
+   "del": "v6b",
+   "fasade": "samme vegg, aug. 2010, 25°, 36 m: bak trær og bil",
+   "pano": "91e4CIf0P4gdi25UDh-J3Q",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (25° fra normalen, 35,8 m)"
+  },
+  {
+   "del": "v6k",
+   "fasade": "samme vegg fra Kirkegaten 31, nov. 2020, 64 m: for langt unna til å lese",
+   "pano": "uZhNQv3gMH9pClMw3B9KEw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (14° fra normalen, 38,5 m)"
+  },
+  {
+   "del": "v5",
+   "fasade": "veggen mot N (Færgeportgaten), mai 2024, 29°, 8,4 m: stående panel i gråhvitt på høy natursteinsmur, ingen åpninger, takfoten 3,6 over gata; lest",
+   "pano": "ksqmzTWJ6JCfj78nmMnjPQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (29° fra normalen, 8,4 m)"
+  },
+  {
+   "del": "v5c",
+   "fasade": "samme vegg, apr. 2010, 46°: samme, ingen åpninger",
+   "pano": "rbObb8F1_Ml5SZPr4rEt3Q",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (46° fra normalen, 8,8 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "veggen mot NØ (4,4 m), mai 2024, 34°: panel på natursteinsmur, ingen åpninger; det er ikke sikkert om det er huset eller plankegjerdet som fortsetter langs gata",
+   "pano": "RLysqOyG_cWN_TAZZSRatA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (34° fra normalen, 22,7 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme, apr. 2010, 16°: samme",
+   "pano": "rbObb8F1_Ml5SZPr4rEt3Q",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (16° fra normalen, 18,7 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "samme hjørne fra Toldbodgaten 39, nov. 2020: muren med plankevegg over",
+   "pano": "E-TV3YHRBgZ8EbpqE9O8Mg",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (41° fra normalen, 33,5 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "veggen mot NV (3,6 m), mai 2024, 19°: panel på mur, ingen åpninger; samme forbehold som v1",
+   "pano": "Y3BRmeIrcURK26S4CtZkXQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (19° fra normalen, 21,6 m)"
+  },
+  {
+   "del": "v4c",
+   "fasade": "samme, nov. 2020: samme",
+   "pano": "OiXxsm-tvq9kAFq4UG8Reg",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (17° fra normalen, 24,6 m)"
+  },
+  {
+   "del": "v2k2",
+   "fasade": "Færgeportgaten, apr. 2010: plankegjerdet og muren langs gata",
+   "pano": "SJtzXc0Lg3tzzUoZXUWr_w",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (45° fra normalen, 21,4 m)"
+  }
+ ],
+ "maalt_mot": "v5: gatefoten (z 0) og takfoten (3,6) over gata ved N-veggen. v6c: døra 2,06 m høy med underkant 0,5 over gårdsplassen; takfoten mot SØ ca. 2,8 over plassen (like over dørtoppen). Bredder er ikke målbare i v6c (57°). Plasseringen av døra kontrollert mot skråfoto 02.05.2024 (kameraet mot V): døra ligger ca. 4–6 m fra SV-hjørnet av den 17,4 m lange veggen.",
+ "dokumentasjon": [
+  "Askeladden 116956-18 Kommisjonsgårdens uthus",
+  "SEFRAK 0106-1105-295 UTHUS, FÆRGEPORTGT. 76",
+  {
+   "kilde": "SEFRAK 0106-1105-295 (kilder/arkiv/bnr-193971210/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, FÆRGEPORTGT. 76, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Bindingsverk, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1850-1874, 9.0 × 7.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.53 m, p90 6.77 m, sikkerhet lav (p50 og p90 sier ulikt (-0.9/+1.6 m))"
+  },
+  {
+   "kilde": "Askeladden 116956-18 «Kommisjonsgårdens uthus» (kilder/dok/askeladden.json)",
+   "klasse": "dokument",
+   "sier": "forskriftsfredet 11.12.2008, uthus/skjul i tre, 1800-tallet tredje kvartal, én etasje; gjenoppført etter brann, ikke samtidig med Kommisjonsgården (inventar nr. 20)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   222,
+   226,
+   216
+  ],
+  "vegg_merknad": "lys gråhvit stående panel: skråfoto 02.05.2024 (Blom/Fredrikstad kommune) 226/228/220 og 219/224/213 på SØ-veggen i sol. Street View rå: v5 mai 2024 i skygge 130/130/133, v6c apr. 2010 104/111/107. Modellen hadde 236/240/240 fra det dømte 2019-trykket",
+  "listverk": [
+   235,
+   235,
+   228
+  ],
+  "listverk_merknad": "hvite vindski og takrenner (v6c, skråfoto)",
+  "tak": [
+   132,
+   130,
+   120
+  ],
+  "tak_merknad": "gråbrun tegl: skråfoto 02.05.2024 132/129/119 og 133/133/122; i v5 mai 2024 mørk tegl med mose",
+  "takfot": 2.8,
+  "takfot_merknad": "mot gårdsplassen i SØ ca. 2,8 (v6c: like over dørtoppen 2,55). Mot Færgeportgaten 3,6 over gata (v5), fordi gata ligger lavere og muren er høy. Modellen hadde 3,1",
+  "mone": 4.1,
+  "mone_merknad": "GODKJENN 8: DOM − DTM over den sørlige fløya (fri for trær) er 3,0–3,7 m (domkart 1 m); DOM leser ca. 0,4 m lavt ved små tak, så mønet settes 4,1. Den nordlige delen leser 6–12 m fordi trekronen i Kommisjonsgårdens hage står over taket (k5c mai 2024 viser lavt valmtak). Tidligere 6,7 = p90 over hele omrisset med krona",
+  "takform": {
+   "form": "valm",
+   "merknad": "helvalm over hver kropp: skråfoto 2024 (kamera mot S og V) og Street View k5c/k6c mai 2024 viser lave valmede ender mot Færgeportgaten og mot SV"
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langvegg",
+   "vender": "SØ, mot plassen",
+   "venstre": [
+    51.23,
+    158.5
+   ],
+   "hoyre": [
+    58.94,
+    174.15
+   ],
+   "bilde": "v6c",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 5.1,
+     "z": 0.49,
+     "b": 1.9,
+     "h": 2.1,
+     "farge": [
+      60,
+      45,
+      35
+     ],
+     "merknad": "brun tofløyet port i bord (k5c mai 2024, 17 m, og skråfoto 2024): ca. like bred som høy, to fløyer, ingen gangdør. u fra v6c (5,24) og skråfoto; bredden satt etter høyden i k5c (GODKJENN 8, før 1,0 m enkel dør)"
+    }
+   ]
+  },
+  {
+   "navn": "gatevegg",
+   "vender": "N, mot Færgeportgaten",
+   "venstre": [
+    58.94,
+    174.15
+   ],
+   "hoyre": [
+    53.1,
+    176.28
+   ],
+   "bilde": "v5",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto Blom 02.05.2024 (Fredrikstad kommune, Urbex), kontrollert i Street View v5 mai 2024 og v6c apr. 2010",
+  "listverk": "Street View v6c og skråfoto 02.05.2024",
+  "tak": "skråfoto 02.05.2024",
+  "takfot": "Street View v6c apr. 2010 (gårdssida) og v5 mai 2024 (gatesida), målt",
+  "takform": "valm",
+  "vinduer_dorer": "SØ: Street View v6c apr. 2010 og skråfoto 02.05.2024. N: v5 mai 2024 og v5c apr. 2010 (ingen åpninger); porten på SØ-veggen breddet til tofløyet etter Street View k5c mai 2024 (GODKJENN 8)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m over den sørlige fløya (domkart, GODKJENN 8), +0,4 m for lav lesing ved takkant",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (sammensatt fotavtrykk (60%), ingen fløy kan måles). Dokumentet: pult (SEFRAK (bygningsnummeret): «Pulttak»)",
+  "vegger_ikke_sett": "ikke sett: 293°, 294°, 310° (DØRER 4, PAG-1966). Alle panoramaår innen 60 m / ≤ 80° prøvd (2010, 2017, 2018, 2019, 2020, 2022, 2024; q0a–q0h, q1a–q1c, q2a–q2i): den hvite plankemuren på natursteinsmur langs Færgeportgaten og Kommisjonsgårdens steinmur står foran; over muren ses bare takene. Skråfoto 2024 mot E: veggene mot hagen ligger under takutstikket i skygge og bak trekronen; ingen åpning kan skilles. Mot S/N/W ser ikke veggene"
+ },
+ "ukjent": [
+  "mønehøyden: DOM kan ikke måle (sammensatt omriss), og fra gata ses ikke mønet",
+  "dørbredden på SØ-veggen (bare 57° skrått)",
+  "om veggene mot NØ og NV (v1, v4) er husets vegger eller plankegjerdet langs gata"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takformen: to fløyer med møne og en skrå endeflate (valm) over hjørnet mot Færgeportgaten, og saltak på fløyen mot SV (skråfoto 02.05.2024). Modellen har vinkel:sal+sal+sal. SEFRAK -295 sier pulttak",
+   "hvorfor": "arket kan bare si helvalm over hver kropp (satt i GODKJENN 8); mønehøyden per fløy og saltakdelen på fløyen mot SV (om den finnes) kan ikke uttrykkes"
+  },
+  {
+   "hva": "høy natursteinsmur under panelet mot Færgeportgaten (ca. 1,6 m over gata, v5)",
+   "hvorfor": "sokkelhøyden er ikke satt i arket"
+  },
+  {
+   "hva": "omrisset (vinkel, 91 m²) stemmer med vinkelen i skråfotoet; SEFRAK oppgir 9 × 7 m",
+   "hvorfor": "ingen sammenslåing med nabohus funnet"
+  },
+  {
+   "hva": "veggene mot Kommisjonsgårdens hage (kant 0–4 i omrisset) står bak den hvite plankemuren på natursteinsmur langs Færgeportgaten",
+   "hvorfor": "usett fra gata i alle 2019+-panoramaene som ble prøvd (k0a–k4b, v1h, v4h viser muren eller Kommisjonsgårdens egen vegg); ikke lest"
+  },
+  {
+   "hva": "DØRER 4: veggene mot Kommisjonsgårdens hage (293° 9,2 m, 294° 3,6 m, 310° 4,2 m) er usett i alle dører og tegnes blanke i veggfargen (behold_ulest false, ingen gjettede vinduer; modellen hadde 4 + 1 + 0)",
+   "hvorfor": "TEGN USETT. Veggene 28° (4,4 m, inn mot hagen) og 208° (SV, 8,8 m) er ikke prøvd i DØRER 4 (ikke kalkylens uleste gatefasader); med behold_ulest false blir de også blanke, så de må leses eller settes ikke sett før huset godkjennes"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971210/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (60%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 4.4,
+   "beste": {
+    "pano": "E-TV3YHRBgZ8EbpqE9O8Mg",
+    "dato": "11.2020",
+    "vinkel": 41,
+    "avstand": 33.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "NV",
+   "lengde": 9.2,
+   "beste": {
+    "pano": "E-TV3YHRBgZ8EbpqE9O8Mg",
+    "dato": "11.2020",
+    "vinkel": 46,
+    "avstand": 31.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NV",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "OiXxsm-tvq9kAFq4UG8Reg",
+    "dato": "11.2020",
+    "vinkel": 17,
+    "avstand": 24.6,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "N",
+   "lengde": 6.2,
+   "beste": {
+    "pano": "ksqmzTWJ6JCfj78nmMnjPQ",
+    "dato": "05.2024",
+    "vinkel": 29,
+    "avstand": 8.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 6,
+   "vender": "SØ",
+   "lengde": 17.4,
+   "beste": {
+    "pano": "uZhNQv3gMH9pClMw3B9KEw",
+    "dato": "11.2020",
+    "vinkel": 14,
+    "avstand": 38.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "sammensatt fotavtrykk (60%), ingen fløy kan måles",
+  "mone": 6.7,
+  "takfot": 2.9,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 20"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971210",
+   "p": [
+    [
+     43.48,
+     162.66
+    ],
+    [
+     46.16,
+     165.91
+    ],
+    [
+     50.03,
+     163.83
+    ],
+    [
+     53.6,
+     172.33
+    ],
+    [
+     51.65,
+     173.0
+    ],
+    [
+     53.1,
+     176.28
+    ],
+    [
+     58.94,
+     174.15
+    ],
+    [
+     51.23,
+     158.5
+    ]
+   ],
+   "h": 3.1,
+   "r": [
+    51.14,
+    168.27,
+    17.44,
+    8.79,
+    63.8
+   ],
+   "rf": 0.6,
+   "tk": [
+    [
+     51.14,
+     168.27,
+     17.44,
+     8.79,
+     63.8
+    ]
+   ],
+   "tak": [
+    135,
+    135,
+    135
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.87,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 5.9,
+   "tak2": [
+    [
+     [
+      50.52,
+      161.06,
+      1.836
+     ],
+     [
+      50.45,
+      161.27,
+      1.991
+     ],
+     [
+      49.54,
+      159.41,
+      1.991
+     ],
+     [
+      51.23,
+      158.5,
+      0.075
+     ],
+     [
+      55.82,
+      167.82,
+      0.017
+     ],
+     [
+      54.04,
+      168.68,
+      1.991
+     ],
+     [
+      50.58,
+      161.55,
+      1.991
+     ],
+     [
+      50.79,
+      161.62,
+      1.836
+     ],
+     [
+      50.65,
+      161.34,
+      1.836
+     ]
+    ],
+    [
+     [
+      53.07,
+      169.15,
+      0.913
+     ],
+     [
+      52.4,
+      169.48,
+      0.165
+     ],
+     [
+      50.03,
+      163.83,
+      0.499
+     ],
+     [
+      49.74,
+      163.99,
+      0.166
+     ],
+     [
+      50.58,
+      161.55,
+      1.991
+     ],
+     [
+      54.04,
+      168.68,
+      1.991
+     ]
+    ],
+    [
+     [
+      50.45,
+      161.27,
+      1.991
+     ],
+     [
+      47.78,
+      160.35,
+      0.0
+     ],
+     [
+      49.54,
+      159.41,
+      1.991
+     ]
+    ],
+    [
+     [
+      56.02,
+      175.22,
+      3.092
+     ],
+     [
+      53.07,
+      169.15,
+      3.092
+     ],
+     [
+      55.82,
+      167.82,
+      0.039
+     ],
+     [
+      58.94,
+      174.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      53.07,
+      169.15,
+      3.092
+     ],
+     [
+      56.02,
+      175.22,
+      3.092
+     ],
+     [
+      53.1,
+      176.28,
+      0.0
+     ],
+     [
+      51.65,
+      173.0,
+      0.129
+     ],
+     [
+      53.6,
+      172.33,
+      2.176
+     ],
+     [
+      52.4,
+      169.48,
+      2.344
+     ]
+    ],
+    [
+     [
+      50.65,
+      161.34,
+      2.146
+     ],
+     [
+      44.76,
+      164.21,
+      2.146
+     ],
+     [
+      43.48,
+      162.66,
+      0.198
+     ],
+     [
+      47.78,
+      160.35,
+      0.0
+     ],
+     [
+      50.45,
+      161.27,
+      1.991
+     ],
+     [
+      50.45,
+      161.27,
+      1.991
+     ],
+     [
+      50.52,
+      161.06,
+      1.836
+     ]
+    ],
+    [
+     [
+      50.79,
+      161.62,
+      1.836
+     ],
+     [
+      50.58,
+      161.55,
+      1.991
+     ],
+     [
+      50.58,
+      161.55,
+      1.991
+     ],
+     [
+      49.74,
+      163.99,
+      0.166
+     ],
+     [
+      46.16,
+      165.91,
+      0.0
+     ],
+     [
+      44.76,
+      164.21,
+      2.146
+     ],
+     [
+      50.65,
+      161.34,
+      2.146
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      43.48,
+      162.66,
+      0.198
+     ],
+     [
+      44.76,
+      164.21,
+      2.146
+     ]
+    ],
+    [
+     [
+      44.76,
+      164.21,
+      2.146
+     ],
+     [
+      46.16,
+      165.91,
+      0.0
+     ]
+    ],
+    [
+     [
+      49.74,
+      163.99,
+      0.166
+     ],
+     [
+      50.03,
+      163.83,
+      0.499
+     ]
+    ],
+    [
+     [
+      46.16,
+      165.91,
+      0.0
+     ],
+     [
+      49.74,
+      163.99,
+      0.166
+     ]
+    ],
+    [
+     [
+      50.03,
+      163.83,
+      0.499
+     ],
+     [
+      52.4,
+      169.48,
+      0.165
+     ]
+    ],
+    [
+     [
+      52.4,
+      169.48,
+      2.344
+     ],
+     [
+      53.6,
+      172.33,
+      2.176
+     ]
+    ],
+    [
+     [
+      53.6,
+      172.33,
+      2.176
+     ],
+     [
+      51.65,
+      173.0,
+      0.129
+     ]
+    ],
+    [
+     [
+      51.65,
+      173.0,
+      0.129
+     ],
+     [
+      53.1,
+      176.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      56.02,
+      175.22,
+      3.092
+     ],
+     [
+      58.94,
+      174.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      53.1,
+      176.28,
+      0.0
+     ],
+     [
+      56.02,
+      175.21,
+      3.092
+     ]
+    ],
+    [
+     [
+      55.82,
+      167.82,
+      0.017
+     ],
+     [
+      51.23,
+      158.5,
+      0.075
+     ]
+    ],
+    [
+     [
+      58.94,
+      174.15,
+      0.0
+     ],
+     [
+      55.82,
+      167.82,
+      0.039
+     ]
+    ],
+    [
+     [
+      51.23,
+      158.5,
+      0.075
+     ],
+     [
+      49.54,
+      159.41,
+      1.991
+     ]
+    ],
+    [
+     [
+      49.54,
+      159.41,
+      1.991
+     ],
+     [
+      47.78,
+      160.35,
+      0.0
+     ]
+    ],
+    [
+     [
+      47.78,
+      160.35,
+      0.0
+     ],
+     [
+      43.48,
+      162.66,
+      0.198
+     ]
+    ],
+    [
+     [
+      53.07,
+      169.15,
+      3.092
+     ],
+     [
+      52.4,
+      169.48,
+      2.344
+     ]
+    ],
+    [
+     [
+      50.65,
+      161.34,
+      2.146
+     ],
+     [
+      50.52,
+      161.06,
+      1.836
+     ]
+    ],
+    [
+     [
+      50.79,
+      161.62,
+      1.836
+     ],
+     [
+      50.65,
+      161.34,
+      2.146
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971210,
+     "uuid": "f34f1f87-922f-5e6c-9a51-17214dd97489",
+     "type": 181,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391121"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+   "takform": "vinkel:sal+sal+sal",
+   "th": 0.21,
+   "tak_kilde": "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "register_ukjent": [
+    "vinduer (20 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "takform_merknad": "GODKJENN 8: skråfoto 2024 (Blom/Urbex) mot S viser en trekantet valmflate i SV-enden, og mot N og V den valmede enden over hjørnet mot Færgeportgaten; Street View k5c og k6c mai 2024 viser lave valmede ender. SEFRAK -295 sier pulttak, motsagt av fotoene. Formen er lest fra foto, ikke målt per ende",
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "valm",
+   "kilde": "skråfoto 2024 (Blom/Urbex) og Street View k5c/k6c mai 2024",
+   "dato": "2026-11-25"
+  }
+ },
+ "geometri_dom": {
+  "id": "bnr-193971210",
+  "areal_for": 91.3,
+  "kan_ikke": [],
+  "inne_over_terskel": 0.98,
+  "p90_inne": 6.74,
+  "kropper": [
+   {
+    "krone": 0.0,
+    "ujevn": false,
+    "ruter": 84,
+    "ruter_inne": 76,
+    "andel_inne": 0.9,
+    "areal": 100.7,
+    "takfot": 2.9,
+    "mone": 3.8,
+    "maks": 7.0,
+    "form": {
+     "form": null,
+     "rms": 0.62,
+     "grunn": "uavgjort (ett plan rms 0.75, to plan 0.6168415639123895)"
+    },
+    "omriss": [
+     [
+      43.55,
+      163.1
+     ],
+     [
+      43.56,
+      163.11
+     ],
+     [
+      43.57,
+      163.12
+     ],
+     [
+      43.57,
+      163.13
+     ],
+     [
+      43.57,
+      163.15
+     ],
+     [
+      43.58,
+      163.16
+     ],
+     [
+      43.58,
+      163.17
+     ],
+     [
+      43.58,
+      163.19
+     ],
+     [
+      43.58,
+      164.1
+     ],
+     [
+      43.58,
+      164.1
+     ],
+     [
+      43.58,
+      164.1
+     ],
+     [
+      44.46,
+      164.1
+     ],
+     [
+      44.47,
+      164.1
+     ],
+     [
+      44.49,
+      164.1
+     ],
+     [
+      44.5,
+      164.11
+     ],
+     [
+      44.51,
+      164.11
+     ],
+     [
+      44.53,
+      164.12
+     ],
+     [
+      44.54,
+      164.12
+     ],
+     [
+      44.55,
+      164.13
+     ],
+     [
+      44.56,
+      164.14
+     ],
+     [
+      44.57,
+      164.15
+     ],
+     [
+      44.58,
+      164.17
+     ],
+     [
+      44.59,
+      164.18
+     ],
+     [
+      44.6,
+      164.19
+     ],
+     [
+      44.6,
+      164.21
+     ],
+     [
+      44.6,
+      164.22
+     ],
+     [
+      44.61,
+      164.23
+     ],
+     [
+      44.61,
+      164.25
+     ],
+     [
+      44.61,
+      165.07
+     ],
+     [
+      44.61,
+      165.07
+     ],
+     [
+      44.61,
+      165.07
+     ],
+     [
+      45.48,
+      165.07
+     ],
+     [
+      45.5,
+      165.07
+     ],
+     [
+      45.51,
+      165.07
+     ],
+     [
+      45.53,
+      165.08
+     ],
+     [
+      45.54,
+      165.08
+     ],
+     [
+      45.55,
+      165.09
+     ],
+     [
+      45.57,
+      165.09
+     ],
+     [
+      45.58,
+      165.1
+     ],
+     [
+      45.59,
+      165.11
+     ],
+     [
+      45.6,
+      165.12
+     ],
+     [
+      45.61,
+      165.14
+     ],
+     [
+      45.62,
+      165.15
+     ],
+     [
+      45.62,
+      165.16
+     ],
+     [
+      45.63,
+      165.18
+     ],
+     [
+      45.63,
+      165.19
+     ],
+     [
+      45.63,
+      165.2
+     ],
+     [
+      45.63,
+      165.22
+     ],
+     [
+      45.63,
+      166.03
+     ],
+     [
+      45.63,
+      166.04
+     ],
+     [
+      45.63,
+      166.04
+     ],
+     [
+      45.64,
+      166.05
+     ],
+     [
+      45.65,
+      166.06
+     ],
+     [
+      45.65,
+      166.07
+     ],
+     [
+      45.66,
+      166.09
+     ],
+     [
+      45.66,
+      166.1
+     ],
+     [
+      45.66,
+      166.11
+     ],
+     [
+      45.66,
+      166.13
+     ],
+     [
+      45.66,
+      166.5
+     ],
+     [
+      45.66,
+      166.51
+     ],
+     [
+      45.66,
+      166.53
+     ],
+     [
+      45.66,
+      166.54
+     ],
+     [
+      45.65,
+      166.55
+     ],
+     [
+      45.65,
+      166.57
+     ],
+     [
+      45.64,
+      166.58
+     ],
+     [
+      45.63,
+      166.59
+     ],
+     [
+      45.62,
+      166.6
+     ],
+     [
+      45.61,
+      166.61
+     ],
+     [
+      45.6,
+      166.62
+     ],
+     [
+      45.58,
+      166.63
+     ],
+     [
+      45.57,
+      166.63
+     ],
+     [
+      45.56,
+      166.64
+     ],
+     [
+      45.54,
+      166.64
+     ],
+     [
+      45.53,
+      166.65
+     ],
+     [
+      45.51,
+      166.65
+     ],
+     [
+      44.7,
+      166.65
+     ],
+     [
+      44.69,
+      166.65
+     ],
+     [
+      44.69,
+      166.65
+     ],
+     [
+      44.69,
+      168.06
+     ],
+     [
+      44.69,
+      168.07
+     ],
+     [
+      44.7,
+      168.07
+     ],
+     [
+      46.11,
+      168.07
+     ],
+     [
+      46.11,
+      168.07
+     ],
+     [
+      46.11,
+      168.06
+     ],
+     [
+      46.11,
+      167.19
+     ],
+     [
+      46.12,
+      167.17
+     ],
+     [
+      46.12,
+      167.16
+     ],
+     [
+      46.12,
+      167.14
+     ],
+     [
+      46.13,
+      167.13
+     ],
+     [
+      46.13,
+      167.12
+     ],
+     [
+      46.14,
+      167.1
+     ],
+     [
+      46.15,
+      167.09
+     ],
+     [
+      46.16,
+      167.08
+     ],
+     [
+      46.17,
+      167.07
+     ],
+     [
+      46.18,
+      167.06
+     ],
+     [
+      46.19,
+      167.06
+     ],
+     [
+      46.21,
+      167.05
+     ],
+     [
+      46.22,
+      167.04
+     ],
+     [
+      46.24,
+      167.04
+     ],
+     [
+      46.25,
+      167.04
+     ],
+     [
+      46.26,
+      167.04
+     ],
+     [
+      47.08,
+      167.04
+     ],
+     [
+      47.08,
+      167.04
+     ],
+     [
+      47.08,
+      167.03
+     ],
+     [
+      47.08,
+      166.16
+     ],
+     [
+      47.08,
+      166.14
+     ],
+     [
+      47.09,
+      166.13
+     ],
+     [
+      47.09,
+      166.12
+     ],
+     [
+      47.09,
+      166.1
+     ],
+     [
+      47.1,
+      166.09
+     ],
+     [
+      47.11,
+      166.08
+     ],
+     [
+      47.12,
+      166.06
+     ],
+     [
+      47.13,
+      166.05
+     ],
+     [
+      47.14,
+      166.04
+     ],
+     [
+      47.15,
+      166.03
+     ],
+     [
+      47.16,
+      166.03
+     ],
+     [
+      47.18,
+      166.02
+     ],
+     [
+      47.19,
+      166.02
+     ],
+     [
+      47.2,
+      166.01
+     ],
+     [
+      47.22,
+      166.01
+     ],
+     [
+      47.23,
+      166.01
+     ],
+     [
+      48.05,
+      166.01
+     ],
+     [
+      48.05,
+      166.01
+     ],
+     [
+      48.05,
+      166.01
+     ],
+     [
+      48.06,
+      166.0
+     ],
+     [
+      48.08,
+      165.99
+     ],
+     [
+      48.09,
+      165.99
+     ],
+     [
+      48.11,
+      165.98
+     ],
+     [
+      48.12,
+      165.98
+     ],
+     [
+      48.14,
+      165.98
+     ],
+     [
+      49.04,
+      165.98
+     ],
+     [
+      49.05,
+      165.98
+     ],
+     [
+      49.05,
+      165.98
+     ],
+     [
+      49.05,
+      165.1
+     ],
+     [
+      49.05,
+      165.09
+     ],
+     [
+      49.05,
+      165.07
+     ],
+     [
+      49.05,
+      165.06
+     ],
+     [
+      49.06,
+      165.04
+     ],
+     [
+      49.07,
+      165.03
+     ],
+     [
+      49.07,
+      165.02
+     ],
+     [
+      49.08,
+      165.01
+     ],
+     [
+      49.09,
+      165.0
+     ],
+     [
+      49.1,
+      164.99
+     ],
+     [
+      49.12,
+      164.98
+     ],
+     [
+      49.13,
+      164.97
+     ],
+     [
+      49.14,
+      164.96
+     ],
+     [
+      49.15,
+      164.96
+     ],
+     [
+      49.17,
+      164.95
+     ],
+     [
+      49.18,
+      164.95
+     ],
+     [
+      49.2,
+      164.95
+     ],
+     [
+      50.01,
+      164.95
+     ],
+     [
+      50.02,
+      164.95
+     ],
+     [
+      50.02,
+      164.95
+     ],
+     [
+      50.03,
+      164.94
+     ],
+     [
+      50.04,
+      164.94
+     ],
+     [
+      50.06,
+      164.93
+     ],
+     [
+      50.07,
+      164.93
+     ],
+     [
+      50.09,
+      164.92
+     ],
+     [
+      50.11,
+      164.92
+     ],
+     [
+      50.47,
+      164.92
+     ],
+     [
+      50.49,
+      164.92
+     ],
+     [
+      50.5,
+      164.93
+     ],
+     [
+      50.51,
+      164.93
+     ],
+     [
+      50.53,
+      164.93
+     ],
+     [
+      50.54,
+      164.94
+     ],
+     [
+      50.55,
+      164.95
+     ],
+     [
+      50.57,
+      164.96
+     ],
+     [
+      50.58,
+      164.97
+     ],
+     [
+      50.59,
+      164.98
+     ],
+     [
+      50.6,
+      164.99
+     ],
+     [
+      50.6,
+      165.0
+     ],
+     [
+      50.61,
+      165.02
+     ],
+     [
+      50.61,
+      165.03
+     ],
+     [
+      50.62,
+      165.04
+     ],
+     [
+      50.62,
+      165.06
+     ],
+     [
+      50.62,
+      165.07
+     ],
+     [
+      50.62,
+      165.89
+     ],
+     [
+      50.62,
+      165.89
+     ],
+     [
+      50.62,
+      165.89
+     ],
+     [
+      50.63,
+      165.9
+     ],
+     [
+      50.64,
+      165.92
+     ],
+     [
+      50.64,
+      165.93
+     ],
+     [
+      50.65,
+      165.95
+     ],
+     [
+      50.65,
+      165.97
+     ],
+     [
+      50.65,
+      165.98
+     ],
+     [
+      50.65,
+      166.89
+     ],
+     [
+      50.65,
+      166.89
+     ],
+     [
+      50.65,
+      166.89
+     ],
+     [
+      50.66,
+      166.9
+     ],
+     [
+      50.67,
+      166.92
+     ],
+     [
+      50.67,
+      166.93
+     ],
+     [
+      50.68,
+      166.95
+     ],
+     [
+      50.68,
+      166.96
+     ],
+     [
+      50.68,
+      166.98
+     ],
+     [
+      50.68,
+      167.89
+     ],
+     [
+      50.68,
+      167.89
+     ],
+     [
+      50.68,
+      167.89
+     ],
+     [
+      51.56,
+      167.89
+     ],
+     [
+      51.57,
+      167.89
+     ],
+     [
+      51.58,
+      167.89
+     ],
+     [
+      51.6,
+      167.9
+     ],
+     [
+      51.61,
+      167.9
+     ],
+     [
+      51.63,
+      167.91
+     ],
+     [
+      51.64,
+      167.92
+     ],
+     [
+      51.65,
+      167.92
+     ],
+     [
+      51.66,
+      167.93
+     ],
+     [
+      51.67,
+      167.95
+     ],
+     [
+      51.68,
+      167.96
+     ],
+     [
+      51.69,
+      167.97
+     ],
+     [
+      51.69,
+      167.98
+     ],
+     [
+      51.7,
+      168.0
+     ],
+     [
+      51.7,
+      168.01
+     ],
+     [
+      51.7,
+      168.03
+     ],
+     [
+      51.71,
+      168.04
+     ],
+     [
+      51.71,
+      168.86
+     ],
+     [
+      51.71,
+      168.86
+     ],
+     [
+      51.71,
+      168.86
+     ],
+     [
+      51.71,
+      168.87
+     ],
+     [
+      51.72,
+      168.88
+     ],
+     [
+      51.73,
+      168.9
+     ],
+     [
+      51.73,
+      168.91
+     ],
+     [
+      51.73,
+      168.92
+     ],
+     [
+      51.73,
+      168.94
+     ],
+     [
+      51.73,
+      168.95
+     ],
+     [
+      51.73,
+      169.86
+     ],
+     [
+      51.74,
+      169.86
+     ],
+     [
+      51.74,
+      169.86
+     ],
+     [
+      51.74,
+      169.87
+     ],
+     [
+      51.75,
+      169.89
+     ],
+     [
+      51.76,
+      169.9
+     ],
+     [
+      51.76,
+      169.92
+     ],
+     [
+      51.76,
+      169.93
+     ],
+     [
+      51.76,
+      169.95
+     ],
+     [
+      51.76,
+      170.86
+     ],
+     [
+      51.76,
+      170.86
+     ],
+     [
+      51.77,
+      170.86
+     ],
+     [
+      52.64,
+      170.86
+     ],
+     [
+      52.66,
+      170.86
+     ],
+     [
+      52.67,
+      170.86
+     ],
+     [
+      52.68,
+      170.87
+     ],
+     [
+      52.7,
+      170.87
+     ],
+     [
+      52.71,
+      170.88
+     ],
+     [
+      52.72,
+      170.88
+     ],
+     [
+      52.74,
+      170.89
+     ],
+     [
+      52.75,
+      170.9
+     ],
+     [
+      52.76,
+      170.91
+     ],
+     [
+      52.77,
+      170.93
+     ],
+     [
+      52.77,
+      170.94
+     ],
+     [
+      52.78,
+      170.95
+     ],
+     [
+      52.78,
+      170.97
+     ],
+     [
+      52.79,
+      170.98
+     ],
+     [
+      52.79,
+      170.99
+     ],
+     [
+      52.79,
+      171.01
+     ],
+     [
+      52.79,
+      171.82
+     ],
+     [
+      52.79,
+      171.83
+     ],
+     [
+      52.79,
+      171.83
+     ],
+     [
+      54.21,
+      171.83
+     ],
+     [
+      54.21,
+      171.83
+     ],
+     [
+      54.21,
+      171.82
+     ],
+     [
+      54.21,
+      170.95
+     ],
+     [
+      54.21,
+      170.94
+     ],
+     [
+      54.21,
+      170.92
+     ],
+     [
+      54.22,
+      170.91
+     ],
+     [
+      54.22,
+      170.89
+     ],
+     [
+      54.23,
+      170.88
+     ],
+     [
+      54.24,
+      170.87
+     ],
+     [
+      54.24,
+      170.86
+     ],
+     [
+      54.25,
+      170.84
+     ],
+     [
+      54.27,
+      170.83
+     ],
+     [
+      54.28,
+      170.83
+     ],
+     [
+      54.29,
+      170.82
+     ],
+     [
+      54.3,
+      170.81
+     ],
+     [
+      54.32,
+      170.81
+     ],
+     [
+      54.33,
+      170.8
+     ],
+     [
+      54.35,
+      170.8
+     ],
+     [
+      54.36,
+      170.8
+     ],
+     [
+      54.64,
+      170.8
+     ],
+     [
+      54.65,
+      170.8
+     ],
+     [
+      54.66,
+      170.8
+     ],
+     [
+      54.68,
+      170.81
+     ],
+     [
+      54.69,
+      170.81
+     ],
+     [
+      54.71,
+      170.82
+     ],
+     [
+      54.72,
+      170.83
+     ],
+     [
+      54.73,
+      170.83
+     ],
+     [
+      54.74,
+      170.84
+     ],
+     [
+      54.75,
+      170.86
+     ],
+     [
+      54.76,
+      170.87
+     ],
+     [
+      54.77,
+      170.88
+     ],
+     [
+      54.77,
+      170.89
+     ],
+     [
+      54.78,
+      170.91
+     ],
+     [
+      54.78,
+      170.92
+     ],
+     [
+      54.78,
+      170.94
+     ],
+     [
+      54.79,
+      170.95
+     ],
+     [
+      54.79,
+      171.77
+     ],
+     [
+      54.79,
+      171.77
+     ],
+     [
+      54.79,
+      171.77
+     ],
+     [
+      54.79,
+      171.78
+     ],
+     [
+      54.8,
+      171.79
+     ],
+     [
+      54.8,
+      171.81
+     ],
+     [
+      54.81,
+      171.82
+     ],
+     [
+      54.81,
+      171.83
+     ],
+     [
+      54.81,
+      171.85
+     ],
+     [
+      54.81,
+      171.86
+     ],
+     [
+      54.81,
+      172.77
+     ],
+     [
+      54.81,
+      172.77
+     ],
+     [
+      54.82,
+      172.77
+     ],
+     [
+      55.69,
+      172.77
+     ],
+     [
+      55.71,
+      172.77
+     ],
+     [
+      55.72,
+      172.77
+     ],
+     [
+      55.73,
+      172.78
+     ],
+     [
+      55.75,
+      172.78
+     ],
+     [
+      55.76,
+      172.79
+     ],
+     [
+      55.77,
+      172.79
+     ],
+     [
+      55.79,
+      172.8
+     ],
+     [
+      55.8,
+      172.81
+     ],
+     [
+      55.81,
+      172.82
+     ],
+     [
+      55.82,
+      172.84
+     ],
+     [
+      55.82,
+      172.85
+     ],
+     [
+      55.83,
+      172.86
+     ],
+     [
+      55.83,
+      172.88
+     ],
+     [
+      55.84,
+      172.89
+     ],
+     [
+      55.84,
+      172.9
+     ],
+     [
+      55.84,
+      172.92
+     ],
+     [
+      55.84,
+      173.74
+     ],
+     [
+      55.84,
+      173.74
+     ],
+     [
+      55.84,
+      173.74
+     ],
+     [
+      55.85,
+      173.75
+     ],
+     [
+      55.86,
+      173.76
+     ],
+     [
+      55.86,
+      173.77
+     ],
+     [
+      55.87,
+      173.79
+     ],
+     [
+      55.87,
+      173.8
+     ],
+     [
+      55.87,
+      173.81
+     ],
+     [
+      55.87,
+      173.83
+     ],
+     [
+      55.87,
+      174.2
+     ],
+     [
+      55.87,
+      174.21
+     ],
+     [
+      55.87,
+      174.23
+     ],
+     [
+      55.86,
+      174.24
+     ],
+     [
+      55.86,
+      174.25
+     ],
+     [
+      55.85,
+      174.27
+     ],
+     [
+      55.85,
+      174.28
+     ],
+     [
+      55.84,
+      174.29
+     ],
+     [
+      55.83,
+      174.3
+     ],
+     [
+      55.82,
+      174.31
+     ],
+     [
+      55.8,
+      174.32
+     ],
+     [
+      55.79,
+      174.33
+     ],
+     [
+      55.78,
+      174.34
+     ],
+     [
+      55.76,
+      174.34
+     ],
+     [
+      55.75,
+      174.34
+     ],
+     [
+      55.74,
+      174.35
+     ],
+     [
+      55.72,
+      174.35
+     ],
+     [
+      54.91,
+      174.35
+     ],
+     [
+      54.9,
+      174.35
+     ],
+     [
+      54.9,
+      174.35
+     ],
+     [
+      54.89,
+      174.36
+     ],
+     [
+      54.88,
+      174.36
+     ],
+     [
+      54.86,
+      174.37
+     ],
+     [
+      54.85,
+      174.37
+     ],
+     [
+      54.83,
+      174.38
+     ],
+     [
+      54.81,
+      174.38
+     ],
+     [
+      53.91,
+      174.38
+     ],
+     [
+      53.91,
+      174.38
+     ],
+     [
+      53.91,
+      174.38
+     ],
+     [
+      53.91,
+      175.79
+     ],
+     [
+      53.91,
+      175.8
+     ],
+     [
+      53.91,
+      175.8
+     ],
+     [
+      55.32,
+      175.8
+     ],
+     [
+      55.32,
+      175.8
+     ],
+     [
+      55.33,
+      175.8
+     ],
+     [
+      55.34,
+      175.79
+     ],
+     [
+      55.35,
+      175.78
+     ],
+     [
+      55.37,
+      175.77
+     ],
+     [
+      55.38,
+      175.77
+     ],
+     [
+      55.4,
+      175.77
+     ],
+     [
+      55.41,
+      175.77
+     ],
+     [
+      56.32,
+      175.77
+     ],
+     [
+      56.32,
+      175.77
+     ],
+     [
+      56.32,
+      175.76
+     ],
+     [
+      56.32,
+      174.89
+     ],
+     [
+      56.32,
+      174.87
+     ],
+     [
+      56.33,
+      174.86
+     ],
+     [
+      56.33,
+      174.84
+     ],
+     [
+      56.33,
+      174.83
+     ],
+     [
+      56.34,
+      174.82
+     ],
+     [
+      56.35,
+      174.8
+     ],
+     [
+      56.36,
+      174.79
+     ],
+     [
+      56.37,
+      174.78
+     ],
+     [
+      56.38,
+      174.77
+     ],
+     [
+      56.39,
+      174.76
+     ],
+     [
+      56.4,
+      174.76
+     ],
+     [
+      56.42,
+      174.75
+     ],
+     [
+      56.43,
+      174.74
+     ],
+     [
+      56.44,
+      174.74
+     ],
+     [
+      56.46,
+      174.74
+     ],
+     [
+      56.47,
+      174.74
+     ],
+     [
+      57.29,
+      174.74
+     ],
+     [
+      57.29,
+      174.74
+     ],
+     [
+      57.29,
+      174.74
+     ],
+     [
+      57.3,
+      174.73
+     ],
+     [
+      57.32,
+      174.72
+     ],
+     [
+      57.33,
+      174.72
+     ],
+     [
+      57.35,
+      174.71
+     ],
+     [
+      57.36,
+      174.71
+     ],
+     [
+      57.38,
+      174.71
+     ],
+     [
+      58.28,
+      174.71
+     ],
+     [
+      58.29,
+      174.71
+     ],
+     [
+      58.29,
+      174.71
+     ],
+     [
+      58.3,
+      174.7
+     ],
+     [
+      58.31,
+      174.69
+     ],
+     [
+      58.33,
+      174.69
+     ],
+     [
+      58.35,
+      174.68
+     ],
+     [
+      58.36,
+      174.68
+     ],
+     [
+      58.38,
+      174.68
+     ],
+     [
+      59.28,
+      174.68
+     ],
+     [
+      59.29,
+      174.68
+     ],
+     [
+      59.29,
+      174.68
+     ],
+     [
+      59.29,
+      173.26
+     ],
+     [
+      59.29,
+      173.26
+     ],
+     [
+      59.28,
+      173.26
+     ],
+     [
+      58.41,
+      173.26
+     ],
+     [
+      58.39,
+      173.26
+     ],
+     [
+      58.38,
+      173.26
+     ],
+     [
+      58.37,
+      173.25
+     ],
+     [
+      58.35,
+      173.25
+     ],
+     [
+      58.34,
+      173.24
+     ],
+     [
+      58.33,
+      173.23
+     ],
+     [
+      58.31,
+      173.23
+     ],
+     [
+      58.3,
+      173.22
+     ],
+     [
+      58.29,
+      173.2
+     ],
+     [
+      58.28,
+      173.19
+     ],
+     [
+      58.28,
+      173.18
+     ],
+     [
+      58.27,
+      173.17
+     ],
+     [
+      58.27,
+      173.15
+     ],
+     [
+      58.26,
+      173.14
+     ],
+     [
+      58.26,
+      173.12
+     ],
+     [
+      58.26,
+      173.11
+     ],
+     [
+      58.26,
+      172.29
+     ],
+     [
+      58.26,
+      172.29
+     ],
+     [
+      58.26,
+      172.29
+     ],
+     [
+      58.25,
+      172.28
+     ],
+     [
+      58.24,
+      172.27
+     ],
+     [
+      58.24,
+      172.25
+     ],
+     [
+      58.24,
+      172.24
+     ],
+     [
+      58.23,
+      172.23
+     ],
+     [
+      58.23,
+      172.21
+     ],
+     [
+      58.23,
+      172.2
+     ],
+     [
+      58.23,
+      171.29
+     ],
+     [
+      58.23,
+      171.29
+     ],
+     [
+      58.23,
+      171.29
+     ],
+     [
+      57.35,
+      171.29
+     ],
+     [
+      57.34,
+      171.29
+     ],
+     [
+      57.32,
+      171.29
+     ],
+     [
+      57.31,
+      171.28
+     ],
+     [
+      57.3,
+      171.28
+     ],
+     [
+      57.28,
+      171.27
+     ],
+     [
+      57.27,
+      171.27
+     ],
+     [
+      57.26,
+      171.26
+     ],
+     [
+      57.25,
+      171.25
+     ],
+     [
+      57.24,
+      171.24
+     ],
+     [
+      57.23,
+      171.22
+     ],
+     [
+      57.22,
+      171.21
+     ],
+     [
+      57.21,
+      171.2
+     ],
+     [
+      57.21,
+      171.18
+     ],
+     [
+      57.21,
+      171.17
+     ],
+     [
+      57.2,
+      171.16
+     ],
+     [
+      57.2,
+      171.14
+     ],
+     [
+      57.2,
+      170.32
+     ],
+     [
+      57.2,
+      170.32
+     ],
+     [
+      57.2,
+      170.32
+     ],
+     [
+      57.19,
+      170.31
+     ],
+     [
+      57.19,
+      170.29
+     ],
+     [
+      57.18,
+      170.28
+     ],
+     [
+      57.18,
+      170.26
+     ],
+     [
+      57.17,
+      170.25
+     ],
+     [
+      57.17,
+      170.23
+     ],
+     [
+      57.17,
+      169.33
+     ],
+     [
+      57.17,
+      169.32
+     ],
+     [
+      57.17,
+      169.32
+     ],
+     [
+      56.3,
+      169.32
+     ],
+     [
+      56.28,
+      169.32
+     ],
+     [
+      56.27,
+      169.32
+     ],
+     [
+      56.25,
+      169.32
+     ],
+     [
+      56.24,
+      169.31
+     ],
+     [
+      56.23,
+      169.3
+     ],
+     [
+      56.21,
+      169.3
+     ],
+     [
+      56.2,
+      169.29
+     ],
+     [
+      56.19,
+      169.28
+     ],
+     [
+      56.18,
+      169.27
+     ],
+     [
+      56.17,
+      169.26
+     ],
+     [
+      56.16,
+      169.24
+     ],
+     [
+      56.16,
+      169.23
+     ],
+     [
+      56.15,
+      169.22
+     ],
+     [
+      56.15,
+      169.2
+     ],
+     [
+      56.15,
+      169.19
+     ],
+     [
+      56.15,
+      169.17
+     ],
+     [
+      56.15,
+      168.36
+     ],
+     [
+      56.15,
+      168.35
+     ],
+     [
+      56.15,
+      168.35
+     ],
+     [
+      56.14,
+      168.34
+     ],
+     [
+      56.13,
+      168.33
+     ],
+     [
+      56.13,
+      168.32
+     ],
+     [
+      56.12,
+      168.3
+     ],
+     [
+      56.12,
+      168.29
+     ],
+     [
+      56.12,
+      168.28
+     ],
+     [
+      56.12,
+      168.26
+     ],
+     [
+      56.12,
+      167.36
+     ],
+     [
+      56.12,
+      167.35
+     ],
+     [
+      56.12,
+      167.35
+     ],
+     [
+      56.11,
+      167.34
+     ],
+     [
+      56.1,
+      167.33
+     ],
+     [
+      56.1,
+      167.32
+     ],
+     [
+      56.09,
+      167.3
+     ],
+     [
+      56.09,
+      167.29
+     ],
+     [
+      56.09,
+      167.28
+     ],
+     [
+      56.09,
+      167.26
+     ],
+     [
+      56.09,
+      166.36
+     ],
+     [
+      56.09,
+      166.35
+     ],
+     [
+      56.08,
+      166.35
+     ],
+     [
+      55.21,
+      166.35
+     ],
+     [
+      55.2,
+      166.35
+     ],
+     [
+      55.18,
+      166.35
+     ],
+     [
+      55.17,
+      166.35
+     ],
+     [
+      55.15,
+      166.34
+     ],
+     [
+      55.14,
+      166.34
+     ],
+     [
+      55.13,
+      166.33
+     ],
+     [
+      55.12,
+      166.32
+     ],
+     [
+      55.11,
+      166.31
+     ],
+     [
+      55.1,
+      166.3
+     ],
+     [
+      55.09,
+      166.29
+     ],
+     [
+      55.08,
+      166.27
+     ],
+     [
+      55.07,
+      166.26
+     ],
+     [
+      55.07,
+      166.25
+     ],
+     [
+      55.06,
+      166.23
+     ],
+     [
+      55.06,
+      166.22
+     ],
+     [
+      55.06,
+      166.2
+     ],
+     [
+      55.06,
+      165.39
+     ],
+     [
+      55.06,
+      165.38
+     ],
+     [
+      55.06,
+      165.38
+     ],
+     [
+      55.05,
+      165.37
+     ],
+     [
+      55.05,
+      165.36
+     ],
+     [
+      55.04,
+      165.35
+     ],
+     [
+      55.04,
+      165.34
+     ],
+     [
+      55.04,
+      165.32
+     ],
+     [
+      55.03,
+      165.31
+     ],
+     [
+      55.03,
+      165.29
+     ],
+     [
+      55.03,
+      164.39
+     ],
+     [
+      55.03,
+      164.38
+     ],
+     [
+      55.03,
+      164.38
+     ],
+     [
+      54.16,
+      164.38
+     ],
+     [
+      54.14,
+      164.38
+     ],
+     [
+      54.13,
+      164.38
+     ],
+     [
+      54.11,
+      164.38
+     ],
+     [
+      54.1,
+      164.37
+     ],
+     [
+      54.09,
+      164.37
+     ],
+     [
+      54.07,
+      164.36
+     ],
+     [
+      54.06,
+      164.35
+     ],
+     [
+      54.05,
+      164.34
+     ],
+     [
+      54.04,
+      164.33
+     ],
+     [
+      54.03,
+      164.32
+     ],
+     [
+      54.02,
+      164.31
+     ],
+     [
+      54.02,
+      164.29
+     ],
+     [
+      54.01,
+      164.28
+     ],
+     [
+      54.01,
+      164.26
+     ],
+     [
+      54.01,
+      164.25
+     ],
+     [
+      54.01,
+      164.23
+     ],
+     [
+      54.01,
+      163.42
+     ],
+     [
+      54.01,
+      163.41
+     ],
+     [
+      54.01,
+      163.41
+     ],
+     [
+      54.0,
+      163.4
+     ],
+     [
+      53.99,
+      163.39
+     ],
+     [
+      53.99,
+      163.38
+     ],
+     [
+      53.98,
+      163.37
+     ],
+     [
+      53.98,
+      163.35
+     ],
+     [
+      53.98,
+      163.34
+     ],
+     [
+      53.98,
+      163.33
+     ],
+     [
+      53.98,
+      162.42
+     ],
+     [
+      53.98,
+      162.42
+     ],
+     [
+      53.98,
+      162.41
+     ],
+     [
+      53.97,
+      162.4
+     ],
+     [
+      53.96,
+      162.39
+     ],
+     [
+      53.96,
+      162.37
+     ],
+     [
+      53.95,
+      162.36
+     ],
+     [
+      53.95,
+      162.34
+     ],
+     [
+      53.95,
+      162.33
+     ],
+     [
+      53.95,
+      161.42
+     ],
+     [
+      53.95,
+      161.42
+     ],
+     [
+      53.94,
+      161.42
+     ],
+     [
+      53.07,
+      161.42
+     ],
+     [
+      53.06,
+      161.42
+     ],
+     [
+      53.04,
+      161.41
+     ],
+     [
+      53.03,
+      161.41
+     ],
+     [
+      53.01,
+      161.4
+     ],
+     [
+      53.0,
+      161.4
+     ],
+     [
+      52.99,
+      161.39
+     ],
+     [
+      52.98,
+      161.38
+     ],
+     [
+      52.97,
+      161.37
+     ],
+     [
+      52.96,
+      161.36
+     ],
+     [
+      52.95,
+      161.35
+     ],
+     [
+      52.94,
+      161.34
+     ],
+     [
+      52.93,
+      161.32
+     ],
+     [
+      52.93,
+      161.31
+     ],
+     [
+      52.92,
+      161.3
+     ],
+     [
+      52.92,
+      161.28
+     ],
+     [
+      52.92,
+      161.27
+     ],
+     [
+      52.92,
+      160.45
+     ],
+     [
+      52.92,
+      160.45
+     ],
+     [
+      52.92,
+      160.45
+     ],
+     [
+      52.04,
+      160.45
+     ],
+     [
+      52.03,
+      160.45
+     ],
+     [
+      52.02,
+      160.44
+     ],
+     [
+      52.0,
+      160.44
+     ],
+     [
+      51.99,
+      160.43
+     ],
+     [
+      51.97,
+      160.43
+     ],
+     [
+      51.96,
+      160.42
+     ],
+     [
+      51.95,
+      160.41
+     ],
+     [
+      51.94,
+      160.4
+     ],
+     [
+      51.93,
+      160.39
+     ],
+     [
+      51.92,
+      160.38
+     ],
+     [
+      51.91,
+      160.37
+     ],
+     [
+      51.91,
+      160.35
+     ],
+     [
+      51.9,
+      160.34
+     ],
+     [
+      51.9,
+      160.33
+     ],
+     [
+      51.9,
+      160.31
+     ],
+     [
+      51.89,
+      160.3
+     ],
+     [
+      51.89,
+      159.48
+     ],
+     [
+      51.89,
+      159.48
+     ],
+     [
+      51.89,
+      159.48
+     ],
+     [
+      51.89,
+      159.47
+     ],
+     [
+      51.88,
+      159.45
+     ],
+     [
+      51.88,
+      159.44
+     ],
+     [
+      51.87,
+      159.43
+     ],
+     [
+      51.87,
+      159.42
+     ],
+     [
+      51.87,
+      159.4
+     ],
+     [
+      51.87,
+      159.39
+     ],
+     [
+      51.87,
+      158.48
+     ],
+     [
+      51.87,
+      158.48
+     ],
+     [
+      51.86,
+      158.48
+     ],
+     [
+      50.45,
+      158.48
+     ],
+     [
+      50.45,
+      158.48
+     ],
+     [
+      50.45,
+      158.48
+     ],
+     [
+      50.45,
+      159.36
+     ],
+     [
+      50.44,
+      159.37
+     ],
+     [
+      50.44,
+      159.39
+     ],
+     [
+      50.44,
+      159.4
+     ],
+     [
+      50.43,
+      159.41
+     ],
+     [
+      50.43,
+      159.43
+     ],
+     [
+      50.42,
+      159.44
+     ],
+     [
+      50.41,
+      159.45
+     ],
+     [
+      50.4,
+      159.46
+     ],
+     [
+      50.39,
+      159.47
+     ],
+     [
+      50.38,
+      159.48
+     ],
+     [
+      50.37,
+      159.49
+     ],
+     [
+      50.35,
+      159.49
+     ],
+     [
+      50.34,
+      159.5
+     ],
+     [
+      50.32,
+      159.5
+     ],
+     [
+      50.31,
+      159.51
+     ],
+     [
+      50.3,
+      159.51
+     ],
+     [
+      49.48,
+      159.51
+     ],
+     [
+      49.48,
+      159.51
+     ],
+     [
+      49.48,
+      159.51
+     ],
+     [
+      49.46,
+      159.51
+     ],
+     [
+      49.45,
+      159.52
+     ],
+     [
+      49.44,
+      159.53
+     ],
+     [
+      49.42,
+      159.53
+     ],
+     [
+      49.4,
+      159.53
+     ],
+     [
+      49.39,
+      159.54
+     ],
+     [
+      48.48,
+      159.54
+     ],
+     [
+      48.48,
+      159.54
+     ],
+     [
+      48.48,
+      159.54
+     ],
+     [
+      48.48,
+      160.41
+     ],
+     [
+      48.48,
+      160.43
+     ],
+     [
+      48.48,
+      160.44
+     ],
+     [
+      48.47,
+      160.46
+     ],
+     [
+      48.47,
+      160.47
+     ],
+     [
+      48.46,
+      160.48
+     ],
+     [
+      48.45,
+      160.5
+     ],
+     [
+      48.45,
+      160.51
+     ],
+     [
+      48.44,
+      160.52
+     ],
+     [
+      48.42,
+      160.53
+     ],
+     [
+      48.41,
+      160.54
+     ],
+     [
+      48.4,
+      160.55
+     ],
+     [
+      48.39,
+      160.55
+     ],
+     [
+      48.37,
+      160.56
+     ],
+     [
+      48.36,
+      160.56
+     ],
+     [
+      48.34,
+      160.56
+     ],
+     [
+      48.33,
+      160.56
+     ],
+     [
+      47.52,
+      160.56
+     ],
+     [
+      47.51,
+      160.56
+     ],
+     [
+      47.51,
+      160.56
+     ],
+     [
+      47.5,
+      160.57
+     ],
+     [
+      47.48,
+      160.58
+     ],
+     [
+      47.47,
+      160.59
+     ],
+     [
+      47.45,
+      160.59
+     ],
+     [
+      47.44,
+      160.59
+     ],
+     [
+      47.42,
+      160.59
+     ],
+     [
+      46.52,
+      160.59
+     ],
+     [
+      46.51,
+      160.59
+     ],
+     [
+      46.51,
+      160.59
+     ],
+     [
+      46.5,
+      160.6
+     ],
+     [
+      46.49,
+      160.61
+     ],
+     [
+      46.47,
+      160.61
+     ],
+     [
+      46.46,
+      160.62
+     ],
+     [
+      46.44,
+      160.62
+     ],
+     [
+      46.43,
+      160.62
+     ],
+     [
+      45.52,
+      160.62
+     ],
+     [
+      45.52,
+      160.62
+     ],
+     [
+      45.52,
+      160.63
+     ],
+     [
+      45.52,
+      161.5
+     ],
+     [
+      45.52,
+      161.52
+     ],
+     [
+      45.51,
+      161.53
+     ],
+     [
+      45.51,
+      161.54
+     ],
+     [
+      45.51,
+      161.56
+     ],
+     [
+      45.5,
+      161.57
+     ],
+     [
+      45.49,
+      161.58
+     ],
+     [
+      45.48,
+      161.6
+     ],
+     [
+      45.47,
+      161.61
+     ],
+     [
+      45.46,
+      161.62
+     ],
+     [
+      45.45,
+      161.63
+     ],
+     [
+      45.44,
+      161.63
+     ],
+     [
+      45.42,
+      161.64
+     ],
+     [
+      45.41,
+      161.64
+     ],
+     [
+      45.4,
+      161.65
+     ],
+     [
+      45.38,
+      161.65
+     ],
+     [
+      45.37,
+      161.65
+     ],
+     [
+      44.55,
+      161.65
+     ],
+     [
+      44.55,
+      161.65
+     ],
+     [
+      44.55,
+      161.65
+     ],
+     [
+      44.54,
+      161.66
+     ],
+     [
+      44.52,
+      161.67
+     ],
+     [
+      44.51,
+      161.67
+     ],
+     [
+      44.49,
+      161.68
+     ],
+     [
+      44.48,
+      161.68
+     ],
+     [
+      44.46,
+      161.68
+     ],
+     [
+      43.55,
+      161.68
+     ],
+     [
+      43.55,
+      161.68
+     ],
+     [
+      43.55,
+      161.68
+     ],
+     [
+      43.55,
+      163.1
+     ],
+     [
+      43.55,
+      163.1
+     ]
+    ]
+   }
+  ],
+  "vegger": [
+   {
+    "a": [
+     43.48,
+     162.66
+    ],
+    "b": [
+     46.16,
+     165.91
+    ],
+    "L": 4.21,
+    "retn": 310,
+    "mot": "NV",
+    "punkter": 6,
+    "maalt": 0,
+    "tak_fortsetter": 6,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 0.42,
+     "min": 0.24,
+     "maks": 0.6,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 51.7
+   },
+   {
+    "a": [
+     46.16,
+     165.91
+    ],
+    "b": [
+     50.03,
+     163.83
+    ],
+    "L": 4.39,
+    "retn": 28,
+    "mot": "NØ",
+    "punkter": 6,
+    "maalt": 6,
+    "tak_fortsetter": 0,
+    "d_dom": 0.42,
+    "D0": 0.61,
+    "d": -0.19,
+    "n": [
+     0.4734,
+     0.8808
+    ],
+    "spredning": 0.15,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.57,
+     "min": 0.53,
+     "maks": 0.59,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.61,
+     "median": 0.72,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 22.3
+   },
+   {
+    "a": [
+     50.03,
+     163.83
+    ],
+    "b": [
+     53.6,
+     172.33
+    ],
+    "L": 9.22,
+    "retn": 293,
+    "mot": "NV",
+    "punkter": 16,
+    "maalt": 11,
+    "tak_fortsetter": 5,
+    "d_dom": 0.72,
+    "D0": 0.17,
+    "d": 0.54,
+    "n": [
+     -0.922,
+     0.3872
+    ],
+    "spredning": 2.28,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.48,
+     "min": 0.43,
+     "maks": 0.59,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.3,
+     "median": 0.89,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 45.5
+   },
+   {
+    "a": [
+     53.6,
+     172.33
+    ],
+    "b": [
+     51.65,
+     173.0
+    ],
+    "L": 2.06,
+    "retn": 199,
+    "mot": "S",
+    "punkter": 2,
+    "maalt": 0,
+    "tak_fortsetter": 2,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 0.45,
+     "min": 0.43,
+     "maks": 0.47,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 39.2
+   },
+   {
+    "a": [
+     51.65,
+     173.0
+    ],
+    "b": [
+     53.1,
+     176.28
+    ],
+    "L": 3.59,
+    "retn": 294,
+    "mot": "NV",
+    "punkter": 5,
+    "maalt": 0,
+    "tak_fortsetter": 5,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 0.74,
+     "min": 0.6,
+     "maks": 0.85,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 45.8
+   },
+   {
+    "a": [
+     53.1,
+     176.28
+    ],
+    "b": [
+     58.94,
+     174.15
+    ],
+    "L": 6.22,
+    "retn": 20,
+    "mot": "N",
+    "punkter": 10,
+    "maalt": 10,
+    "tak_fortsetter": 0,
+    "d_dom": 0.53,
+    "D0": 0.6,
+    "d": -0.07,
+    "n": [
+     0.3426,
+     0.9395
+    ],
+    "spredning": 0.9,
+    "status": "stemmer",
+    "bakke": {
+     "median": -0.65,
+     "min": -0.89,
+     "maks": -0.29,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.25,
+     "median": 1.05,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 52.4
+   },
+   {
+    "a": [
+     58.94,
+     174.15
+    ],
+    "b": [
+     51.23,
+     158.5
+    ],
+    "L": 17.45,
+    "retn": 116,
+    "mot": "SØ",
+    "punkter": 32,
+    "maalt": 32,
+    "tak_fortsetter": 0,
+    "d_dom": 0.04,
+    "D0": 0.23,
+    "d": -0.19,
+    "n": [
+     0.897,
+     -0.4419
+    ],
+    "spredning": 0.24,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.46,
+     "min": 0.04,
+     "maks": 0.54,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.23,
+     "median": 0.66,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 93.9
+   },
+   {
+    "a": [
+     51.23,
+     158.5
+    ],
+    "b": [
+     43.48,
+     162.66
+    ],
+    "L": 8.8,
+    "retn": 208,
+    "mot": "SV",
+    "punkter": 15,
+    "maalt": 15,
+    "tak_fortsetter": 0,
+    "d_dom": -0.17,
+    "D0": -0.19,
+    "d": 0.02,
+    "n": [
+     -0.4729,
+     -0.8811
+    ],
+    "spredning": 0.27,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.22,
+     "min": 0.01,
+     "maks": 0.37,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.52,
+     "median": 0.85,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 9.3
+   }
+  ],
+  "terreng": {
+   "min": -0.65,
+   "maks": 0.74,
+   "spenn": 1.39,
+   "kilde": "dtm2015",
+   "merknad": "kartets bakke er DTM (data/bakke.json, 2 m), og src/07 regner bakken foran hver lest fasade fra den; tallene per vegg er DTM 1 m 0,5–2 m ut"
+  },
+  "forslag": {
+   "deler": [],
+   "kan_ikke": []
+  },
+  "fot": {
+   "kart": 0.04,
+   "hvordan": "laveste kartbakke langs veggen nærmest en vei (innenfor 20 m)",
+   "dtm_vegg": {
+    "median": 0.46,
+    "min": -0.53,
+    "maks": 0.71
+   },
+   "kilde": "dtm2015 (veggene), data/bakke.json (kartet)"
+  },
+  "flytt_tilpasning": {
+   "dx": -0.35,
+   "dy": 0.08,
+   "lengde": 0.36,
+   "rest_rms": 0.13,
+   "vegger": 5
+  },
+  "kalibrering": {
+   "D0": 0.21,
+   "sx": 0.19,
+   "sy": 0.35,
+   "rest_p25": -0.26,
+   "rest_p75": 0.21,
+   "n": 288,
+   "hus": 103,
+   "grunn": "kanten i DOM mot veggen på godkjente husark (frie vegger ≥ 4 m, spredning < 0,6 m): d = D0 + sx·sin(retn) + sy·cos(retn) (minste kvadrater). D0 = takutstikk + 1 m-uskarphet; (sx, sy) = DOM 2015 forskjøvet mot modellen (m mot Ø, N)"
+  },
+  "verktoy": "omriss_dom 1 (PAG-1970)",
+  "kilder": {
+   "dom2015": "rapport/hoyder/kilder/dom1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "dtm2015": "rapport/hoyder/kilder/dtm1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "ortofoto2024": "kilder/ortofoto-2024 (kontroll: orto_kant)"
+  }
+ }
+}

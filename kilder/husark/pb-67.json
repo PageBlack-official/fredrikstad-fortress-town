@@ -1,0 +1,378 @@
+{
+ "id": "pb-67",
+ "navn": "Rådhusets lave nordfløy (Rådhusgaten/Kasernegaten), grønn plankevegg med flatt tak og glasset takoppbygg",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "grunn": "OMRISS 2 (PAG-1893): delt med deler[]: den grønne plankeveggen er et eget objekt (type mur, 3,8 m, 100/98/72) som står 0,7 m foran omrisset langs Rådhusgaten, 23,9 m fra SV-hjørnet til hjørnet mot Kasernegaten, og videre 17,5 m langs Kasernegaten til Kasernegaten 51. Plankeveggen er hageveggen rundt rådhushagen, ikke fløyens egen vegg; derfor var langveggen halvparten så bred i modellen, og «kortveggen» i k1a var hageveggen langs Kasernegaten. hus.fot satt 1,5 (gata ved kameraene 1,4–1,55; gatefoten 2,0–2,1 ga en mur som sto 0,6–0,8 m for høyt). Ark omriss2 1-v3h (plankeveggen fyller bildet, toppen står der fotoet har den), 3-k1a (veggen langs Kasernegaten fyller bildet), 2-k1b (hjørnet, delvis bak et modelltre), 4-k0a og 5-skraa. Forslag true. Usikkert: hjørnet mot Kasernegaten er satt etter linjene (kameraposisjonene i parken er 3–5 m feil), og to modelltrær (45,4/-47,6 og 38,1/-55,6, data/traer.json) står 1,4–1,9 m utenfor veggen, mens k1b og v3h viser stammene inne i hagen. Ikke tegnet: glasstaket, døra i hageveggen ved Kasernegaten 51 (k2b; mur-del har ingen åpninger).; hjørnet mot Kasernegaten (45,45/−49,04) er [GJETTET] etter linjene, ikke målt + Fable mottak 25.11 23:40: ark 1 lest | Langveggen mot Rådhusgaten (k0a mai 2024, 6,8 m, 2°): grønn plankevegg uten åpninger stemmer i farge og innhold, men modellen tegner veggen bare ca. halvparten så bred som fotoet fra samme ståsted (kameraet står under 8 m fra veggen, og plankeveggen står 0,5–1 m foran omrisset). Kortveggen mot Kasernegaten (k1a, 16 m etter Googles posisjon): plankeveggen fyller hele bildet og må stå mye nærmere kameraet enn omrisset; i modellen står den som en lav boks bak trærne (trærne tatt ut i arket). Glasstaket med hvite sprosser (skråfoto 2024 Ø/V) kan ikke tegnes. Takform satt til flatt med mønet = takfoten 3,6.",
+  "gjelder": "PAG-1884 (GODKJENN 8), Studio 25.11.2026. Tidligere: PAG-1755 (HUS 15): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: plankeveggen står 0,5–1 m foran omrisset, og omrisset er ikke flyttet; ingen elementer er målt på veggene.",
+  "dato": "2026-11-25"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3c, v3k2, v2, v2k, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "veggen mot NV (Rådhusgaten), mai 2024, 8°, 7,1 m: grønnmalt stående plankevegg med beslått topp, ingen åpninger på hele lengden; bak og over den rådhusets grå pussvegg. Rutenettets fot ligger 0,6 m over veggfoten: plankeveggen står nærmere gata enn omrisset",
+   "pano": "IijLCo-2I6Mcx5Y6B4y2pA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (8° fra normalen, 7,1 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme vegg, nov. 2020, 19°: samme plankevegg, uten åpninger",
+   "pano": "W8iLStVPUnKpq9iSh77xwQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (19° fra normalen, 6,3 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme vegg, apr. 2010 (kalkylens valg): samme plankevegg; hvit presenning på rådhusveggen over",
+   "pano": "gjd6flGJkQOnwnabtgFN8A",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (0° fra normalen, 6,3 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "veggen mot NØ, aug. 2010, 48°, 9,0 m: samme grønne plankevegg, ingen åpninger",
+   "pano": "LA-fCaGXJM--R3Ol_1Mjpg",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste (48° fra normalen, 9,0 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "hjørnet mot Kasernegaten, nov. 2020 (kalkylens valg): plankeveggen svinger rundt hjørnet; et rødt innkjøring-forbudt-skilt på veggen; ingen dør eller vindu",
+   "pano": "08Kt-yTVO3qoNhQRnajMNA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (5° fra normalen, 17,7 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "fra Kasernegaten 47, nov. 2020, 58 m: for langt unna, ikke brukt",
+   "pano": "ZK48QlFlmgnqi3J5YZZkRA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (6° fra normalen, 58,5 m)"
+  }
+ ],
+ "maalt_mot": "v3 og v3c: veggfoten og toppen av plankeveggen. Planet står nærmere enn omrisset (foten leses z −0,63 og −1,27), så høyden er skalert med kameraøyet 2,5 m: (z − 2,5)·2,5/(2,5 − z_fot) gir 3,9 (v3) og 3,5 (v3c).",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal14",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 1.91 m, p90 3.1 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt -0.1 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; rest 1.2 m; 57 % av pikslene under 2 m (gårdsrom, feil omriss eller revet); kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   100,
+   98,
+   72
+  ],
+  "vegg_merknad": "olivengrønn malt plankevegg: v3 mai 2024 96/96/71 og 102/99/73 (sol og skygge), v3c nov. 2020 95/90/65, v2k 80/78/62; lysnet litt for overskyet",
+  "listverk": [
+   100,
+   98,
+   72
+  ],
+  "listverk_merknad": "ingen karmer; beslaget på toppen er i veggfargen",
+  "tak": [
+   125,
+   128,
+   126
+  ],
+  "tak_merknad": "grå takflate med lyse rammer (glass- eller platefelt i et takoppbygg), ortofoto 2024 125/128/126; skråfoto 2024 Ø og V viser feltene med hvite sprosser",
+  "takfot": 3.6,
+  "takfot_merknad": "plankeveggens topp 3,5–3,9 m over foten (v3, v3c, skalert); DOM p90 3,1 (sikkerhet lav)",
+  "mone": 3.6,
+  "takform": {
+   "form": "flatt"
+  },
+  "mone_merknad": "flatt tak: mønet = takfoten (3,6). DOM-profilet ga 2,9 under takfoten (lav sikkerhet, 57 % av pikslene under 2 m), så det er ikke brukt",
+  "fot": 1.5,
+  "fot_merknad": "OMRISS 2 (PAG-1893): gatefoten (kartets høyeste bakke langs kantene mot gata) er 2,0–2,1, men gata der kameraene står er 1,4–1,55 (data/bakke.json ved v3h, k0a, k1a, k1b), og fotoene viser plankeveggens fot i gatas høyde (v3h: toppen 13,8° over og foten 24,5° under horisonten). Satt 1,5 så plankeveggen (deler[], står på hovedkroppens fot) står på gata"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langvegg",
+   "vender": "NV, mot Rådhusgaten",
+   "venstre": [
+    38.31,
+    -59.56
+   ],
+   "hoyre": [
+    31.53,
+    -68.44
+   ],
+   "bilde": "v3",
+   "elementer": []
+  },
+  {
+   "navn": "kortvegg",
+   "vender": "NØ, mot Kasernegaten",
+   "venstre": [
+    44.26,
+    -62.32
+   ],
+   "hoyre": [
+    38.31,
+    -59.56
+   ],
+   "bilde": "v2",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024, v3c nov. 2020, v2k nov. 2020",
+  "listverk": "Street View v3 (ingen karmer)",
+  "tak": "ortofoto 2024 og skråfoto 2024 (Ø, V)",
+  "takfot": "Street View v3 og v3c, skalert mot kameraøyet; DOM p90 3,1",
+  "takform": "flatt",
+  "vinduer_dorer": "ingen åpninger mot gatene (v3, v3c, v3k2, v2, v2k)",
+  "mone": "= takfoten (flatt tak), GODKJENN 8",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (møne − takfot 1.0 m (flatt tak eller støy)). Dokumentet: flatt (husarket: flatt tak med takoppbygg (merknad i kilder/bygg-merknader.json, ortofoto og skråfoto 2024))",
+  "takform_merknad": "flatt tak med glasset takoppbygg: ortofoto og skråfoto 2024 (Ø, V); plankeveggen er høyere enn takflaten, så taket ses ikke fra gata (k0a, k1a mai 2024). Satt i hus.takform i GODKJENN 8 (PAG-1884); før sto mønet 2,9 under takfoten 3,6"
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "glasset takoppbygg (lysåpning) med hvite sprosser",
+   "hvorfor": "kartet tegner flatt tak uten oppbygg"
+  },
+  {
+   "hva": "to modelltrær (45,4/-47,6 og 38,1/-55,6) står 1,4–1,9 m utenfor plankeveggen; k1b og v3h viser stammene inne i hagen",
+   "hvorfor": "trærne står i data/traer.json (ikke husark); hjørnet kan også stå 1–2 m for langt inn"
+  },
+  {
+   "hva": "døra i plankeveggen ved Kasernegaten 51 (k2b mai 2024)",
+   "hvorfor": "en del av typen mur har ingen åpninger"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-67/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 2.9,
+   "takfot": 1.9,
+   "grunn": "møne − takfot 1.0 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "NØ",
+   "lengde": 6.6,
+   "beste": {
+    "pano": "08Kt-yTVO3qoNhQRnajMNA",
+    "dato": "11.2020",
+    "vinkel": 5,
+    "avstand": 17.7,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 11.2,
+   "beste": {
+    "pano": "ZK48QlFlmgnqi3J5YZZkRA",
+    "dato": "11.2020",
+    "vinkel": 6,
+    "avstand": 58.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: rådhuset: kommunekartets omriss tar med den lave fløyen mot nord (flatt tak med takoppbygg i ortofoto 2019/2024; DOM−DTM 1–4 m både i",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2019/2024 + DOM−DTM 2015 og i dag (30.10, natt/manglende): rådhusets lave nordfløy har flatt tak med tak",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2019/2024 + DOM−DTM 2015 og i dag (30.10, natt/manglende): rådhusets lave nordfløy har flatt tak med tak",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal14 = Street View aug. 2010 (gul tegl) (arvet ved husdeling etter tegningen: rådhuset: kom)",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»): takfargen fra husdelingen (tegningen) beholdes: ortofot",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-67",
+   "p": [
+    [
+     31.53,
+     -68.44
+    ],
+    [
+     37.33,
+     -72.1
+    ],
+    [
+     41.42,
+     -66.91
+    ],
+    [
+     44.26,
+     -62.32
+    ],
+    [
+     38.31,
+     -59.56
+    ]
+   ],
+   "h": 3.0,
+   "r": [
+    38.1,
+    -65.54,
+    12.59,
+    6.93,
+    52.6
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     38.1,
+     -65.54,
+     12.59,
+     6.93,
+     52.6
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    221,
+    173,
+    132
+   ],
+   "type": "yes",
+   "cov": 0.85,
+   "gml": 1,
+   "taks": null,
+   "veggs": [
+    190,
+    130,
+    84
+   ],
+   "tegnet_h": 17.2,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "farge_kilde": "vegg: kvartaltegningen Kvartal14 (lys side, IoU 0.72); tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "takform": "flatt",
+   "th": 0.0,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal14 = Street View aug. 2010 (gul tegl)",
+   "vegg_aar": 2015,
+   "dor_farge": "#c0282a",
+   "karm_farge": "#9a2a2e",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [],
+   "piper": [],
+   "fasade_fra": "bnr-193972012",
+   "tak2": null,
+   "gavl2": null,
+   "sk": null,
+   "flatt": true
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "møne − takfot 1.0 m (flatt tak eller støy)",
+  "mone": 2.9,
+  "takfot": 1.9,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "deler": [
+  {
+   "navn": "den grønne plankeveggen rundt rådhushagen (langs Rådhusgaten foran fløyen og rundt hjørnet langs Kasernegaten)",
+   "type": "mur",
+   "omriss": [
+    [
+     30.97,
+     -68.02
+    ],
+    [
+     45.45,
+     -49.04
+    ],
+    [
+     61.7,
+     -55.6
+    ],
+    [
+     61.63,
+     -55.79
+    ],
+    [
+     45.52,
+     -49.28
+    ],
+    [
+     31.13,
+     -68.14
+    ]
+   ],
+   "takfot": 3.8,
+   "vegg": [
+    100,
+    98,
+    72
+   ],
+   "felt_kilder": {
+    "omriss": "linja langs Rådhusgaten: 0,7 m foran omrissets langvegg (38,31/-59,56–31,53/-68,44), fra SV-hjørnet (der nabohuset begynner) 23,9 m mot NØ til hjørnet mot Kasernegaten; v3/v3c (rutenettets fot 0,6 m over veggfoten) og k0a/v3h mai 2024 (plankeveggen går langt forbi fløyens NØ-hjørne, langs hele hagen). Linja langs Kasernegaten: i flukt med gatefasaden til bnr-193867847 (hjørnet 61,7/-55,6, retning 112°), 17,5 m til hjørnet 45,45/-49,04 (skjæringspunktet); k1b mai 2024 viser hjørnestolpen og at veggen svinger rundt hjørnet, k2a/k2b at den går videre til døra i Kasernegaten 51. Tykkelse 0,2 m (ikke målt). Kameraposisjonene i parken er unøyaktige (k1b ligger 3–5 m feil), så hjørnet er satt etter linjene, ikke etter kameraene",
+    "takfot": "v3h mai 2024 (fov 60, øye 2,5 m): toppen 13,8° over og foten 24,5° under horisonten, 3,8 m; k1a 3,8; arkets egen lesning v3/v3c 3,5–3,9 (skalert)",
+    "vegg": "olivengrønn malt stående plankevegg: v3h mai 2024 102/100/73 (halvskygge), k1a 99/96/77; samme farge som arkets vegg",
+    "vegger": "sett: utsiden mot Rådhusgaten (307°) og Kasernegaten (22°) i v3h/k1a mai 2024, blank plankevegg uten åpninger. Ikke sett: innsiden mot hagen og fløyen (127°, 23,7 m og 202°, 17,4 m; ca. 41 m). Ingen kilde viser den siden; den står blank i kartet og er ukjent, ikke feil.",
+    "hjorne_kasernegaten": "[GJETTET] 45,45/−49,04 er skjæringspunktet mellom linja langs Rådhusgaten og linja langs Kasernegaten; kameraene i parken ligger 3–5 m feil, så hjørnet er ikke målt"
+   }
+  }
+ ]
+}

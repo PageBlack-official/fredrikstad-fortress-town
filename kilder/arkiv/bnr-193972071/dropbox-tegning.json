@@ -1,0 +1,48 @@
+{
+ "tegning": "Kvartal14",
+ "tegning_fil": "00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal14.ai (tif 2316 px, EXIF 2015-06-24)",
+ "registrering": "lokal 3D-affin modell→tegning fra repoets egne tegningsvegger i kilder/fasade-tegning/Kvartal14.json (elementenes pt × 300/72), avvik median 8–16 px; omrissene for 971229, 972071 og 308102 (bygget med lanterne) treffer de tegnede kassene",
+ "utsnitt": "syn/f4-v-bnr-193972071.jpg",
+ "blokk": "BH",
+ "i_tegning": true,
+ "sikkerhet": "høy",
+ "identitet": "repoets kobling (Kvartal14 SV vegg 4, 2 elementer) og min registrering peker på samme kasse: lav kasse med to små vinduer mot SV, inntil bygget med lanterne",
+ "sett_i_tegning": [
+  "SV-vegg",
+  "tak"
+ ],
+ "takform": {
+  "verdi": "flatt eller lavt pult (toppflaten tegnet som parallellogram, fall ikke tegnet)",
+  "motsier_arket": false
+ },
+ "vegger": [
+  {
+   "side": "SV",
+   "omriss": "vegg 4 (a [67.97,-88.83] b [63.34,-87.34], 4,86 m)",
+   "elementer": [
+    {
+     "type": "vindu",
+     "u_andel": 0.26,
+     "etasje": "øvre halvdel",
+     "merknad": "lite, skjevt vindu"
+    },
+    {
+     "type": "vindu",
+     "u_andel": 0.58,
+     "etasje": "øvre halvdel"
+    }
+   ],
+   "merknad": "samme to elementer står allerede i kilder/fasade-tegning/Kvartal14.json"
+  }
+ ],
+ "etasjer": "1 høy eller 2 (ikke avgjørbart)",
+ "usett_grunn": {
+  "farge": "tegningen har ikke farge; Dropbox-foto: ingen viser huset (fork F1)",
+  "SØ/NV/NØ-vegger": "ikke tegnet (vender bort eller står inntil naboene)"
+ },
+ "merknad": "Tegningen gir SV-veggens to vinduer i andel av veggen (Vegar 29.10: antall og rekkefølge foran centimeter).",
+ "id": "bnr-193972071",
+ "klasse": "tegning",
+ "dato_tegning": "2015 (strektegningene; fargekartet 2016)",
+ "kart2016_farge": "ikke brukt: fargekartets kulører er stiliserte (2019-trykket er dømt for farge)"
+}

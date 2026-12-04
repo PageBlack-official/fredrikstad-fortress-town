@@ -1,0 +1,843 @@
+{
+ "id": "bnr-13416427",
+ "navn": "Bings gate 24 (SEFRAK: bolighus)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1960",
+  "grunn": "PAG-1960 (DØRER 3): Ikke godkjent: kartet legger mønet ca. 1,2 m for langt nord på vestgavlen (omrisset tar med østfløya/tilbygget; DOM viser hovedkropp 10,4 × 8,4 med mønet midt), så loftsvinduet står utenfor gavltoppen i ark 1 (k5b). Trenger deler[] etter DOM-fløyene. | PAG-1889 (revisjon 6, 25.11): Rettet: veggfargen. Arkets 192/189/179 ble tegnet khaki (191/184/151), og fotoet viser nøytral grå panel (125/124/127 i v2h mai 2024). Med 166/165/168 tegnes den 158/158/163. Langsida mot Bings gate stemmer i vinduer (6), tak, takvinduer og pipe (v2h, k2a). Mangler: vestgavlen ses delvis i k5b sep. 2023 over den gule garasjen (bnr-13418292): gavltopp med loftsvindu og grå vegg til høyre for garasjen. I modellen er garasjen et oransje hus i to etasjer som skjuler gavlen helt. Fotoet viser en lav garasje i én etasje. Gavlen er ikke lest.",
+  "forrige": "Alt som er sett, stemmer med fotoet (se rapport/godkj1/ark). vestgavlen g5 er usett i alle panoramaene som ble prøvd (nabohus foran), så den står med modellens elementer. Etter samme regel som de andre husene i PAG-1790 er forslaget false; godtar Fable/Vegar en usett fasade, kan arket godkjennes slik det står. Tidligere grunn: PAG-1790: ark foto | modell g2 (langsida mot Bings gate, nov. 2020) stemmer etter rettingen: seks tofløyede vinduer på samme plass og høyde, saltak i rødbrun tegl med takfot 3,1 og møne 5,9, to flate takvinduer og murt pipe bak mønet. Modellens to takarker og røde pipe er tatt ut (takarker lest). Gavlen mot vest (g5) er usett: uthuset bnr-13418292 står 1–2 m foran og Ridehusgata 12 foran det; der står modellens elementer. Panelets grånyanse tegnes varmere i kartet enn i fotoet (renderen), og sokkelen er skjult.",
+  "dato": "2026-11-27"
+ },
+ "lest_av": "Studio 22.11 (lesebildene k2, v2, k5, k5n fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "k2",
+   "fasade": "langsida mot Bings gate (S), nov. 2020",
+   "pano": "MJt7VUaJQ_RpQfS6YIogxw",
+   "dato": "nov. 2020",
+   "adresse": "24 Bings gate",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 15° fra normalen, 8,1 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "langsida mot Bings gate (S), mai 2024, farge i sol og kontroll",
+   "pano": "_QO9XBIqFq-GuBtMpttIHQ",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (29° fra normalen, 6,0 m, ikke hele bredden)"
+  },
+  {
+   "del": "k5",
+   "fasade": "gavlen mot vest fra Ridehusgata: bildet viser Ridehusgata 12, ikke huset",
+   "pano": "RMYc3iXv2zbngimbCQFBiw",
+   "dato": "mai 2024",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 5° fra normalen, 37,9 m)"
+  },
+  {
+   "del": "k5n",
+   "fasade": "gavlen mot vest, juli 2017: bildet viser Ridehusgata 12, ikke huset",
+   "pano": "fVb-LrTDm7WAR8K0XwiutQ",
+   "dato": "jul. 2017",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle noen: 4° fra normalen, 37,7 m)"
+  },
+  {
+   "del": "skraa-N",
+   "fasade": "langsida mot gata og taket med to takvinduer",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning N (kameraet ser mot N); viseren gir ikke bilde-ID, bare dato"
+  },
+  {
+   "del": "skraa-E",
+   "fasade": "gavlen mot vest ovenfra",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E (kameraet ser mot E); viseren gir ikke bilde-ID, bare dato"
+  }
+ ],
+ "maalt_mot": "k2 (8,1 m, 15° i kalkylen): venstre hjørne ved bakken (u 0), takrenna z 3,20 (u 1,7) og 2,96 (u 11,2). Bilen dekker sokkelen.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-0301-075 (kilder/arkiv/bnr-13416427/sefrak.json)",
+   "sier": "BOLIGHUS, BINGSG. 24, 111 - Enebolig, Hus i 1 etasje, Vanlig saltak, Annen blandingskonstruksjon, se merknad, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1875-1899, 137.8 × 7.7 m"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "mønet 11,4–11,85 moh, langs gata; taket faller 0,68 m/m mot gata; bakken 5,6–5,9 moh"
+  },
+  {
+   "kilde": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E, 02.05.2024",
+   "sier": "gavlen mot vest: lys grå panel, hvit vindski og ett vindu i gavltrekanten (E). Ikke målt: skråfotoet er ikke kalibrert for u og z"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   166,
+   165,
+   168
+  ],
+  "vegg_merknad": "lys grå stående panel (v2 mai 2024 i sol 192/189/179; k2 nov. 2020 overskyet 123/125/129). Modellen hadde 196/198/196 | PAG-1889: nøytral grå panel i v2h mai 2024 (125/124/127) og k2a sep. 2023 (125/120/109 og 140/133/113 i sol). Arkets 192/189/179 ble tegnet khaki 191/184/151 (renderen tar ned blått); tallet er satt slik at modellbildet blir nøytral grå",
+  "listverk": [
+   244,
+   244,
+   242
+  ],
+  "listverk_merknad": "hvite karmer, foringer og vindskier (k2, v2); modellens karmfarge står",
+  "tak": [
+   134,
+   117,
+   114
+  ],
+  "tak_merknad": "rødbrun tegl (k2 147/109/88, v2 i sol 175/141/115), to takvinduer og én pipe mot gata",
+  "takfot": 3.1,
+  "takfot_merknad": "takrenna 2,96–3,20 (k2, to punkter). Modellen hadde h 3,2",
+  "mone": 5.9,
+  "mone_merknad": "DOM 11,55 moh på mønet (median langs mønet 11,4–11,85) minus bakken ved langsida mot gata 5,65 (DTM-celle E611065,5 N6564677,5)",
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  },
+  "takvinduer": [
+   {
+    "fasade": "langside",
+    "u": 8.7,
+    "inn": 3.1,
+    "b": 0.8,
+    "h": 0.9,
+    "merknad": "flatt takvindu i takflaten mot gata (g2 nov. 2020, x 790–840 i 1280-bildet)"
+   },
+   {
+    "fasade": "langside",
+    "u": 11.4,
+    "inn": 3.3,
+    "b": 0.8,
+    "h": 0.9,
+    "merknad": "flatt takvindu (g2, x 1060–1110)"
+   }
+  ],
+  "piper": [
+   {
+    "fasade": "langside",
+    "u": 5.6,
+    "inn": 4.2,
+    "farge": [
+     86,
+     62,
+     62
+    ],
+    "merknad": "murt pipe med dekkplate like bak mønet (g2: x 560–590, y 85–125; u regnet om fra mønets avstand 12,3 m mot veggens 8,1 m); farge median (565,95,585,115)"
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "S, mot Bings gate",
+   "venstre": [
+    -446.4,
+    423.69
+   ],
+   "hoyre": [
+    -432.76,
+    421.73
+   ],
+   "bilde": "k2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.17,
+     "z": 1.25,
+     "b": 1.29,
+     "h": 1.56,
+     "merknad": "tofløyet, hvit karm og foring"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.88,
+     "z": 1.25,
+     "b": 1.27,
+     "h": 1.56
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.89,
+     "z": 1.21,
+     "b": 1.25,
+     "h": 1.61
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.65,
+     "z": 1.23,
+     "b": 1.25,
+     "h": 1.61
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.82,
+     "z": 1.19,
+     "b": 1.33,
+     "h": 1.62
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.45,
+     "z": 1.18,
+     "b": 1.33,
+     "h": 1.64,
+     "usikker": "høyre hjørne utenfor bildet, så u er ikke kontrollert mot hjørnet"
+    }
+   ]
+  },
+  {
+   "navn": "vestgavl",
+   "bilde": "k5b",
+   "venstre": [
+    -445.21,
+    432.02
+   ],
+   "hoyre": [
+    -446.4,
+    423.69
+   ],
+   "lengde": 8.41,
+   "lest_u": [
+    4.0,
+    8.41
+   ],
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.36,
+     "z": 3.71,
+     "b": 0.86,
+     "h": 1.31,
+     "usikker": "loftsvindu i gavlen, lest i k5b sep. 2023 (17 Bings gate, ca. 40° på gavlen) med takfot 3,1 og møne 5,9 som målestokk; u ±0,3, z ±0,3. Samme vindu i skråfoto 2024 mot Ø"
+    }
+   ],
+   "merknad": "PAG-1960: hovedhusets vestgavl (8,4 m) mot garasjen bnr-13418292. Ses over garasjetaket i k5b (sep. 2023) og i skråfoto 2024 mot Ø: gavltrekant med ett loftsvindu, grå stående panel; veggen under takfoten ses fra u 4,0 til hjørnet ved Bings gate (z over ca. 1,8, garasjen dekker resten) og er uten åpninger (en vegglampe ved u ca. 7,0, z ca. 2,2 er ikke uttrykt)."
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2h mai 2024 og k2a sep. 2023 (PAG-1889, satt etter modellbildet)",
+  "listverk": "Street View k2 og v2",
+  "tak": "Street View k2h nov. 2020 (overskyet): rød tegl 146/104/83 (median over takflaten). Arkets 147/109/88 ble tegnet 180/86/0 (oransje). Rettet i PAG-1968 (DØRER 5, del B) i tre runder: 140/108/104 → 168/86/68, 128/122/108 → 133/115/62, 134/117/114 → 150/103/90. Veggen målt: foto 119/120/124, tegnet 158/158/163 (samme nøytrale grå, lysere), ikke endret. Formen: saltak (SEFRAK, gavlvindski i k2)",
+  "takfot": "Street View k2 nov. 2020, målt",
+  "vinduer_dorer": "Street View k2 nov. 2020 (langsida mot Bings gate); øvrige vegger: modellens elementer (behold_ulest)",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 11,55 − 5,65 moh",
+  "takform": "DOM (mønet langs gata, høyden står helt ut i begge ender) og skråfoto 2024 (N og E, 02.05.2024): saltak med gavler, som SEFRAK",
+  "takarker": "lest: ingen takarker; modellens to arker (u 3,9 og 9,9) er flate takvinduer i fotoet (g2 nov. 2020, skråfoto N 02.05.2024)",
+  "takvinduer": "Street View g2 nov. 2020 (kalkylens panorama MJt7VUaJQ_RpQfS6YIogxw), u ±0,4",
+  "piper": "Street View g2 nov. 2020; modellen hadde én rød pipe ved u 6,9",
+  "vegger_ikke_sett": "ikke sett: 278° (tilbyggets vestvegg, 5,3 m, kalkylens «V 5,3»: står inntil uthuset bnr-193820883, 0,02 m, som dekker den i hele høyden), 8°, 98° (nord- og østveggen mot gården)",
+  "vestgavl": "Street View k5b sep. 2023 + skråfoto 2024 mot Ø (PAG-1960)"
+ },
+ "ukjent": [
+  "sokkelen (bil og busker foran i k2)",
+  "gavlen mot vest (k5 og k5n viser nabohuset Ridehusgata 12)",
+  "langsida mot nord og gavlen mot øst (ingen panorama)",
+  "inngangsdøra (ikke på langsida mot gata)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "stående panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "sokkelen under langsida",
+   "hvorfor": "skjult bak bil og busker i g2 og v2; kartet tegner en grå sokkel på ca. 0,6 m som ikke kan kontrolleres"
+  },
+  {
+   "hva": "tilbyggets vestvegg (kalkylens V 5,3 m, 278°)",
+   "hvorfor": "usett etter alle dører (PAG-1960): uthuset bnr-193820883 står inntil veggen (0,02 m) i hele høyden; Street View alle år 2009–2024 fra Ridehusgata/Bings gate/Cicignongata (9 skudd, rapport/dorer3/dorer-bnr-13416427.json) viser Ridehusgata 12 og uthuset, skråfoto 2024 mot Ø viser uthustaket foran; DOM/SEFRAK/Askeladden/kvartaltegning/Vegars bilder gir ingen fasade. Tegnes blank i veggfargen (modellen har ingen elementer der)."
+  },
+  {
+   "hva": "vegglampe på vestgavlen (u ca. 7,0, z ca. 2,2) og den grå plankeporten mellom garasjen og huset",
+   "hvorfor": "lampe og port er ikke former i arket"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (lys grå stående panel (kald grå))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 5"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-13416427",
+   "p": [
+    [
+     -434.14,
+     435.74
+    ],
+    [
+     -430.81,
+     435.26
+    ],
+    [
+     -432.76,
+     421.73
+    ],
+    [
+     -446.4,
+     423.69
+    ],
+    [
+     -445.21,
+     432.02
+    ],
+    [
+     -434.89,
+     430.54
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    -438.56,
+    429.48,
+    13.89,
+    13.69,
+    -8.2
+   ],
+   "rf": 0.71,
+   "tk": [
+    [
+     -438.31,
+     427.32,
+     15.0,
+     9.5,
+     -8.2
+    ],
+    [
+     -433.0,
+     429.08,
+     4.0,
+     14.5,
+     -8.2
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    196,
+    198,
+    196
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": [
+    [
+     [
+      -434.15,
+      435.73,
+      0.0
+     ],
+     [
+      -432.75,
+      433.88,
+      1.65
+     ],
+     [
+      -430.9,
+      435.29,
+      0.0
+     ]
+    ],
+    [
+     [
+      -434.89,
+      430.5,
+      0.0
+     ],
+     [
+      -433.47,
+      428.59,
+      1.68
+     ],
+     [
+      -432.75,
+      433.88,
+      1.65
+     ],
+     [
+      -434.15,
+      435.73,
+      0.0
+     ]
+    ],
+    [
+     [
+      -445.2,
+      432.06,
+      0.0
+     ],
+     [
+      -441.64,
+      427.26,
+      4.21
+     ],
+     [
+      -436.28,
+      426.47,
+      4.19
+     ],
+     [
+      -433.47,
+      428.59,
+      1.68
+     ],
+     [
+      -434.89,
+      430.5,
+      0.0
+     ]
+    ],
+    [
+     [
+      -446.4,
+      423.71,
+      0.0
+     ],
+     [
+      -441.64,
+      427.26,
+      4.21
+     ],
+     [
+      -445.2,
+      432.06,
+      0.0
+     ]
+    ],
+    [
+     [
+      -432.67,
+      421.7,
+      0.0
+     ],
+     [
+      -436.28,
+      426.47,
+      4.19
+     ],
+     [
+      -441.64,
+      427.26,
+      4.21
+     ],
+     [
+      -446.4,
+      423.71,
+      0.0
+     ]
+    ],
+    [
+     [
+      -430.9,
+      435.29,
+      0.0
+     ],
+     [
+      -432.75,
+      433.88,
+      1.65
+     ],
+     [
+      -433.47,
+      428.59,
+      1.68
+     ],
+     [
+      -436.28,
+      426.47,
+      4.19
+     ],
+     [
+      -432.67,
+      421.7,
+      0.0
+     ]
+    ]
+   ],
+   "tak2": [
+    [
+     [
+      -434.89,
+      430.54,
+      0.0
+     ],
+     [
+      -434.14,
+      435.74,
+      0.0
+     ],
+     [
+      -432.48,
+      435.5,
+      1.682
+     ],
+     [
+      -433.46,
+      428.63,
+      1.682
+     ]
+    ],
+    [
+     [
+      -445.21,
+      432.02,
+      0.0
+     ],
+     [
+      -434.89,
+      430.54,
+      0.0
+     ],
+     [
+      -433.46,
+      428.63,
+      1.682
+     ],
+     [
+      -436.32,
+      426.49,
+      4.208
+     ],
+     [
+      -445.8,
+      427.86,
+      4.208
+     ]
+    ],
+    [
+     [
+      -432.76,
+      421.73,
+      0.0
+     ],
+     [
+      -446.4,
+      423.69,
+      0.0
+     ],
+     [
+      -445.8,
+      427.86,
+      4.208
+     ],
+     [
+      -436.32,
+      426.49,
+      4.208
+     ]
+    ],
+    [
+     [
+      -430.81,
+      435.26,
+      0.0
+     ],
+     [
+      -432.76,
+      421.73,
+      0.0
+     ],
+     [
+      -436.32,
+      426.49,
+      4.208
+     ],
+     [
+      -433.46,
+      428.63,
+      1.682
+     ],
+     [
+      -432.48,
+      435.5,
+      1.682
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -434.14,
+      435.74,
+      0.0
+     ],
+     [
+      -432.48,
+      435.5,
+      1.682
+     ]
+    ],
+    [
+     [
+      -432.48,
+      435.5,
+      1.682
+     ],
+     [
+      -430.81,
+      435.26,
+      0.0
+     ]
+    ],
+    [
+     [
+      -446.4,
+      423.69,
+      0.0
+     ],
+     [
+      -445.8,
+      427.86,
+      4.208
+     ]
+    ],
+    [
+     [
+      -445.8,
+      427.86,
+      4.208
+     ],
+     [
+      -445.21,
+      432.02,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "vind": [
+    [
+     -439.58,
+     422.71,
+     1.1,
+     -0.9898,
+     0.1422,
+     -0.1422,
+     -0.9898,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     -433.6,
+     421.85,
+     1.6,
+     -0.9898,
+     0.1422,
+     -0.1422,
+     -0.9898,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -436.59,
+     422.28,
+     1.6,
+     -0.9898,
+     0.1422,
+     -0.1422,
+     -0.9898,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -442.57,
+     423.14,
+     1.6,
+     -0.9898,
+     0.1422,
+     -0.1422,
+     -0.9898,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -445.56,
+     423.57,
+     1.6,
+     -0.9898,
+     0.1422,
+     -0.1422,
+     -0.9898,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 13416427,
+     "uuid": "67484f41-dfdb-5793-aee1-cc920b63cad1",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17854168"
+     ],
+     "matrikkelenheter": [
+      "17385272"
+     ]
+    }
+   ],
+   "th": 0.69,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "høy",
+    "side": "S (gatefasade mot Bings gate)",
+    "vegg": [
+     -439.58,
+     422.71
+    ],
+    "n": [
+     -0.1422,
+     -0.9898
+    ],
+    "kamera": [
+     -447.6,
+     418.5
+    ],
+    "heading": 7.0,
+    "rader": [
+     4
+    ],
+    "dorer": 1
+   },
+   "arker": [
+    [
+     -436.51,
+     422.87,
+     3.61,
+     -0.1422,
+     -0.9898,
+     0.8,
+     0.9
+    ],
+    [
+     -442.48,
+     423.73,
+     3.61,
+     -0.1422,
+     -0.9898,
+     0.8,
+     0.9
+    ]
+   ],
+   "piper": [
+    [
+     -438.97,
+     426.97,
+     6.04,
+     171.8
+    ]
+   ],
+   "vegg_kilde": "Street View 2024 (lys grå stående panel (kald grå))",
+   "vegg_aar": 2024,
+   "karm_farge": "#f4f4f2",
+   "takform_lest": "sal"
+  }
+ },
+ "takarker": "lest"
+}

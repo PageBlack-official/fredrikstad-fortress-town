@@ -1,0 +1,24 @@
+Du la nettopp fem endringer inn i verktoy/bygg_maalt.py (vedlagt slik den er nå). Endring 1 (antallsregel) og 2 (trapp på beholdt vegg) virker. Tre ting virket ikke, og én ting mangler. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), datalag.py, maal.py, og 13-diag.txt: ekte data skrevet ut fra datalag.alle() for to hus (alle elementene i x['vind'], x['trapper'], veggene), målefilene deres, og hvordan datalag.husark_ark() og maal.godkjente() faktisk ser ut. Bruk den fila som fasit på formatene. Ikke gjett.
+
+Det som ikke virket:
+
+A) DØRA ARVER UTSEENDET (endring 3): På bnr-193867855 (Torvgaten 68) har kartet en grønn dør. Den målte døra som erstattet den ble brun. Se i 13-diag.txt hvilke felt den gamle døra har, og sørg for at den målte døra får samme utseende. Plassering og størrelse fra målingen.
+
+B) ARK STÅR (endring 4): På samme hus hadde kartet et vindu i arken over veggen. Det forsvant da veggen ble erstattet. Se i 13-diag.txt hvordan det vinduet ligger i dataene (høyde over takfoten x['h'], eller eget felt), og behold alt kartet har som ikke ligger i selve veggflaten under takfoten.
+
+C) VINDU-NORM (endring 5): linja sier fortsatt «0 vinduer fra husark». 13-diag.txt viser strukturen og at vinduene finnes. Rett innlesingen så antallet blir riktig. Reserven 1,20 x 1,60 skal bare brukes når det finnes færre enn 30.
+
+D) TRAPP UNDER ALLE DØRER I TVUNGET GATE: kontrollinja sa «16 dører på behandlede vegger, 10 av dem har trapp». I en tvunget gate skal alle dører på behandlede vegger ha trapp: målt dør, beholdt dør og dør på beholdt vegg. Regel: etter at alt annet er gjort, får hver dør (ikke port) på en behandlet vegg i et MAALT_TVING-hus som ikke har en trapp i x['trapper'] innenfor 0,8 m sideveis på samme vegg, en steintrapp på 2 trinn (0,34 m, bredde = dørbredden + 0,4 m) og løftes slik de andre reglene gjør. Kontrollinja skal etter dette vise at alle har trapp. Har ikke alle det, skriv ut id, vegg og u for dem som mangler.
+
+Det som mangler:
+
+E) VEGGLOGG: skriv en fil ../gemini-test/maalt-vegger.log (overskrives hver gang) med én linje per målt fasade: id | vegg | L | fasade_kilde | låst ja/nei | tvunget ja/nei | kart: vinduer/dører/porter på veggen før | målt: vinduer/dører/porter | AVGJØRELSE (ERSTATTET, BEHOLDT eller HOPPET med grunn) | dører som arvet utseende | elementer i ark/tak beholdt | trapper lagt under dør.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

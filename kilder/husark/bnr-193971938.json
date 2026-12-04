@@ -1,0 +1,637 @@
+{
+ "id": "bnr-193971938",
+ "navn": "Bakfløya i kvartalet Torvgaten/Kirkegaten (omrisset til bnr-193971938): lang fløy i halvannen etasje med teglsaltak og fire takarker mot hagen i Ø; matrikkelnummeret er en garasje",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v7k, v7k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v7k",
+   "fasade": "mot østveggen fra Kirkegaten 26, mai 2024, 8°, 50,3 m: rutenettet treffer en åpning mellom et rødt uthus (venstre) og et hvitt hus (høyre); gjennom den ses bare en gavlark med vindu langt bak. Fasaden ses ikke",
+   "pano": "XUTsg07CXlrrdhx0PmVKwA",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (8° fra normalen, 50,3 m)"
+  },
+  {
+   "del": "v7k2",
+   "fasade": "samme, aug. 2010, 5°, 53,4 m: samme åpning, fasaden skjult bak gjerdet og uthusene",
+   "pano": "_YXSYV_ghmwnQYGN8lZzkA",
+   "dato": "aug. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (5° fra normalen, 53,4 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt: østveggen er skjult fra alle panoramaer (Kirkegaten i 2010 og 2024), og de andre veggene står mot naboene (kalkylen: «hus»). Husfeltene er lest fra skråfoto og DOM.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-057 GARASJE, TORVGT. 58",
+  "kvartaltegning Kvartal10",
+  {
+   "kilde": "SEFRAK 0106-1105-057 (kilder/arkiv/bnr-193971938/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "GARASJE, TORVGT. 58, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 1975-1999, 6.0 × 4.8 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.97 m, p90 7.38 m, sikkerhet høy (tegnet_h 4.0 gir 2.3 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "kvartaltegning Kvartal10 (kilder/fasade-tegning/Kvartal10.json)",
+   "klasse": "tegning",
+   "sier": "vegg 8 (SØ, 12,25 m), ingen elementer tegnet, hvit"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   140,
+   62,
+   56
+  ],
+  "vegg_merknad": "dyp rød (oksblod) panel på østveggen mot hagen, hvite vinduer og hvit veranda: skråfoto W 02.05.2024 111/92/91 og 88/72/77 i halvskygge og dis. Vestveggen mot den smale gården ser okergul ut i skråfoto E (i skygge, usikker)",
+  "listverk": [
+   236,
+   234,
+   228
+  ],
+  "listverk_merknad": "hvite vindusomramminger og hvite arker (skråfoto W)",
+  "tak": [
+   190,
+   120,
+   95
+  ],
+  "tak_merknad": "falmet rød tegl: skråfoto W 184/155/134 i sol og dis, E 140/113/99; ortofoto rød tegl",
+  "takfot": 2.9,
+  "takfot_merknad": "DOM − DTM (tvers.py k7, østveggen): takflaten d 2,5–6 m (0,55/m) forlenget til veggen 10,6 moh, − 0,4 = 10,2; bakken 7,35 → 2,9. Mot vest (k0) ligger gården 1,2 m lavere: takfoten 4,1 over bakken der",
+  "mone": 7.4,
+  "mone_merknad": "DOM 14,2 moh 6,5 m inn fra begge langveggene; over bakken i øst 7,35",
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto W 02.05.2024",
+  "listverk": "skråfoto W 02.05.2024",
+  "tak": "skråfoto 02.05.2024 og ortofoto 2024",
+  "takfot": "DOM − DTM (tvers.py k7)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 7.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.2 m; arket hadde 6.9 m",
+  "takform": "saltak",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.04, 0.04]; under 0,20 = gavl). Dokumentet: sal (skråfoto Urbex N, E, S og W 02.05.2024: saltak med mønet N–S, fire arker med hvite fronter mot Ø, tre skorsteiner; DOM samme profil fra begge langveggene)"
+ },
+ "ukjent": [
+  "alle fasader: østveggen mot hagen er skjult fra Kirkegaten (v7k, v7k2: uthus, gjerde og trær), de andre veggene står inntil nabohus (kalkylen: ingen panorama, grunn «hus»). Sett ovenfra i skråfoto W (rød vegg, hvite vinduer, veranda, fire arker), ikke målt",
+  "vestveggen: okergul i skygge i skråfoto E, usikkert"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "identitet: matrikkelen og SEFRAK 0106-1105-057 sier «Garasje, Torvgt. 58», 6,0 × 4,8 m, pulttak, betong, 1975–1999. Omrisset er 11 × 19 m og er en gammel fløy i halvannen etasje med teglsaltak og arker (skråfoto, DOM-møne 6,9 m). Garasjen er trolig det lille omrisset bnr-193971911 ved sørenden (grått flatt tak i skråfoto N)",
+   "hvorfor": "bnr og omriss må kobles på nytt før godkjenning (PAG-1738); SEFRAK-posten gjelder ikke denne fløya"
+  },
+  {
+   "hva": "fire takarker med hvite fronter mot Ø",
+   "hvorfor": "ikke målt; modellen har ingen arker på huset"
+  },
+  {
+   "hva": "tak med to felt: nordre del lysere tegl, søndre del gråere (skråfoto W)",
+   "hvorfor": "én takfarge i arket"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto Urbex N, E, S og W 02.05.2024: saltak med mønet N–S, fire arker med hvite fronter mot Ø, tre skorsteiner; DOM samme profil fra begge langveggene",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971938/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 7.4,
+   "takfot": 3.2
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "V",
+   "lengde": 11.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 7,
+   "vender": "Ø",
+   "lengde": 6.8,
+   "beste": {
+    "pano": "XUTsg07CXlrrdhx0PmVKwA",
+    "dato": "05.2024",
+    "vinkel": 8,
+    "avstand": 50.3,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 8,
+   "vender": "SØ",
+   "lengde": 12.2,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal10 (IoU 0.56): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971938",
+   "p": [
+    [
+     -60.66,
+     39.96
+    ],
+    [
+     -57.04,
+     50.44
+    ],
+    [
+     -55.09,
+     49.76
+    ],
+    [
+     -54.42,
+     51.71
+    ],
+    [
+     -49.75,
+     51.58
+    ],
+    [
+     -45.86,
+     50.11
+    ],
+    [
+     -46.51,
+     48.78
+    ],
+    [
+     -44.58,
+     47.49
+    ],
+    [
+     -46.12,
+     40.9
+    ],
+    [
+     -51.12,
+     29.72
+    ],
+    [
+     -52.33,
+     30.5
+    ],
+    [
+     -56.96,
+     31.86
+    ],
+    [
+     -58.18,
+     36.57
+    ]
+   ],
+   "h": 3.6,
+   "r": [
+    -53.01,
+    41.54,
+    21.1,
+    13.44,
+    70.9
+   ],
+   "rf": 0.82,
+   "tk": [
+    [
+     -53.01,
+     41.54,
+     21.1,
+     13.44,
+     70.9
+    ]
+   ],
+   "tak": [
+    237,
+    119,
+    102
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 0.97,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 4.0,
+   "tak2": [
+    [
+     [
+      -49.57,
+      51.51,
+      6.721
+     ],
+     [
+      -56.4,
+      31.69,
+      6.721
+     ],
+     [
+      -52.33,
+      30.5,
+      2.486
+     ],
+     [
+      -51.12,
+      29.72,
+      1.088
+     ],
+     [
+      -46.12,
+      40.9,
+      0.0
+     ],
+     [
+      -44.58,
+      47.49,
+      0.689
+     ],
+     [
+      -46.51,
+      48.78,
+      2.934
+     ],
+     [
+      -45.86,
+      50.11,
+      2.753
+     ]
+    ],
+    [
+     [
+      -56.4,
+      31.69,
+      6.721
+     ],
+     [
+      -49.57,
+      51.51,
+      6.721
+     ],
+     [
+      -49.75,
+      51.58,
+      6.532
+     ],
+     [
+      -54.42,
+      51.71,
+      2.075
+     ],
+     [
+      -55.09,
+      49.76,
+      2.076
+     ],
+     [
+      -57.04,
+      50.44,
+      0.011
+     ],
+     [
+      -60.66,
+      39.96,
+      0.0
+     ],
+     [
+      -58.18,
+      36.57,
+      3.449
+     ],
+     [
+      -56.96,
+      31.86,
+      6.136
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -57.04,
+      50.44,
+      0.011
+     ],
+     [
+      -55.09,
+      49.76,
+      2.076
+     ]
+    ],
+    [
+     [
+      -55.09,
+      49.76,
+      2.076
+     ],
+     [
+      -54.42,
+      51.71,
+      2.075
+     ]
+    ],
+    [
+     [
+      -54.42,
+      51.71,
+      2.075
+     ],
+     [
+      -49.75,
+      51.58,
+      6.532
+     ]
+    ],
+    [
+     [
+      -49.57,
+      51.51,
+      6.721
+     ],
+     [
+      -45.86,
+      50.11,
+      2.753
+     ]
+    ],
+    [
+     [
+      -49.75,
+      51.58,
+      6.532
+     ],
+     [
+      -49.57,
+      51.51,
+      6.721
+     ]
+    ],
+    [
+     [
+      -45.86,
+      50.11,
+      2.753
+     ],
+     [
+      -46.51,
+      48.78,
+      2.934
+     ]
+    ],
+    [
+     [
+      -46.51,
+      48.78,
+      2.934
+     ],
+     [
+      -44.58,
+      47.49,
+      0.689
+     ]
+    ],
+    [
+     [
+      -44.58,
+      47.49,
+      0.689
+     ],
+     [
+      -46.12,
+      40.9,
+      0.0
+     ]
+    ],
+    [
+     [
+      -46.12,
+      40.9,
+      0.0
+     ],
+     [
+      -51.12,
+      29.72,
+      1.088
+     ]
+    ],
+    [
+     [
+      -51.12,
+      29.72,
+      1.088
+     ],
+     [
+      -52.33,
+      30.5,
+      2.486
+     ]
+    ],
+    [
+     [
+      -52.33,
+      30.5,
+      2.486
+     ],
+     [
+      -56.4,
+      31.69,
+      6.721
+     ]
+    ],
+    [
+     [
+      -56.4,
+      31.69,
+      6.721
+     ],
+     [
+      -56.96,
+      31.86,
+      6.136
+     ]
+    ],
+    [
+     [
+      -56.96,
+      31.86,
+      6.136
+     ],
+     [
+      -58.18,
+      36.57,
+      3.449
+     ]
+    ],
+    [
+     [
+      -58.18,
+      36.57,
+      3.449
+     ],
+     [
+      -60.66,
+      39.96,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -53.46,
+     40.07,
+     7.47,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "tegnet_vegger": [
+    8
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971938,
+     "uuid": "c53d3cdd-0835-51ff-a62c-33ae1be9f4a2",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391098"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal10 (IoU 0.56): tegningens farge",
+   "takform": "sal",
+   "th": 0.58,
+   "fasade_tegning": {
+    "8": {
+     "tegning": "Kvartal10",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal10 (IoU 0.56): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.04,
+   0.04
+  ],
+  "mone": 7.4,
+  "takfot": 3.2,
+  "ende_xy": [
+   [
+    -56.45,
+    31.57
+   ],
+   [
+    -49.56,
+    51.51
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

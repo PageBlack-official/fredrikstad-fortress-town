@@ -1,0 +1,53 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråbilder (Blom/Terratec Urbex 2024, mai 2024), fire retninger per hus, zoom 19, hentet 22.11 med hus8b-verktoy/urbex.mjs (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-016 HOVEDBYGNING, KASERNEGT. 51: 2 etasjer, vanlig saltak, reisverk, stående høvlet panel, tørrmur, 1850–1874, 16,4 × 10,4 m. -018 SIDEBYGNING: pulttak, 8,4 × 4,0 m. Husnummeret 51 står på porten i v6p1"
+  },
+  {
+   "dor": "identitet",
+   "hva": "kart (syn/kart-bnr-193867847.jpg): omrisset ligger på sørsida av Kasernegaten mellom det hvite nabohuset i øst og plankegjerdet i vest; kameraene i v6p1/v6p2 står i gata foran veggen; gatefasaden 16,7 m = SEFRAK 16,4 m"
+  },
+  {
+   "dor": "alle panoramaer foran gatefasaden",
+   "hva": "28 panoramaer innen 30 m (2010–2024), alle 46–82° på veggen (gata er ca. 3,5 m bred); i stedet hentet vinkelrett fra fire av dem (v6p1–p5 mai 2024, nov. 2020, aug. 2010)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "tvers.py kant 3: bakken 8,07, takkant 17,2, møne 20,17 moh 5 m inn; kant 2 (gavlen): bakken 8,74"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "ikke søkt i denne saken"
+  }
+ ]
+}

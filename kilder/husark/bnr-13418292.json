@@ -1,0 +1,577 @@
+{
+ "id": "bnr-13418292",
+ "navn": "Det lave gule uthuset i gården ved Ridehusgata 12",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Studio, PAG-1960",
+  "dato": "2026-11-27",
+  "grunn": "PAG-1960 (DØRER 3): godkjent. Vestveggen (g1, mai 2024) og sørgavlen (g0, nov. 2020) stemmer i ark 1 og 2: lav saltaksbygning, okergult panel, hvit dør, to små vinduer under takfoten, hvit garasjeport og gavlvindu, hvitt listverk, brungrått tak. Veggfargen er satt slik at modellbildet treffer fotoet (innen ca. 15–25). Nordgavlen (7°) og østveggen (97°) er usett etter alle dører: ni panoramaer 2019–2024 viser gatehusene foran; skråfoto 2024 mot S viser bare gavltrekanten (okergul, ingen åpning) over et lavt tak inntil veggen. De tegnes blanke i veggfargen (TEGN USETT, behold_ulest false). Omrisset kan være ca. 10 % for stort (ikke_uttrykt). Tidligere grunn: Alt som er sett, stemmer med fotoet (se rapport/godkj1/ark). nordveggen g2 er usett i alle panoramaene som ble prøvd (nabohus foran), så den står med modellens elementer. Etter samme regel som de andre husene i PAG-1790 er forslaget false; godtar Fable/Vegar en usett fasade, kan arket godkjennes slik det står. Tidligere grunn: PAG-1790: ark foto | modell g0 (sørgavlen, nov. 2020) og g1 (vestveggen, mai 2024) stemmer: lav saltakbygning med mønet nord–sør, okergult panel, hvitt listverk, hvit dør, to små vinduer under takfoten, hvit garasjeport og gavlvindu i sørgavlen, møne 3,9 og takfot 2,1. N"
+ },
+ "lest_av": "Studio 22.11 00:11–00:14 (fork A, verktoy/husark_maal.py på lesebildet v1)",
+ "dokumentasjon": {
+  "sefrak": "ingen SEFRAK-post med dette bygningsnummeret (søkt på bygningsnummer)",
+  "sefrak_naer_ikke_koblet": [
+   {
+    "avstand_m": 8.0,
+    "sefrakId": "0106-0301-075",
+    "objektnavn": "BOLIGHUS, BINGSG. 24",
+    "bygningsnummer": 13416427
+   },
+   {
+    "avstand_m": 9.7,
+    "sefrakId": "0106-0301-076",
+    "objektnavn": "UTHUS, BINGSGT. 24",
+    "bygningsnummer": 193820883
+   },
+   {
+    "avstand_m": 12.6,
+    "sefrakId": "0106-0301-003",
+    "objektnavn": "BOLIGHUS, RIDEHUS GATA 12.",
+    "bygningsnummer": 13414734
+   },
+   {
+    "avstand_m": 15.3,
+    "sefrakId": "0106-0301-004",
+    "objektnavn": "BAKERI, RIDE HUS GATA 14.",
+    "bygningsnummer": 13414750
+   }
+  ],
+  "sefrak_kilde": "kilder/arkiv/bnr-13418292/ra-sefrak.json (Riksantikvaren, SEFRAK-bygninger, hentet 22.11.2026); kodene: kilder/arkiv/_sefrak-kodeliste.json",
+  "kulturminneplan": "ingen egen oppføring for bygget i planen (søkt innen 30 m)",
+  "fredet": "nei (RA Freda bygninger: bygget er ikke fredet (ingen post med dette bygningsnummeret))",
+  "gamle_foto": "ingen funnet (kilder/arkiv/bnr-13418292/foto-sok.json: DigitaltMuseum ikke lest, Cloudflare; Europeana og nb.no 0 treff)"
+ },
+ "kilder": [
+  {
+   "del_": "v1",
+   "fasade": "langside mot vest (hagen ved Ridehusgata 12)",
+   "pano": "fHOzRTSf01CjVpXJ7JrOgw",
+   "dato": "mai 2024",
+   "adresse": "12 Ridehusgata",
+   "valgt_av": "verktoy/husark_bilde.py-rangeringen (4° fra normalen, 19,4 m, over hagen og gjerdet)"
+  },
+  {
+   "del_": "g0",
+   "fasade": "sørgavlen mot Bings gate",
+   "pano": "NLgtRGNap5QgmZMY7BkHhA",
+   "dato": "nov. 2020",
+   "adresse": "17 Bings gate",
+   "valgt_av": "kalkylen (rapport/hus2/kalkyle.json «idag»), PAG-1790"
+  }
+ ],
+ "maalt_mot": "Vestveggen v1: hjørnene u 0,46–8,24 = 7,8 m mot 8,6 m i fotavtrykket: alle mål × 1,10 og u regnet fra venstre hjørne (−0,46). Faktoren er stor; venstre hjørne kan være delvis skjult av huset foran. Bakken ved veggen z 0,57–0,63 over kameraets bakke (hagen ligger høyere): takfot og møne er regnet over denne foten. Mønet: toppen i v1 (z 3,93 i fasadeplanet) er regnet tilbake 2,6 m inn (halve husbredden 5,2 m) til 4,13, minus foten 0,6 = 3,55, × 1,10 = 3,9. Ingen SEFRAK-post å kontrollere mot.",
+ "hus": {
+  "vegg": [
+   147,
+   130,
+   114
+  ],
+  "vegg_merknad": "okergult stående panel i sol (kontrollbildet g1 mai 2024: veggen er solbelyst, benkens skygge faller på den). Rå median 143–149/103–110/57–66 (495,355,520,400 / 600,355,630,385 / 690,370,720,390 / 780,350,810,375), hvitbalansert mot husets egen hvite vindskie i samme lys (163/154/151 → 240/236/232: ×1,47 ×1,53 ×1,54) | PAG-1960: tallet er satt etter modellbildet, ikke fotoet: arkets 226/174/96 ble tegnet 255/158/0 (g1) og 255/155/0 (g0). Etter fire runder gir [152,136,125] 170/125/81 i g1 (foto i sol 146/106/60) og 164/123/83 i g0 (foto overskyet 153/121/99).",
+  "tak": [
+   88,
+   77,
+   76
+  ],
+  "tak_merknad": "brun-grå tegl, v1 (560,368,620,395), 19 m unna",
+  "takfot": 2.1,
+  "mone": 3.9,
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  },
+  "listverk": [
+   240,
+   238,
+   232
+  ],
+  "listverk_merknad": "hvite hjørnebord, vindskier, vindusomramming og dørkarm (g0 og g1)"
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "V, mot hagen ved Ridehusgata 12",
+   "venstre": [
+    -452.03,
+    433.07
+   ],
+   "hoyre": [
+    -453.14,
+    424.59
+   ],
+   "bilde": "v1; kontroll g1 (fHOzRTSf01CjVpXJ7JrOgw, mai 2024)",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 2.19,
+     "z": 0.0,
+     "b": 0.98,
+     "h": 1.93,
+     "farge": [
+      226,
+      222,
+      212
+     ],
+     "merknad": "hvit dør",
+     "usikker": "19 m unna; farge ikke målt eget (lik hvit dør i bnr-193868495)"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.36,
+     "z": 1.48,
+     "b": 0.8,
+     "h": 0.5,
+     "merknad": "lite liggende vindu i hvit omramming under takfoten (g1 mai 2024, pikselboks 637–672 × 344–367 i 1280-bildet)",
+     "usikker": "19 m unna, ±0,15 m"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.77,
+     "z": 1.48,
+     "b": 0.85,
+     "h": 0.5,
+     "merknad": "lite vindu med diagonalt kryss (X) i hvit omramming (g1, 729–767 × 344–367); tegnet som krysspost",
+     "usikker": "19 m unna, ±0,15 m"
+    }
+   ]
+  },
+  {
+   "navn": "sorgavl",
+   "vender": "S, mot Bings gate (garasjeporten)",
+   "venstre": [
+    -453.14,
+    424.59
+   ],
+   "hoyre": [
+    -448.01,
+    423.92
+   ],
+   "lengde": 5.17,
+   "bilde": "g0 (NLgtRGNap5QgmZMY7BkHhA, nov. 2020, 7,8 m, 22° fra normalen)",
+   "maalt": "u fra vest; gavltoppen (midten av veggen) står ved x 650 i 1280-bildet, perspektivet skalert hver side for seg; z fra veggfoten med takfoten 2,1 (g1) som målestokk: gavltoppen leses 3,92 (arkets møne 3,9)",
+   "elementer": [
+    {
+     "form": "port",
+     "type": "vippeport",
+     "u": 2.6,
+     "z": 0.0,
+     "b": 3.6,
+     "h": 2.0,
+     "farge": [
+      226,
+      226,
+      224
+     ],
+     "merknad": "hvit garasjeport med stående profiler i hvit karm, nesten hele gavlen (g0, 580–747 × 372–495 i 1280-bildet)",
+     "usikker": "b ±0,2 m (skrått bilde)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.6,
+     "z": 2.4,
+     "b": 0.75,
+     "h": 0.5,
+     "merknad": "lite gavlvindu med diagonalt kryss (X) i hvit omramming midt i gavlen (g0); tegnet som krysspost",
+     "usikker": "±0,1 m"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "benken og søppeldunkene foran veggen",
+   "hvorfor": "løsøre"
+  },
+  {
+   "hva": "det diagonale krysset (X) i de to små vinduene på vestveggen og i gavlvinduet",
+   "hvorfor": "VINDU_TYPE har ingen X-sprosse; tegnet som krysspost"
+  },
+  {
+   "hva": "to hvite postkasser på østre hjørne av sørgavlen",
+   "hvorfor": "løsøre"
+  },
+  {
+   "hva": "omrisset kan være ca. 10 % for stort",
+   "hvorfor": "vestveggen måles 7,8 mot 8,6 m (v1) og huset står ca. 12–20 % større i modellbildet enn i fotoet i både g0 og g1; kan også være Googles posisjon (1–1,5 m). Omrisset er ikke husarkdata"
+  },
+  {
+   "hva": "gavlvinduet i sørgavlen (z 2,4, 0,75 × 0,5)",
+   "hvorfor": "GODKJENN 10 (PAG-1898): huset er ikke godkjent, og regel 44 godtar vinduer over takfoten i en gavl bare på husark-hus; tegnes når arket godkjennes"
+  },
+  {
+   "hva": "nordgavlen (7°) og østveggen (97°): usett etter alle dører (PAG-1960)",
+   "hvorfor": "Street View 2019–2024 (ni panoramaer, alle år) viser gatehusene foran; skråfoto 2024 mot S viser bare gavltrekanten (okergul, ingen åpning) over et lavt tak inntil veggen; ortofoto 2024: veggen står inntil nabobebyggelsen. Ingen kvartaltegning, Askeladden-oppføring eller Vegar-foto for huset; SEFRAK og Matrikkel sier ikke noe om veggen. Veggene tegnes blanke i veggfargen, ingen gjettede åpninger."
+  },
+  {
+   "hva": "det lave taket som ligger inntil nordgavlen (skråfoto 2024 mot S)",
+   "hvorfor": "står ikke i modellen og hører ikke til huset; kartet viser tomt der"
+  },
+  {
+   "hva": "modellkameraet i skråarket (ark 3) står langt unna huset",
+   "hvorfor": "tegnerutinen sentrerer feil for dette huset; gavlene og taket leses likevel"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "dokumentasjon",
+   "hvorfor": "ingen SEFRAK-post med bygningsnummer 13418292; ikke fredet; ikke i kulturminneplanen"
+  },
+  {
+   "felt": "sokkel",
+   "hvorfor": "ikke synlig bak gresset"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana og nb.no 0 treff"
+  },
+  {
+   "felt": "nord- og østfasaden",
+   "hvorfor": "nord: usett i seks panoramaer (se ikke_uttrykt); øst: ikke gatefasade, ingen panorama"
+  }
+ ],
+ "forkastet_bilde": [
+  {
+   "del_": "v0",
+   "pano": "toYEX1Gq2ou1FLqNC4tyMw",
+   "adresse": "5 Ridehusgata",
+   "hvorfor": "viser gatefasadene i Ridehusgata og et stillas; uthusets sørvegg er skjult (husark_maal gir punkter 45–60 m unna)"
+  },
+  {
+   "del_": "v2",
+   "pano": "UigkKmTtvuJQiHdT_NEJYw",
+   "adresse": "14 Ridehusgata",
+   "hvorfor": "viser kafeen på hjørnet Ridehusgata 14; nordveggen er skjult"
+  },
+  {
+   "del_": "g2",
+   "pano": "Jt1WpjtuPDyMJ0cf66YflA",
+   "adresse": "18 Ferjestedsveien",
+   "hvorfor": "kalkylens beste for nordveggen (okt. 2019) viser kaféen på hjørnet; nordveggen er skjult. Også n0–n4 (RMYc3iXv…, VmPZ7…, aiaYAaLJ…, tjpn4…, Yt057…) viser bare gatehusene"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (okergul/gul)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 2"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-13418292",
+   "p": [
+    [
+     -448.01,
+     423.92
+    ],
+    [
+     -453.14,
+     424.59
+    ],
+    [
+     -452.03,
+     433.07
+    ],
+    [
+     -446.9,
+     432.4
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -450.02,
+    428.5,
+    5.17,
+    8.55,
+    -7.4
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     -449.55,
+     428.91,
+     6.0,
+     9.5,
+     -7.4
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -446.9,
+      432.4,
+      0.0
+     ],
+     [
+      -448.01,
+      423.92,
+      0.0
+     ],
+     [
+      -450.57,
+      424.25,
+      2.587
+     ],
+     [
+      -449.46,
+      432.74,
+      2.587
+     ]
+    ],
+    [
+     [
+      -453.14,
+      424.59,
+      0.0
+     ],
+     [
+      -452.03,
+      433.07,
+      0.0
+     ],
+     [
+      -449.46,
+      432.74,
+      2.587
+     ],
+     [
+      -450.57,
+      424.25,
+      2.587
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -448.01,
+      423.92,
+      0.0
+     ],
+     [
+      -450.57,
+      424.25,
+      2.587
+     ]
+    ],
+    [
+     [
+      -450.57,
+      424.25,
+      2.587
+     ],
+     [
+      -453.14,
+      424.59,
+      0.0
+     ]
+    ],
+    [
+     [
+      -452.03,
+      433.07,
+      0.0
+     ],
+     [
+      -449.46,
+      432.74,
+      2.587
+     ]
+    ],
+    [
+     [
+      -449.46,
+      432.74,
+      2.587
+     ],
+     [
+      -446.9,
+      432.4,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "piper": [],
+   "vind": [
+    [
+     -450.57,
+     424.25,
+     1.25,
+     -0.9916,
+     0.1295,
+     -0.1295,
+     -0.9916,
+     2.4,
+     2.5,
+     1,
+     0,
+     1
+    ],
+    [
+     -450.57,
+     424.25,
+     4.6,
+     -0.9916,
+     0.1295,
+     -0.1295,
+     -0.9916,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 13418292,
+     "uuid": "2f61fb5b-c38b-5edf-8002-8380b286ab20",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17388637"
+     ]
+    }
+   ],
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "middels",
+    "side": "S (mot Bings gate)",
+    "vegg": [
+     -450.57,
+     424.25
+    ],
+    "n": [
+     -0.1295,
+     -0.9916
+    ],
+    "kamera": [
+     -447.6,
+     418.5
+    ],
+    "heading": 7.0,
+    "rader": [
+     0,
+     1
+    ],
+    "dorer": 1
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (okergul/gul)",
+   "vegg_aar": 2024
+  }
+ },
+ "tillegg": {
+  "hoyde": {
+   "takfot": 2.1,
+   "mone": 3.9,
+   "kilde": "foto: ark g0/g1 (nov. 2020, mai 2024, PAG-1790) og DOM: lav garasje i én etasje, takfot 2,1, møne 3,9 (PAG-1889 rev6 / PAG-1892)"
+  },
+  "vind": [
+   [
+    -450.57,
+    424.25,
+    1.0,
+    -0.9916,
+    0.1295,
+    -0.1295,
+    -0.9916,
+    3.6,
+    2.0,
+    1,
+    0,
+    5
+   ]
+  ],
+  "vind_kilde": "GODKJENN 10 (PAG-1898), regel 44: tegningens garasjedør (2,4 × 2,5, toppen 2,5 over takfoten 2,1) er byttet med porten arket leser i g0 nov. 2020 (hvit garasjeport 3,6 × 2,0 fra bakken, sørgavlen). Gavlvinduet (z 2,4) står ikke i tillegget: på et hus uten godkjent ark godtar regel 44 ikke vinduer over takfoten, også i en gavl"
+ },
+ "felt_kilder": {
+  "vegg": "Street View g0 nov. 2020 (overskyet, ingen sol på veggen): pikselsnitt (median) på veggstripene ved porten og mellom vindu og port 154–166/112–124/52–65, samlet ca. 160/116/53 (okergul; hvit vindskie i samme bilde 168/166/156, altså nær nøytral). Arkets 152/136/125 ble tegnet 165/123/86 (brunt, blå 33 for høy). Rettet i PAG-1966 (DØRER 4, del B) i fire byggerunder: 147/130/114 tegnes 157–161/116–118/54–59 i g0. Tidligere: g1 mai 2024 (sol), PAG-1960.",
+  "tak": "Street View mai 2024 v1, median (560,368,620,395)",
+  "takfot": "husark_maal v1 (z 2,50 i begge hjørner, minus foten 0,6, × 1,10)",
+  "mone": "husark_maal v1 (640,362: z 3,93) regnet tilbake halve husbredden, minus foten, × 1,10",
+  "takform": "Street View v1: saltak med mønet langs vestveggen (takfoten går langs hele veggen)",
+  "listverk": "Street View g0 nov. 2020 og g1 mai 2024 (hvitt)",
+  "vegger_ikke_sett": "ikke sett: 7° og 97°. Nordgavlen (7°): Street View mai 2024 (×2), sep. 2023 (×2), sep. 2022 (×2), nov. 2020 (×2), okt. 2019 fra Ridehusgata, Ferjestedsveien og Bings gate viser gatehusene Ridehusgata 12/14 og Ferjestedsveien 18/20 foran (PAG-1960, dorer3 qa–qi); skråfoto 2024 mot S viser bare gavltrekanten over et lavt tak som ligger inntil veggen: okergul, ingen åpning. Østveggen (97°) står mot nabohusene og ses ikke i noe bilde. Tegnes blanke i veggfargen (TEGN USETT)."
+ }
+}

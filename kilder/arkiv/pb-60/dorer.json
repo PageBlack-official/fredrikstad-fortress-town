@@ -1,0 +1,53 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråbilder (Blom/Terratec Urbex 2024, mai 2024), fire retninger per hus, zoom 19, hentet 22.11 med hus8b-verktoy/urbex.mjs (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "identitet",
+   "hva": "pb-60 har ingen matrikkel. Rutenettet i v1k2 (0–20 m) dekker nøyaktig det røde teglhuset mellom bnr-193868231 (grått toetasjes) og det gule huset; panoramaene foran heter «31 Kirkegaten». Omrisset tar ikke med naboene. SEFRAK 0106-1105-192 «SIDEBYGNING, KIRKEGT. 30 (MEIERIGÅRDEN)» står 1,3 m fra omrisset: saltak, mur av teglstein, 18,0 × 10,4 m, 1½ etasje, som huset på bildet (20 m langs gata). «31 Kirkegaten» i panoramaet er kameraets adresse"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-192 koblet på sted og mål (kilder/arkiv/pb-60/sefrak.json). -190 (Balaklavas gjestgiveri, helvalm, laft) står også 1,3 m unna, men er ikke dette huset (teglhus, saltak)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Urbex 02.05.2024 og 10.05.2024, fire retninger: saltak, tverrfløy, hvit tilbygning"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "tak_dom: fløyer saltak, gavl/gavl, møne 6,9, takfot 4,0"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "kvartal5 (vegg 3, 5, 6 kontroll)"
+  }
+ ]
+}

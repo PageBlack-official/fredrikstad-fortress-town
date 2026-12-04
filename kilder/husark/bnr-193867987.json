@@ -1,0 +1,4222 @@
+{
+ "id": "bnr-193867987",
+ "navn": "Raadhusgaten 18, okergult panelt hjørnehus i 1½ etasje med halvvalm mot vest (kafé), hjørnet Voldportgaten/Raadhusgaten",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Vegar (bestilt 01.12.2026 18:57: «lag Raadhusgaten 18A (mormors cafe) korrekt»), lest og målt av Studio 22.–28.11",
+  "dato": "2026-12-01",
+  "gjelder": "PAG-1763 (HUS 17): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1768 (Studio 22.11): ikke godkjent. Grunn: omrisset er 14,9 m langs Voldportgaten mot SEFRAKs 14,0, og homografien brukte omrissets hjørner som u 0 og 14,9; det er ikke avgjort om omrisset tar med 0,9 m av naboen, og da følger fasadens mål samme feil.",
+  "forslag": false,
+  "grunn": "GEOMETRI 10 (PAG-1987): ikke godkjent. Valmdybden 3,85 m (DOM) og pipa (s 5,3 på mønet, DOM) er ført, og takform.skjev_ende er satt. I v7h står valmtoppen og pipa fortsatt 12–20 px fra fotoet (se ikke_uttrykt). N 12° er usett. GEOMETRI 9 (PAG-1986): ikke godkjent. Båndet går nå over det åpne hjørnet (deler[0].baand «hus», kodehull 1b) og v7h er tegnet med kamfit-kameraet (xy = Googles posisjon fordi gavlpunktene ligger i ett plan; rms 3,5 px, i modellbildet 6,6 px; pitch 89,2 tegnes 88,5). Gavlen, vinduene, båndet og hjørneåpningen står der fotoet har dem (ark rapport/geometri9/ark/bnr-193867987-1-v7h, -2-v7h). Står: valmtoppen og pipa 1–1,5 m for langt vest (se ikke_uttrykt); N 12° usett (0 av 108) | GEOMETRI 8 (PAG-1982): rettet etter verktøyet: pipa på valmtoppen (v7h, skråfoto E/S; F1/apex18.py), de to små gavlvinduene (homografi hom18b, u 1,58/8,62, z 5,34/5,48), NØ-veggen avgjort med DOM − DTM (F1/profil18.py: veggen står der omrisset har den, d +0,14; 1,30 m var naboens lave tak), gatefasaden 14,9 m bekreftet i skråfoto mot N (østhjørnet u 14,5–14,8). Ark 2-v7h og 3-v7h-utsnitt: pipa, valmtrekanten, mansardknekken, høyre lite gavlvindu og de store gavlvinduene står som i fotoet. Ikke godkjent: (1) det hvite båndet mangler over det åpne hjørnet (gavlen u 7,75–10,1 og gatefasaden u 0–1,4): båndet tegnes rundt hovedkroppen, ikke over hjørnebiten under hovedtaket (kodehull); (2) det lille venstre gavlvinduet kan ikke ses i modellbildet, fordi modellens nabohus i Voldportgaten står foran og modellbildet ligger ca. 40 px til siden for fotoet; (3) N 12° usett etter alle dører (står i felt_kilder) | GEOMETRI 7 R1 (PAG-1981): kamfit på v7h (10 punkter i vestgavlen fra F1/hom18, rest ≤ 7 px; Googles posisjon lå 2,0 m feil og retningen 4,6° feil): modellkamera x 112,42 y 81,01 retning 89,47 pitch 88,47 fov 60 øye 2,32 (geometri7-verktoy/R1/kam18.json). Ark 4-v7h og 5-v7h-utsnitt: gavlfargen stemmer (foto 233/202/165, modell 229/202/161), mansardknekken, valmtrekanten, båndet og vinduene i gavlen står som i fotoet. Ikke godkjent: (1) pipa står på mønet ved vestgavlen i fotoet, men på takflaten lenger øst i modellen; (2) det lille vinduet til venstre i gavlen (u ca. 1) er ikke kontrollert, fordi et lyst nabohus står foran i modellbildet; (3) NØ-veggen 1,30 m innenfor DOM-kanten er ikke avgjort i denne runden (ortofoto/skråfoto ikke åpnet: tid). N 12° usett etter alle dører. | GEOMETRI 7 (PAG-1981): mansard med halvvalm er nå uttrykt (takform.mansard, hus.knekk {d 2,05, z 7,1}, gavl_til 7,1, homografi i v7h, rest ≤ 0,18) og det hvite båndet ved takfoten (hus.baand z 3,95–4,30). Ark 3-v7h viser gavlen med bratte sider til knekken og valmtrekanten over, som fotoet. Ikke godkjent: (1) modellkameraet i v7h og v6h står ikke i fotoets utsnitt (Googles posisjon; kamfit ikke gjort), så resten av fasadene er ikke kontrollert på nytt i denne runden; (2) NØ-veggen mot naboen står 1,30 m innenfor DOM-kanten (ikke avgjort); (3) N 12° usett etter alle dører. | GEOMETRI 6 (PAG-1980, F3): veggfargen er nå fotoets (før 232/184/92, etter 226/204/175, tegnet 231/202/161 mot 230/200/161). Ikke godkjent: takformen i v7h er mansard med halvvalm, kartet tegner saltak med liten halvvalm (knekk ikke målt, knekk + halvvalm finnes ikke i arket); N 12° usett etter alle dører. | Studio (mottak PAG-1978): ikke godkjent ennå. Ark 1-v7h: veggen tegnes mettet gul mot fotoets blekere oker; fargen er Vegars (02.11) og endres ikke uten Fables/Vegars avgjørelse. Hjørnebiten er målt (3b lukket), N 12° usett etter alle dører. | GEOMETRI 5 (PAG-1978, F3, verktøyhull 3b): det åpne inngangshjørnet er målt og ført inn som hjørnebit under hovedtaket (geometri_kutt.linjer, bunn 2,6, 3,2 m²; linjene fra de to hjørneåpningene i arket, innerveggen parallelt med vestgavlen etter v7h). Innerveggen med kafédøra og to glassfelt er lest i v7h (fasade «innervegg i hjørnet»); de to åpningsplatene er tatt ut. 44/48 grønne med arket godkjent i kopi; ark 1-v7h stemmer (nisje, mørk dør, smalt glassfelt nord, bredt sør). Avvik: hjørnestolpen tegnes ikke; veggfargen (Vegars 232/184/92 fra 02.11) tegnes mettet gul mot fotoets blekere oker, ikke endret. N 12° usett etter alle dører. KREVER kodefiks i verktoy/omriss_dom.py skriv_ark (deler med under_hovedtaket uten takform skrives ikke; uten fiksen tar neste --skriv delen ut av arket).",
+  "forrige": {
+   "ja": false,
+   "av": "Studio, PAG-1977",
+   "dato": "2026-11-28"
+  },
+  "aapent": "Mottakskontrollen PAG-1768 godkjente ikke: omrisset er 14,9 m langs Voldportgaten mot SEFRAKs 14,0. Ikke avgjort. Arket tegnes på Vegars bestilling; han ser resultatet."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v6b, v6, v6c, v6k, v7b, v7, v7k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v6b",
+   "fasade": "gatefasaden mot S (Voldportgaten), juli 2017, 5°, 6,1 m: hele veggen fra det avskårne, åpne hjørnet (venstre) til den hvite nabogården (høyre); to butikkvinduer under to markiser, to tofløyete vinduer til høyre; bred takark med tre vinduer på sørtaket. Rutenettet bommer (for lite); målt med homografi fra veggens hjørner ved takfoten (takfot 4,3 fra DOM) og bakken",
+   "pano": "66_gDlBo1WKNEy6WWgwENQ",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 6,1 m)"
+  },
+  {
+   "del": "v6",
+   "fasade": "samme fasade, mai 2024, 34°, 7,2 m (nyeste): samme oppdeling, markiser, okergul panel, røde teglpanner",
+   "pano": "P1fp3dzvwl9YkD7h37aq3w",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (34° fra normalen, 7,2 m)"
+  },
+  {
+   "del": "v6c",
+   "fasade": "samme, apr. 2010, 19°: samme oppdeling, lysere markiser",
+   "pano": "eB1rOWoHHKM5RJ6PXbWPpg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (19° fra normalen, 6,9 m)"
+  },
+  {
+   "del": "v6k",
+   "fasade": "samme, mai 2024, 1°, 4,1 m (kalkylens valg): nært, de to vinduene til høyre og markisene; brukt til farge",
+   "pano": "lKg-X3uRyaPayRuYcWcl8w",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (1° fra normalen, 4,1 m)"
+  },
+  {
+   "del": "v7b",
+   "fasade": "vestgavlen mot NV (Raadhusgaten), apr. 2010, 13°, 4,7 m (panoramaet heter «18 Raadhusgaten»): to butikkvinduer, åpent inngangshjørne til høyre, gjennomgående bånd ved takfoten, to tofløyete vinduer og to små vinduer i gavlen, halvvalm øverst. Rutenettet bommer ca. 1,5 m i venstre ende; målt med homografi fra hjørnene",
+   "pano": "UnJnw6jDBntgzoYDxPiYmg",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (13° fra normalen, 4,7 m)"
+  },
+  {
+   "del": "v7",
+   "fasade": "samme gavl, mai 2024, 38°, 22,6 m (nyeste): samme, halvvalmen tydelig; okergul i sol",
+   "pano": "9UpGTLD7Fa2oWE8Npybn4A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (38° fra normalen, 22,6 m)"
+  },
+  {
+   "del": "v7k",
+   "fasade": "samme, nov. 2020, 37°, 19,7 m: samme",
+   "pano": "CthoYmg1KCdp8svGxYMI8A",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (37° fra normalen, 19,7 m)"
+  }
+ ],
+ "maalt_mot": "v6b: homografi (hom.py) fra veggens hjørner: venstre takfot x 275/y 347, høyre takfot 1100/335 (z 4,3 fra DOM, tak_dom), bakken 212/598 og 1190/628 (satt så butikkvinduets brystning blir 0,9 som i v7 mai 2024, målt som andel av veggen). u fra vesthjørnet. v7b: homografi fra båndet/takfoten i begge hjørner (68/318 og 893/348, z 4,3) og bakken (938/598, -8/700, ekstrapolert langs hjørnebordet); u fra nordhjørnet. Breddene er fra vinduene nær midten.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-205 HOVEDBYGNING, RAADHUSGT. 18",
+  "kvartaltegning kvartal6",
+  {
+   "kilde": "SEFRAK 0106-1105-205 (kilder/arkiv/bnr-193867987/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, RAADHUSGT. 18, 531 - Restaurantbygning, kafébygning, Hus i 1 1/2 etasje, Halvvalmtak, Mur av teglstein, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein med bindemiddel, fuget, 1825-1849, 14.0 × 10.4 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 8.3 m, p90 9.58 m, sikkerhet høy (kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   226,
+   204,
+   175
+  ],
+  "vegg_merknad": "GEOMETRI 6 (PAG-1980), REGI-regelen 21.11 «foto i dag vinner farge»: før 232/184/92 (Vegar 02.11, tegnet 235/181/76 i v7h, mettet gul), etter 226/204/175 (tegnet 231/202/161). Mål: gavlen i sol i v7h mai 2024 (9UpGTLD7Fa2oWE8Npybn4A), tre felt 229–231/199–202/160–162. To runder i renderen (F3/farge18.sh). Før det: okergul liggende panel. Arvet fra Vegar 02.11 (Street View 2026). Mai 2024 i sol leser 226/192/157 (bleket), hvit karm i samme bilde 250/247/246; fargen er den samme okergule i alle år",
+  "listverk": [
+   244,
+   244,
+   240
+  ],
+  "listverk_merknad": "hvite karmer, hjørnebord og vindskier (v6, v7)",
+  "tak": [
+   178,
+   110,
+   95
+  ],
+  "tak_merknad": "røde teglpanner (v6, v7, skråfoto 2024); arvet fra ortofoto 2024 = kvartaltegningen",
+  "takfot": 4.3,
+  "takfot_merknad": "DOM (tak_dom.json): takfot 4,3; v6b: vinduene 1,75–1,8 høye av veggens 290 px stemmer med 4,2–4,4. Bakken ved sørveggen 7,81 moh (DTM)",
+  "mone": 9.6,
+  "mone_merknad": "DOM (tak_dom.json) 9,6; tvers.py kant 6: 17,78 moh 6 m inn minus bakken 7,81–8,10",
+  "takform": {
+   "form": "halvvalm",
+   "ende": "vestgavl",
+   "gavl_til": 7.1,
+   "andre_ende": "gavl",
+   "usikker": "GEOMETRI 7 (PAG-1981): gavl_til = knekken (valmtrekantens fot), homografi i v7h mai 2024; tidligere 8,3 fra v7b. Østenden står inntil nabohuset og er gavl i DOM",
+   "mansard": true,
+   "skjev_ende": true,
+   "dybde": 3.85
+  },
+  "knekk": {
+   "d": 2.05,
+   "z": 7.1
+  },
+  "baand": {
+   "z": 3.95,
+   "h": 0.35,
+   "farge": [
+    244,
+    244,
+    240
+   ],
+   "ut": 0.1,
+   "merknad": "hvitt bånd ved takfoten rundt huset (gavl og langside), v7h mai 2024"
+  },
+  "piper": [
+   {
+    "fasade": "gatefasade",
+    "u": 6.44,
+    "inn": 5.91,
+    "farge": [
+     200,
+     160,
+     143
+    ]
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "S, mot Voldportgaten",
+   "venstre": [
+    133.64,
+    77.41
+   ],
+   "hoyre": [
+    147.37,
+    71.73
+   ],
+   "bilde": "v6b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.47,
+     "z": 0.97,
+     "b": 2.0,
+     "h": 2.0,
+     "merknad": "butikkvindu; overkanten skjult av markisen (z 2,3–3,3), høyden satt til markisens underkant + 0,5"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 6.94,
+     "z": 1.0,
+     "b": 1.96,
+     "h": 2.0,
+     "merknad": "butikkvindu, som over"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 10.42,
+     "z": 1.64,
+     "b": 1.28,
+     "h": 1.79,
+     "merknad": "tofløyet med losholt"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.85,
+     "z": 1.66,
+     "b": 1.34,
+     "h": 1.75
+    },
+    {
+     "form": "ark",
+     "u": 11.9,
+     "b": 2.6,
+     "vegg_h": 1.3,
+     "reis": 0.35,
+     "dyp": 2.5,
+     "gavl": [
+      244,
+      244,
+      240
+     ],
+     "kilde_sak": "PAG-1976",
+     "merknad": "bred takark med tre vinduer over de to krysspostvinduene (u 10,6–13,2 i skråfotoet), lavt tak bakover; skråfoto 2024 mot N (Urbex/Terratec 02.05.2024, ca. 38 px/m langs fasaden, skalert mot krysspostvinduene u 10,42/12,85) og Street View v6h mai 2024",
+     "usikker": "u ± 0,3, b ± 0,3; fronten står ca. 0,5 m bak takfoten i v6h, men føres i fasadelivet (frontispis); dyp ikke målt (ca. 2,5 m opp mot mønet i skråfotoet)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.05,
+     "z": 4.45,
+     "b": 0.62,
+     "h": 0.85,
+     "farge": [
+      244,
+      244,
+      240
+     ],
+     "kilde_sak": "PAG-1976",
+     "merknad": "takarkens vindu 1 av tre (v6h mai 2024, skråfoto 2024 mot N)",
+     "usikker": "u ± 0,3, z og h ± 0,2 (høyden skalert mot krysspostvinduene i v6h)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.9,
+     "z": 4.45,
+     "b": 0.62,
+     "h": 0.85,
+     "farge": [
+      244,
+      244,
+      240
+     ],
+     "kilde_sak": "PAG-1976",
+     "merknad": "takarkens vindu 2 av tre (v6h mai 2024, skråfoto 2024 mot N)",
+     "usikker": "u ± 0,3, z og h ± 0,2 (høyden skalert mot krysspostvinduene i v6h)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.75,
+     "z": 4.45,
+     "b": 0.62,
+     "h": 0.85,
+     "farge": [
+      244,
+      244,
+      240
+     ],
+     "kilde_sak": "PAG-1976",
+     "merknad": "takarkens vindu 3 av tre (v6h mai 2024, skråfoto 2024 mot N)",
+     "usikker": "u ± 0,3, z og h ± 0,2 (høyden skalert mot krysspostvinduene i v6h)"
+    },
+    {
+     "form": "markise",
+     "u": 4.47,
+     "z": 3.3,
+     "b": 2.3,
+     "ut": 0.9,
+     "fall": 0.8,
+     "farge": [
+      72,
+      74,
+      78
+     ],
+     "merknad": "mørk grå markise over butikkvindu ved u=4,47 mot Voldportgaten (v6, v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "markise",
+     "u": 6.94,
+     "z": 3.3,
+     "b": 2.26,
+     "ut": 0.9,
+     "fall": 0.8,
+     "farge": [
+      72,
+      74,
+      78
+     ],
+     "merknad": "mørk grå markise over butikkvindu ved u=6,94 mot Voldportgaten (v6, v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 2.4,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=2.4 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 4.0,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=4.0 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 5.6,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=5.6 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 7.2,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=7.2 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 8.8,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=8.8 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 10.4,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=10.4 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 12.0,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=12.0 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 13.6,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler langs gatefasaden ved u=13.6 (v6)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    }
+   ]
+  },
+  {
+   "navn": "vestgavl",
+   "vender": "NV, mot Raadhusgaten",
+   "venstre": [
+    139.17,
+    85.86
+   ],
+   "hoyre": [
+    133.64,
+    77.41
+   ],
+   "bilde": "v7b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 3.3,
+     "z": 0.9,
+     "b": 2.2,
+     "h": 1.9,
+     "merknad": "butikkvindu under markise; brystningen fra v7 mai 2024 (andel av veggen)"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 5.66,
+     "z": 0.9,
+     "b": 1.85,
+     "h": 1.9,
+     "merknad": "butikkvindu"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.82,
+     "z": 5.45,
+     "b": 1.16,
+     "h": 1.55,
+     "merknad": "gavlen over båndet, tofløyet, blomsterkasse under",
+     "klipp": "tak",
+     "klipp_kilde": "PAG-1977: vinduet står 0,4 m over halvvalmflaten (regel 44 i GEOMETRI 3); toppen klippes 0,1 m under takflaten (datalag, klipp: tak)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.04,
+     "z": 5.35,
+     "b": 1.15,
+     "h": 1.55,
+     "klipp": "tak",
+     "klipp_kilde": "PAG-1977: vinduet står 0,4 m over halvvalmflaten (regel 44 i GEOMETRI 3); toppen klippes 0,1 m under takflaten (datalag, klipp: tak)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.58,
+     "z": 5.34,
+     "b": 0.56,
+     "h": 0.77,
+     "merknad": "GEOMETRI 8 (PAG-1982): lite vindu i gavlen, målt med homografien i vestgavlens plan (geometri7 F1/hom18, 10 punkter, rest ≤ 0,18) på karmens hjørner i v7h mai 2024 (F1/hom18b)",
+     "klipp": "tak",
+     "klipp_kilde": "PAG-1977: vinduet står 0,4 m over halvvalmflaten (regel 44 i GEOMETRI 3); toppen klippes 0,1 m under takflaten (datalag, klipp: tak)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.62,
+     "z": 5.48,
+     "b": 0.54,
+     "h": 0.74,
+     "merknad": "GEOMETRI 8 (PAG-1982): lite vindu i gavlen, målt med homografien i vestgavlens plan (geometri7 F1/hom18, 10 punkter, rest ≤ 0,18) på karmens hjørner i v7h mai 2024 (F1/hom18b)",
+     "klipp": "tak",
+     "klipp_kilde": "PAG-1977: vinduet står 0,4 m over halvvalmflaten (regel 44 i GEOMETRI 3); toppen klippes 0,1 m under takflaten (datalag, klipp: tak)"
+    },
+    {
+     "form": "markise",
+     "u": 3.3,
+     "z": 3.3,
+     "b": 2.5,
+     "ut": 0.9,
+     "fall": 0.8,
+     "farge": [
+      72,
+      74,
+      78
+     ],
+     "merknad": "mørk grå markise over butikkvindu ved u=3,3 mot Raadhusgaten (v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "markise",
+     "u": 5.66,
+     "z": 3.3,
+     "b": 2.15,
+     "ut": 0.9,
+     "fall": 0.8,
+     "farge": [
+      72,
+      74,
+      78
+     ],
+     "merknad": "mørk grå markise over butikkvindu ved u=5,66 mot Raadhusgaten (v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 2.6,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler ved vestgavlen ved u=2.6 (v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    },
+    {
+     "form": "kafebord",
+     "u": 4.7,
+     "ut": 1.0,
+     "stoler": 2,
+     "farge": [
+      128,
+      132,
+      134
+     ],
+     "merknad": "lite grått kafébord med 2 stoler ved vestgavlen ved u=4.7 (v7)",
+     "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser"
+    }
+   ]
+  },
+  {
+   "navn": "innervegg i hjørnet",
+   "vender": "NV, inne i det åpne hjørnet",
+   "venstre": [
+    136.22,
+    78.84
+   ],
+   "hoyre": [
+    134.93,
+    76.88
+   ],
+   "bilde": "v7h",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 0.34,
+     "z": 0.1,
+     "b": 0.45,
+     "h": 2.0,
+     "merknad": "glassfelt i grønn karm ved døra"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 1.01,
+     "z": 0.1,
+     "b": 0.78,
+     "h": 2.0,
+     "farge": [
+      40,
+      40,
+      38
+     ],
+     "merknad": "kafédøra (mørk glassdør)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.85,
+     "z": 0.1,
+     "b": 0.78,
+     "h": 2.0,
+     "merknad": "glassfelt i grønn karm ved døra"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "foto: v7h mai 2024, gavlen i sol (GEOMETRI 6, PAG-1980, kalibrert i to runder); før: Vegar 02.11 (Street View 2026) 232/184/92",
+  "listverk": "Street View v6 og v7 mai 2024",
+  "tak": "Street View v6/v7 mai 2024 og skråfoto 02.05.2024; verdien arvet fra ortofoto 2024",
+  "takfot": "DOM − DTM (tak_dom.json) og v6b",
+  "mone": "DOM − DTM (tak_dom.json, tvers.py kant 6)",
+  "takform": "halvvalm",
+  "takform_merknad": "SEFRAK halvvalmtak; DOM halvvalm i vest, gavl i øst mot nabohuset; skråfoto 02.05.2024 (kamera mot Ø) og Street View v7 mai 2024 viser halvvalmen i vest. Ingen motsigelse",
+  "vinduer_dorer": "Street View v6b juli 2017 (sør) og v7b apr. 2010 (vest), målt med homografi; v6 og v7 mai 2024 samme oppdeling",
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): N 12° (k3, 3,4 m) fortsatt ikke sett etter alle dører: dorer8.py på nytt (UT=F1/dorer8-f1.json, alle år 2010–2024, voll, gjerder og husets eget omriss): 108 panoramaer, 0 frie (0 uten gjerde-, 0 uten voll-hinder), sperret av bnr-193971334, bnr-193868002, bnr-193868630, bnr-193971318; gårdsrom: ingen panoramaer; skråfoto 2024 åpnet på nytt i fire retninger (mot S: bare nordsidas takflate i skygge med pipeskyggen; mot N/E/W vender veggen bort); ortofoto og DOM − DTM: bare tak (veggen stemmer, d 0,32); kvartaltegning, SEFRAK, Askeladden: ingen fasade; digitaltmuseum:021017997998 (udatert, åpnet): gata med hjørnet til Raadhusgt. 18 i høyre kant, ikke N-veggen | GEOMETRI 7 (PAG-1981): N 12° (k3, 3,4 m) usett etter alle dører: dorer8.py (kant med indeks, voll + gjerder/murer som hinder): 108 panoramaer 2010–2024 ≤ 60 m, 0 frie (0 uten gjerde-, 0 uten voll-hinder), sperret av bnr-193971334, bnr-193868002, bnr-193868630, bnr-193971318; gårdsrom: ingen panoramaer; skråfoto 2024 N/E/S/W (geometri6-verktoy/skraa, ses ikke: veggen står i innerhjørnet mot naboen); ortofoto 2024 og DOM−DTM: bare tak; kvartaltegning, SEFRAK, Askeladden: ingen fasade (som GEOMETRI 5); digitaltmuseum: søkelenker i rapport/geometri7/digitaltmuseum-F1.md (Fable åpner dem, Cloudflare) | GEOMETRI 6 (PAG-1980): N-veggen 12° (3,4 m) fortsatt ikke sett. Street View med voll-hinder (dorer7.py: DTM langs siktlinja + husets eget omriss): 108 panoramaer ≤ 60 m / ≤ 80°, per år {2010: 26, 2017: 12, 2018: 15, 2019: 15, 2020: 13, 2022: 10, 2024: 17}; 0 med fritt punkt (0 uten voll-hinder); sperret av bnr-193868630 55, bnr-193971334 48, bnr-193868002 29, bnr-193971318 29. Ellers som GEOMETRI 5 (de dørene ble åpnet da, ikke på nytt nå): skråfoto 2024 alle fire retninger, ortofoto 2024, DOM − DTM, kvartaltegning, SEFRAK, Askeladden-API, Commons/RA. Digitaltmuseum ikke prøvd (Cloudflare, krever et menneske i nettleser på iMac). Ingen ny dør ga noe. | GEOMETRI 5 (PAG-1978): N-veggen 12° (3,4 m) fortsatt ikke sett etter alle dører: Street View 2010–2024 (108 panoramaer, rettet fri_n: 0 frie; sperret av bnr-193971334 42, pb-6 22, bnr-193971318 16, bnr-6247822 13; nærmeste 15,5 m); skråfoto 2024 mot S (bare toppen over naboens tak, DØRER 6), mot N/E/W (vender bort); ortofoto 2024 (taket); DOM: veggen stemmer (d 0,32); kvartaltegning kvartal6; SEFRAK 0106-1105-205; Askeladden 0; Commons/RA geosearch 80 m: 5 treff, nærmest «Gamlebyen i Fredrikstad sommeren 1963» (PA-0797, 21 m: vestgavlen og gatefasaden med halvvalm, ikke N-veggen); digitaltmuseum: Cloudflare-avkrysning, lukket for automatikk (ikke prøvd i nettleser) | DØRER 6 (PAG-1975): ikke sett: N-veggen 12° (3,4 m) mot bakgården; Street View 2010–2024 sperret i alle år (108 panoramaer innen 60 m), skråfoto 2024 mot S viser bare toppen av nordsida over naboens tak",
+  "takarker": "GEOMETRI 3 (PAG-1976): takarken som frontispis (form ark) på gatefasaden, skråfoto 2024 mot N (Urbex/Terratec 02.05.2024, ca. 38 px/m langs fasaden, skalert mot krysspostvinduene u 10,42/12,85) og Street View v6h mai 2024",
+  "deler": "omriss_dom 2 geometri_kutt (PAG-1976): 1 del(er), kuttlinja fra arkets geometri_kutt, høydene og formen fra DOM 2015 − DTM 2015 (geometri_dom)",
+  "innervegg_hjorne": "Street View v7h mai 2024 (pano 9UpGTLD7Fa2oWE8Npybn4A, 84,9°): innerveggen sett rett på gjennom hjørneåpningen; 2,35 m mellom jambene = 67 px (28,5 px/m), u fra nordre ende (venstre i bildet), z fra gulvet i nisjen; ± 0,1 m",
+  "hjorneaapninger": "GEOMETRI 5 (PAG-1978): de to aapning-elementene for hjørnet (gatefasaden u 0,75 b 1,3 og vestgavlen u 8,75 b 2,0, h 2,6) er tatt ut: åpningen er nå geometri (geometri_kutt: hjørnebit under hovedtaket med bunn 2,6); målene deres er brukt til kuttlinjene",
+  "knekk": "GEOMETRI 7 (PAG-1981): homografi i vestgavlens plan, v7h mai 2024 (9UpGTLD7Fa2oWE8Npybn4A, 1280 px), 10 punkter: hjørnene ved båndet (u 0/10,1, z 4,3 = takfoten) og hjørnene i de to gavlvinduene i 2. etg. (arkets u/z), rest <= 0,18 m. Gavlveggens venstre kant ved knekken px 558/229 -> u 2,07 z 7,11; høyre px 716/205 -> u 8,07 z 7,13 (10,1 - 8,07 = 2,03). d = 2,05 m inn fra takfoten (symmetrisk), z = 7,1 (veggtoppen under valmens takskjegg 7,19–7,24 ved u 4–6). Skript: geometri7-verktoy/F1/hom18.py",
+  "takform_mansard": "GEOMETRI 7 (PAG-1981): v7h mai 2024 i full oppløsning: gavlveggens sider følger den bratte nedre takflaten fra båndet (takfoten 4,3) opp til knekken (7,1), og over står valmtrekanten (halvvalm) med fot i knekken. takform.mansard + hus.knekk (kodehull 3, 2062cf60)",
+  "baand": "GEOMETRI 7 (PAG-1981): v7h mai 2024, homografien i vestgavlens plan (F1/hom18.py): båndets kanter px 600/285–293 -> z 4,49/4,06, px 700/278–287 -> z 4,58/4,17; ført z 3,95–4,30 (toppen i takfoten 4,3, der mansardens bratte flate begynner). Fargen = listverket (hvitt)",
+  "piper": "GEOMETRI 10 (PAG-1987): pipa flyttet fra u 4,6 / inn 5,95 (s 3,46 langs mønet fra vestgavlen) til u 6,44 / inn 5,91 (s 5,3 på mønet). Kilde: DOM − DTM langs mønet (F1/valmdybde.py-profilet): kuppelen over platået 9,70 ved s 4,5–6,0, tyngdepunkt s 5,31 (± 0,5), på mønet (tvers 0,0–0,25). Kamfit-strålen i v7h (F1/pipe_mone18.py) kan ikke plassere pipa langs mønet: blikket står 28° på mønet og strålen gir 2 m feil tvers ved z = mønet. Fotoet viser pipa rett bak valmtoppen, som stemmer med 1,45 m øst for valmtoppen (s 3,85). Farge som før. | GEOMETRI 8 (PAG-1982): én pipe, på mønet like øst for valmtoppen over vestgavlen. Sett i Street View v7h mai 2024 (pipa står på toppen av valmtrekanten, ubehandlet tegl i sol, median 200/160/143 i fotoet, ført slik), skråfoto 2024 mot E (pipa ved valmtoppen med slagskygge) og mot S (pipa ved mønet nær V-enden, lang skygge ned nordsida); ingen annen pipe på mønet. Valmtoppen i modellen er u 4,15 / inn 5,97 langs gatefasaden (F1/apex18.py, arket godkjent i minnet); pipa satt 0,45 m øst for den: u 4,6, inn 5,95 (± 0,5 langs mønet). Erstatter grunndataenes pipe ved østenden (147,54/77,57 = u 12,8), som ingen kilde viser. digitaltmuseum:021017997998 (udatert): viser bare hjørnet med døra og tegltaket nederst, pipa er utenfor bildet",
+  "omriss_no": "GEOMETRI 8 (PAG-1982): NØ-veggen 29° (k2, 5,93 m) står der omrisset har den. DOM − DTM tvers over veggen (F1/profil18.py, 5 snitt, −4 … +5 m): taket faller jevnt fra 9,0 (4 m inne) til 5,7–6,3 ved veggen og krysser takfot + 0,5 (4,8 m) ved d +0,5 / +0,6 / +0,9 / +0,9 m (median +0,75); minus kalibreringen for 29° (0,61) gir +0,14 m = takskjegget. Utenfor står et lavere tak 3,1–4,4 m på d +1 … +2,5 (i naboen bnr-193971318s omriss), og DOM − DTM faller under 1,8 m først ved d +2,5–2,8. omriss_dom målte den kanten (d_dom 1,91 − 0,61 = 1,30) og regnet naboens lave tak som husets. Omrisset endres ikke",
+  "gavlvinduer": "GEOMETRI 8 (PAG-1982): de to små gavlvinduene målt på nytt i v7h mai 2024 med homografien fra GEOMETRI 7 (hjørnene ved båndet og i de to store gavlvinduene, rest ≤ 0,18 m): venstre u 1,30–1,86 z 5,34–6,11 (før u 1,64 b 0,6 z 5,5 h 0,7), høyre u 8,35–8,89 z 5,48–6,22 (før u 8,9 b 0,6 z 5,2 h 0,8). Kontroll med u_fra_px (5 referanser, rest ≤ 0,03): 1,73 og 8,82. Høyre vindu sitter høyere enn det venstre i fotoet, motsatt av det gamle arket. digitaltmuseum:021017997998 (udatert) viser ikke vestgavlen",
+  "lengde_gate": "GEOMETRI 8 (PAG-1982): gatefasaden (Voldportgaten) er 14,9 m i omrisset mot SEFRAKs 14,0. Skråfoto 2024 mot N (F1/s18-N-stor.png): u_fra_px på de to krysspostvinduene og de to butikkvinduene (6 referanser, rest ≤ 0,08) gir østhjørnet (hjørnebordet før naboens hvite vegg, px 636–645) u 14,5–14,8 (± 0,2). Omrisset beholdes; SEFRAKs 14,0 stemmer ikke med fotoet",
+  "digitaltmuseum": "GEOMETRI 9 (PAG-1986): digitaltmuseum:021018128903 (postkort «Voldportgaten», J.H. Küenholdt 1063, udatert) åpnet: Rådhusgt. 18 til venstre med det åpne inngangshjørnet i 1. etasje (stolper, åpning under 2. etasje) og en list/bjelke over åpningen i høyde med båndet; taket er der en enkel gavl uten halvvalm (annen tid, brukes ikke om takformen). digitaltmuseum:021017997996 (postkort «Raadhusgaten» 1071, udatert) åpnet: hjørnehus med «Cafe» i høyre forgrunn; kan ikke knyttes sikkert til en fasade på dette huset",
+  "valm_dybde": "GEOMETRI 10 (PAG-1987): DOM − DTM (Kartverket NHM 1 m), geometri10-verktoy/F1/valmdybde.py: profil langs mønelinja fra der den skjærer vestgavlens linje (137,00/82,55; gavlen står 9,4° skjevt, derfor takform.skjev_ende), steg 0,25 m, høyeste verdi over ±0,75 m tvers. Platå (mønet) s 7–12 m = 9,70. Stigningen fra gavl_til + 0,3 til platået − 0,3 (12 punkter) h = 7,41 + 0,595·s når platået ved s = 3,85; første rute ≥ platå − 0,2 ved 3,75. Kuppelen 9,8–9,9 ved s 4,75–5,75 er pipa, ikke valmtoppen (GEOMETRI 9 leste den som valmtopp «4,5–5 m inn»). Modellen hadde 4,07 før"
+ },
+ "ukjent": [
+  "nordfasaden mot gården og nordenden (vegg 3, 3,4 m): usett fra gata i alle år (ingen panorama); bare sett ovenfra i skråfoto 02.05.2024 (kamera mot S): okergul panel med vinduer, ikke målt. Modellens elementer står (behold_ulest)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "to markiser på hver fasade, lykt på arm ved hjørnet, uteservering",
+   "hvorfor": "kartet har ikke markiser eller møbler"
+  },
+  {
+   "hva": "N-veggen 12° (3,4 m) er usett og tegnes blank etter TEGN USETT",
+   "hvorfor": "alle dører prøvd i DØRER 6 (Street View alle år, skråfoto N/E/S/W, ortofoto, DOM, kvartaltegning, SEFRAK, Vegars bilder, Dropbox)"
+  },
+  {
+   "hva": "den lille arken/takvinduet mot sør vest for den brede takarken (v6h, skråfoto mot N ved u ca. 7)",
+   "hvorfor": "GEOMETRI 3 (PAG-1976): for liten til å måles (1–2 piksler i skråfotoet); ikke ført"
+  },
+  {
+   "hva": "hjørnet mot Voldportgaten/Raadhusgaten er åpent under 2. etasje (bærende hjørnestolpe, inngang til kafeen innenfor)",
+   "hvorfor": "GEOMETRI 3 (PAG-1976): det krever en hjørnebit (gatefasaden u 0–1,4, vestgavlen u 7,75–10,1) som del med bunn ca. 2,6, og innerveggene med døra er ikke lest. geometri_kutt tar én rett linje per post, så en hjørnebit kan ikke kuttes ut ennå (VERKTØY MANGLER). Tegnes fortsatt som åpning i hver fasade"
+  },
+  {
+   "hva": "den hvite hjørnestolpen i det åpne hjørnet (v7h mai 2024, skråfoto mot E)",
+   "hvorfor": "GEOMETRI 5 (PAG-1978): en frittstående stolpe er ingen form i husarket; hjørnet tegnes åpent under 2. etasje uten stolpe"
+  },
+  {
+   "hva": "GEOMETRI 10 (PAG-1987): valmtoppen står fortsatt ca. 20 px til venstre og 12–18 px for lavt i v7h (modell 653–657/172–179, foto 676/161 der valmkantene møtes ved pipefoten); pipa 12–17 px til venstre (modell 667–673/179–187, foto 684/163)",
+   "hvorfor": "Valmdybden er målt i DOM (3,85 m, F1/valmdybde.py) og pipa er flyttet til DOM-kuppelen (s 5,3); begge er data, ikke tilpasset bildet. Tre kameraer gir samme avvik (G9-kamfit med Googles xy, kamfit med fri xy + takfoten ved østhjørnet, og med fri z: rms 3,5–4,0 px på gavlpunktene). Avviket svarer til at mønet står ca. 0,8 m lenger mot SSV (gatefasaden) og ca. 0,5 m høyere enn modellen. DOM gir mønet q +0,2 m mot NNØ (minus kalibreringen 0,4 m: −0,2) og platået 9,70, så det er ikke avgjort. Ikke rettet; ikke godkjent"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "halvvalm",
+   "kilde": "skråfoto Urbex 02.05.2024 (kamera mot Ø) og Street View v7 mai 2024",
+   "dato": "2024-05"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193867987/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 9.6,
+   "takfot": 4.3
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "N",
+   "lengde": 3.4,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 6,
+   "vender": "S",
+   "lengde": 14.9,
+   "beste": {
+    "pano": "lKg-X3uRyaPayRuYcWcl8w",
+    "dato": "05.2024",
+    "vinkel": 1,
+    "avstand": 4.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 7,
+   "vender": "NV",
+   "lengde": 10.1,
+   "beste": {
+    "pano": "CthoYmg1KCdp8svGxYMI8A",
+    "dato": "11.2020",
+    "vinkel": 37,
+    "avstand": 19.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-28",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.7 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "Vegar 02.11 (Street View 2026): okergul",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal6 (IoU 0.69): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 4"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193867987",
+   "p": [
+    [
+     139.17,
+     85.86
+    ],
+    [
+     141.71,
+     84.44
+    ],
+    [
+     144.46,
+     85.71
+    ],
+    [
+     149.66,
+     82.86
+    ],
+    [
+     152.96,
+     82.15
+    ],
+    [
+     152.17,
+     80.2
+    ],
+    [
+     147.99,
+     71.71
+    ],
+    [
+     147.37,
+     71.73
+    ],
+    [
+     133.64,
+     77.41
+    ]
+   ],
+   "h": 5.2,
+   "r": [
+    143.31,
+    79.78,
+    16.01,
+    11.83,
+    -22.7
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     143.31,
+     79.78,
+     16.01,
+     11.83,
+     -22.7
+    ]
+   ],
+   "tak": [
+    178,
+    110,
+    95
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "retail",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 13.2,
+   "tak2": [
+    [
+     [
+      150.42,
+      76.64,
+      6.063
+     ],
+     [
+      137.01,
+      82.55,
+      6.063
+     ],
+     [
+      133.64,
+      77.41,
+      0.0
+     ],
+     [
+      147.37,
+      71.73,
+      0.338
+     ],
+     [
+      147.99,
+      71.71,
+      0.569
+     ]
+    ],
+    [
+     [
+      137.01,
+      82.55,
+      6.063
+     ],
+     [
+      150.42,
+      76.64,
+      6.063
+     ],
+     [
+      152.17,
+      80.2,
+      2.102
+     ],
+     [
+      152.96,
+      82.15,
+      0.0
+     ],
+     [
+      149.66,
+      82.86,
+      0.68
+     ],
+     [
+      144.46,
+      85.71,
+      0.168
+     ],
+     [
+      141.71,
+      84.44,
+      2.44
+     ],
+     [
+      139.17,
+      85.86,
+      2.164
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      139.17,
+      85.86,
+      2.164
+     ],
+     [
+      141.71,
+      84.44,
+      2.44
+     ]
+    ],
+    [
+     [
+      141.71,
+      84.44,
+      2.44
+     ],
+     [
+      144.46,
+      85.71,
+      0.168
+     ]
+    ],
+    [
+     [
+      144.46,
+      85.71,
+      0.168
+     ],
+     [
+      149.66,
+      82.86,
+      0.68
+     ]
+    ],
+    [
+     [
+      149.66,
+      82.86,
+      0.68
+     ],
+     [
+      152.96,
+      82.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      152.96,
+      82.15,
+      0.0
+     ],
+     [
+      152.17,
+      80.2,
+      2.102
+     ]
+    ],
+    [
+     [
+      150.42,
+      76.64,
+      6.063
+     ],
+     [
+      147.99,
+      71.71,
+      0.569
+     ]
+    ],
+    [
+     [
+      152.17,
+      80.2,
+      2.102
+     ],
+     [
+      150.42,
+      76.64,
+      6.063
+     ]
+    ],
+    [
+     [
+      147.99,
+      71.71,
+      0.569
+     ],
+     [
+      147.37,
+      71.73,
+      0.338
+     ]
+    ],
+    [
+     [
+      147.37,
+      71.73,
+      0.338
+     ],
+     [
+      133.64,
+      77.41,
+      0.0
+     ]
+    ],
+    [
+     [
+      133.64,
+      77.41,
+      0.0
+     ],
+     [
+      137.01,
+      82.55,
+      6.063
+     ]
+    ],
+    [
+     [
+      137.01,
+      82.55,
+      6.063
+     ],
+     [
+      139.17,
+      85.86,
+      2.164
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     147.54,
+     77.57,
+     9.9,
+     -23.1
+    ]
+   ],
+   "vind": [
+    [
+     137.01,
+     76.01,
+     1.6,
+     -0.924,
+     0.3823,
+     -0.3823,
+     -0.924,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     142.91,
+     73.58,
+     1.6,
+     -0.924,
+     0.3823,
+     -0.3823,
+     -0.924,
+     1.26,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     139.4,
+     75.03,
+     1.6,
+     -0.924,
+     0.3823,
+     -0.3823,
+     -0.924,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     145.22,
+     72.62,
+     1.6,
+     -0.924,
+     0.3823,
+     -0.3823,
+     -0.924,
+     1.18,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "tegnet_vegger": [
+    6
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867987,
+     "uuid": "397f32fa-e5e9-5168-8e5a-f6be41f8da67",
+     "type": 531,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17929212"
+     ],
+     "matrikkelenheter": [
+      "17391054"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.789,
+   "fasade_tegning": {
+    "7": {
+     "tegning": "kvartal6",
+     "rader": [
+      4
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal6 (IoU 0.69): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "Vegar 02.11 (Street View 2026): okergul",
+   "vegg_aar": 2026,
+   "farge_kilde": "vegg: Vegar 02.11 (Street View 2026): okergul",
+   "takakse": 2.34,
+   "geometri_dom": {
+    "fil": "kilder/husark/bnr-193867987.json"
+   }
+  },
+  "deler": [],
+  "geometri_dom": {
+   "fil": "kilder/husark/bnr-193867987.json",
+   "verktoy": "omriss_dom 1 (PAG-1970)",
+   "av": "verktoy/geometri_dom_tegning.py (husregister_ark.py --tegning)",
+   "kilder": {
+    "omriss": "dom2015−dtm2015 (høyde over terreng > 1,8 m, takkropper fra planfit, kanten kalibrert mot de godkjente arkene)",
+    "flytt": "dom2015 (veggkantene) + ortofoto2024 (kantstyrken langs veggene må ikke falle)",
+    "deler": "dom2015−dtm2015 (egen takkropp: takfot p25 av kantrutene + 0,4, møne p90, takform planfit)",
+    "terreng": "dtm2015 (kartets bakke er allerede DTM, bakke.json 2 m; per vegg i arkets geometri_dom.terreng)"
+   },
+   "areal_for": 162.3,
+   "vinduer_ut": [],
+   "vegger_ikke_sett": {},
+   "utfylling_ikke_tegnet": []
+  },
+  "deler_elementer": {}
+ },
+ "geometri_kutt": [
+  {
+   "navn": "det åpne inngangshjørnet (2. etasje over, åpent under)",
+   "linjer": [
+    [
+     [
+      134.66,
+      76.46
+     ],
+     [
+      141.5,
+      86.92
+     ]
+    ],
+    [
+     [
+      134.46,
+      79.57
+     ],
+     [
+      146.01,
+      74.79
+     ]
+    ]
+   ],
+   "punkt": [
+    134.93,
+    78.13
+   ],
+   "kilde": "hjørnet i omrisset (133,64/77,41). Innerveggen med kafédøra står parallelt med vestgavlen (Street View v7h mai 2024, 84,9°: veggen med døra og to glassfelt i grønne karmer sett rett på bak hjørneåpningen), 1,4 m inn fra hjørnet = gatefasadens hjørneåpning u 0,1–1,4 (v7b/v6b, homografi, arkets aapning u 0,75 b 1,3); sideveggen står parallelt med gatefasaden 2,35 m inn = vestgavlens hjørneåpning u 7,75–9,75 av 10,10 (aapning u 8,75 b 2,0). DOM kan ikke se under 2. etasje; skråfoto 2024 mot E viser gavlveggen og takfoten hele veien ut til hjørnet (2. etasje over åpningen) og en hvit hjørnestolpe",
+   "under_hovedtaket": true,
+   "under_hovedtaket_kilde": "skråfoto 2024 mot E og Street View v7h mai 2024: takfoten og 2. etasje går ut til hjørnet; åpent under",
+   "bunn": 2.6,
+   "bunn_kilde": "åpningenes høyde i arket (h 2,6, homografi v6b/v7b)",
+   "takfot": 4.3,
+   "takfot_kilde": "hovedkroppens takfot 4,3 (DOM, tak_dom)"
+  }
+ ],
+ "geometri_dom": {
+  "id": "bnr-193867987",
+  "areal_for": 162.3,
+  "kan_ikke": [],
+  "inne_over_terskel": 0.99,
+  "p90_inne": 9.58,
+  "kropper": [
+   {
+    "krone": 0.0,
+    "ujevn": false,
+    "ruter": 159,
+    "ruter_inne": 158,
+    "andel_inne": 0.99,
+    "areal": 173.3,
+    "takfot": 5.9,
+    "mone": 9.6,
+    "maks": 11.6,
+    "form": {
+     "form": "sal",
+     "rms": 0.57,
+     "rms_ett_plan": 1.4,
+     "rms_to_plan": 0.57,
+     "mone_langs_xy": [
+      [
+       146.35,
+       78.05
+      ],
+      [
+       140.85,
+       80.44
+      ]
+     ]
+    },
+    "omriss": [
+     [
+      132.91,
+      77.06
+     ],
+     [
+      132.91,
+      77.06
+     ],
+     [
+      132.91,
+      78.47
+     ],
+     [
+      132.91,
+      78.48
+     ],
+     [
+      132.92,
+      78.48
+     ],
+     [
+      133.79,
+      78.48
+     ],
+     [
+      133.8,
+      78.48
+     ],
+     [
+      133.82,
+      78.48
+     ],
+     [
+      133.83,
+      78.48
+     ],
+     [
+      133.85,
+      78.49
+     ],
+     [
+      133.86,
+      78.49
+     ],
+     [
+      133.87,
+      78.5
+     ],
+     [
+      133.88,
+      78.51
+     ],
+     [
+      133.9,
+      78.52
+     ],
+     [
+      133.91,
+      78.53
+     ],
+     [
+      133.91,
+      78.54
+     ],
+     [
+      133.92,
+      78.56
+     ],
+     [
+      133.93,
+      78.57
+     ],
+     [
+      133.93,
+      78.58
+     ],
+     [
+      133.94,
+      78.6
+     ],
+     [
+      133.94,
+      78.61
+     ],
+     [
+      133.94,
+      78.63
+     ],
+     [
+      133.94,
+      79.44
+     ],
+     [
+      133.94,
+      79.45
+     ],
+     [
+      133.94,
+      79.45
+     ],
+     [
+      134.82,
+      79.45
+     ],
+     [
+      134.83,
+      79.45
+     ],
+     [
+      134.85,
+      79.45
+     ],
+     [
+      134.86,
+      79.45
+     ],
+     [
+      134.87,
+      79.46
+     ],
+     [
+      134.89,
+      79.46
+     ],
+     [
+      134.9,
+      79.47
+     ],
+     [
+      134.91,
+      79.48
+     ],
+     [
+      134.92,
+      79.49
+     ],
+     [
+      134.93,
+      79.5
+     ],
+     [
+      134.94,
+      79.51
+     ],
+     [
+      134.95,
+      79.53
+     ],
+     [
+      134.95,
+      79.54
+     ],
+     [
+      134.96,
+      79.55
+     ],
+     [
+      134.96,
+      79.57
+     ],
+     [
+      134.97,
+      79.58
+     ],
+     [
+      134.97,
+      79.6
+     ],
+     [
+      134.97,
+      80.41
+     ],
+     [
+      134.97,
+      80.42
+     ],
+     [
+      134.97,
+      80.42
+     ],
+     [
+      135.84,
+      80.42
+     ],
+     [
+      135.86,
+      80.42
+     ],
+     [
+      135.87,
+      80.42
+     ],
+     [
+      135.89,
+      80.42
+     ],
+     [
+      135.9,
+      80.43
+     ],
+     [
+      135.91,
+      80.43
+     ],
+     [
+      135.93,
+      80.44
+     ],
+     [
+      135.94,
+      80.45
+     ],
+     [
+      135.95,
+      80.46
+     ],
+     [
+      135.96,
+      80.47
+     ],
+     [
+      135.97,
+      80.48
+     ],
+     [
+      135.97,
+      80.5
+     ],
+     [
+      135.98,
+      80.51
+     ],
+     [
+      135.99,
+      80.52
+     ],
+     [
+      135.99,
+      80.54
+     ],
+     [
+      135.99,
+      80.55
+     ],
+     [
+      135.99,
+      80.57
+     ],
+     [
+      135.99,
+      81.38
+     ],
+     [
+      135.99,
+      81.39
+     ],
+     [
+      135.99,
+      81.39
+     ],
+     [
+      136.0,
+      81.4
+     ],
+     [
+      136.01,
+      81.41
+     ],
+     [
+      136.01,
+      81.43
+     ],
+     [
+      136.02,
+      81.44
+     ],
+     [
+      136.02,
+      81.46
+     ],
+     [
+      136.02,
+      81.47
+     ],
+     [
+      136.02,
+      82.38
+     ],
+     [
+      136.02,
+      82.38
+     ],
+     [
+      136.03,
+      82.38
+     ],
+     [
+      136.9,
+      82.38
+     ],
+     [
+      136.91,
+      82.39
+     ],
+     [
+      136.93,
+      82.39
+     ],
+     [
+      136.94,
+      82.39
+     ],
+     [
+      136.96,
+      82.4
+     ],
+     [
+      136.97,
+      82.4
+     ],
+     [
+      136.98,
+      82.41
+     ],
+     [
+      136.99,
+      82.42
+     ],
+     [
+      137.0,
+      82.43
+     ],
+     [
+      137.01,
+      82.44
+     ],
+     [
+      137.02,
+      82.45
+     ],
+     [
+      137.03,
+      82.46
+     ],
+     [
+      137.04,
+      82.48
+     ],
+     [
+      137.04,
+      82.49
+     ],
+     [
+      137.05,
+      82.51
+     ],
+     [
+      137.05,
+      82.52
+     ],
+     [
+      137.05,
+      82.53
+     ],
+     [
+      137.05,
+      83.35
+     ],
+     [
+      137.05,
+      83.35
+     ],
+     [
+      137.05,
+      83.36
+     ],
+     [
+      137.06,
+      83.37
+     ],
+     [
+      137.06,
+      83.38
+     ],
+     [
+      137.07,
+      83.4
+     ],
+     [
+      137.07,
+      83.41
+     ],
+     [
+      137.08,
+      83.43
+     ],
+     [
+      137.08,
+      83.44
+     ],
+     [
+      137.08,
+      84.35
+     ],
+     [
+      137.08,
+      84.35
+     ],
+     [
+      137.08,
+      84.35
+     ],
+     [
+      137.95,
+      84.35
+     ],
+     [
+      137.97,
+      84.35
+     ],
+     [
+      137.98,
+      84.36
+     ],
+     [
+      138.0,
+      84.36
+     ],
+     [
+      138.01,
+      84.37
+     ],
+     [
+      138.02,
+      84.37
+     ],
+     [
+      138.04,
+      84.38
+     ],
+     [
+      138.05,
+      84.39
+     ],
+     [
+      138.06,
+      84.4
+     ],
+     [
+      138.07,
+      84.41
+     ],
+     [
+      138.08,
+      84.42
+     ],
+     [
+      138.09,
+      84.43
+     ],
+     [
+      138.09,
+      84.45
+     ],
+     [
+      138.1,
+      84.46
+     ],
+     [
+      138.1,
+      84.47
+     ],
+     [
+      138.1,
+      84.49
+     ],
+     [
+      138.1,
+      84.5
+     ],
+     [
+      138.1,
+      85.32
+     ],
+     [
+      138.1,
+      85.32
+     ],
+     [
+      138.11,
+      85.32
+     ],
+     [
+      139.52,
+      85.32
+     ],
+     [
+      139.52,
+      85.32
+     ],
+     [
+      139.52,
+      85.32
+     ],
+     [
+      139.54,
+      85.32
+     ],
+     [
+      139.55,
+      85.31
+     ],
+     [
+      139.56,
+      85.3
+     ],
+     [
+      139.57,
+      85.3
+     ],
+     [
+      139.59,
+      85.3
+     ],
+     [
+      139.6,
+      85.29
+     ],
+     [
+      139.61,
+      85.29
+     ],
+     [
+      140.52,
+      85.29
+     ],
+     [
+      140.52,
+      85.29
+     ],
+     [
+      140.52,
+      85.29
+     ],
+     [
+      140.53,
+      85.29
+     ],
+     [
+      140.54,
+      85.28
+     ],
+     [
+      140.56,
+      85.27
+     ],
+     [
+      140.57,
+      85.27
+     ],
+     [
+      140.58,
+      85.27
+     ],
+     [
+      140.6,
+      85.27
+     ],
+     [
+      140.61,
+      85.26
+     ],
+     [
+      141.52,
+      85.26
+     ],
+     [
+      141.52,
+      85.26
+     ],
+     [
+      141.52,
+      85.26
+     ],
+     [
+      141.52,
+      84.39
+     ],
+     [
+      141.52,
+      84.37
+     ],
+     [
+      141.52,
+      84.36
+     ],
+     [
+      141.53,
+      84.34
+     ],
+     [
+      141.53,
+      84.33
+     ],
+     [
+      141.54,
+      84.32
+     ],
+     [
+      141.54,
+      84.3
+     ],
+     [
+      141.55,
+      84.29
+     ],
+     [
+      141.56,
+      84.28
+     ],
+     [
+      141.57,
+      84.27
+     ],
+     [
+      141.59,
+      84.26
+     ],
+     [
+      141.6,
+      84.25
+     ],
+     [
+      141.61,
+      84.25
+     ],
+     [
+      141.63,
+      84.24
+     ],
+     [
+      141.64,
+      84.24
+     ],
+     [
+      141.65,
+      84.24
+     ],
+     [
+      141.67,
+      84.24
+     ],
+     [
+      141.94,
+      84.24
+     ],
+     [
+      141.96,
+      84.24
+     ],
+     [
+      141.97,
+      84.24
+     ],
+     [
+      141.99,
+      84.24
+     ],
+     [
+      142.0,
+      84.25
+     ],
+     [
+      142.01,
+      84.25
+     ],
+     [
+      142.03,
+      84.26
+     ],
+     [
+      142.04,
+      84.27
+     ],
+     [
+      142.05,
+      84.28
+     ],
+     [
+      142.06,
+      84.29
+     ],
+     [
+      142.07,
+      84.3
+     ],
+     [
+      142.08,
+      84.32
+     ],
+     [
+      142.08,
+      84.33
+     ],
+     [
+      142.09,
+      84.34
+     ],
+     [
+      142.09,
+      84.36
+     ],
+     [
+      142.09,
+      84.37
+     ],
+     [
+      142.09,
+      84.39
+     ],
+     [
+      142.09,
+      85.2
+     ],
+     [
+      142.09,
+      85.21
+     ],
+     [
+      142.1,
+      85.21
+     ],
+     [
+      143.51,
+      85.21
+     ],
+     [
+      143.51,
+      85.21
+     ],
+     [
+      143.51,
+      85.21
+     ],
+     [
+      143.52,
+      85.2
+     ],
+     [
+      143.54,
+      85.19
+     ],
+     [
+      143.55,
+      85.19
+     ],
+     [
+      143.56,
+      85.18
+     ],
+     [
+      143.58,
+      85.18
+     ],
+     [
+      143.59,
+      85.18
+     ],
+     [
+      143.6,
+      85.18
+     ],
+     [
+      143.97,
+      85.18
+     ],
+     [
+      143.98,
+      85.18
+     ],
+     [
+      144.0,
+      85.18
+     ],
+     [
+      144.01,
+      85.18
+     ],
+     [
+      144.03,
+      85.19
+     ],
+     [
+      144.04,
+      85.19
+     ],
+     [
+      144.05,
+      85.2
+     ],
+     [
+      144.06,
+      85.21
+     ],
+     [
+      144.07,
+      85.22
+     ],
+     [
+      144.08,
+      85.23
+     ],
+     [
+      144.09,
+      85.24
+     ],
+     [
+      144.1,
+      85.26
+     ],
+     [
+      144.11,
+      85.27
+     ],
+     [
+      144.11,
+      85.28
+     ],
+     [
+      144.11,
+      85.3
+     ],
+     [
+      144.12,
+      85.31
+     ],
+     [
+      144.12,
+      85.33
+     ],
+     [
+      144.12,
+      86.14
+     ],
+     [
+      144.12,
+      86.15
+     ],
+     [
+      144.12,
+      86.15
+     ],
+     [
+      145.53,
+      86.15
+     ],
+     [
+      145.54,
+      86.15
+     ],
+     [
+      145.54,
+      86.14
+     ],
+     [
+      145.54,
+      85.27
+     ],
+     [
+      145.54,
+      85.25
+     ],
+     [
+      145.54,
+      85.24
+     ],
+     [
+      145.54,
+      85.22
+     ],
+     [
+      145.55,
+      85.21
+     ],
+     [
+      145.56,
+      85.2
+     ],
+     [
+      145.56,
+      85.19
+     ],
+     [
+      145.57,
+      85.17
+     ],
+     [
+      145.58,
+      85.16
+     ],
+     [
+      145.59,
+      85.15
+     ],
+     [
+      145.6,
+      85.14
+     ],
+     [
+      145.62,
+      85.14
+     ],
+     [
+      145.63,
+      85.13
+     ],
+     [
+      145.64,
+      85.12
+     ],
+     [
+      145.66,
+      85.12
+     ],
+     [
+      145.67,
+      85.12
+     ],
+     [
+      145.69,
+      85.12
+     ],
+     [
+      146.5,
+      85.12
+     ],
+     [
+      146.51,
+      85.12
+     ],
+     [
+      146.51,
+      85.12
+     ],
+     [
+      146.52,
+      85.11
+     ],
+     [
+      146.53,
+      85.1
+     ],
+     [
+      146.54,
+      85.1
+     ],
+     [
+      146.55,
+      85.09
+     ],
+     [
+      146.57,
+      85.09
+     ],
+     [
+      146.58,
+      85.09
+     ],
+     [
+      146.59,
+      85.09
+     ],
+     [
+      147.5,
+      85.09
+     ],
+     [
+      147.5,
+      85.09
+     ],
+     [
+      147.5,
+      85.09
+     ],
+     [
+      147.5,
+      84.21
+     ],
+     [
+      147.5,
+      84.2
+     ],
+     [
+      147.51,
+      84.18
+     ],
+     [
+      147.51,
+      84.17
+     ],
+     [
+      147.51,
+      84.15
+     ],
+     [
+      147.52,
+      84.14
+     ],
+     [
+      147.53,
+      84.13
+     ],
+     [
+      147.54,
+      84.12
+     ],
+     [
+      147.55,
+      84.1
+     ],
+     [
+      147.56,
+      84.09
+     ],
+     [
+      147.57,
+      84.09
+     ],
+     [
+      147.58,
+      84.08
+     ],
+     [
+      147.6,
+      84.07
+     ],
+     [
+      147.61,
+      84.07
+     ],
+     [
+      147.62,
+      84.06
+     ],
+     [
+      147.64,
+      84.06
+     ],
+     [
+      147.65,
+      84.06
+     ],
+     [
+      148.47,
+      84.06
+     ],
+     [
+      148.47,
+      84.06
+     ],
+     [
+      148.47,
+      84.06
+     ],
+     [
+      148.48,
+      84.05
+     ],
+     [
+      148.49,
+      84.05
+     ],
+     [
+      148.51,
+      84.04
+     ],
+     [
+      148.52,
+      84.04
+     ],
+     [
+      148.53,
+      84.03
+     ],
+     [
+      148.55,
+      84.03
+     ],
+     [
+      148.56,
+      84.03
+     ],
+     [
+      149.47,
+      84.03
+     ],
+     [
+      149.47,
+      84.03
+     ],
+     [
+      149.47,
+      84.03
+     ],
+     [
+      149.47,
+      83.15
+     ],
+     [
+      149.47,
+      83.14
+     ],
+     [
+      149.47,
+      83.12
+     ],
+     [
+      149.48,
+      83.11
+     ],
+     [
+      149.48,
+      83.1
+     ],
+     [
+      149.49,
+      83.08
+     ],
+     [
+      149.49,
+      83.07
+     ],
+     [
+      149.5,
+      83.06
+     ],
+     [
+      149.51,
+      83.05
+     ],
+     [
+      149.52,
+      83.04
+     ],
+     [
+      149.54,
+      83.03
+     ],
+     [
+      149.55,
+      83.02
+     ],
+     [
+      149.56,
+      83.01
+     ],
+     [
+      149.58,
+      83.01
+     ],
+     [
+      149.59,
+      83.01
+     ],
+     [
+      149.6,
+      83.0
+     ],
+     [
+      149.62,
+      83.0
+     ],
+     [
+      150.43,
+      83.0
+     ],
+     [
+      150.44,
+      83.0
+     ],
+     [
+      150.44,
+      83.0
+     ],
+     [
+      150.45,
+      83.0
+     ],
+     [
+      150.46,
+      82.99
+     ],
+     [
+      150.47,
+      82.98
+     ],
+     [
+      150.49,
+      82.98
+     ],
+     [
+      150.5,
+      82.98
+     ],
+     [
+      150.51,
+      82.97
+     ],
+     [
+      150.53,
+      82.97
+     ],
+     [
+      151.43,
+      82.97
+     ],
+     [
+      151.43,
+      82.97
+     ],
+     [
+      151.43,
+      82.97
+     ],
+     [
+      151.43,
+      82.1
+     ],
+     [
+      151.43,
+      82.08
+     ],
+     [
+      151.44,
+      82.07
+     ],
+     [
+      151.44,
+      82.05
+     ],
+     [
+      151.45,
+      82.04
+     ],
+     [
+      151.45,
+      82.02
+     ],
+     [
+      151.46,
+      82.01
+     ],
+     [
+      151.47,
+      82.0
+     ],
+     [
+      151.48,
+      81.99
+     ],
+     [
+      151.49,
+      81.98
+     ],
+     [
+      151.5,
+      81.97
+     ],
+     [
+      151.51,
+      81.96
+     ],
+     [
+      151.53,
+      81.96
+     ],
+     [
+      151.54,
+      81.95
+     ],
+     [
+      151.55,
+      81.95
+     ],
+     [
+      151.57,
+      81.95
+     ],
+     [
+      151.58,
+      81.95
+     ],
+     [
+      152.4,
+      81.95
+     ],
+     [
+      152.4,
+      81.95
+     ],
+     [
+      152.4,
+      81.94
+     ],
+     [
+      152.4,
+      80.53
+     ],
+     [
+      152.4,
+      80.53
+     ],
+     [
+      152.4,
+      80.52
+     ],
+     [
+      152.39,
+      80.51
+     ],
+     [
+      152.39,
+      80.5
+     ],
+     [
+      152.38,
+      80.48
+     ],
+     [
+      152.38,
+      80.47
+     ],
+     [
+      152.37,
+      80.45
+     ],
+     [
+      152.37,
+      80.44
+     ],
+     [
+      152.37,
+      79.53
+     ],
+     [
+      152.37,
+      79.53
+     ],
+     [
+      152.37,
+      79.53
+     ],
+     [
+      152.36,
+      79.51
+     ],
+     [
+      152.36,
+      79.5
+     ],
+     [
+      152.35,
+      79.48
+     ],
+     [
+      152.35,
+      79.47
+     ],
+     [
+      152.34,
+      79.45
+     ],
+     [
+      152.34,
+      79.44
+     ],
+     [
+      152.34,
+      78.53
+     ],
+     [
+      152.34,
+      78.53
+     ],
+     [
+      152.34,
+      78.53
+     ],
+     [
+      151.47,
+      78.53
+     ],
+     [
+      151.45,
+      78.53
+     ],
+     [
+      151.44,
+      78.52
+     ],
+     [
+      151.42,
+      78.52
+     ],
+     [
+      151.41,
+      78.52
+     ],
+     [
+      151.4,
+      78.51
+     ],
+     [
+      151.38,
+      78.5
+     ],
+     [
+      151.37,
+      78.49
+     ],
+     [
+      151.36,
+      78.48
+     ],
+     [
+      151.35,
+      78.47
+     ],
+     [
+      151.34,
+      78.46
+     ],
+     [
+      151.33,
+      78.45
+     ],
+     [
+      151.33,
+      78.43
+     ],
+     [
+      151.32,
+      78.42
+     ],
+     [
+      151.32,
+      78.41
+     ],
+     [
+      151.32,
+      78.39
+     ],
+     [
+      151.32,
+      78.38
+     ],
+     [
+      151.32,
+      77.56
+     ],
+     [
+      151.32,
+      77.56
+     ],
+     [
+      151.32,
+      77.56
+     ],
+     [
+      151.31,
+      77.54
+     ],
+     [
+      151.3,
+      77.53
+     ],
+     [
+      151.3,
+      77.52
+     ],
+     [
+      151.29,
+      77.5
+     ],
+     [
+      151.29,
+      77.48
+     ],
+     [
+      151.29,
+      77.47
+     ],
+     [
+      151.29,
+      76.56
+     ],
+     [
+      151.29,
+      76.56
+     ],
+     [
+      151.28,
+      76.56
+     ],
+     [
+      150.41,
+      76.56
+     ],
+     [
+      150.4,
+      76.56
+     ],
+     [
+      150.38,
+      76.56
+     ],
+     [
+      150.37,
+      76.55
+     ],
+     [
+      150.35,
+      76.55
+     ],
+     [
+      150.34,
+      76.54
+     ],
+     [
+      150.33,
+      76.53
+     ],
+     [
+      150.32,
+      76.52
+     ],
+     [
+      150.31,
+      76.51
+     ],
+     [
+      150.3,
+      76.5
+     ],
+     [
+      150.29,
+      76.49
+     ],
+     [
+      150.28,
+      76.48
+     ],
+     [
+      150.27,
+      76.47
+     ],
+     [
+      150.27,
+      76.45
+     ],
+     [
+      150.26,
+      76.44
+     ],
+     [
+      150.26,
+      76.42
+     ],
+     [
+      150.26,
+      76.41
+     ],
+     [
+      150.26,
+      75.59
+     ],
+     [
+      150.26,
+      75.59
+     ],
+     [
+      150.26,
+      75.59
+     ],
+     [
+      150.25,
+      75.58
+     ],
+     [
+      150.25,
+      75.56
+     ],
+     [
+      150.24,
+      75.55
+     ],
+     [
+      150.24,
+      75.53
+     ],
+     [
+      150.23,
+      75.52
+     ],
+     [
+      150.23,
+      75.5
+     ],
+     [
+      150.23,
+      74.59
+     ],
+     [
+      150.23,
+      74.59
+     ],
+     [
+      150.23,
+      74.59
+     ],
+     [
+      149.36,
+      74.59
+     ],
+     [
+      149.34,
+      74.59
+     ],
+     [
+      149.33,
+      74.59
+     ],
+     [
+      149.31,
+      74.58
+     ],
+     [
+      149.3,
+      74.58
+     ],
+     [
+      149.28,
+      74.57
+     ],
+     [
+      149.27,
+      74.56
+     ],
+     [
+      149.26,
+      74.55
+     ],
+     [
+      149.25,
+      74.55
+     ],
+     [
+      149.24,
+      74.53
+     ],
+     [
+      149.23,
+      74.52
+     ],
+     [
+      149.22,
+      74.51
+     ],
+     [
+      149.22,
+      74.5
+     ],
+     [
+      149.21,
+      74.48
+     ],
+     [
+      149.21,
+      74.47
+     ],
+     [
+      149.21,
+      74.45
+     ],
+     [
+      149.21,
+      74.44
+     ],
+     [
+      149.21,
+      73.62
+     ],
+     [
+      149.21,
+      73.62
+     ],
+     [
+      149.2,
+      73.62
+     ],
+     [
+      149.2,
+      73.61
+     ],
+     [
+      149.19,
+      73.59
+     ],
+     [
+      149.18,
+      73.58
+     ],
+     [
+      149.18,
+      73.56
+     ],
+     [
+      149.18,
+      73.55
+     ],
+     [
+      149.18,
+      73.53
+     ],
+     [
+      149.18,
+      72.62
+     ],
+     [
+      149.18,
+      72.62
+     ],
+     [
+      149.17,
+      72.62
+     ],
+     [
+      148.3,
+      72.62
+     ],
+     [
+      148.28,
+      72.62
+     ],
+     [
+      148.27,
+      72.62
+     ],
+     [
+      148.26,
+      72.61
+     ],
+     [
+      148.24,
+      72.61
+     ],
+     [
+      148.23,
+      72.6
+     ],
+     [
+      148.22,
+      72.59
+     ],
+     [
+      148.2,
+      72.59
+     ],
+     [
+      148.19,
+      72.58
+     ],
+     [
+      148.18,
+      72.57
+     ],
+     [
+      148.17,
+      72.55
+     ],
+     [
+      148.17,
+      72.54
+     ],
+     [
+      148.16,
+      72.53
+     ],
+     [
+      148.16,
+      72.51
+     ],
+     [
+      148.15,
+      72.5
+     ],
+     [
+      148.15,
+      72.48
+     ],
+     [
+      148.15,
+      72.47
+     ],
+     [
+      148.15,
+      71.65
+     ],
+     [
+      148.15,
+      71.65
+     ],
+     [
+      148.15,
+      71.65
+     ],
+     [
+      146.73,
+      71.65
+     ],
+     [
+      146.73,
+      71.65
+     ],
+     [
+      146.73,
+      71.65
+     ],
+     [
+      146.73,
+      72.53
+     ],
+     [
+      146.73,
+      72.54
+     ],
+     [
+      146.73,
+      72.56
+     ],
+     [
+      146.72,
+      72.57
+     ],
+     [
+      146.72,
+      72.59
+     ],
+     [
+      146.71,
+      72.6
+     ],
+     [
+      146.7,
+      72.61
+     ],
+     [
+      146.7,
+      72.62
+     ],
+     [
+      146.69,
+      72.63
+     ],
+     [
+      146.67,
+      72.64
+     ],
+     [
+      146.66,
+      72.65
+     ],
+     [
+      146.65,
+      72.66
+     ],
+     [
+      146.64,
+      72.67
+     ],
+     [
+      146.62,
+      72.67
+     ],
+     [
+      146.61,
+      72.68
+     ],
+     [
+      146.59,
+      72.68
+     ],
+     [
+      146.58,
+      72.68
+     ],
+     [
+      145.77,
+      72.68
+     ],
+     [
+      145.76,
+      72.68
+     ],
+     [
+      145.76,
+      72.68
+     ],
+     [
+      145.75,
+      72.69
+     ],
+     [
+      145.74,
+      72.69
+     ],
+     [
+      145.73,
+      72.7
+     ],
+     [
+      145.71,
+      72.7
+     ],
+     [
+      145.7,
+      72.71
+     ],
+     [
+      145.69,
+      72.71
+     ],
+     [
+      145.67,
+      72.71
+     ],
+     [
+      144.77,
+      72.71
+     ],
+     [
+      144.76,
+      72.71
+     ],
+     [
+      144.76,
+      72.71
+     ],
+     [
+      144.75,
+      72.72
+     ],
+     [
+      144.74,
+      72.72
+     ],
+     [
+      144.73,
+      72.73
+     ],
+     [
+      144.72,
+      72.73
+     ],
+     [
+      144.7,
+      72.73
+     ],
+     [
+      144.69,
+      72.74
+     ],
+     [
+      144.68,
+      72.74
+     ],
+     [
+      143.77,
+      72.74
+     ],
+     [
+      143.77,
+      72.74
+     ],
+     [
+      143.77,
+      72.74
+     ],
+     [
+      143.77,
+      73.62
+     ],
+     [
+      143.77,
+      73.63
+     ],
+     [
+      143.76,
+      73.64
+     ],
+     [
+      143.76,
+      73.66
+     ],
+     [
+      143.76,
+      73.67
+     ],
+     [
+      143.75,
+      73.69
+     ],
+     [
+      143.74,
+      73.7
+     ],
+     [
+      143.73,
+      73.71
+     ],
+     [
+      143.72,
+      73.72
+     ],
+     [
+      143.71,
+      73.73
+     ],
+     [
+      143.7,
+      73.74
+     ],
+     [
+      143.69,
+      73.75
+     ],
+     [
+      143.67,
+      73.75
+     ],
+     [
+      143.66,
+      73.76
+     ],
+     [
+      143.65,
+      73.76
+     ],
+     [
+      143.63,
+      73.76
+     ],
+     [
+      143.62,
+      73.77
+     ],
+     [
+      142.8,
+      73.77
+     ],
+     [
+      142.8,
+      73.77
+     ],
+     [
+      142.8,
+      73.77
+     ],
+     [
+      142.79,
+      73.77
+     ],
+     [
+      142.78,
+      73.78
+     ],
+     [
+      142.76,
+      73.79
+     ],
+     [
+      142.75,
+      73.79
+     ],
+     [
+      142.74,
+      73.79
+     ],
+     [
+      142.72,
+      73.79
+     ],
+     [
+      142.71,
+      73.8
+     ],
+     [
+      141.8,
+      73.8
+     ],
+     [
+      141.8,
+      73.8
+     ],
+     [
+      141.8,
+      73.8
+     ],
+     [
+      141.79,
+      73.8
+     ],
+     [
+      141.78,
+      73.81
+     ],
+     [
+      141.77,
+      73.81
+     ],
+     [
+      141.75,
+      73.82
+     ],
+     [
+      141.74,
+      73.82
+     ],
+     [
+      141.73,
+      73.82
+     ],
+     [
+      141.71,
+      73.82
+     ],
+     [
+      140.81,
+      73.82
+     ],
+     [
+      140.8,
+      73.82
+     ],
+     [
+      140.8,
+      73.83
+     ],
+     [
+      140.8,
+      74.7
+     ],
+     [
+      140.8,
+      74.72
+     ],
+     [
+      140.8,
+      74.73
+     ],
+     [
+      140.8,
+      74.75
+     ],
+     [
+      140.79,
+      74.76
+     ],
+     [
+      140.79,
+      74.77
+     ],
+     [
+      140.78,
+      74.79
+     ],
+     [
+      140.77,
+      74.8
+     ],
+     [
+      140.76,
+      74.81
+     ],
+     [
+      140.75,
+      74.82
+     ],
+     [
+      140.74,
+      74.83
+     ],
+     [
+      140.72,
+      74.84
+     ],
+     [
+      140.71,
+      74.84
+     ],
+     [
+      140.7,
+      74.85
+     ],
+     [
+      140.68,
+      74.85
+     ],
+     [
+      140.67,
+      74.85
+     ],
+     [
+      140.65,
+      74.85
+     ],
+     [
+      139.84,
+      74.85
+     ],
+     [
+      139.84,
+      74.85
+     ],
+     [
+      139.84,
+      74.85
+     ],
+     [
+      139.83,
+      74.86
+     ],
+     [
+      139.81,
+      74.87
+     ],
+     [
+      139.8,
+      74.87
+     ],
+     [
+      139.79,
+      74.88
+     ],
+     [
+      139.77,
+      74.88
+     ],
+     [
+      139.76,
+      74.88
+     ],
+     [
+      139.75,
+      74.88
+     ],
+     [
+      138.84,
+      74.88
+     ],
+     [
+      138.84,
+      74.88
+     ],
+     [
+      138.84,
+      74.88
+     ],
+     [
+      138.83,
+      74.89
+     ],
+     [
+      138.82,
+      74.9
+     ],
+     [
+      138.8,
+      74.9
+     ],
+     [
+      138.79,
+      74.91
+     ],
+     [
+      138.78,
+      74.91
+     ],
+     [
+      138.76,
+      74.91
+     ],
+     [
+      138.75,
+      74.91
+     ],
+     [
+      137.84,
+      74.91
+     ],
+     [
+      137.84,
+      74.91
+     ],
+     [
+      137.84,
+      74.92
+     ],
+     [
+      137.84,
+      75.79
+     ],
+     [
+      137.84,
+      75.8
+     ],
+     [
+      137.84,
+      75.82
+     ],
+     [
+      137.83,
+      75.83
+     ],
+     [
+      137.83,
+      75.85
+     ],
+     [
+      137.82,
+      75.86
+     ],
+     [
+      137.82,
+      75.87
+     ],
+     [
+      137.81,
+      75.88
+     ],
+     [
+      137.8,
+      75.9
+     ],
+     [
+      137.79,
+      75.91
+     ],
+     [
+      137.77,
+      75.91
+     ],
+     [
+      137.76,
+      75.92
+     ],
+     [
+      137.75,
+      75.93
+     ],
+     [
+      137.73,
+      75.93
+     ],
+     [
+      137.72,
+      75.94
+     ],
+     [
+      137.71,
+      75.94
+     ],
+     [
+      137.69,
+      75.94
+     ],
+     [
+      136.88,
+      75.94
+     ],
+     [
+      136.87,
+      75.94
+     ],
+     [
+      136.87,
+      75.94
+     ],
+     [
+      136.86,
+      75.95
+     ],
+     [
+      136.85,
+      75.95
+     ],
+     [
+      136.84,
+      75.96
+     ],
+     [
+      136.82,
+      75.96
+     ],
+     [
+      136.81,
+      75.97
+     ],
+     [
+      136.8,
+      75.97
+     ],
+     [
+      136.78,
+      75.97
+     ],
+     [
+      135.88,
+      75.97
+     ],
+     [
+      135.88,
+      75.97
+     ],
+     [
+      135.88,
+      75.97
+     ],
+     [
+      135.88,
+      76.85
+     ],
+     [
+      135.87,
+      76.86
+     ],
+     [
+      135.87,
+      76.88
+     ],
+     [
+      135.87,
+      76.89
+     ],
+     [
+      135.86,
+      76.9
+     ],
+     [
+      135.86,
+      76.92
+     ],
+     [
+      135.85,
+      76.93
+     ],
+     [
+      135.84,
+      76.94
+     ],
+     [
+      135.83,
+      76.95
+     ],
+     [
+      135.82,
+      76.96
+     ],
+     [
+      135.81,
+      76.97
+     ],
+     [
+      135.8,
+      76.98
+     ],
+     [
+      135.78,
+      76.99
+     ],
+     [
+      135.77,
+      76.99
+     ],
+     [
+      135.75,
+      76.99
+     ],
+     [
+      135.74,
+      77.0
+     ],
+     [
+      135.73,
+      77.0
+     ],
+     [
+      134.91,
+      77.0
+     ],
+     [
+      134.91,
+      77.0
+     ],
+     [
+      134.91,
+      77.0
+     ],
+     [
+      134.9,
+      77.0
+     ],
+     [
+      134.88,
+      77.01
+     ],
+     [
+      134.87,
+      77.02
+     ],
+     [
+      134.86,
+      77.02
+     ],
+     [
+      134.85,
+      77.02
+     ],
+     [
+      134.83,
+      77.03
+     ],
+     [
+      134.82,
+      77.03
+     ],
+     [
+      133.91,
+      77.03
+     ],
+     [
+      133.91,
+      77.03
+     ],
+     [
+      133.91,
+      77.03
+     ],
+     [
+      133.9,
+      77.03
+     ],
+     [
+      133.89,
+      77.04
+     ],
+     [
+      133.87,
+      77.05
+     ],
+     [
+      133.86,
+      77.05
+     ],
+     [
+      133.85,
+      77.05
+     ],
+     [
+      133.83,
+      77.06
+     ],
+     [
+      133.82,
+      77.06
+     ],
+     [
+      132.92,
+      77.06
+     ]
+    ]
+   }
+  ],
+  "vegger": [
+   {
+    "a": [
+     139.17,
+     85.86
+    ],
+    "b": [
+     141.71,
+     84.44
+    ],
+    "L": 2.91,
+    "retn": 29,
+    "mot": "NØ",
+    "punkter": 3,
+    "maalt": 0,
+    "tak_fortsetter": 3,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 1.25,
+     "min": 1.24,
+     "maks": 1.26,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 72.4
+   },
+   {
+    "a": [
+     141.71,
+     84.44
+    ],
+    "b": [
+     144.46,
+     85.71
+    ],
+    "L": 3.03,
+    "retn": 335,
+    "mot": "NV",
+    "punkter": 4,
+    "maalt": 0,
+    "tak_fortsetter": 4,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 1.24,
+     "min": 1.22,
+     "maks": 1.25,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 105.7
+   },
+   {
+    "a": [
+     144.46,
+     85.71
+    ],
+    "b": [
+     149.66,
+     82.86
+    ],
+    "L": 5.93,
+    "retn": 29,
+    "mot": "NØ",
+    "punkter": 9,
+    "maalt": 6,
+    "tak_fortsetter": 3,
+    "d_dom": 1.91,
+    "D0": 0.61,
+    "d": 1.3,
+    "n": [
+     0.4806,
+     0.8769
+    ],
+    "spredning": 0.34,
+    "status": "omrisset for lite (DOM går utenfor)",
+    "bakke": {
+     "median": 1.23,
+     "min": 1.18,
+     "maks": 1.26,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.15,
+     "median": 1.46,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 57.2
+   },
+   {
+    "a": [
+     149.66,
+     82.86
+    ],
+    "b": [
+     152.96,
+     82.15
+    ],
+    "L": 3.38,
+    "retn": 12,
+    "mot": "N",
+    "punkter": 4,
+    "maalt": 4,
+    "tak_fortsetter": 0,
+    "d_dom": 0.91,
+    "D0": 0.59,
+    "d": 0.32,
+    "n": [
+     0.2103,
+     0.9776
+    ],
+    "spredning": 0.71,
+    "status": "stemmer",
+    "bakke": {
+     "median": 1.18,
+     "min": 1.14,
+     "maks": 1.21,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.21,
+     "median": 1.68,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 26.7
+   },
+   {
+    "a": [
+     152.96,
+     82.15
+    ],
+    "b": [
+     147.99,
+     71.71
+    ],
+    "L": 11.56,
+    "retn": 115,
+    "mot": "SØ",
+    "punkter": 21,
+    "maalt": 1,
+    "tak_fortsetter": 20,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": 0.92,
+     "min": 0.73,
+     "maks": 1.07,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.02,
+     "median": 1.2,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 39.9
+   },
+   {
+    "a": [
+     147.99,
+     71.71
+    ],
+    "b": [
+     147.37,
+     71.73
+    ],
+    "L": 0.62,
+    "retn": 182,
+    "mot": "S",
+    "punkter": 1,
+    "maalt": 1,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 1 av 1 punkter",
+    "bakke": {
+     "median": 0.68,
+     "min": 0.62,
+     "maks": 0.73,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.33,
+     "median": 1.3,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": null
+   },
+   {
+    "a": [
+     147.37,
+     71.73
+    ],
+    "b": [
+     133.64,
+     77.41
+    ],
+    "L": 14.86,
+    "retn": 202,
+    "mot": "S",
+    "punkter": 27,
+    "maalt": 27,
+    "tak_fortsetter": 0,
+    "d_dom": -0.21,
+    "D0": -0.19,
+    "d": -0.02,
+    "n": [
+     -0.3823,
+     -0.924
+    ],
+    "spredning": 0.17,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.84,
+     "min": 0.67,
+     "maks": 1.0,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.27,
+     "median": 0.72,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 11.5
+   },
+   {
+    "a": [
+     133.64,
+     77.41
+    ],
+    "b": [
+     139.17,
+     85.86
+    ],
+    "L": 10.1,
+    "retn": 303,
+    "mot": "NV",
+    "punkter": 18,
+    "maalt": 18,
+    "tak_fortsetter": 0,
+    "d_dom": 0.54,
+    "D0": 0.24,
+    "d": 0.3,
+    "n": [
+     -0.8367,
+     0.5476
+    ],
+    "spredning": 0.23,
+    "status": "stemmer",
+    "bakke": {
+     "median": 0.98,
+     "min": 0.89,
+     "maks": 1.11,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.19,
+     "median": 1.05,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 32.2
+   }
+  ],
+  "terreng": {
+   "min": 0.68,
+   "maks": 1.25,
+   "spenn": 0.57,
+   "kilde": "dtm2015",
+   "merknad": "kartets bakke er DTM (data/bakke.json, 2 m), og src/07 regner bakken foran hver lest fasade fra den; tallene per vegg er DTM 1 m 0,5–2 m ut"
+  },
+  "forslag": {
+   "deler": [
+    {
+     "navn": "det åpne inngangshjørnet (2. etasje over, åpent under)",
+     "type": "hus",
+     "omriss": [
+      [
+       136.22,
+       78.84
+      ],
+      [
+       134.93,
+       76.88
+      ],
+      [
+       133.64,
+       77.41
+      ],
+      [
+       134.93,
+       79.38
+      ]
+     ],
+     "takfot": 4.3,
+     "bunn": 2.6,
+     "under_hovedtaket": true,
+     "felt_kilder": {
+      "omriss": "omriss_dom 2 geometri_kutt (PAG-1976): 2 linjer i modellmeter; hjørnet i omrisset (133,64/77,41). Innerveggen med kafédøra står parallelt med vestgavlen (Street View v7h mai 2024, 84,9°: veggen med døra og to glassfelt i grønne karmer sett rett på bak hjørneåpningen), 1,4 m inn fra hjørnet = gatefasadens hjørneåpning u 0,1–1,4 (v7b/v6b, homografi, arkets aapning u 0,75 b 1,3); sideveggen står parallelt med gatefasaden 2,35 m inn = vestgavlens hjørneåpning u 7,75–9,75 av 10,10 (aapning u 8,75 b 2,0). DOM kan ikke se under 2. etasje; skråfoto 2024 mot E viser gavlveggen og takfoten hele veien ut til hjørnet (2. etasje over åpningen) og en hvit hjørnestolpe",
+      "takfot": "hovedkroppens takfot 4,3 (DOM, tak_dom)",
+      "bunn": "åpningenes høyde i arket (h 2,6, homografi v6b/v7b)",
+      "under_hovedtaket": "skråfoto 2024 mot E og Street View v7h mai 2024: takfoten og 2. etasje går ut til hjørnet; åpent under"
+     },
+     "areal": 3.2
+    }
+   ],
+   "kan_ikke": [
+    {
+     "hva": "vegg mot NØ (29°, 5.93 m)",
+     "hvorfor": "DOM-kanten står +1.30 m utenfor veggen (etter kalibreringen +0.61), og hele huset er ikke forskjøvet: én vegg kan ikke flyttes ut i husarket (deler[] kan bare ta bort eller dele)"
+    }
+   ]
+  },
+  "fot": {
+   "kart": 0.98,
+   "hvordan": "median kartbakke langs veggene",
+   "dtm_vegg": {
+    "median": 1.03,
+    "min": 0.79,
+    "maks": 1.26
+   },
+   "kilde": "dtm2015 (veggene), data/bakke.json (kartet)"
+  },
+  "flytt_tilpasning": {
+   "dx": 0.04,
+   "dy": 0.49,
+   "lengde": 0.5,
+   "rest_rms": 0.47,
+   "vegger": 4
+  },
+  "kalibrering": {
+   "D0": 0.21,
+   "sx": 0.19,
+   "sy": 0.35,
+   "rest_p25": -0.26,
+   "rest_p75": 0.21,
+   "n": 288,
+   "hus": 103,
+   "grunn": "kanten i DOM mot veggen på godkjente husark (frie vegger ≥ 4 m, spredning < 0,6 m): d = D0 + sx·sin(retn) + sy·cos(retn) (minste kvadrater). D0 = takutstikk + 1 m-uskarphet; (sx, sy) = DOM 2015 forskjøvet mot modellen (m mot Ø, N)"
+  },
+  "geometri_kutt": [
+   {
+    "navn": "det åpne inngangshjørnet (2. etasje over, åpent under)",
+    "type": "hus",
+    "areal": 3.2,
+    "dom": {
+     "ruter": 0,
+     "over_terskel": 0,
+     "grunn": "DOM − DTM over 1.8 m i 0 av 0 ruter: for lavt eller for smalt for 1 m-rutene"
+    },
+    "kilde": "2 linjer i modellmeter; hjørnet i omrisset (133,64/77,41). Innerveggen med kafédøra står parallelt med vestgavlen (Street View v7h mai 2024, 84,9°: veggen med døra og to glassfelt i grønne karmer sett rett på bak hjørneåpningen), 1,4 m inn fra hjørnet = gatefasadens hjørneåpning u 0,1–1,4 (v7b/v6b, homografi, arkets aapning u 0,75 b 1,3); sideveggen står parallelt med gatefasaden 2,35 m inn = vestgavlens hjørneåpning u 7,75–9,75 av 10,10 (aapning u 8,75 b 2,0). DOM kan ikke se under 2. etasje; skråfoto 2024 mot E viser gavlveggen og takfoten hele veien ut til hjørnet (2. etasje over åpningen) og en hvit hjørnestolpe"
+   }
+  ],
+  "verktoy": "omriss_dom 1 (PAG-1970)",
+  "kilder": {
+   "dom2015": "rapport/hoyder/kilder/dom1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "dtm2015": "rapport/hoyder/kilder/dtm1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "ortofoto2024": "kilder/ortofoto-2024 (kontroll: orto_kant)"
+  }
+ },
+ "deler": [
+  {
+   "navn": "det åpne inngangshjørnet (2. etasje over, åpent under)",
+   "type": "hus",
+   "omriss": [
+    [
+     136.22,
+     78.84
+    ],
+    [
+     134.93,
+     76.88
+    ],
+    [
+     133.64,
+     77.41
+    ],
+    [
+     134.93,
+     79.38
+    ]
+   ],
+   "takfot": 4.3,
+   "bunn": 2.6,
+   "under_hovedtaket": true,
+   "felt_kilder": {
+    "omriss": "omriss_dom 2 geometri_kutt (PAG-1976): 2 linjer i modellmeter; hjørnet i omrisset (133,64/77,41). Innerveggen med kafédøra står parallelt med vestgavlen (Street View v7h mai 2024, 84,9°: veggen med døra og to glassfelt i grønne karmer sett rett på bak hjørneåpningen), 1,4 m inn fra hjørnet = gatefasadens hjørneåpning u 0,1–1,4 (v7b/v6b, homografi, arkets aapning u 0,75 b 1,3); sideveggen står parallelt med gatefasaden 2,35 m inn = vestgavlens hjørneåpning u 7,75–9,75 av 10,10 (aapning u 8,75 b 2,0). DOM kan ikke se under 2. etasje; skråfoto 2024 mot E viser gavlveggen og takfoten hele veien ut til hjørnet (2. etasje over åpningen) og en hvit hjørnestolpe",
+    "takfot": "hovedkroppens takfot 4,3 (DOM, tak_dom)",
+    "bunn": "åpningenes høyde i arket (h 2,6, homografi v6b/v7b)",
+    "under_hovedtaket": "skråfoto 2024 mot E og Street View v7h mai 2024: takfoten og 2. etasje går ut til hjørnet; åpent under",
+    "baand": "GEOMETRI 9 (PAG-1986): husets hvite bånd (hus.baand z 3,95) går over det åpne hjørnet: v7h mai 2024 viser båndet gjennomgående over hjørneåpningen i vestgavlen og gatefasaden (deler[].baand «hus», kodehull 1b)"
+   },
+   "baand": "hus"
+  }
+ ]
+}

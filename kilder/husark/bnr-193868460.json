@@ -1,0 +1,612 @@
+{
+ "id": "bnr-193868460",
+ "navn": "Kjørbogårdens sidebygning",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1741). Godkjenning og fletting: PAG-1738 (Fable/Vegar).",
+  "grunn": "GEOMETRI 8 (PAG-1982, F4): ikke godkjent. Ingen geometriendring (takformen fra GEOMETRI 7 står). Foto | modell f43b (mai 2024): taket er mørkt grått i fotoet og lyst gråbrunt i modellen, og den hvite muren med dør foran gavlen mangler i modellen (trær står der). Prøvegodkjent i kopi mister langveggene vinduene (fe-arket, ETTER). SØ k3 er usett etter alle dører, også digitaltmuseum 021018209898."
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py, kalibrert per bilde mot hjørne og DOM-høyde)",
+ "kilder": [
+  {
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "id": "116956-30",
+   "navn": "Kjørbogårdens sidebygning",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-30",
+   "kulturminnesok": "https://kulturminnesok.no/ra/lokalitet/116956",
+   "datering": "173",
+   "hovedmateriale": "Murstein",
+   "vern": "FOR KML 22a (Fredning av byggverk og anlegg i statens eie) (2008-12-11)",
+   "arkiv": "kilder/arkiv/bnr-193868460/ra-freda-bygning.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "dokument": "SEFRAK (Riksantikvaren)",
+   "arkiv": "kilder/arkiv/bnr-193868460/ra-sefrak.json",
+   "hentet": "2026-11-22",
+   "bruk": "kontroll av lengde/bredde (cm), etasjetall og skorsteiner"
+  },
+  {
+   "del": "v1",
+   "fasade": "kortside mot Toldbodgaten",
+   "pano": "pFM9pUaf5qfjLUYjgvtHxg",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py"
+  },
+  {
+   "dokument": "digitaltmuseum",
+   "id": "digitaltmuseum:021018209898",
+   "datering": "udatert",
+   "bruk": "åpnet i GEOMETRI 8: viser ikke SØ-langsida (kan ikke knyttes til huset)"
+  }
+ ],
+ "maalt_mot": "Hvert bilde er kalibrert: u=0 i hjørnet og husfot→takfot skalert til takfoten Kartverkets DOM gir (modellens h). Googles posisjon kan ligge 1–3 m feil; plassene langs veggen er usikre ±0,5 m.",
+ "hus": {
+  "vegg": [
+   242,
+   240,
+   232
+  ],
+  "tak": [
+   198,
+   198,
+   197
+  ],
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "takfot": 3.9,
+  "vegg_merknad": "hvitmalt tegl over en høy sokkel av naturstein (RA 04 murstein); modellens hvite står",
+  "tak_merknad": "rød tegl (v1 mai 2024)",
+  "sokkel": {
+   "h": 2.2,
+   "type": "naturstein",
+   "farge": [
+    180,
+    166,
+    160
+   ],
+   "skygge": [
+    122,
+    112,
+    110
+   ],
+   "merknad": "grå og rosa kampestein opp til vinduets underkant mot gata (v1 mai 2024); byens eksisterende natursteinstone"
+  },
+  "mone": 8.4,
+  "takform": {
+   "form": "valm",
+   "ender": [
+    {
+     "xy": [
+      -110.02,
+      -3.28
+     ],
+     "form": "valm"
+    },
+    {
+     "xy": [
+      -118.75,
+      -20.75
+     ],
+     "form": "sal"
+    }
+   ]
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "kortside mot Toldbodgaten",
+   "vender": "NV, mot Toldbodgaten",
+   "venstre": [
+    -110.85,
+    -2.87
+   ],
+   "hoyre": [
+    -116.33,
+    -5.42
+   ],
+   "bilde": "v1",
+   "maalt_mot": "hjørnet (hoyre) u=6.04 og høyden husfot→takfot = 3.9 m (Kartverket DOM, modellens h) i samme bilde; skala 0.90",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.68,
+     "z": 2.18,
+     "b": 0.9,
+     "h": 1.3,
+     "merknad": "to rammer, to ruter hver, grå karm",
+     "kilde": "v1 mai 2024"
+    }
+   ],
+   "merknad": "ett vindu midt på; vaktbua foran står på gata, ikke i veggen. Porten «KIØRBOE GAARDEN» til venstre er i muren mellom husene"
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.5 m",
+   "dato": "2026-10-30"
+  },
+  "takform": {
+   "klasse": "foto",
+   "kilde": "v1 mai 2024: valm mot Toldbodgaten (takflate over kortsida, ingen gavl). Modellen tegner saltak; takformen er ikke satt i arket",
+   "dato": "2024"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "kilde": "Street View 2024 (hvitkalket tegl (malt murstein, lett varm hvit))",
+   "dato": "2024"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "ortofoto 2024 (brungrå) = kvartaltegningen Kvartal13 (IoU 0.55): tegningens farge",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "v1 mai 2024: naturstein opp til vinduet",
+   "dato": "2024"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+   "dato": "2015"
+  },
+  "vinduer": {
+   "klasse": "husark",
+   "kilde": "lest i v1 (fasadene i arket); fasader uten bilde: modellens elementer står (behold_ulest)",
+   "dato": "2024"
+  }
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "vaktbua foran veggen",
+   "hvorfor": "ikke en del av huset"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-28",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.5 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvitkalket tegl (malt murstein, lett varm hvit))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå) = kvartaltegningen Kvartal13 (IoU 0.55): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 4"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868460",
+   "p": [
+    [
+     -123.23,
+     -18.5
+    ],
+    [
+     -116.33,
+     -5.42
+    ],
+    [
+     -110.85,
+     -2.87
+    ],
+    [
+     -105.64,
+     -5.73
+    ],
+    [
+     -114.12,
+     -22.7
+    ]
+   ],
+   "h": 3.9,
+   "r": [
+    -114.38,
+    -12.01,
+    19.52,
+    10.02,
+    63.4
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     -114.38,
+     -12.01,
+     19.52,
+     10.02,
+     63.4
+    ]
+   ],
+   "tak": [
+    198,
+    198,
+    197
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": "Kjørbogårdens sidebygning",
+   "type": "office",
+   "adr": null,
+   "cov": 0.58,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 12.9,
+   "tak2": [
+    [
+     [
+      -109.96,
+      -3.36,
+      5.013
+     ],
+     [
+      -118.68,
+      -20.6,
+      5.013
+     ],
+     [
+      -114.12,
+      -22.7,
+      0.0
+     ],
+     [
+      -105.64,
+      -5.73,
+      0.089
+     ]
+    ],
+    [
+     [
+      -118.68,
+      -20.6,
+      5.013
+     ],
+     [
+      -109.96,
+      -3.36,
+      5.013
+     ],
+     [
+      -110.85,
+      -2.87,
+      3.996
+     ],
+     [
+      -116.33,
+      -5.42,
+      0.256
+     ],
+     [
+      -123.23,
+      -18.5,
+      0.002
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -123.23,
+      -18.5,
+      0.002
+     ],
+     [
+      -116.33,
+      -5.42,
+      0.256
+     ]
+    ],
+    [
+     [
+      -116.33,
+      -5.42,
+      0.256
+     ],
+     [
+      -110.85,
+      -2.87,
+      3.996
+     ]
+    ],
+    [
+     [
+      -109.96,
+      -3.36,
+      5.013
+     ],
+     [
+      -105.64,
+      -5.73,
+      0.089
+     ]
+    ],
+    [
+     [
+      -110.85,
+      -2.87,
+      3.996
+     ],
+     [
+      -109.96,
+      -3.36,
+      5.013
+     ]
+    ],
+    [
+     [
+      -105.64,
+      -5.73,
+      0.089
+     ],
+     [
+      -114.12,
+      -22.7,
+      0.0
+     ]
+    ],
+    [
+     [
+      -114.12,
+      -22.7,
+      0.0
+     ],
+     [
+      -118.68,
+      -20.6,
+      5.013
+     ]
+    ],
+    [
+     [
+      -118.68,
+      -20.6,
+      5.013
+     ],
+     [
+      -123.23,
+      -18.5,
+      0.002
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -116.22,
+     -15.88,
+     8.64,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     -115.56,
+     -5.06,
+     1.6,
+     0.9066,
+     0.4219,
+     -0.4219,
+     0.9066,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -111.62,
+     -3.23,
+     1.6,
+     0.9066,
+     0.4219,
+     -0.4219,
+     0.9066,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -106.74,
+     -7.94,
+     1.6,
+     -0.447,
+     -0.8945,
+     0.8945,
+     -0.447,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     -108.62,
+     -11.7,
+     1.6,
+     -0.447,
+     -0.8945,
+     0.8945,
+     -0.447,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868460,
+     "uuid": "fdade250-3175-5623-9333-e4ccd0b820f7",
+     "type": 311,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17874396"
+     ],
+     "matrikkelenheter": [
+      "17391073"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.949,
+   "vegg_kilde": "Street View 2024 (hvitkalket tegl (malt murstein, lett varm hvit))",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal13",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "Street View",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": [
+      "Street View mai 2024"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå) = kvartaltegningen Kvartal13 (IoU 0.55): tegningens farge",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvitkalket tegl (malt murstein, lett varm hvit)); tak: ortofoto 2024 (brungrå) = kvartaltegningen Kvartal13 (IoU 0.55): tegningens farge",
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#8a8466",
+   "takakse": 0.91
+  }
+ },
+ "felt_kilder": {
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): SØ k3 117° (19,0 m) fortsatt ikke lest. Digitaltmuseum 021018209898 (udatert, «Kjørbogården, Tollboden, Proviantmagasinet, fra Glomma») åpnet: tatt fra vollen/strandstien, ikke fra Glomma; viser et langt teglhus med lavt tak til høyre, skur og en hvit vegg bak trær til venstre. Ingen vegg kan knyttes til sidebygningens SØ-langside (ingen kjente hjørner eller vinduer), så bildet avgjør ingenting. Skråfoto 2024 mot W åpnet på nytt: den hvite veggen ses mellom stammer og nakne greiner; to åpninger ved NØ-enden skimtes, resten av veggen er dekket. Ingen to kjente punkter på veggen, så u kan ikke regnes. Dører fra GEOMETRI 6/7 står (dorer8 36 panoramaer, 0 frie). Nye søkeord: rapport/geometri8/digitaltmuseum-sok-F4.md | GEOMETRI 7 (PAG-1981): SØ k3 117° (19,0 m): dorer8.py (alle år, voll + gjerder/murer som hindre, husets omriss): 36 panoramaer 2010–2024, 0 frie (bnr-193867502, pb-63, bnr-193867499). Skråfoto 2024 åpnet på nytt mot N og S: langsida står skrått og bak nakne trær; mot W (F4) er den hvite veggen med vinduer synlig mellom greinene, men ikke målt (ingen to kjente punkter i dette løpet). Ortofoto/DOM: bare tak. SEFRAK, Askeladden (0 treff ≤ 10 m, GEOMETRI 6), Kvartal10: gir ikke fasaden. Digitaltmuseum: lenker i rapport/geometri7/digitaltmuseum-F3.md. | GEOMETRI 6 / DØRER 7 (PAG-1980): ikke lest: SØ-langsida k3 117° (19,0 m). Street View: dorer7.py (voll-hinder) 36 panoramaer ≤ 60 m 2010–2024, 0 frie (sperret av bnr-193867502 19, bnr-193867499 17, pb-63 8; nærmeste 28,7 m). Åpnet: f43a mai 2024 (28,7 m, 78°) = en grå pusset nabovegg med mørk dobbeldør på noen få meter; f43b mai 2024 (55,5 m, 35°) = huset skrått bak hekk og et lavt hvitt uthus/mur foran, langsida bare i flukt, ikke lesbar. Skråfoto 2024 alle fire retninger: hvit puss, helvalm i begge ender (mot E og mot W), langsida med vinduer ses mot W gjennom nakne trær, ikke målbar uten leste vinduer på veggen. SEFRAK: mur av teglstein, helvalmtak, 19,0 × 9,0 m (stemmer med omrisset). Kvartaltegningen: ikke i arkets dokumentasjon. Askeladden-API (fredabygninger + brukerminner ≤ 10 m): 0 treff. DOM-DTM: rapport/hoyder/hoyder.json har ingen post for huset. digitaltmuseum: ikke prøvd (Cloudflare, krever et menneske i nettleser på iMac). Ortofoto 2024: viser bare taket, ikke veggen.",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 8.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.4 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+valm (endefall [0.65, 0.15]; under 0,20 = gavl). Endene uten gavl har dokumentets form (valm: SEFRAK (bygningsnummeret): «Helvalmtak»)",
+  "takform": "GEOMETRI 7 (PAG-1981): valm mot NØ (den spisse enden mot Toldbodgaten) og gavl mot SV: tak_til_ark.py fra DOM 2015 (endefall 0,65 / 0,15, gavl [false, true]). Skråfoto 2024 (Blom 02.05.24) stemmer: mot S ses valmflaten over NØ-enden, mot N en lys bordkledd gavltrekant i SV-enden, med et smalt mellomrom mot huset sør for den (ikke inntil nabobygget). SEFRAK sier helvalm; det gjelder bare NØ-enden. GEOMETRI 6/F4 leste «helvalm i begge ender», og det stemmer ikke med skråfoto mot N"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+valm",
+  "ender": [
+   "valm",
+   "gavl"
+  ],
+  "endefall": [
+   0.65,
+   0.15
+  ],
+  "mone": 8.4,
+  "takfot": 4.4,
+  "ende_xy": [
+   [
+    -110.02,
+    -3.28
+   ],
+   [
+    -118.75,
+    -20.75
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

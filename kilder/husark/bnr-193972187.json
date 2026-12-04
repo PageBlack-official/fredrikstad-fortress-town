@@ -1,0 +1,473 @@
+{
+ "id": "bnr-193972187",
+ "navn": "Voldportgaten 72A, kremhvitt pusset murhus med pulttak, butikkvindu, dør og to lunettvinduer mot Voldportgaten (SEFRAK: hovedhus, butikkbygning)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Fable",
+  "dato": "2026-11-23",
+  "gjelder": "PAG-1740: lest og målt av Studio 22.11, ikke mottakskontrollert (ark foto | modell ikke laget i denne saken, bare data). | PAG-1796 (GODKJENN 5, Studio 23.11): fasaden lest på nytt i vinkelrett v2b, pulttak, farge, forslag true.",
+  "forslag": true,
+  "grunn": "Gatefasaden (eneste gatefasade) stemmer med fotoet i v2b: butikkvindu, én dør, to lunetter, lykt, kremhvit puss og pulttak med høy side mot Ø. Se arket. + Fable mottak 23.11 05:25: ark lest"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v2 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2b",
+   "fasade": "PAG-1796 lest på nytt i et vinkelrett bilde (okt. 2019, 2°, 6,8 m): kremhvit puss, stort butikkvindu i mørk grågrønn karm til venstre, én glassdør med overlys til høyre, to halvrunde lunettvinduer med strålende sprosser over, vegglykt mellom butikkvinduet og døra, lav pussokkel. Gavlkanten stiger fra venstre (z 4,9) til høyre (z 7,0): pulttak med høy side mot Ø. Det gamle arket (63° skrått) hadde to dører; den venstre er butikkvinduet.",
+   "pano": "TzWw65mk5ZF3_FeIf54nyg",
+   "dato": "okt. 2019",
+   "valgt_av": "mest vinkelrett, alle år (2°, 6,8 m); kontroll i nv2 mai 2024 og v2c apr. 2010"
+  },
+  {
+   "del": "v2",
+   "fasade": "den hvite pussgavlen mot Voldportgaten (SV)",
+   "pano": "p2rDOyP-FAMV_Y0YZwZeRA",
+   "dato": "mai 2024",
+   "adresse": "72 Voldportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (63° fra normalen, 12,1 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "PAG-1796, v2b: rutenettet treffer begge hjørnene (u 0 og 5,0) og bakken (z 0 ved brosteinen); venstre pussede hjørne står ved u ca. 0,3 (Googles posisjon ca. 0,3 m feil, ikke rettet).",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-194 (kilder/arkiv/bnr-193972187/sefrak.json)",
+   "sier": "HOVEDHUS, VOLDPORTGT. 72A, 322 - Butikkbygning, Hus i 1 1/2 etasje, Pulttak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1825-1849, 12.0 × 6.4 m"
+  },
+  {
+   "kilde": "Matrikkelen (modellens data)",
+   "sier": "bygningstype 322, kulturminne false"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   240,
+   228,
+   200
+  ],
+  "vegg_merknad": "kremhvit puss: v2b i sol 254/241/205, hvitbalansert mot det hvite panelet på nabohuset i samme bilde (240/237/224, B ×1,07) = 254/243/219, tolket litt mørkere for sola. Nyere (mai 2024) samme kremtone; apr. 2010 hvitere. Det gamle arket hadde hvit 244/244/242",
+  "listverk": [
+   100,
+   110,
+   93
+  ],
+  "listverk_merknad": "mørk grågrønne karmer på butikkvinduet (v2b 100/109/87) og døra",
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "tak_merknad": "taket ses ikke fra gata (pult som faller mot portrommet); mørk grå takflate i ortofoto 2024 og skråfoto 02.05.2024 (modellens 104/104/102 står)",
+  "takfot": 4.8,
+  "takfot_merknad": "lav side (V): gavlkanten ved venstre hjørne z 4,90 (v2b), DOM 4,2–4,8 1 m inn fra vestveggen",
+  "mone": 7.0,
+  "mone_merknad": "høy side (Ø, mot det hvite panelhuset): gavlkanten ved høyre hjørne z 7,03 (v2b); DOM 6,4–6,6 i ruta 1 m innenfor (fallet ca. 0,45 m/m)",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     95.0,
+     93.65
+    ],
+    "b": [
+     100.5,
+     101.5
+    ]
+   }
+  },
+  "sokkel": {
+   "h": 0.45,
+   "type": "puss",
+   "farge": [
+    222,
+    210,
+    184
+   ]
+  },
+  "sokkel_merknad": "lav pussokkel i veggens tone, z 0–0,45 (v2b)",
+  "fot": 0.77,
+  "fot_merknad": "bakken foran gatefasaden i kartet (__veggBakke: husfot 1,04, gatefasaden −0,24 til −0,30, median −0,27). Arkets høyder (takfot, møne, sokkel) er målt over gata i v2b, der DTM ved veggen og under kameraet er like (+0,09). Uten fot sto taket 0,27 m for høyt over elementene"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade (gavl mot Voldportgaten)",
+   "vender": "SV, mot Voldportgaten",
+   "venstre": [
+    90.51,
+    95.87
+   ],
+   "hoyre": [
+    95.0,
+    93.65
+   ],
+   "bilde": "v2b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.96,
+     "z": 0.5,
+     "b": 1.83,
+     "h": 2.4,
+     "farge": [
+      100,
+      110,
+      93
+     ],
+     "merknad": "butikkvindu: tre små ruter øverst og ett stort glass under, mørk grågrønn karm (v2b boks 518,390–670,598). VINDU_TYPE har ikke butikkvindu"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 4.33,
+     "z": 0.44,
+     "b": 1.0,
+     "h": 2.44,
+     "farge": [
+      74,
+      75,
+      65
+     ],
+     "merknad": "én dørfløy med seks liggende glassruter og overlys, mørk grågrønn (v2b boks 749,394–832,602, karmen med); terskel 0,44 over gata på et lavt trinn"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 1.99,
+     "z": 3.74,
+     "b": 1.44,
+     "h": 0.8,
+     "merknad": "halvrundt lunettvindu med strålende sprosser (v2b boks 540,258–656,324)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 4.33,
+     "z": 3.67,
+     "b": 1.37,
+     "h": 0.78,
+     "merknad": "likt lunettvindu over døra (v2b boks 732,268–838,330)"
+    },
+    {
+     "form": "lykt",
+     "u": 3.4,
+     "z": 2.0,
+     "b": 0.25,
+     "h": 0.42,
+     "ut": true,
+     "farge": [
+      60,
+      62,
+      60
+     ],
+     "merknad": "svart vegglykt på arm mellom butikkvinduet og døra (v2b boks 704,415–724,450)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2b okt. 2019 (hvitbalansert), nv2 mai 2024",
+  "listverk": "Street View v2b",
+  "tak": "ortofoto 2024 (modellens farge, ikke lest i arket)",
+  "takfot": "Street View v2b målt, DOM",
+  "vinduer_dorer": "Street View v2b okt. 2019, målt; nv2 mai 2024 og v2c apr. 2010 likt",
+  "mone": "Street View v2b målt, DOM",
+  "takform": "pult",
+  "takform_merknad": "gavlkanten stiger jevnt fra V til Ø i v2b, nv2 og v2c; DOM − DTM stiger fra 4,2–4,8 ved vestveggen til 6,4–6,6 ved østveggen i alle rader (B_domkart); SEFRAK sier pulttak. tak_dom.json leste gavl+halvvalm (pulttak mot nabotak, GAMLEBYEN HUS 14/15)",
+  "sokkel": "Street View v2b",
+  "fot": "kartets bakke foran fasaden (__veggBakke i prøvebyggingen) og DTM (dtm.py v2b: vegg − kamera +0,09)"
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "butikkvinduets deling (tre små ruter over ett stort glass) og den tynne gesimsen over det",
+   "hvorfor": "VINDU_TYPE har ikke butikkvindu; krysspost er nærmeste"
+  },
+  {
+   "hva": "skiltet «Seeker Galleri» i vinduet, blomsterkrukker",
+   "hvorfor": "kartet har ikke slike"
+  },
+  {
+   "hva": "vegglykta til høyre for døra (u ca. 5,35)",
+   "hvorfor": "står på nabohusets vegg, utenfor omrisset"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 9.5 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 2"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193972187",
+   "p": [
+    [
+     96.08,
+     105.55
+    ],
+    [
+     101.29,
+     102.82
+    ],
+    [
+     100.51,
+     101.49
+    ],
+    [
+     95.0,
+     93.65
+    ],
+    [
+     90.51,
+     95.87
+    ]
+   ],
+   "h": 4.0,
+   "r": [
+    95.9,
+    99.35,
+    11.39,
+    5.88,
+    60.1
+   ],
+   "rf": 0.91,
+   "tk": [
+    [
+     95.9,
+     99.35,
+     11.39,
+     5.88,
+     60.1
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "retail",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 16.4,
+   "tak2": [
+    [
+     [
+      101.29,
+      102.82,
+      5.875
+     ],
+     [
+      96.08,
+      105.55,
+      0.0
+     ],
+     [
+      90.51,
+      95.87,
+      0.11
+     ],
+     [
+      95.0,
+      93.65,
+      5.105
+     ],
+     [
+      100.51,
+      101.49,
+      5.877
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      96.08,
+      105.55,
+      0.0
+     ],
+     [
+      101.29,
+      102.82,
+      5.875
+     ]
+    ],
+    [
+     [
+      101.29,
+      102.82,
+      5.875
+     ],
+     [
+      100.51,
+      101.49,
+      5.877
+     ]
+    ],
+    [
+     [
+      100.51,
+      101.49,
+      5.877
+     ],
+     [
+      95.0,
+      93.65,
+      5.105
+     ]
+    ],
+    [
+     [
+      95.0,
+      93.65,
+      5.105
+     ],
+     [
+      90.51,
+      95.87,
+      0.11
+     ]
+    ],
+    [
+     [
+      90.51,
+      95.87,
+      0.11
+     ],
+     [
+      96.08,
+      105.55,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [
+    [
+     93.69,
+     94.3,
+     1.6,
+     -0.8964,
+     0.4432,
+     -0.4432,
+     -0.8964,
+     1.28,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     92.02,
+     95.12,
+     1.6,
+     -0.8964,
+     0.4432,
+     -0.4432,
+     -0.8964,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "tegnet_vegger": [
+    3,
+    4
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972187,
+     "uuid": "9bdb3c74-6cf0-585d-8ce7-d46a466516bc",
+     "type": 322,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876055"
+     ],
+     "matrikkelenheter": [
+      "17391165"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "pult",
+   "th": 0.51,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "kvartal5",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+Oppdrag: Mormors café (bnr-193867987, Raadhusgaten 18A, hjørnet mot Voldportgaten) skal få markiser og uteservering i Gamlebyen-kartet. Vegar (eier av kartet) har bestemt: «Bord og stoler som fotoet» og «Ja, tegn markisene». Kartet kan ikke tegne markiser eller møbler i dag (husarket sier det selv under ikke_uttrykt), så dette er en ny evne: data -> datalag -> tegner.
+
+Vedlagt:
+- bnr-193867987.json: husarket (godkjent). Fasadene «gatefasade» (mot Voldportgaten, 14,9 m) og «vestgavl» (mot Raadhusgaten, 10,1 m) har butikkvinduene markisene sitter over, og «innervegg i hjørnet» har kafédøra.
+- datalag.py: legg_paa_husark og husark_element_vektor (slik elementene i et husark blir til det tegneren får; se hvordan trapp, ark, rampe og plattformens benk føres videre til bygget).
+- 07_vinduer-dører-og-porter.js: tegneren (se bygPlattform og benken der, trappene og arkene: samme stoffer via mat(...), samme måte å legge ting på huset med legg(...), samme høydehåndtering med husets fot).
+- To foto (Street View mai 2024): v6 viser langsiden mot Voldportgaten (to mørke grå markiser over butikkvinduene nær hjørnet, og en rekke små grå kafébord med stoler langs hele veggen), v7 viser hjørnet og gavlen (to markiser til på gavlen, inngangen i hjørnet, bord og stoler ved gavlen).
+
+Det som skal tegnes (les fotoene for antall og plass; tallene under er utgangspunkt):
+1. MARKISER, fire stykker: én over hvert butikkvindu (gatefasade u 4,47 og 6,94; vestgavl u 3,3 og 5,66). Mørk grå duk (ca. [72, 74, 78]), festet i veggen ca. 3,3 m over foten, skrår ut ca. 0,9 m og ned til ca. 2,5 m, bredde = vinduets bredde + 0,3 m, med en liten rett kappe (ca. 0,2 m) i forkant og lukkede sider. Nytt fasadeelement med form «markise»: u (midten), z (festehøyden ved veggen), b, ut, fall, farge.
+2. UTESERVERING: små kafébord med stoler, grått metall (ca. [128, 132, 134]). Langs gatefasaden: en rekke bord ca. 1,0 m fra veggen fra nær hjørnet til østenden (fotoet v6 viser omtrent åtte), hvert bord ca. 0,6 x 0,6 m og 0,72 m høyt med to stoler (sete 0,45 m høyt, rygg til 0,85 m), stolene på hver side av bordet langs veggen. Ved gavlen: de bordene fotoet v7 viser (to til tre). Ingen bord foran inngangen i hjørnet eller foran dørene. Nytt fasadeelement med form «kafebord»: u (midten), ut (avstand fra veggen til bordets midte), stoler (antall), farge. Møblene står på bakken ved husets fot, ikke på veggen.
+
+Lever ETT Python-skript, oppdrag/23-legg-inn.py (ligger i gemini-test/oppdrag/, finner ../../gemini-ligner/ fra sin egen plassering). Det skal kunne kjøres flere ganger uten å legge inn noe to ganger. Det gjør tre ting:
+A. datalag.py: i legg_paa_husark føres de to nye formene videre til bygget som to lister (for eksempel x['markiser'] og x['mobler']) med posisjon i kartets koordinater, veggens normal og målene, på samme måte som trapper føres videre. De skal ikke bli vindusvektorer (husark_element_vektor skal fortsatt gi None for dem, eller de tas ut før). Bruk nøyaktige tekstbytter med assert på at ankerteksten finnes én gang.
+B. 07_vinduer-dører-og-porter.js: tegn listene der huset bygges (samme sted som trapper/plattform tegnes), med de samme hjelperne. Markisen: skrå plate + kappe + sidetrekanter. Bordet: plate på ett bein eller fire tynne bein; stolen: sete, rygg, bein. Enkle klosser holder; stilen skal være som resten av kartet (flate farger, kaster skygge). Nøyaktige tekstbytter med assert.
+C. Husarket bnr-193867987.json: legg de nye elementene inn i fasadene (markisene i fasaden de sitter på, bordene i fasaden de står foran), hvert med "merknad" og "kilde": "Street View mai 2024 (v6, v7), Vegar 02.12.2026: bord og stoler som fotoet, markiser". Finnes elementer med form markise/kafebord fra før, byttes de ut. Resten av arket røres ikke.
+
+Skriptet skriver ut: MORMORS: <n> markiser, <n> bord (<n> stoler) lagt i arket; datalag.py og src/07 rettet (eller «allerede rettet»).
+
+Viktig: det du ikke finner sikkert i den vedlagte koden (navn på hjelpere, hvordan foten trekkes fra, hvilken funksjon som tegner huset), skal du lese deg til i filene, ikke gjette. Går noe ikke, si det i linjene øverst.
+
+Svar slik: først maks fem korte linjer om hva du gjorde og hva som er usikkert. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/23-legg-inn.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

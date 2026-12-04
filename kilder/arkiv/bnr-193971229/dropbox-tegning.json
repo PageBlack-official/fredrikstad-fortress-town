@@ -1,0 +1,51 @@
+{
+ "tegning": "Kvartal14",
+ "tegning_fil": "00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal14.ai (tif 2316 px, EXIF 2015-06-24)",
+ "registrering": "lokal 3D-affin modell→tegning fra repoets egne tegningsvegger i kilder/fasade-tegning/Kvartal14.json (elementenes pt × 300/72), avvik median 8–16 px; omrissene for 971229, 972071 og 308102 (bygget med lanterne) treffer de tegnede kassene",
+ "utsnitt": "syn/f4-v-bnr-193971229.jpg",
+ "blokk": "BH",
+ "i_tegning": true,
+ "sikkerhet": "middels",
+ "identitet": "kassen med tre små vinduer vest for 972071; stilling, størrelse og nabo (972071 SØ, 972004 N) stemmer med omrisset i projeksjonen",
+ "sett_i_tegning": [
+  "SV-vegg",
+  "tak"
+ ],
+ "takform": {
+  "verdi": "flatt eller lavt pult (toppflate tegnet som parallellogram)",
+  "motsier_arket": false
+ },
+ "vegger": [
+  {
+   "side": "SV (gårdssiden)",
+   "elementer": [
+    {
+     "type": "vindu",
+     "u_andel": 0.5,
+     "etasje": 2
+    },
+    {
+     "type": "vindu",
+     "u_andel": 0.73,
+     "etasje": 2
+    },
+    {
+     "type": "vindu",
+     "u_andel": 0.5,
+     "etasje": 1
+    }
+   ],
+   "merknad": "små, skjeve vinduer; andelene er lest fra tegningen (tif x 1080–1300), lav nøyaktighet"
+  }
+ ],
+ "etasjer": 2,
+ "usett_grunn": {
+  "farge": "tegningen har ikke farge",
+  "andre vegger": "ikke tegnet"
+ },
+ "merknad": "To etasjer bekreftes av tegningen (ett vindu nede, to oppe).",
+ "id": "bnr-193971229",
+ "klasse": "tegning",
+ "dato_tegning": "2015 (strektegningene; fargekartet 2016)",
+ "kart2016_farge": "ikke brukt: fargekartets kulører er stiliserte (2019-trykket er dømt for farge)"
+}

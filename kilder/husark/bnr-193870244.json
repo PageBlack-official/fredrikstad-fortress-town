@@ -1,0 +1,516 @@
+{
+ "id": "bnr-193870244",
+ "navn": "uthus/bryggerhus ved Voldgaten 3, mot vollen (SEFRAK 0106-1105-008 og -034)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v2k, v2k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "langsida mot NV (Laboratoriegata), mai 2024, 1°, 39 m: oksydrød stående panel i sol over buskene; buskene i løv dekker nedre 2,5 m",
+   "pano": "JWDrJy68s8OHXJvEl1LUZQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (1° fra normalen, 39,3 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme langside, apr. 2010, 3°, 26 m: veggen i motlys, oksydrød/mørk, rød kornell foran; veggen går opp til ca. 6,1 over kameraets bakke; ingen åpninger i øvre del; lest",
+   "pano": "2FJUFA0f9AmuEZGFi_SlkA",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (3° fra normalen, 25,9 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "endeveggen mot NØ, mai 2024, 40°, 28 m: bak høyt plankegjerde og løv",
+   "pano": "MiRAXhS0vLacAeabSOsK_A",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (40° fra normalen, 27,8 m)"
+  },
+  {
+   "del": "v2k2",
+   "fasade": "samme ende, apr. 2010, 34°, 27 m: bak plankegjerdet; bare toppen ses",
+   "pano": "UMAWEMpX8ry30AgqKLmgoA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (34° fra normalen, 27,2 m)"
+  }
+ ],
+ "maalt_mot": "v1b: rutenettet treffer hjørnene (u 0 og 15,4); veggtoppen 6,07–6,12 over kameraets bakke, og bakken ved veggen ligger 0,55 over kameraet (DTM 8,54 mot 7,99), altså 5,5 over foten. DOM tvers fra veggen (tvers.py k2): 5,3 over foten 1 m inn, 3,9 ved 4,5 m inn",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-008 UTHUS, VOLDGT. 3",
+  {
+   "kilde": "SEFRAK 0106-1105-034 (kilder/arkiv/bnr-193870244/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "BRYGGERHUS, VOLDGT. 3, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Lafteverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 1 piper, 1925-1949, 7.6 × 5.2 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-008 (kilder/arkiv/bnr-193870244/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, VOLDGT. 3, 181 - Garasje, uthus, anneks til bolig, Hus i 1 1/2 etasje, Pulttak, Lafteverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 1850-1874, 7.2 × 4.4 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.87 m, p90 5.41 m, sikkerhet høy"
+  },
+  {
+   "kilde": "Kartverket DOM − DTM, tvers.py fra veggen mot NV",
+   "sier": "5,3 m over foten 1 m inn, 3,9 m 4,5 m inn: tak som faller fra NV mot SØ"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   163,
+   89,
+   70
+  ],
+  "vegg_merknad": "oksydrød stående panel: v1 mai 2024 i sol 163/89/70 (v1b 2010 i motlys 50/28/29). Modellens farge (gul, 2015-trykkfila, ikke dømt) er feil",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "listverk_merknad": "ingen karmer sett; modellens standard, ikke lest",
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, brungrå); skråfoto S mai 2024 viser grå takflate med én pipe",
+  "takfot": 3.9,
+  "takfot_merknad": "lav side mot SØ: DOM 12,2 − 8,3 = 3,9 ved 4,5 m inn (tak_dom 3,8); ikke sett fra gata",
+  "mone": 5.5,
+  "mone_merknad": "høy side mot NV: v1b 6,1 over kameraet − 0,55 = 5,5 over foten; DOM 5,3 (1 m piksler, leser lavt ved kanten)",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     29.2,
+     -145.27
+    ],
+    "b": [
+     36.24,
+     -131.58
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside mot vollen",
+   "vender": "NV, mot Laboratoriegata",
+   "venstre": [
+    36.24,
+    -131.58
+   ],
+   "hoyre": [
+    29.2,
+    -145.27
+   ],
+   "bilde": "v1b",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 mai 2024 (i sol)",
+  "listverk": "modellens, ikke lest",
+  "tak": "ortofoto 2024 (modellens), skråfoto mai 2024",
+  "takfot": "DOM − DTM (tvers.py), lav side",
+  "mone": "Street View v1b apr. 2010 med DTM-korreksjon, DOM 5,3 som kontroll",
+  "takform": "pult (SEFRAK 0106-1105-008 og -034 (pulttak); Street View v1b og DOM-profilet (tvers.py): høy side mot NV)",
+  "vinduer_dorer": "ingen åpninger i øvre 3 m av veggen mot NV (v1b, v1); nedre 2,5 m bak busker i alle år",
+  "takform_merknad": "SEFRAK -008 og -034: pulttak (dokument); DOM-profilet faller fra NV-veggen (5,3) mot SØ (3,9); v1b viser høy vegg mot NV. Høy side = veggen mot NV. Modellen har valm"
+ },
+ "ukjent": [
+  "nedre 2,5 m av veggen mot NV: rød kornell (2010) og busker (2024) foran i alle panoramaer som er prøvd; dører eller luker der er ikke sett",
+  "endeveggen mot NØ (v2): bak plankegjerde i 2010 og 2024",
+  "veggen mot SØ (gården til Voldgaten 3) og gavlen mot SV: ingen panorama i noe år (hus foran)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset (15,9 × 5,4 m) er to SEFRAK-bygg i rekke: uthus -008 (7,2 × 4,4, 1½ etg., 1850–74) og bryggerhus -034 (7,6 × 5,2, 1 etg., 1925–49); skråfoto S viser et sprang i takflaten midt på",
+   "hvorfor": "ett omriss; ikke delt (begge har samme farge og pulttak, så delingen er ikke nødvendig for kartet)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "verdi": "pult",
+   "klasse": "dokument",
+   "kilde": "SEFRAK 0106-1105-008 og -034 (pulttak); Street View v1b og DOM-profilet (tvers.py): høy side mot NV"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193870244/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 5.3,
+   "takfot": 3.8
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NV",
+   "lengde": 15.4,
+   "beste": {
+    "pano": "JWDrJy68s8OHXJvEl1LUZQ",
+    "dato": "05.2024",
+    "vinkel": 1,
+    "avstand": 39.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "NØ",
+   "lengde": 5.4,
+   "beste": {
+    "pano": "MiRAXhS0vLacAeabSOsK_A",
+    "dato": "05.2024",
+    "vinkel": 40,
+    "avstand": 27.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 10.3 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.58))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 13"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193870244",
+   "p": [
+    [
+     33.18,
+     -148.09
+    ],
+    [
+     29.2,
+     -145.27
+    ],
+    [
+     36.24,
+     -131.58
+    ],
+    [
+     40.83,
+     -134.42
+    ]
+   ],
+   "h": 3.8,
+   "r": [
+    34.71,
+    -139.83,
+    15.91,
+    5.39,
+    60.8
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     34.71,
+     -139.83,
+     15.91,
+     5.39,
+     60.8
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    252,
+    228,
+    156
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.8,
+   "tak2": [
+    [
+     [
+      32.15,
+      -144.36,
+      2.735
+     ],
+     [
+      33.18,
+      -148.09,
+      0.0
+     ],
+     [
+      33.18,
+      -148.09,
+      0.0
+     ],
+     [
+      40.83,
+      -134.42,
+      0.076
+     ],
+     [
+      40.72,
+      -134.35,
+      0.205
+     ],
+     [
+      37.27,
+      -135.31,
+      2.735
+     ]
+    ],
+    [
+     [
+      29.25,
+      -145.16,
+      0.612
+     ],
+     [
+      32.15,
+      -144.36,
+      2.735
+     ],
+     [
+      37.27,
+      -135.31,
+      2.735
+     ],
+     [
+      36.24,
+      -131.58,
+      0.0
+     ]
+    ],
+    [
+     [
+      32.15,
+      -144.36,
+      2.735
+     ],
+     [
+      29.25,
+      -145.16,
+      0.612
+     ],
+     [
+      29.2,
+      -145.27,
+      0.494
+     ],
+     [
+      33.18,
+      -148.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      36.24,
+      -131.58,
+      0.0
+     ],
+     [
+      37.27,
+      -135.31,
+      2.735
+     ],
+     [
+      40.72,
+      -134.35,
+      0.205
+     ],
+     [
+      36.24,
+      -131.58,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      33.18,
+      -148.09,
+      0.0
+     ],
+     [
+      29.2,
+      -145.27,
+      0.494
+     ]
+    ],
+    [
+     [
+      29.25,
+      -145.16,
+      0.612
+     ],
+     [
+      36.24,
+      -131.58,
+      0.0
+     ]
+    ],
+    [
+     [
+      29.2,
+      -145.27,
+      0.494
+     ],
+     [
+      29.25,
+      -145.16,
+      0.612
+     ]
+    ],
+    [
+     [
+      40.72,
+      -134.35,
+      0.206
+     ],
+     [
+      40.83,
+      -134.42,
+      0.076
+     ]
+    ],
+    [
+     [
+      36.24,
+      -131.58,
+      0.0
+     ],
+     [
+      40.72,
+      -134.35,
+      0.205
+     ]
+    ],
+    [
+     [
+      40.83,
+      -134.42,
+      0.076
+     ],
+     [
+      33.18,
+      -148.09,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     37.39,
+     -135.08,
+     5.06,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "skjul": null,
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870244,
+     "uuid": "b4588830-d77d-5a8d-b4f3-b46f14bb2c28",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17390393"
+     ]
+    }
+   ],
+   "bekreftet": true,
+   "takform": "valm",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.58))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.58))",
+   "register_ukjent": [
+    "vinduer (13 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

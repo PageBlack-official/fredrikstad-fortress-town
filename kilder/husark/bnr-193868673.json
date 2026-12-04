@@ -1,0 +1,815 @@
+{
+ "id": "bnr-193868673",
+ "navn": "sidebygning til Raadhusgaten 22/23 («Kontoret»), mot Smedjegaten",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Fable",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1753 (HUS 13): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: omrisset er 14,1 m mot SEFRAKs 11,0 m, og de venstre 3,5 m har et lavere tak; ikke avgjort; ingen lest fasade.",
+  "forslag": true,
+  "grunn": "PAG-1883: begge gatefasadene lest og målt på nytt (langsida mot SØ i k7a mai 2024 og k7b nov. 2020 med homografi, gavlen mot NØ i k6b mai 2024). Prøvebygd med arket godkjent i kopi: to mørk grønne dører og et lite vindu til venstre, tre vinduer med grå omramming, ett vindu på gavlen, saltak med gavl mot Smedjegaten, mørkt tegltak uten pipe. Vegg i modellbildet 149/89/80 mot fotoets 154/87/81 (k7b), tak 86/80/69 mot 86/83/72. Rettet: fasadene (før ingen), takfarge (170/108/92 oransje → mørk gråbrun), vegg, takfot 2,8 → 2,6, møne 4,4 → 4,9 (foto; DOM 4,4–4,7). Omrisset (14,1 m) stemmer med fotoet og DOM; HUS 13s «lavere tak over dørene» var skyggen fra nabohuset. Gjenstår, utenfor arket: plankegjerdet mot Smedjegaten mangler i modellen (dekker NV-langsida i fotoet), og Googles retning i k7a/k7b og k6b ligger noen grader feil (modellen står litt forskjøvet i arkene). + Fable mottak 25.11 17:40: ark 1 lest"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v7, v7b, v7c, v6, v6b, v6c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v7",
+   "fasade": "langsida mot SØ (gårdsplassen ved Smedjegaten 88), mai 2024, 10°, 5,8 m: hele den venstre delen og midten, rød panel, to dører til venstre, tre doble vinduer med grå omramming og hvite rammer, tegltak; rutenettet heller og treffer ikke takfoten, så fasaden er ikke målt",
+   "pano": "Dt6ce0n0ZlK7tNliG7QKHQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (10° fra normalen, 5,8 m)"
+  },
+  {
+   "del": "v7b",
+   "fasade": "samme, aug. 2010, 20°, 7,4 m: rosa-rød vegg, to grønne dører, grønnglasert tegl; samme åpninger",
+   "pano": "t-dXQWc0Wz2F9Q3DWZwDTw",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (20° fra normalen, 7,4 m)"
+  },
+  {
+   "del": "v7c",
+   "fasade": "samme, nov. 2020, 18°, 6,4 m (løv av): samme fasade, fire doble vinduer synlige mot høyre",
+   "pano": "cuXMXCX-hideIdGzCJWBpQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (18° fra normalen, 6,4 m)"
+  },
+  {
+   "del": "v6",
+   "fasade": "gavlen mot NØ (Smedjegaten), mai 2024, 62°, 8,5 m: skrått; rød gavl med ett vindu, resten bak plankegjerde",
+   "pano": "HePFlWzf1rALp2HnGv2TJg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (62° fra normalen, 8,5 m)"
+  },
+  {
+   "del": "v6b",
+   "fasade": "samme, aug. 2010, 18°, 5,7 m: gavlen rett forfra med ett vindu med grå omramming; høyre del bak plankegjerdet; ikke målt (gjerdet dekker høyre hjørne)",
+   "pano": "zDrFFA-VQgn5_rcg59d6rg",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (18° fra normalen, 5,7 m)"
+  },
+  {
+   "del": "v6c",
+   "fasade": "samme, nov. 2020, 59°, 9,3 m: skrått",
+   "pano": "Buj6LpHNgBoo75DIAwxu2g",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (59° fra normalen, 9,3 m)"
+  }
+ ],
+ "maalt_mot": "ingen fasade er målt: alle panoramaer mot langsida står 6–7 m fra veggen, og rutenettet heller (takfoten leses ikke likt DOM); gavlen er dekket av plankegjerdet til høyre. Farge og åpninger er lest.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-257 SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET)",
+  {
+   "kilde": "SEFRAK 0106-1105-257 (kilder/arkiv/bnr-193868673/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET), 311 - Kontor- og administrasjonsbygning, rådhus, Hus i 1 etasje, Vanlig saltak, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1775-1799, 11.0 × 7.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.95 m, p90 4.49 m, sikkerhet høy"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   170,
+   110,
+   100
+  ],
+  "vegg_merknad": "rosarød stående panel. Rå piksler: k7a mai 2024 125/67/63 og 133/70/63 (SØ, halvskygge), k7b nov. 2020 154/87/81, k6b mai 2024 (gavl, sol) 164/100/85. Kontrollert mot modellbildet i arket",
+  "listverk": [
+   112,
+   112,
+   100
+  ],
+  "listverk_merknad": "grå/grågrønn omramming rundt vinduer og dører (k7a karm 100/100/102), hvite rammer innenfor",
+  "tak": [
+   96,
+   90,
+   82
+  ],
+  "tak_merknad": "mørk gråbrun tegl med mose: k7a 80/75/68, k7b 86/83/72, k6b 107/96/89; skråfoto 2024 N/W samme mørke tak. Modellens 170/108/92 (ortofoto) var for oransje",
+  "takfot": 2.6,
+  "takfot_merknad": "takfoten ligger i horisonten i k7a og k7b (kamerahøyde 2,5): (bunn−horisont)/(bunn−takfot) gir 2,55–2,58 over bakken ved veggen; DOM-kanten 2,0–2,4 (+0,4 for kantpiksel). Modellen hadde 2,8",
+  "mone": 4.9,
+  "mone_merknad": "gavltoppen i k6b gir 5,0 (homografi, takfot 2,6), og i k7b er takflaten like høy som veggen (77 mot 73 px), dvs. ca. 5,0; DOM − DTM langs mønet 4,4–4,7 (1 m-ruter leser mønelinja lavt). Satt 4,9. Modellen hadde 4,4",
+  "piper": []
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot gårdsplassen ved Smedjegaten 88",
+   "venstre": [
+    174.19,
+    152.99
+   ],
+   "hoyre": [
+    183.12,
+    163.93
+   ],
+   "bilde": "k7b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 0.7,
+     "z": 1.8,
+     "b": 0.5,
+     "h": 0.5,
+     "merknad": "lite firkantet vindu høyt til venstre for døra (k7a u 0,46, k7b 0,88)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 2.1,
+     "z": 0.2,
+     "b": 0.85,
+     "h": 2.05,
+     "farge": [
+      52,
+      66,
+      56
+     ],
+     "merknad": "mørk grønn dør med grå omramming (k7a 2,08 / k7b 2,16); i skygge 55/45/49, nov. 2020 grønn"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 3.62,
+     "z": 0.3,
+     "b": 0.95,
+     "h": 1.95,
+     "farge": [
+      52,
+      66,
+      56
+     ],
+     "merknad": "mørk grønn dør (k7a 3,66 / k7b 3,59)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.55,
+     "z": 0.9,
+     "b": 1.1,
+     "h": 1.35,
+     "karm": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "to rammer à tre ruter, hvite rammer, grågrønn omramming og vannbrett (k7a 5,67 / k7b 5,41)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.05,
+     "z": 0.87,
+     "b": 1.25,
+     "h": 1.45,
+     "karm": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "som over (k7a 8,21 / k7b 7,88)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.75,
+     "z": 0.9,
+     "b": 1.35,
+     "h": 1.48,
+     "karm": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "som over, bredest (k7a 11,85 / k7b 11,66)"
+    }
+   ],
+   "merknad": "Street View mai 2024 (Dt6ce0n0, k7a, 5,8 m) og nov. 2020 (cuXMXCX, k7b, 6,4 m), homografi fra veggens fire hjørner (L 14,07 fra omrisset, takfot 2,6); snitt av de to bildene. Veggen går helt bort til det hvite nabohuset (bnr-193868088); begge bildene viser den 2,3–3,5 m lenger til venstre enn omrisset, men DOM viser takflaten (3–4,7 m) slutte ved omrisset og nabohuset (7–8,6 m) rett bak, så forskyvningen er Googles retning/posisjon. Hjørnene er derfor satt i bildet, ikke fra Googles posisjon."
+  },
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot Smedjegaten",
+   "venstre": [
+    183.12,
+    163.93
+   ],
+   "hoyre": [
+    178.54,
+    167.38
+   ],
+   "bilde": "k6b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.2,
+     "z": 0.75,
+     "b": 1.15,
+     "h": 1.35,
+     "karm": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "ett vindu midt på gavlen mot Smedjegaten: to rammer, grå omramming med lite tak over (k6b mai 2024, homografi 2,24/1,26/0,73/1,39; med omramming 1,69 bred)"
+    }
+   ],
+   "merknad": "Street View mai 2024 (HePFlWzf, k6b, 6,2–11 m, 62° på veggen); homografi fra gavlens fire hjørner (L 5,73, takfot 2,6). Ingen andre åpninger på gavlen."
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View k7a mai 2024, k7b nov. 2020, k6b mai 2024",
+  "listverk": "Street View k7a",
+  "tak": "Street View k7a/k7b/k6b og skråfoto Urbex 2024 N/E/S/W",
+  "takfot": "Street View k7a og k7b (horisontmetoden), kontrollert mot DOM-kanten",
+  "vinduer_dorer": "SØ: Street View k7a mai 2024 og k7b nov. 2020 (homografi, snitt). NØ: k6b mai 2024. NV-langsida (bak plankegjerdet mot hagen) og SV-enden mot nabohuset: modellens (ikke gatefasader)",
+  "mone": "Street View k6b (gavltoppen) og k7b, kontrollert mot Kartverket DOM 1 m − DTM 1 m (domkart.py)",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (sammensatt fotavtrykk (80%), ingen fløy kan måles). Dokumentet: sal (SEFRAK 0106-1105-257: vanlig saltak; skråfoto 2024 retning W og N: saltak med gavl mot Smedjegaten)",
+  "takform": "sal",
+  "piper": "skråfoto Urbex 2024 N/E/S/W og Street View: ingen pipe, bare et lite luftrør på takflaten mot SØ ved venstre ende"
+ },
+ "ukjent": [
+  "plassering og mål på dører og vinduer: panoramaene står 6–7 m fra veggen og rutenettet heller; modellens elementer står",
+  "langsida mot NV (hagen): ingen panorama",
+  "takfoten: ikke lest"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "lite luftrør (metall) på takflaten mot SØ ca. 1,5 m fra venstre ende",
+   "hvorfor": "for lite til å tegnes som pipe"
+  },
+  {
+   "hva": "elskap/kasse i rød panel foran høyre del av langsida, skilt «SMEDJEGATEN» på gavlen og navneskilt på langsida",
+   "hvorfor": "ikke en del av huset / kartet tegner ikke skilt"
+  },
+  {
+   "hva": "omrissets lille hakk mot SV (hjørne 1–5) går 1–2 m inn under nabohuset bnr-193868088 (DOM 7,0–7,3 der)",
+   "hvorfor": "omrisset er ikke rettet i denne saken; det ses ikke fra gata"
+  },
+  {
+   "hva": "SEFRAK -257 oppgir 11,0 × 7,0 m; omrisset er 14,1 × 5,7 m",
+   "hvorfor": "foto og DOM viser én sammenhengende vegg og ett tak fra nabohuset til gavlen mot Smedjegaten (14 m); SEFRAKs mål er ikke brukt. Det «lavere taket» over dørene fra HUS 13 er skyggen fra nabohuset (k7a), mønet er sammenhengende i DOM"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-257: vanlig saltak; skråfoto 2024 retning W og N: saltak med gavl mot Smedjegaten"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193868673/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (80%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 6,
+   "vender": "NØ",
+   "lengde": 5.7,
+   "beste": {
+    "pano": "Buj6LpHNgBoo75DIAwxu2g",
+    "dato": "11.2020",
+    "vinkel": 59,
+    "avstand": 9.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 7,
+   "vender": "SØ",
+   "lengde": 14.1,
+   "beste": {
+    "pano": "cuXMXCX-hideIdGzCJWBpQ",
+    "dato": "11.2020",
+    "vinkel": 18,
+    "avstand": 6.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 2.8 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (rosarød/laksrød)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "tegning 4, utfylling 1, foto 1"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868673",
+   "p": [
+    [
+     174.19,
+     152.99
+    ],
+    [
+     168.28,
+     157.1
+    ],
+    [
+     169.69,
+     159.03
+    ],
+    [
+     172.94,
+     156.35
+    ],
+    [
+     173.69,
+     156.94
+    ],
+    [
+     171.04,
+     158.99
+    ],
+    [
+     178.54,
+     167.38
+    ],
+    [
+     183.12,
+     163.93
+    ]
+   ],
+   "ph": [],
+   "h": 2.8,
+   "r": [
+    175.65,
+    160.55,
+    14.67,
+    7.3,
+    50.8
+   ],
+   "rf": 0.8,
+   "tk": [
+    [
+     175.65,
+     160.55,
+     14.67,
+     7.3,
+     50.8
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    226,
+    170,
+    160
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      172.54,
+      156.68,
+      3.688
+     ],
+     [
+      171.22,
+      155.05,
+      3.688
+     ],
+     [
+      174.19,
+      152.99,
+      0.081
+     ],
+     [
+      183.12,
+      163.93,
+      0.0
+     ],
+     [
+      180.17,
+      166.15,
+      3.688
+     ],
+     [
+      173.11,
+      157.39,
+      3.688
+     ],
+     [
+      173.69,
+      156.94,
+      2.95
+     ],
+     [
+      172.94,
+      156.35,
+      3.163
+     ]
+    ],
+    [
+     [
+      173.11,
+      157.39,
+      3.688
+     ],
+     [
+      180.17,
+      166.15,
+      3.688
+     ],
+     [
+      178.54,
+      167.38,
+      1.645
+     ],
+     [
+      171.04,
+      158.99,
+      1.076
+     ]
+    ],
+    [
+     [
+      171.22,
+      155.05,
+      3.688
+     ],
+     [
+      172.54,
+      156.68,
+      3.688
+     ],
+     [
+      169.69,
+      159.03,
+      0.0
+     ],
+     [
+      168.28,
+      157.1,
+      0.114
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      174.19,
+      152.99,
+      0.081
+     ],
+     [
+      171.22,
+      155.05,
+      3.688
+     ]
+    ],
+    [
+     [
+      171.22,
+      155.05,
+      3.688
+     ],
+     [
+      168.28,
+      157.1,
+      0.114
+     ]
+    ],
+    [
+     [
+      168.28,
+      157.1,
+      0.114
+     ],
+     [
+      169.69,
+      159.03,
+      0.0
+     ]
+    ],
+    [
+     [
+      172.54,
+      156.68,
+      3.688
+     ],
+     [
+      172.94,
+      156.35,
+      3.163
+     ]
+    ],
+    [
+     [
+      169.69,
+      159.03,
+      0.0
+     ],
+     [
+      172.54,
+      156.68,
+      3.688
+     ]
+    ],
+    [
+     [
+      172.94,
+      156.35,
+      3.163
+     ],
+     [
+      173.69,
+      156.94,
+      2.95
+     ]
+    ],
+    [
+     [
+      173.69,
+      156.94,
+      2.95
+     ],
+     [
+      173.11,
+      157.39,
+      3.688
+     ]
+    ],
+    [
+     [
+      173.11,
+      157.39,
+      3.688
+     ],
+     [
+      171.04,
+      158.99,
+      1.076
+     ]
+    ],
+    [
+     [
+      171.04,
+      158.99,
+      1.076
+     ],
+     [
+      178.54,
+      167.38,
+      1.645
+     ]
+    ],
+    [
+     [
+      180.17,
+      166.15,
+      3.688
+     ],
+     [
+      183.12,
+      163.93,
+      0.0
+     ]
+    ],
+    [
+     [
+      178.54,
+      167.38,
+      1.645
+     ],
+     [
+      180.17,
+      166.15,
+      3.688
+     ]
+    ],
+    [
+     [
+      183.12,
+      163.93,
+      0.0
+     ],
+     [
+      174.19,
+      152.99,
+      0.081
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [
+    [
+     172.37,
+     157.97,
+     1.6,
+     -0.791,
+     0.6119,
+     -0.6119,
+     -0.791,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     177.58,
+     157.15,
+     1.6,
+     -0.6324,
+     -0.7747,
+     0.7747,
+     -0.6324,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     179.73,
+     159.77,
+     1.6,
+     -0.6324,
+     -0.7747,
+     0.7747,
+     -0.6324,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     181.69,
+     162.18,
+     1.6,
+     -0.6324,
+     -0.7747,
+     0.7747,
+     -0.6324,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     181.45,
+     165.18,
+     1.58,
+     0.7987,
+     -0.6017,
+     0.6017,
+     0.7987,
+     1.37,
+     1.57,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "farge_kilde": "vegg: Street View 2024 (rosarød/laksrød); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868673,
+     "uuid": "8419ca0e-77f6-55aa-b4bd-4c65fabee049",
+     "type": 311,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17869639"
+     ],
+     "matrikkelenheter": [
+      "17391059"
+     ]
+    }
+   ],
+   "kilde": "kommunekart FKB 29.10 (kommunehus 161: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.46,
+   "vegg_kilde": "Street View 2024 (rosarød/laksrød)",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "7": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [
+      3
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "4": {
+     "tegning": "Street View",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": [
+      "Street View mai 2024"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+   "tak_aar": 2024,
+   "fasade_rett": [
+    6
+   ],
+   "register_ukjent": [
+    "vinduer (1 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "sammensatt fotavtrykk (80%), ingen fløy kan måles",
+  "mone": 4.4,
+  "takfot": 3.1,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

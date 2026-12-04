@@ -1,0 +1,717 @@
+{
+ "vindu": {
+  "W": 2048,
+  "H": 927,
+  "DPR": 2
+ },
+ "filer": [
+  "../husregister-maal/foer2.html",
+  "../husregister-maal/etter2.html"
+ ],
+ "maal": {
+  "foer2:dra": [
+   {
+    "bilder_s": 48.5,
+    "ms_med": 20.5,
+    "ms_p90": 28.6,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.6,
+      "vinduer": 12,
+      "hvorfor": "median 23.8 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33,
+      "startCpu": 4.2,
+      "logg": [
+       {
+        "t": 6768,
+        "trinn": 1,
+        "med": 23.8,
+        "hvorfor": "median 23.8 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 48.6,
+    "ms_med": 20.3,
+    "ms_p90": 28.8,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.3,
+      "vinduer": 12,
+      "hvorfor": "median 23.8 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 32.3,
+      "startCpu": 3.7,
+      "logg": [
+       {
+        "t": 6671,
+        "trinn": 1,
+        "med": 23.8,
+        "hvorfor": "median 23.8 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 48.6,
+    "ms_med": 20.5,
+    "ms_p90": 28.6,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.3,
+      "vinduer": 12,
+      "hvorfor": "median 23.8 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.2,
+      "startCpu": 4,
+      "logg": [
+       {
+        "t": 6788,
+        "trinn": 1,
+        "med": 23.8,
+        "hvorfor": "median 23.8 ms > 22"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "foer2:pass": [
+   {
+    "bilder_s": 18.1,
+    "ms_med": 50.5,
+    "ms_p90": 75,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 44.1,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 2 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 32.7,
+      "startCpu": 3.7,
+      "logg": [
+       {
+        "t": 8037,
+        "trinn": 2,
+        "med": 75.1,
+        "hvorfor": "median 75.1 ms > 22"
+       },
+       {
+        "t": 9727,
+        "trinn": 4,
+        "med": 50.5,
+        "hvorfor": "median 50.5 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 49.4,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 19.6,
+     "b": 14.9,
+     "f": 11,
+     "kall": 424,
+     "n": 145
+    }
+   },
+   {
+    "bilder_s": 18.5,
+    "ms_med": 50,
+    "ms_p90": 74.3,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 43.6,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 0 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 33,
+      "startCpu": 4,
+      "logg": [
+       {
+        "t": 8085,
+        "trinn": 2,
+        "med": 74.3,
+        "hvorfor": "median 74.3 ms > 22"
+       },
+       {
+        "t": 9762,
+        "trinn": 4,
+        "med": 50.1,
+        "hvorfor": "median 50.1 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 48.9,
+     "o": 0.1,
+     "sp": 0,
+     "sk": 0,
+     "s": 19.8,
+     "b": 14.5,
+     "f": 10.6,
+     "kall": 424,
+     "n": 148
+    }
+   },
+   {
+    "bilder_s": 18.1,
+    "ms_med": 50.9,
+    "ms_p90": 76.4,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 44.5,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 0 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 33.4,
+      "startCpu": 4.1,
+      "logg": [
+       {
+        "t": 8100,
+        "trinn": 2,
+        "med": 76.4,
+        "hvorfor": "median 76.4 ms > 22"
+       },
+       {
+        "t": 9794,
+        "trinn": 4,
+        "med": 50.8,
+        "hvorfor": "median 50.8 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 49.7,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 20.3,
+     "b": 14.9,
+     "f": 10.9,
+     "kall": 424,
+     "n": 145
+    }
+   }
+  ],
+  "etter2:dra": [
+   {
+    "bilder_s": 48.8,
+    "ms_med": 20.6,
+    "ms_p90": 28.4,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.4,
+      "vinduer": 12,
+      "hvorfor": "median 23.7 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.4,
+      "startCpu": 4.3,
+      "logg": [
+       {
+        "t": 6637,
+        "trinn": 1,
+        "med": 23.7,
+        "hvorfor": "median 23.7 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 48.8,
+    "ms_med": 20.4,
+    "ms_p90": 28.5,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.5,
+      "vinduer": 12,
+      "hvorfor": "median 23.4 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 33.3,
+      "startCpu": 4.3,
+      "logg": [
+       {
+        "t": 6653,
+        "trinn": 1,
+        "med": 23.4,
+        "hvorfor": "median 23.4 ms > 22"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "bilder_s": 48.8,
+    "ms_med": 20.4,
+    "ms_p90": 29,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 1,
+      "f": 0.87,
+      "gulv": 4,
+      "med": 20.5,
+      "vinduer": 12,
+      "hvorfor": "median 23.3 ms > 22",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": null,
+       "skarp": null
+      },
+      "startMs": 32.8,
+      "startCpu": 3.7,
+      "logg": [
+       {
+        "t": 6618,
+        "trinn": 1,
+        "med": 23.3,
+        "hvorfor": "median 23.3 ms > 22"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "etter2:pass": [
+   {
+    "bilder_s": 18.6,
+    "ms_med": 48.9,
+    "ms_p90": 75.3,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 42.9,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 0 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 32.5,
+      "startCpu": 3.5,
+      "logg": [
+       {
+        "t": 8061,
+        "trinn": 2,
+        "med": 75.2,
+        "hvorfor": "median 75.2 ms > 22"
+       },
+       {
+        "t": 9727,
+        "trinn": 4,
+        "med": 48.9,
+        "hvorfor": "median 48.9 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 47.8,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 19.4,
+     "b": 14.8,
+     "f": 10.5,
+     "kall": 422,
+     "n": 149
+    }
+   },
+   {
+    "bilder_s": 18.1,
+    "ms_med": 50.9,
+    "ms_p90": 74.8,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 44,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 1 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 32.9,
+      "startCpu": 3.7,
+      "logg": [
+       {
+        "t": 8280,
+        "trinn": 2,
+        "med": 74.8,
+        "hvorfor": "median 74.8 ms > 22"
+       },
+       {
+        "t": 9982,
+        "trinn": 4,
+        "med": 50.7,
+        "hvorfor": "median 50.7 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 49.6,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 20.4,
+     "b": 15,
+     "f": 10.9,
+     "kall": 421,
+     "n": 145
+    }
+   },
+   {
+    "bilder_s": 18.1,
+    "ms_med": 50.8,
+    "ms_p90": 75.1,
+    "info": {
+     "w": 4096,
+     "h": 1854,
+     "kval": {
+      "skala": 1,
+      "ao": 14,
+      "ss": 4,
+      "perfNivaa": 0,
+      "stille": false,
+      "beveger": false
+     },
+     "ytelse": {
+      "paa": true,
+      "trinn": 4,
+      "f": 0.5,
+      "gulv": 4,
+      "med": 44.7,
+      "vinduer": 4,
+      "hvorfor": "liv ned ga 0 % (< 10 %): liv tilbake til 2",
+      "livKutt": 0,
+      "opp": false,
+      "gode": 0,
+      "krav": 2,
+      "ned": null,
+      "skarp": null,
+      "provde": false,
+      "sperre": {
+       "px": null,
+       "liv": {
+        "til": 24,
+        "n": 1
+       },
+       "skarp": null
+      },
+      "startMs": 33.1,
+      "startCpu": 4.1,
+      "logg": [
+       {
+        "t": 8050,
+        "trinn": 2,
+        "med": 75.1,
+        "hvorfor": "median 75.1 ms > 22"
+       },
+       {
+        "t": 9744,
+        "trinn": 4,
+        "med": 50.4,
+        "hvorfor": "median 50.4 ms > 22"
+       }
+      ]
+     }
+    },
+    "pass": {
+     "r": 49.6,
+     "o": 0.2,
+     "sp": 0,
+     "sk": 0,
+     "s": 19.6,
+     "b": 15,
+     "f": 11.1,
+     "kall": 421,
+     "n": 145
+    }
+   }
+  ]
+ }
+}

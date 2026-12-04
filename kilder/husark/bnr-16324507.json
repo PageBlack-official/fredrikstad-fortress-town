@@ -1,0 +1,912 @@
+{
+ "id": "bnr-16324507",
+ "navn": "Cicignongata 9 B",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1960",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1752 (HUS 12): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: omrisset er usikkert: ortofotoet viser grått tak i nordre og rødt i søndre del, og det lave huset med garasjeport sør for 9 B kan ligge i omrisset (CEO 13:00).",
+  "forslag": false,
+  "grunn": "PAG-1960 (DØRER 3): ikke godkjent. Nordveggen er usett etter alle dører: hjørnehuset Ferjestedsveien 14 står foran i alle ni panoramaer 2019–2024. Omrisset må rettes først (hjørnehuset inn og to takkropper delt, PAG-1738). Tidligere grunn: PAG-1883: omrisset og naboene stemmer ikke med fotoet. Hjørnehuset Ferjestedsveien 14 (hvitt, to etasjer, mørkt tak) nord for 9 B finnes ikke i modellen (ingen omriss innen 3 m fra (-406,7; 452,1)), så nordveggen k4 tegnes som fri gatefasade mot Ferjestedsveien, mens fotoene c og d (mai 2024, sep. 2023) viser hjørnehuset der. Omrisset tar med to takkropper: rødt tegltak med valm mot gata (sør) og mørkt tak (nord), og arket har én takfarge. Fasaden mot Cicignongata (k5) er sett fra 5,8–7,4 m (sep"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v5b, v5, v5c, v5k, v4, v4c, v4k, v7k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v5b",
+   "fasade": "fasaden mot Ø (Cicignongata), jul. 2017, 20°, 7 m: hvit stående panel; to vinduspar i 2. etasje under takfoten, et lite vindu og brun garasjeport i den lavere høyre delen; lest (rutenettet treffer ikke, se maalt_mot)",
+   "pano": "gEcwz9VBDVzD516sZljhNA",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (20° fra normalen, 7,0 m)"
+  },
+  {
+   "del": "v5",
+   "fasade": "samme, mai 2024, 43°, 8,6 m: hvit; garasjen står åpen, skiltet «9B» ved hjørnet, inngang med dør på sørsiden; farge i dag",
+   "pano": "Sc3MBNS6wKBZrrsMzFBZfQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (43° fra normalen, 8,6 m)"
+  },
+  {
+   "del": "v5c",
+   "fasade": "samme, nov. 2020, 46°: samme",
+   "pano": "DCCHDK-bDQzz_PI5yTTiAg",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (46° fra normalen, 7,9 m)"
+  },
+  {
+   "del": "v5k",
+   "fasade": "samme, sep. 2023 (kalkylen), 5,8 m: samme, nær",
+   "pano": "lyZ3A2ZyIAOl1LcSfNS5iw",
+   "dato": "sep. 2023",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (10° fra normalen, 5,8 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "N-siden fra Ferjestedsveien 14, mai 2024: rutenettet havner på hjørnehuset Ferjestedsveien 14; N-siden står bak det",
+   "pano": "1bVOammbfvij4sFCvcyhaQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (13° fra normalen, 18,7 m)"
+  },
+  {
+   "del": "v4c",
+   "fasade": "samme fra Cicignongata 13, nov. 2020: hjørnehuset, ikke dette huset",
+   "pano": "-Wpg2BgZqxaGhCVx4zKgDw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (21° fra normalen, 27,6 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "samme, jul. 2019 (kalkylen): hjørnehuset",
+   "pano": "nS5geBVJNp8bcrcljjWj9g",
+   "dato": "juli 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (7° fra normalen, 78,1 m)"
+  },
+  {
+   "del": "v7k",
+   "fasade": "den inntrukne veggen mot Ø (9 m inn fra gata), sep. 2022: en smal hvit vegg mellom to hus langt inne; ikke lesbar",
+   "pano": "ym1cetmWgURI_sSy6MNSZA",
+   "dato": "sep. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (0° fra normalen, 14,5 m)"
+  }
+ ],
+ "maalt_mot": "v5b: rutenettet bommer (pitch og 20° skrått), så u er lest lineært mellom hjørnene i bildet (x 305 og 815 = u 0 og 9,2; ±0,5 m) og høydene med skala fra garasjeporten (antatt 2,1 m høy) i samme kolonne. Alle mål er usikre.",
+ "dokumentasjon": [],
+ "hus": {
+  "vegg": [
+   244,
+   244,
+   240
+  ],
+  "vegg_merknad": "hvit stående panel (v5 mai 2024 i sol; v5b 2017 samme)",
+  "listverk": [
+   244,
+   244,
+   240
+  ],
+  "listverk_merknad": "hvite karmer",
+  "tak": [
+   176,
+   96,
+   76
+  ],
+  "tak_merknad": "rød tegl ved takfoten (v5, v5b)",
+  "takfot": 5.8,
+  "takfot_merknad": "ca. 5,8 på den høye delen (u 0–5,6) og 4,6 på den lave (u 5,6–9,2), skalert fra garasjeporten; ikke målt mot DOM (huset står ikke i hoyder.json)",
+  "mone": 6.6
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade",
+   "vender": "Ø, mot Cicignongata",
+   "venstre": [
+    -403.77,
+    435.17
+   ],
+   "hoyre": [
+    -402.35,
+    444.3
+   ],
+   "bilde": "v5b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.98,
+     "z": 4.37,
+     "b": 1.15,
+     "h": 1.12,
+     "merknad": "vinduspar (to tofags) i 2. etasje",
+     "usikker": "skalert, ±0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.28,
+     "z": 4.37,
+     "b": 1.15,
+     "h": 1.12,
+     "usikker": "skalert, ±0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.27,
+     "z": 3.53,
+     "b": 0.75,
+     "h": 0.84,
+     "merknad": "lite vindu over garasjen"
+    },
+    {
+     "form": "port",
+     "u": 7.35,
+     "z": 0.0,
+     "b": 2.07,
+     "h": 2.1,
+     "farge": [
+      96,
+      62,
+      44
+     ],
+     "merknad": "brun garasjeport (2017); åpen i 2024",
+     "usikker": "høyden er antatt og brukt som skala"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v5 mai 2024",
+  "listverk": "Street View v5",
+  "tak": "Street View v5/v5b (takfoten)",
+  "takfot": "Street View v5b, skalert (ikke målt)",
+  "vinduer_dorer": "Street View v5b jul. 2017 og v5 mai 2024",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.6 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 5.0 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl). Dokumentet: ingen form ",
+  "vegger_ikke_sett": "ikke sett: 6°. Nordveggen (8,9 m) mot Ferjestedsveien: alle ni panoramaer 2019–2024 (qa–qi, 12–28 m) viser hjørnehuset Ferjestedsveien 14 (hvitt, to etasjer) der veggen skulle stå; huset har ikke omriss i modellen. Ingen kvartaltegning, Askeladden-oppføring eller Vegar-foto."
+ },
+ "ukjent": [
+  "N-siden: står bak hjørnehuset Ferjestedsveien 14 i alle panoramaer",
+  "den inntrukne veggen mot Ø og veggene mot V/gården: ikke lesbare",
+  "takform: fra gata ses bare takfoten; ortofotoet viser to takflater med ulik farge (grå i N, rød i S)",
+  "møne: huset står ikke i hoyder.json"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset er usikkert: gatefasaden er 9,2 m og stemmer med 9 B (høy del + lav del med garasje), men ortofotoet viser grått tak i nordre del og rødt i søndre. Det lave hvite huset med stor garasjeport sør for 9 B (rødt tak) og hjørnehuset i nord er ikke med i arket. Må sjekkes mot matrikkelen før godkjenning",
+   "hvorfor": "arket har ikke felt for det (sett i bildet, ikke tegnet)"
+  },
+  {
+   "hva": "inngangen med dør og vindfang på sørsiden av den høye delen (v5)",
+   "hvorfor": "arket har ikke felt for det (sett i bildet, ikke tegnet)"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  },
+  {
+   "hva": "hjørnehuset Ferjestedsveien 14 nord for 9 B mangler i modellen",
+   "hvorfor": "ingen omriss; nordveggen til 9 B (k4) tegnes da som gatefasade. Krever nytt omriss (PAG-1738)"
+  },
+  {
+   "hva": "to takkropper: rødt tegltak med valm mot Cicignongata i sør, mørkt tak i nord (skråfoto 2024 V og N)",
+   "hvorfor": "arket har én takfarge og én takform per omriss; omrisset må deles"
+  },
+  {
+   "hva": "nordveggen (6°, 8,9 m): usett etter alle dører (PAG-1960)",
+   "hvorfor": "hjørnehuset Ferjestedsveien 14 står foran (eller inntil) i alle år; det mangler i modellen, så kalkylen tror veggen er fri"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-16324507/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "fløyer: saltak / helvalm",
+   "ender": [
+    "gavl",
+    "gavl",
+    "valm",
+    "valm"
+   ],
+   "gavl": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "mone": 6.6,
+   "takfot": 5.0
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 4,
+   "vender": "N",
+   "lengde": 8.9,
+   "beste": {
+    "pano": "nS5geBVJNp8bcrcljjWj9g",
+    "dato": "07.2019",
+    "vinkel": 7,
+    "avstand": 78.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "Ø",
+   "lengde": 9.2,
+   "beste": {
+    "pano": "lyZ3A2ZyIAOl1LcSfNS5iw",
+    "dato": "09.2023",
+    "vinkel": 10,
+    "avstand": 5.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 7,
+   "vender": "Ø",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "ym1cetmWgURI_sSy6MNSZA",
+    "dato": "09.2022",
+    "vinkel": 0,
+    "avstand": 14.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "omriss",
+   "tak",
+   "takform",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "ukjent",
+    "kilde": "grunndata"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-13416060 (apartments, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-16324507",
+   "p": [
+    [
+     -417.62,
+     431.83
+    ],
+    [
+     -414.83,
+     449.2
+    ],
+    [
+     -412.09,
+     448.87
+    ],
+    [
+     -410.78,
+     447.75
+    ],
+    [
+     -411.18,
+     445.3
+    ],
+    [
+     -402.35,
+     444.3
+    ],
+    [
+     -403.77,
+     435.17
+    ],
+    [
+     -411.75,
+     436.18
+    ],
+    [
+     -412.21,
+     432.61
+    ],
+    [
+     -413.97,
+     431.39
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -409.73,
+    439.53,
+    13.14,
+    17.69,
+    -9.1
+   ],
+   "rf": 0.68,
+   "tk": [
+    [
+     -409.04,
+     441.09,
+     14.0,
+     10.0,
+     -9.1
+    ],
+    [
+     -413.69,
+     440.57,
+     5.0,
+     17.5,
+     -9.1
+    ]
+   ],
+   "tak": null,
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 0,
+   "sk": [
+    [
+     [
+      -417.62,
+      431.83,
+      0.0
+     ],
+     [
+      -414.64,
+      434.08,
+      2.59
+     ],
+     [
+      -414.63,
+      434.08,
+      2.59
+     ],
+     [
+      -413.92,
+      438.99,
+      2.51
+     ],
+     [
+      -411.57,
+      440.75,
+      4.56
+     ],
+     [
+      -413.62,
+      443.45,
+      2.11
+     ],
+     [
+      -413.07,
+      446.86,
+      2.11
+     ],
+     [
+      -414.83,
+      449.2,
+      0.0
+     ]
+    ],
+    [
+     [
+      -413.97,
+      431.39,
+      0.0
+     ],
+     [
+      -414.64,
+      434.08,
+      2.59
+     ],
+     [
+      -417.62,
+      431.83,
+      0.0
+     ]
+    ],
+    [
+     [
+      -412.21,
+      432.61,
+      0.0
+     ],
+     [
+      -414.63,
+      434.08,
+      2.59
+     ],
+     [
+      -414.64,
+      434.08,
+      2.59
+     ],
+     [
+      -413.97,
+      431.39,
+      0.0
+     ]
+    ],
+    [
+     [
+      -411.75,
+      436.18,
+      0.0
+     ],
+     [
+      -413.92,
+      438.99,
+      2.51
+     ],
+     [
+      -414.63,
+      434.08,
+      2.59
+     ],
+     [
+      -412.21,
+      432.61,
+      0.0
+     ]
+    ],
+    [
+     [
+      -403.77,
+      435.17,
+      0.0
+     ],
+     [
+      -407.62,
+      440.28,
+      4.59
+     ],
+     [
+      -411.57,
+      440.75,
+      4.56
+     ],
+     [
+      -413.92,
+      438.99,
+      2.51
+     ],
+     [
+      -411.75,
+      436.18,
+      0.0
+     ]
+    ],
+    [
+     [
+      -402.35,
+      444.3,
+      0.0
+     ],
+     [
+      -407.62,
+      440.28,
+      4.59
+     ],
+     [
+      -403.77,
+      435.17,
+      0.0
+     ]
+    ],
+    [
+     [
+      -411.18,
+      445.3,
+      0.0
+     ],
+     [
+      -413.62,
+      443.45,
+      2.11
+     ],
+     [
+      -411.57,
+      440.75,
+      4.56
+     ],
+     [
+      -407.62,
+      440.28,
+      4.59
+     ],
+     [
+      -402.35,
+      444.3,
+      0.0
+     ]
+    ],
+    [
+     [
+      -410.78,
+      447.75,
+      0.0
+     ],
+     [
+      -412.93,
+      446.96,
+      1.99
+     ],
+     [
+      -413.07,
+      446.86,
+      2.11
+     ],
+     [
+      -413.62,
+      443.45,
+      2.11
+     ],
+     [
+      -411.18,
+      445.3,
+      0.0
+     ]
+    ],
+    [
+     [
+      -412.09,
+      448.87,
+      0.0
+     ],
+     [
+      -412.93,
+      446.96,
+      1.99
+     ],
+     [
+      -410.78,
+      447.75,
+      0.0
+     ]
+    ],
+    [
+     [
+      -414.83,
+      449.2,
+      0.0
+     ],
+     [
+      -413.07,
+      446.86,
+      2.11
+     ],
+     [
+      -412.93,
+      446.96,
+      1.99
+     ],
+     [
+      -412.09,
+      448.87,
+      0.0
+     ]
+    ]
+   ],
+   "tak2": [
+    [
+     [
+      -417.62,
+      431.83,
+      0.0
+     ],
+     [
+      -414.83,
+      449.2,
+      0.0
+     ],
+     [
+      -413.07,
+      446.86,
+      2.113
+     ],
+     [
+      -413.62,
+      443.45,
+      2.108
+     ],
+     [
+      -411.57,
+      440.75,
+      4.561
+     ],
+     [
+      -413.92,
+      438.99,
+      2.515
+     ],
+     [
+      -414.63,
+      434.08,
+      2.589
+     ]
+    ],
+    [
+     [
+      -413.97,
+      431.39,
+      0.0
+     ],
+     [
+      -417.62,
+      431.83,
+      0.0
+     ],
+     [
+      -414.64,
+      434.08,
+      2.589
+     ]
+    ],
+    [
+     [
+      -412.21,
+      432.61,
+      0.0
+     ],
+     [
+      -413.97,
+      431.39,
+      0.0
+     ],
+     [
+      -414.64,
+      434.08,
+      2.592
+     ]
+    ],
+    [
+     [
+      -411.75,
+      436.18,
+      0.0
+     ],
+     [
+      -412.21,
+      432.61,
+      0.0
+     ],
+     [
+      -414.63,
+      434.08,
+      2.592
+     ],
+     [
+      -413.92,
+      438.99,
+      2.515
+     ]
+    ],
+    [
+     [
+      -403.77,
+      435.17,
+      0.0
+     ],
+     [
+      -411.75,
+      436.18,
+      0.0
+     ],
+     [
+      -413.92,
+      438.99,
+      2.515
+     ],
+     [
+      -411.57,
+      440.75,
+      4.561
+     ],
+     [
+      -403.08,
+      439.58,
+      4.617
+     ]
+    ],
+    [
+     [
+      -411.18,
+      445.3,
+      0.0
+     ],
+     [
+      -402.35,
+      444.3,
+      0.0
+     ],
+     [
+      -403.08,
+      439.58,
+      4.617
+     ],
+     [
+      -411.57,
+      440.75,
+      4.561
+     ],
+     [
+      -413.62,
+      443.45,
+      2.108
+     ]
+    ],
+    [
+     [
+      -410.78,
+      447.75,
+      0.0
+     ],
+     [
+      -411.18,
+      445.3,
+      0.0
+     ],
+     [
+      -413.62,
+      443.45,
+      2.108
+     ],
+     [
+      -413.07,
+      446.86,
+      2.113
+     ],
+     [
+      -412.93,
+      446.96,
+      1.992
+     ]
+    ],
+    [
+     [
+      -412.09,
+      448.87,
+      0.0
+     ],
+     [
+      -410.78,
+      447.75,
+      0.0
+     ],
+     [
+      -412.93,
+      446.96,
+      1.992
+     ]
+    ],
+    [
+     [
+      -414.83,
+      449.2,
+      0.0
+     ],
+     [
+      -412.09,
+      448.87,
+      0.0
+     ],
+     [
+      -412.93,
+      446.96,
+      1.992
+     ],
+     [
+      -413.07,
+      446.86,
+      2.113
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -402.35,
+      444.3,
+      0.0
+     ],
+     [
+      -403.08,
+      439.58,
+      4.617
+     ]
+    ],
+    [
+     [
+      -403.08,
+      439.58,
+      4.617
+     ],
+     [
+      -403.77,
+      435.17,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 16324507,
+     "uuid": "5348ea22-ddbf-5f17-adf8-e498221339f6",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17928005"
+     ],
+     "matrikkelenheter": [
+      "17535861"
+     ]
+    }
+   ],
+   "veggs": null,
+   "vegg_kilde": "nabohuset bnr-13416060 (apartments, 0.0 m unna)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: nabohuset bnr-13416060 (apartments, 0.0 m unna); tak: som før",
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-13416060 (apartments, 0.0 m unna))"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "fløyer: saltak / helvalm",
+  "ender": [
+   "gavl",
+   "gavl",
+   "valm",
+   "valm"
+  ],
+  "mone": 6.6,
+  "takfot": 5.0,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

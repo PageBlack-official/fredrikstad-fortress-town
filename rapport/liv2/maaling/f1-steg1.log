@@ -1,0 +1,14 @@
+runde 1 for (coarse=true nivaa=0): pan 8.6/s 43ms kall 292 | pinch 10.4/s 34.6ms kall 199
+runde 1 steg1 (coarse=true nivaa=0): pan 14.8/s 29.1ms kall 301 | pinch 16.8/s 25.1ms kall 204
+runde 2 steg1 (coarse=true nivaa=0): pan 13.3/s 34.7ms kall 300 | pinch 17.3/s 15ms kall 203
+runde 2 for (coarse=true nivaa=0): pan 15.3/s 22.7ms kall 300 | pinch 14.9/s 19.3ms kall 198
+runde 3 for (coarse=true nivaa=0): pan 15.7/s 23.5ms kall 295 | pinch 16.9/s 22.4ms kall 198
+runde 3 steg1 (coarse=true nivaa=0): pan 14.1/s 29.2ms kall 294 | pinch 13.3/s 23.1ms kall 200
+runde 4 steg1 (coarse=true nivaa=0): pan 15.5/s 25.4ms kall 300 | pinch 15.1/s 26.1ms kall 201
+runde 4 for (coarse=true nivaa=0): pan 12.7/s 28ms kall 302 | pinch 17.8/s 17ms kall 199
+
+=== median (CPU 4×, iPhone 390×844 DPR 3) ===
+pan    for       15.3/s  bilde    28 ms (verst 60.5)  oppd 1.67 3D 21.67 blekk 0.86 fxaa 0.47 speil 2.05 skygge 0  draw 300 (maks 341)  fulle 24.7 ms/314 kall, liv 5 á 28.9 ms
+pan    steg1     14.8/s  bilde  29.2 ms (verst 84.5)  oppd 1.63 3D 24.68 blekk 0.56 fxaa 0.67 speil 1.67 skygge 0  draw 300 (maks 341)  fulle 29.1 ms/314 kall, liv 5 á 36.8 ms
+pinch  for       16.9/s  bilde  22.4 ms (verst 53.9)  oppd 2.03 3D 17.9 blekk 0.6 fxaa 0.47 speil 1.51 skygge 0.6  draw 199 (maks 265)  fulle 22.6 ms/207 kall, liv 4 á 26.5 ms
+pinch  steg1     16.8/s  bilde  25.1 ms (verst 45.7)  oppd 1.6 3D 18.77 blekk 0.57 fxaa 0.36 speil 1.99 skygge 0.6  draw 203 (maks 265)  fulle 22.4 ms/208 kall, liv 4 á 132.1 ms

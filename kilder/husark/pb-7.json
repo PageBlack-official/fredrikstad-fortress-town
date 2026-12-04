@@ -1,0 +1,508 @@
+{
+ "id": "pb-7",
+ "navn": "Uthus og plankevegg ved Voldgaten 4–5: rødbrunt plankeskur med pulttak og port mot gata, inngjerdet gård med kjøleaggregater",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1763 (HUS 17): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1768 (Studio 22.11): ikke godkjent. Grunn: omrisset stemmer ikke med bygget: plankeveggen fortsetter ca. 3 m utenfor det rettede omrisset (u < 0, mot Spetalens bakfløy), og gården i u 0–4,8 er åpen, mens arket legger ett pulttak over hele omrisset. Takformen er avgjort (pult etter Street View v0 og DOM; modellens saltak er ikke en kilde)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "gateveggen mot SØ (Voldgaten), mai 2024, 10°, 6,6 m: hele veggen fra Voldgaten 5 (grå, høyre) til plankeveggen som går videre til Spetalens pussede bakfløy (venstre); til venstre (u 0–4,8) en flat plankevegg 3,1 m høy med firefløyet port, til høyre (u 4,8–9) et skur med to store plankeporter og pulttak som stiger mot Voldgaten 5. «5 Voldgaten» i panoramaet. Rutenettet treffer bakken og hjørnene (pitch 87), målt med boks.py",
+   "pano": "lk_jLaZeNi-kxvuxb9r3Fg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (10° fra normalen, 6,6 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, nov. 2020, 6°, 8,0 m: samme, veggen mer rød (nymalt)",
+   "pano": "AHicp2yuwbslnA0o560NpQ",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 8,0 m)"
+  }
+ ],
+ "maalt_mot": "v0: rutenettet (husark_maal) treffer bakkelinja og hjørnet mot Voldgaten 5; plankeveggens overkant z 3,1, skurets lave takfot z 3,7 og høye ende 5,3 (bildet) mot DOM 4,8 + 0,4",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal14",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.69 m, p90 4.58 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.2 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; rest 1.1 m; kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   160,
+   108,
+   90
+  ],
+  "vegg_merknad": "rødbrun stående plankekledning: v0 mai 2024 120/89/78, lysnet ca. 1,4 etter Voldgaten 5 i samme bilde (grå 103/112/120, arkets 150/158/152); nov. 2020 135/83/65. Modellens 244/148/128 var for lys",
+  "listverk": [
+   70,
+   60,
+   55
+  ],
+  "listverk_merknad": "mørke vindskier og hjørnebord, svarte fuger mellom portfløyene (v0)",
+  "tak": [
+   105,
+   98,
+   90
+  ],
+  "tak_merknad": "mørk gråbrun takflate på skuret i skråfoto 02.05.2024 (kamera mot E)",
+  "takfot": 3.2,
+  "takfot_merknad": "lav side: plankeveggen 3,1 og skurets takfot 3,7 i v0; DOM k5 0,5–4,5 m inn 10,0–10,9 moh − 7,04 = 3,0–3,6 (inkl. aggregatene)",
+  "mone": 5.1,
+  "mone_merknad": "høy side mot Voldgaten 5: DOM k4 12,19 moh 0,5 m inn − 7,37 = 4,8 (+0,4 kantfeil); v0 leser 5,3",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     89.01,
+     -92.76
+    ],
+    "b": [
+     95.48,
+     -98.85
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatevegg",
+   "vender": "SØ, mot Voldgaten",
+   "venstre": [
+    89.26,
+    -105.31
+   ],
+   "hoyre": [
+    95.48,
+    -98.85
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 2.12,
+     "z": 0.0,
+     "b": 3.5,
+     "h": 2.3,
+     "farge": [
+      150,
+      100,
+      82
+     ],
+     "merknad": "firefløyet plankeport i ramme, rødbrun med svarte fuger"
+    },
+    {
+     "form": "port",
+     "u": 5.88,
+     "z": 0.05,
+     "b": 1.7,
+     "h": 3.45,
+     "farge": [
+      150,
+      100,
+      82
+     ],
+     "merknad": "skurport venstre, plank, svarte beslag"
+    },
+    {
+     "form": "port",
+     "u": 7.62,
+     "z": 0.0,
+     "b": 1.75,
+     "h": 3.6,
+     "farge": [
+      150,
+      100,
+      82
+     ],
+     "merknad": "skurport høyre, plank, svarte beslag"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 (nyeste) og v0b nov. 2020",
+  "listverk": "Street View v0",
+  "tak": "skråfoto 02.05.2024",
+  "takfot": "Street View v0 (rutenett) og DOM − DTM (tvers.py k5)",
+  "mone": "DOM − DTM (tvers.py k4) og v0",
+  "takform": "pult",
+  "takform_merknad": "bare skuret (u 4,8–9) har tak; gården til venstre er åpen med kjøleaggregater på en plattform (skråfoto mot E og N). Modellen hadde saltak",
+  "vinduer_dorer": "Street View v0 mai 2024, målt med rutenettet"
+ },
+ "ukjent": [
+  "sideveggen mot SV/NV og innsida mot gården (k1–k3 i omrisset): ingen panorama i noe år; skråfoto viser bare taket og aggregatene — usett"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gården u 0–4,8 er åpen (ingen tak), med kjøleaggregater på plattform",
+   "hvorfor": "arket gir ett tak over hele omrisset; pulttaket fra 5,1 mot NØ til 3,2 mot SV er et kompromiss"
+  },
+  {
+   "hva": "plankeveggen fortsetter ca. 3 m til venstre for omrisset (u < 0) til Spetalens bakfløy",
+   "hvorfor": "utenfor omrisset; det rå omrisset (tvers.py k5, 12,0 m) tok den med, det rettede (8,97 m) gjør det ikke"
+  },
+  {
+   "hva": "skilt «Parkering forbudt» og «Utkjøring», postkasse",
+   "hvorfor": "ikke former i arket"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "Street View v0 mai 2024 (takprofilen stiger mot NØ i gateveggen) og DOM k4 (faller fra 4,8 til 3,6 m bort fra Voldgaten 5)",
+   "dato": "2024-05"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-7/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (76%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "SØ",
+   "lengde": 9.0,
+   "beste": {
+    "pano": "AHicp2yuwbslnA0o560NpQ",
+    "dato": "11.2020",
+    "vinkel": 6,
+    "avstand": 8.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "NV",
+   "lengde": 4.7,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-7",
+   "p": [
+    [
+     95.48,
+     -98.85
+    ],
+    [
+     89.26,
+     -105.31
+    ],
+    [
+     85.43,
+     -101.88
+    ],
+    [
+     88.84,
+     -98.65
+    ],
+    [
+     85.6,
+     -95.98
+    ],
+    [
+     89.01,
+     -92.76
+    ]
+   ],
+   "h": 3.36,
+   "r": [
+    89.03,
+    -99.02,
+    9.16,
+    9.1,
+    -43.3
+   ],
+   "rf": 0.76,
+   "tk": [
+    [
+     89.03,
+     -99.02,
+     9.16,
+     9.1,
+     -43.3
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    244,
+    148,
+    128
+   ],
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 16.7,
+   "tak2": [
+    [
+     [
+      92.16,
+      -95.72,
+      4.565
+     ],
+     [
+      85.89,
+      -102.29,
+      4.565
+     ],
+     [
+      89.26,
+      -105.31,
+      0.042
+     ],
+     [
+      95.48,
+      -98.85,
+      0.0
+     ]
+    ],
+    [
+     [
+      85.89,
+      -102.29,
+      4.565
+     ],
+     [
+      92.16,
+      -95.72,
+      4.565
+     ],
+     [
+      89.01,
+      -92.76,
+      0.245
+     ],
+     [
+      85.6,
+      -95.98,
+      0.0
+     ],
+     [
+      88.84,
+      -98.65,
+      4.187
+     ],
+     [
+      85.43,
+      -101.88,
+      3.949
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      95.48,
+      -98.85,
+      0.0
+     ],
+     [
+      89.26,
+      -105.31,
+      0.042
+     ]
+    ],
+    [
+     [
+      89.26,
+      -105.31,
+      0.042
+     ],
+     [
+      85.89,
+      -102.29,
+      4.565
+     ]
+    ],
+    [
+     [
+      85.89,
+      -102.29,
+      4.565
+     ],
+     [
+      85.43,
+      -101.88,
+      3.949
+     ]
+    ],
+    [
+     [
+      85.43,
+      -101.88,
+      3.949
+     ],
+     [
+      88.84,
+      -98.65,
+      4.187
+     ]
+    ],
+    [
+     [
+      88.84,
+      -98.65,
+      4.187
+     ],
+     [
+      85.6,
+      -95.98,
+      0.0
+     ]
+    ],
+    [
+     [
+      85.6,
+      -95.98,
+      0.0
+     ],
+     [
+      89.01,
+      -92.76,
+      0.245
+     ]
+    ],
+    [
+     [
+      92.16,
+      -95.72,
+      4.565
+     ],
+     [
+      95.48,
+      -98.85,
+      0.0
+     ]
+    ],
+    [
+     [
+      89.01,
+      -92.76,
+      0.245
+     ],
+     [
+      92.16,
+      -95.72,
+      4.565
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     88.22,
+     -100.21,
+     4.22,
+     45.8
+    ],
+    [
+     89.93,
+     -97.69,
+     4.22,
+     136.0
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.2,
+   "fasade_tegning": {
+    "0": {
+     "tegning": "Kvartal14",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "Kvartal14",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))"
+  }
+ }
+}

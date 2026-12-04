@@ -1,0 +1,388 @@
+{
+ "id": "bnr-300017669",
+ "navn": "garasje i hagen til Heibergs gate 30 (matrikkel 181 garasje), grå med saltak, langs gressbeltet mot Kongstenhallen",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1763 (HUS 17): USETT. ingen fasade kan leses fra noe panorama (trær og hekk, 42–74 m); farge, takform og høyder fra skråfoto 02.05.2024 og DOM. Bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1768 (Studio 22.11): ikke godkjent. Grunn: usett: alle fire fasader er skjult av trær og hekk i panoramaene fra mai 2024 og apr. 2010; bare skråfoto og DOM. Står som usett og nøkternt."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0k, v0k2, v1k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0k",
+   "fasade": "NØ-veggen fra Torsnesveien, mai 2024, 35°, 74 m: rutenettet står bak løvtrær; bare grå veggbiter mellom stammene, ikke lesbart",
+   "pano": "yixQp8WbKZNnIcSPDcMQKw",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (35° fra normalen, 74,0 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "fra Heibergs gate, apr. 2010, 70°, 42 m: hekken og nabohuset dekker; garasjen ses ikke",
+   "pano": "CTS8qwYReE_tPQakib4lvQ",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (70° fra normalen, 41,6 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "SØ-veggen fra Torsnesveien, mai 2024, 55°, 67 m: bak trærne, ikke lesbart",
+   "pano": "fKBqhyIL86oony5N71j9lQ",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (55° fra normalen, 67,4 m)"
+  }
+ ],
+ "maalt_mot": "ikke målt i Street View. Skråfoto Urbex 02.05.2024 (fire retninger) for farge og form; DOM − DTM (tvers.py kant 0, tak_dom.json) for takfot og møne.",
+ "dokumentasjon": [],
+ "hus": {
+  "vegg": [
+   118,
+   126,
+   124
+  ],
+  "vegg_merknad": "grå (lys grønngrå) kledning i skråfoto 02.05.2024 i sol: 122/130/126 (W) og 109/119/116 (N). Modellens 104/104/102 var nabohusets",
+  "listverk": [
+   230,
+   230,
+   226
+  ],
+  "listverk_merknad": "hvite vindskier i skråfoto (S); modellens karmfarge ukjent",
+  "tak": [
+   85,
+   92,
+   98
+  ],
+  "tak_merknad": "mørk grå takstein/plater i skråfoto (W 85/92/98, N 101/107/107)",
+  "takfot": 2.3,
+  "takfot_merknad": "DOM ved NØ-veggen 7,98 moh minus bakken 5,52 = 2,5; minus ca. 0,2 for takkanten (tak_dom 2,1)",
+  "mone": 4.6,
+  "mone_merknad": "DOM 10,22 moh 4 m inn fra NØ-veggen minus bakken 5,52 (tak_dom 4,6)",
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto Urbex 02.05.2024 (W og N)",
+  "listverk": "skråfoto Urbex 02.05.2024 (S)",
+  "tak": "skråfoto Urbex 02.05.2024",
+  "takfot": "DOM − DTM (tvers.py kant 0)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 4.6 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 2.1 m; arket hadde 4.7 m",
+  "takform": "saltak",
+  "takform_merknad": "skråfoto 02.05.2024: saltak med mønet parallelt med NØ-veggen; DOM: profilet stiger fra NØ-veggen til 4 m inn og faller igjen (tak_dom: gavl i begge ender)",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.06, 0.19]; under 0,20 = gavl). Dokumentet: sal (skråfoto Urbex 02.05.2024 (fire retninger))"
+ },
+ "ukjent": [
+  "alle fire fasadene: usett i Street View (alle år prøvd i tidsmaskinen; nærmeste panoramaer 42–74 m, bak trær og hekk; ingen panorama i gressbeltet eller i hagen). Dører, porter og vinduer er ikke lest; modellens elementer står"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "modellens høyde 6,0 er høyere enn DOM (møne 4,7)",
+   "hvorfor": "arket har ingen fasade og legges ikke på før en fasade er lest"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto Urbex 02.05.2024 (fire retninger)",
+   "dato": "2024-05"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-300017669/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 4.6,
+   "takfot": 2.1
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NØ",
+   "lengde": 8.3,
+   "beste": {
+    "pano": "yixQp8WbKZNnIcSPDcMQKw",
+    "dato": "05.2024",
+    "vinkel": 35,
+    "avstand": 74.0,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 8.1,
+   "beste": {
+    "pano": "fKBqhyIL86oony5N71j9lQ",
+    "dato": "05.2024",
+    "vinkel": 55,
+    "avstand": 67.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SV",
+   "lengde": 8.3,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "omriss",
+   "tak",
+   "takform",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "ukjent",
+    "kilde": "grunndata"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-6276458 (house, 3.1 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-300017669",
+   "p": [
+    [
+     385.43,
+     -219.63
+    ],
+    [
+     391.58,
+     -225.16
+    ],
+    [
+     386.18,
+     -231.16
+    ],
+    [
+     380.03,
+     -225.63
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    385.81,
+    -225.4,
+    8.27,
+    8.07,
+    -42.0
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     386.57,
+     -225.46,
+     9.5,
+     9.0,
+     -42.0
+    ]
+   ],
+   "tak": null,
+   "vegg": [
+    104,
+    104,
+    102
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 0,
+   "tak2": [
+    [
+     [
+      385.43,
+      -219.63,
+      0.0
+     ],
+     [
+      391.58,
+      -225.16,
+      0.0
+     ],
+     [
+      388.88,
+      -228.16,
+      4.036
+     ],
+     [
+      382.73,
+      -222.63,
+      4.036
+     ]
+    ],
+    [
+     [
+      386.18,
+      -231.16,
+      0.0
+     ],
+     [
+      380.03,
+      -225.63,
+      0.0
+     ],
+     [
+      382.73,
+      -222.63,
+      4.036
+     ],
+     [
+      388.88,
+      -228.16,
+      4.036
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      380.03,
+      -225.63,
+      0.0
+     ],
+     [
+      382.73,
+      -222.63,
+      4.036
+     ]
+    ],
+    [
+     [
+      382.73,
+      -222.63,
+      4.036
+     ],
+     [
+      385.43,
+      -219.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      391.58,
+      -225.16,
+      0.0
+     ],
+     [
+      388.88,
+      -228.16,
+      4.036
+     ]
+    ],
+    [
+     [
+      388.88,
+      -228.16,
+      4.036
+     ],
+     [
+      386.18,
+      -231.16,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 300017669,
+     "uuid": "ef726e6f-420d-58ec-86b3-49710ceb049e",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392805"
+     ]
+    }
+   ],
+   "veggs": null,
+   "vegg_kilde": "nabohuset bnr-6276458 (house, 3.1 m unna)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: nabohuset bnr-6276458 (house, 3.1 m unna); tak: som før",
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-6276458 (house, 3.1 m unna))"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.06,
+   0.19
+  ],
+  "mone": 4.6,
+  "takfot": 2.1,
+  "ende_xy": [
+   [
+    388.89,
+    -228.17
+   ],
+   [
+    382.72,
+    -222.62
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

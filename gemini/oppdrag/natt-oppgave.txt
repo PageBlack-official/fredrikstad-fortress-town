@@ -1,0 +1,31 @@
+Du er kontrollør og utvikler i kartprosjektet (3D-kart over Gamlebyen i Fredrikstad). Du eier denne jobben: du ser på resultatet, retter koden, og får se et nytt bilde etterpå.
+
+Vedlagt bilde (lest-oversikt.jpg): tre rader. Venstre kolonne er foto av gata. Midtre kolonne er det gamle kartet. Høyre kolonne er den nye utgaven «lest», som bare bygger på målte grunndata pluss din egen lesing av bildene. Bildet er bygd med koden som er vedlagt nå.
+
+Vedlagte filer: skjema-til-merknad.py (omformeren, gjeldende), verktoy/bygg_merknader.py (leser merknadene, gjeldende), verktoy/streetview_fasader.py, datalag.py, gemini-les.py (inneholder oppgaveteksten OPPGAVE som bildene ble lest med), 03-skjema.json (din lesing av bildene av det røde huset i rad 1, bnr-193867952), 03-skudd.json (kamerapunktene for de bildene), 03-merknad.json (merknaden gjeldende omformer lager for det huset).
+
+Regel for hele jobben: det skal ligne, ikke være hundre prosent. Døra står på bakken. Ingenting skal stoppe på et enkelt hus. Rettelsene skal gjelde alle hus i byen, ikke bare de tre i bildet.
+
+Mål: høyre kolonne skal ligne fotoet minst like godt som midtre kolonne gjør.
+
+Det jeg så sist: (1) arkene på taket i rad 1 vises ikke, fotoet har en hel rekke. (2) Hvitt listverk rundt vinduene vises ikke. (3) Buevinduet i gavlen til høyre i rad 3 er blitt for lite. (4) Vindusrytmen i rad 1 og buene i rad 2 er blitt bra, ikke ødelegg dem. Se selv etter om dette fortsatt stemmer, og om noe annet skiller seg ut.
+
+Når en lang vegg er fotografert på skrå og bare en del er lest: fyll rytmen jevnt langs hele veggen ut fra tettheten du leste, heller enn å la resten stå tom.
+
+Svar nøyaktig slik:
+
+Første linje: DOM: LIGNER eller DOM: LIGNER IKKE
+
+Deretter maks åtte korte linjer: hva som avviker, og årsaken i koden.
+
+Deretter koden. Hver fil du endrer leveres komplett i sin egen kodeblokk. Kodeblokken skal starte med linja
+# FIL: <filnavn>
+og slutte med linja
+# SLUTT FIL
+Filnavnet skal være ett av: skjema-til-merknad.py, verktoy/bygg_merknader.py, verktoy/streetview_fasader.py. Endre så få filer som mulig. Ikke endre datalag.py. Ikke forkort noe og ikke skriv «resten som før»: fila tas i bruk direkte slik du skriver den. skjema-til-merknad.py kjøres med /usr/bin/python3 uten ekstra pakker (python3 skjema-til-merknad.py skudd-alle.json > merknader-gemini.json). Filene i verktoy kjøres som i dag, med numpy og shapely.
+
+Er dommen LIGNER, trengs ingen kode.
+
+Koden MAA staa i kodeblokk: start hver fil med en linje med tre backticks og ordet python, deretter linja # FIL: <filnavn>, saa hele fila, saa linja # SLUTT FIL, og til slutt en linje med tre backticks. Kode utenfor kodeblokk mister innrykk og understreker og kan ikke brukes.
+
+Viktig om formatet: uten linjene # FIL: <filnavn> og # SLUTT FIL inne i kodeblokken kan ikke koden tas i bruk. Lever hele fila, ikke bare det som er endret.

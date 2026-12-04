@@ -1,0 +1,830 @@
+{
+ "id": "bnr-193868126",
+ "navn": "Smedjegaten 89, hovedbygning (hjørnet Smedjegaten/Kirkegaten)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "grunn": "OMRISS 2 (PAG-1893): SV-enden kortet: del 2 (type hus, 1,6 m langs Smedjegata) er nabohuset Smedjegt. 87s NØ-ende i naboens utseende (grått panel, saltak langs gata, takfot 5,3, møne 8,4 etter v0h/v1h og DOM 8,1–8,7), så hovedkroppen er 9,34 m langs gata som i fotoet (ca. 9,3) uten hull mot bnr-193868134, hvis omriss slutter 1,6 m for tidlig. Gavlen 6,1 og mønet fra OMRISS 1 står. Ark omriss2 1-v1h, 2-v0h, 3-k2b (bakgården, ikke en gatefasade) og 4-skraa. Forslag true: langside og gavl stemmer i 1-v1h og 2-v0h, ingen element står i den bortkortede enden (siste vindu u 8,53 + 0,53). Hovedløpet (Studio 22.20): taket tegnet brunt 144/124/97 mot fotoets grå 150/148/142 og veggen ferskenfarget; hus.tak 148/148/152 (tegnes 143/141/144) og hus.vegg 212/196/178 (langsida tegnes 214/194/164 mot fotoets 198–238/193–220/178–186). I 1-v1h stemmer langsida (3 vinduer oppe; vindu, dør, vindu nede) og gavlen (loftsvindu, 2 + 2). Gavlen i skygge tegnes lysere enn fotoet (171/163/149 mot 133/114/99), som er kartets skyggelys. Ark 2-v0h er fjernet: modellkameraet sto et annet sted enn fotoet (fov 110).; FLETT 10 kontroll (PAG-1894): biten på 1,6 m i SV-enden (deler[1]) ligger i sin helhet i Matrikkelens/FKB-omrisset til bnr-193868126 (11,45 av 11,45 m², 0 m² i bnr-193868134, rå data/bygg.json likt), matrikkelpunktet for 193868126 står 0,9 m fra biten og punktet for 193868134 9,8 m unna, SEFRAK -243 sier 10,4 m (omrisset 10,9), og DOM − DTM 5 m inn fra gata bryter ved FKB-linja (8,2–8,7 i 193868134, 6,8–7,2 over biten som i resten av 89), ikke 1,6 m inn. Biten hører til 89; naboutseendet i deler[1] er fotoets + Fable mottak 25.11 23:40: ark 1 lest | OMRISS 1 (PAG-1892): delt med deler[]: den bakre stripa (type bort) er tatt ut, så gavlen er 6,1 m som i fotoet (SEFRAK 6,0) og mønet ligger 3,05 m inn (DOM 3,8–4,0, 1 m-piksler). Ark omriss1 1-v1h, 2-v0h, 3-k2b og 4-skraa. Forslag false: langsida er fortsatt 10,9 m mot ca. 9,3 i fotoet, men SV-enden deler vegg med nabohuset bnr-193868134 (samme hjørnepunkter), så den kan ikke kortes uten å åpne et hull mot naboen; i k2b mangler plankegjerdet i bakgården i modellen. | Før omriss1: REVISJON 7 (PAG-1890): ark v1h/v0h/k2b (mai 2024) viser fortsatt et lavt, bredt hus i modellen mot det høye, smale huset i fotoet: omrisset er 7,6 m på gavlen mot 6,1 i fotoet (SEFRAK 6,0) og 10,9 m på langsida mot ca. 9,3. Oppdelingen (3+3 med dør og trapp, gavl 2+2+loftsvindu, to piper) stemmer. Omrisset er uendret i de1e3dd. Forslag false (PAG-1738). | Før rev7: Etter-arket 23.11 (v1k2h, v0k2h, v0h): oppdelingen stemmer (langsida 3+3 med dør og trapp, gavlen 2+2+loftsvindu, saltak, to piper, sokkel), men gavlen tegnes 7,6 m bred mot 6,1 m i fotoet (omrisset for stort, også langsida 10,9 mot ca. 9,3): huset ser lavt og bredt ut mot det høye, smale huset i fotoet. Rettes i omrisset (PAG-1738), ikke i arket.",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1792"
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py og median-RGB på lesebildene v0 og v1)",
+ "dokumentasjon": {
+  "fredet": "nei (RA Freda bygninger: ingen post med bygningsnummer 193868126; nærmeste fredete er Marketenteriet 116956-25, 20 m unna; kilder/arkiv/bnr-193868126/ra-freda.json)",
+  "kulturminneplan": "ingen egen oppføring",
+  "sefrak": {
+   "sefrakId": "0106-1105-243",
+   "objektnavn": "HOVEDBYGNING, SMEDJEGT. 89",
+   "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+   "etasjetall": "2",
+   "lengde_m": 10.4,
+   "bredde_m": 6.0,
+   "takform": "11 Vanlig saltak",
+   "yttervegg": "15 Lafteverk",
+   "fasade": "33 Horisontalt trepanel med høvlet kantprofil",
+   "tidsangivelse": "174 Mellom årene 1775-1799",
+   "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+   "kjeller": "15 Støpt golv direkte på grunnen",
+   "skorsteiner": 2,
+   "forhold_andre_hus": "AS del av anlegg, sammenbygd",
+   "kilde": "kilder/arkiv/bnr-193868126/ra-sefrak.json"
+  }
+ },
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "langside mot Kirkegaten",
+   "pano": "KVXYZGVj-lEwWzAH5lByiQ",
+   "dato": "mai 2024",
+   "adresse": "33 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py-rangeringen (42° fra normalen, 5,8 m; venstre hjørne helt i kanten)"
+  },
+  {
+   "del": "v1",
+   "fasade": "gavl mot Smedjegaten",
+   "pano": "22NAKY_mA2x6yn5Y-z174w",
+   "dato": "mai 2024",
+   "adresse": "87 Smedjegaten",
+   "valgt_av": "verktoy/husark_bilde.py-rangeringen (65° fra normalen, 14,7 m); viser også hele langsida nesten rett forfra og hele takflaten"
+  }
+ ],
+ "maalt_mot": "Gavlen v1: hjørnene ga 6,3 m (u 0,5–6,8) mot 7,6 m i fotavtrykket og 6,0 m i SEFRAK (bredde). Langsida v0: hjørnene ga ca. 9,3 m mot 10,9 i fotavtrykket og 10,4 i SEFRAK. Målene er ikke skalert: de stemmer bedre med SEFRAK enn med fotavtrykket, som ser ut til å være for stort (eller å ta med noe av naboen); 1738 bør avgjøre. u = midten av elementet fra venstre hjørne, z = underkanten. 23.11 (PAG-1792): gavlen målt i v1k2 okt. 2018 (4°): hjørnene ved bakken u 0,52 og 6,61 (6,1 m), takutstikket u 0,08–6,96; langsida kontrollert i v0k2 apr. 2010 (hjørnet u 1,3 → alle elementer innen 0,15 m av arket). Takfot 5,1, møne 8,3.",
+ "hus": {
+  "vegg": [
+   212,
+   196,
+   178
+  ],
+  "vegg_merknad": "lys beige liggende panel; Street View v0 mai 2024 i sol (231/204/181 og 227/203/181); v1 65° i sol 246/228/197 (overeksponert). Før 249/228/194",
+  "listverk": [
+   135,
+   116,
+   105
+  ],
+  "listverk_merknad": "brune vinduskarmer/omramming og brun dør; vindusrammene innenfor er hvite (ca. 192/186/179)",
+  "tak": [
+   148,
+   148,
+   152
+  ],
+  "tak_merknad": "brunt tegltak, solbelyst flate i v1 (820,240,900,270)",
+  "takfot": 5.1,
+  "mone": 8.3,
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  },
+  "sokkel": {
+   "h": 0.6,
+   "type": "naturstein",
+   "farge": [
+    83,
+    84,
+    83
+   ]
+  },
+  "piper": [
+   {
+    "fasade": "langside",
+    "u": 4.2,
+    "inn": 3.4,
+    "farge": [
+     150,
+     72,
+     60
+    ]
+   },
+   {
+    "fasade": "langside",
+    "u": 5.6,
+    "inn": 3.4,
+    "farge": [
+     150,
+     72,
+     60
+    ]
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NV, mot Kirkegaten",
+   "venstre": [
+    136.77,
+    211.63
+   ],
+   "hoyre": [
+    130.6,
+    202.59
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "lykt",
+     "ut": true,
+     "u": 0.5,
+     "z": 2.9,
+     "b": 0.4,
+     "h": 0.6,
+     "farge": [
+      60,
+      62,
+      64
+     ],
+     "merknad": "vegglampe på arm ved hjørnet mot Smedjegata (v0, v0k2)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.76,
+     "z": 1.24,
+     "b": 1.1,
+     "h": 1.51,
+     "merknad": "hvite rammer, brun omramming"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 6.05,
+     "z": 0.87,
+     "b": 1.17,
+     "h": 2.06,
+     "farge": [
+      135,
+      116,
+      105
+     ],
+     "merknad": "brun fyllingsdør med overstykke, trapp i stein foran"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.48,
+     "z": 1.36,
+     "b": 1.12,
+     "h": 1.39
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.74,
+     "z": 3.46,
+     "b": 1.13,
+     "h": 1.24
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.03,
+     "z": 3.54,
+     "b": 1.13,
+     "h": 1.25
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.53,
+     "z": 3.5,
+     "b": 1.06,
+     "h": 1.3
+    },
+    {
+     "form": "trapp",
+     "u": 6.05,
+     "z": 0.87,
+     "b": 1.4,
+     "dyp": 0.9,
+     "trinn": 3,
+     "farge": "sokkel",
+     "merknad": "steintrapp foran døra (v0 mai 2024)"
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot Smedjegaten",
+   "venstre": [
+    142.66,
+    206.79
+   ],
+   "hoyre": [
+    136.77,
+    211.63
+   ],
+   "bilde": "v1k2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.66,
+     "z": 1.31,
+     "b": 1.05,
+     "h": 1.25,
+     "merknad": "hvite rammer, brun omramming"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.92,
+     "z": 1.25,
+     "b": 1.05,
+     "h": 1.29
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.61,
+     "z": 3.64,
+     "b": 1.07,
+     "h": 1.28
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.93,
+     "z": 3.66,
+     "b": 1.06,
+     "h": 1.32
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.42,
+     "z": 5.86,
+     "b": 0.84,
+     "h": 0.79,
+     "merknad": "loftsvindu i gavlspissen"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "skiltet på gavlen og ringeklokka",
+   "hvorfor": "for små"
+  },
+  {
+   "hva": "plankegjerdet i bakgården (k2b)",
+   "hvorfor": "mangler i modellen (PAG-1892)"
+  },
+  {
+   "hva": "del 2 er en bit av nabohuset Smedjegt. 87 (bnr-193868134), tegnet i Smedjegt. 89s ark",
+   "hvorfor": "omrisset til bnr-193868134 slutter 1,6 m for kort mot Smedjegt. 89, og deler[] kan ikke legge til et omriss i et ark som ikke kan godkjennes (bnr-193868134 har ingen fasader); naboens farge og høyde er lest i v0h/v1h og DOM, ikke målt i et eget ark"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "bakside og sørgavl",
+   "hvorfor": "sammenbygd med naboen (SEFRAK AS) / ingen panorama"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana og nb.no 0 treff"
+  },
+  {
+   "felt": "hvilken målestokk som gjelder (fotavtrykk 10,9×7,6 mot SEFRAK 10,4×6,0)",
+   "hvorfor": "uenighet mellom kildene; bildene stemmer med SEFRAK"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.7 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl, mørkere/svartere mot høyre)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.60))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 6"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868126",
+   "p": [
+    [
+     130.6,
+     202.59
+    ],
+    [
+     136.77,
+     211.63
+    ],
+    [
+     142.66,
+     206.79
+    ],
+    [
+     138.55,
+     201.0
+    ],
+    [
+     136.39,
+     198.36
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    136.67,
+    204.93,
+    11.05,
+    7.6,
+    54.7
+   ],
+   "rf": 0.95,
+   "tk": [
+    [
+     136.67,
+     204.93,
+     11.05,
+     7.6,
+     54.7
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.73,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 11.6,
+   "tak2": [
+    [
+     [
+      139.77,
+      209.17,
+      3.872
+     ],
+     [
+      133.4,
+      200.54,
+      3.872
+     ],
+     [
+      136.39,
+      198.36,
+      0.171
+     ],
+     [
+      138.55,
+      201.0,
+      0.0
+     ],
+     [
+      142.66,
+      206.79,
+      0.13
+     ]
+    ],
+    [
+     [
+      133.4,
+      200.54,
+      3.872
+     ],
+     [
+      139.77,
+      209.17,
+      3.872
+     ],
+     [
+      136.77,
+      211.63,
+      0.0
+     ],
+     [
+      130.6,
+      202.59,
+      0.402
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      130.6,
+      202.59,
+      0.402
+     ],
+     [
+      136.77,
+      211.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      139.77,
+      209.17,
+      3.872
+     ],
+     [
+      142.66,
+      206.79,
+      0.13
+     ]
+    ],
+    [
+     [
+      136.77,
+      211.63,
+      0.0
+     ],
+     [
+      139.77,
+      209.17,
+      3.872
+     ]
+    ],
+    [
+     [
+      142.66,
+      206.79,
+      0.13
+     ],
+     [
+      138.55,
+      201.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      138.55,
+      201.0,
+      0.0
+     ],
+     [
+      136.39,
+      198.36,
+      0.171
+     ]
+    ],
+    [
+     [
+      136.39,
+      198.36,
+      0.171
+     ],
+     [
+      133.4,
+      200.54,
+      3.872
+     ]
+    ],
+    [
+     [
+      133.4,
+      200.54,
+      3.872
+     ],
+     [
+      130.6,
+      202.59,
+      0.402
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     137.61,
+     205.9,
+     7.69,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     135.28,
+     209.44,
+     1.55,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.3,
+     1.46,
+     0,
+     0,
+     1
+    ],
+    [
+     133.05,
+     206.18,
+     1.33,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.7,
+     2.17,
+     1,
+     0,
+     1,
+     "#4a3040"
+    ],
+    [
+     131.43,
+     203.81,
+     1.31,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.43,
+     1.53,
+     0,
+     0,
+     1
+    ],
+    [
+     135.23,
+     209.37,
+     3.59,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.28,
+     1.38,
+     0,
+     0,
+     1
+    ],
+    [
+     133.05,
+     206.18,
+     3.57,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.24,
+     1.43,
+     0,
+     0,
+     1
+    ],
+    [
+     131.46,
+     203.85,
+     3.52,
+     0.5637,
+     0.826,
+     -0.826,
+     0.5637,
+     1.35,
+     1.45,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868126,
+     "uuid": "394dd03f-c913-5b22-bef9-de6761cfe8eb",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17872412"
+     ],
+     "matrikkelenheter": [
+      "17391138"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.87,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "3": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "0": {
+     "tegning": "Street View",
+     "rader": [
+      2
+     ],
+     "dorer": 1,
+     "notat": [
+      "Street View aug. 2010"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl, mørkere/svartere mot høyre)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.60))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl, mørkere/svartere mot høyre)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.60))",
+   "sokkel": {
+    "h": 0.4,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "fasade_rett": [
+    0
+   ]
+  }
+ },
+ "takarker": "lest",
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 i sol, median (150,380,200,450) og (450,330,520,380)",
+  "listverk": "Street View mai 2024 v1, median døra (905,420,945,495)",
+  "tak": "Street View mai 2024 v1, median (820,240,900,270)",
+  "takfot": "Street View v1k2 okt. 2018 (4° fra normalen, 5,6 m): gavlhjørnene z 5,05 og 5,21; DOM−DTM takkant 4,8–5,6",
+  "mone": "Street View v1k2 gavltoppen z 8,33; DOM−DTM møne 7,7–8,1 (1 m-piksler leser lavt)",
+  "takform": "SEFRAK 0106-1105-243 takform 11 Vanlig saltak; mønet langs Kirkegaten sett i v1",
+  "sokkel": "SEFRAK naturstein; v1k2 sokkeltopp z 0,61",
+  "piper": "v0/v0k2/skråfoto 02.05.2024: to teglpiper på mønet, nær midten (u anslått, står bak veggplanet)",
+  "takarker": "ingen takarker (skråfoto, v0, v1)",
+  "gavl": "gavlen målt på nytt i v1k2 okt. 2018 (4°), ikke v1 (65°): samme oppdeling, breddene 1,05 mot 1,22–1,28"
+ },
+ "deler": [
+  {
+   "navn": "bakre stripe av omrisset (gavlen er 6,1 m, omrisset 7,6)",
+   "type": "bort",
+   "omriss": [
+    [
+     135.08,
+     198.33
+    ],
+    [
+     142.4,
+     209.06
+    ],
+    [
+     145.21,
+     207.15
+    ],
+    [
+     137.88,
+     196.41
+    ]
+   ],
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset kuttet 6,1 m inn fra langsida mot Smedjegata: gavlen 6,1 m i fotoet (v1k2, rev7) og SEFRAK 6,0; DOM − DTM tvers over (B/prof_uv.py) har takflaten v 0,3–7,2 med mønet 3,8–4,0 m inn og faller til 0–3 m bak 7,3 m (gårdsrom og lave boder)"
+   }
+  },
+  {
+   "navn": "NØ-enden av nabohuset Smedjegt. 87 (1,6 m av omrisset, langsida er 9,3 i fotoet)",
+   "type": "hus",
+   "omriss": [
+    [
+     130.6,
+     202.59
+    ],
+    [
+     131.5,
+     203.91
+    ],
+    [
+     137.29,
+     199.68
+    ],
+    [
+     136.39,
+     198.36
+    ]
+   ],
+   "takfot": 5.3,
+   "mone": 8.4,
+   "takform": {
+    "form": "sal",
+    "mone_langs_xy": [
+     [
+      130.6,
+      202.59
+     ],
+     [
+      136.77,
+      211.63
+     ]
+    ]
+   },
+   "vegg": [
+    168,
+    170,
+    174
+   ],
+   "tak": [
+    96,
+    90,
+    88
+   ],
+   "felt_kilder": {
+    "omriss": "SV-enden av omrisset, 1,6 m langs Smedjegata: langsida er 10,9 i omrisset mot ca. 9,3 i fotoet (v1h, v0h mai 2024; SEFRAK 10,4). Nabohuset står vegg i vegg der; omrisset til bnr-193868134 slutter 1,6 m for tidlig, så stripa tegnes her i naboens utseende i stedet for å stå åpen",
+    "takfot": "v0h/v1h mai 2024: naboens takfot står litt over Smedjegt. 89s (5,1)",
+    "mone": "DOM − DTM 8,1–8,7 i naboens tak like SV for stripa (domkart.py)",
+    "takform": "saltak med mønet langs Smedjegata (v0h, v1h)",
+    "vegg": "grå panel i v0h/v1h mai 2024",
+    "tak": "mørk grå-brun tegl i v0h",
+    "vegger": "ikke sett: NØ-siden står mot Smedjegt. 89 (skjult), SØ-siden mot gården. Ingen kilde viser veggen; den står blank i kartet og er ukjent, ikke feil."
+   }
+  }
+ ]
+}

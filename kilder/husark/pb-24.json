@@ -1,0 +1,509 @@
+{
+ "id": "pb-24",
+ "navn": "bod bak Heibergs gate 32",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1966",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1753 (HUS 13): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett.",
+  "forslag": false,
+  "grunn": "PAG-1966 (DØRER 4): NØ-veggen (41°) lest fra skråfoto 2024 mot S/W: mørk grå vegg med to lyse felt ca. 1,1 m brede (dør/vindu kan ikke skilles, ført som felt, ± 0,3/0,5 m). SØ-veggen (131°) lest fra skråfoto mot W: lys grå, ingen åpninger over gresset. Street View ser ingen av dem i noe år (kiosken og nr. 32 foran NØ; busker og containere foran SØ fra Torsnesveien 12, 2017–2024). SV (221°) usett, blank. Ikke godkjent: Fable 25.11 (boden for liten i arket på 38 m) står; kontrollarket fra NV (b, apr. 2024) treffer ikke samme utsnitt i modellen, og skråfoto | modell (ark 2) tegner boden for lite til å kontrollere feltene. | Før: PAG-1883: eneste gatefasade som ses fritt er NV-veggen, gjennom innkjørselen ved Heibergs gate 30/32 i apr. 2024 (38 m, 6°). Den stemmer: grå vegg uten åpninger, pulttak som faller fra NØ mot SV (takfot 2,2, høy side 2,7; foto og DOM), mørk takpapp (skråfoto 2024). De andre veggene ses ikke fra noe standpunkt (naboens garasje og trær); de har ingen elementer i modellen. Hvit takkant tegnes ikke (i"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0b, v0k, v1k, v2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "veggen mot NV (innkjørselen mellom Heibergs gate 30 og 32), sep. 2026, 11°, 34 m: boden står bak et plankegjerde; grå vegg og lys takkant over gjerdet, ikke målbar",
+   "pano": "JwvxSmPU7h3hd5oA3b8gYg",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (11° fra normalen, 33,7 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, nov. 2020, 12°, 33 m: bak gjerdet og en presenning; lys takkant, ikke målbar",
+   "pano": "dYLrmW8cxsH7T9Oru0cHmg",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (12° fra normalen, 33,3 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "samme fra kalkylen, nov. 2020, 5°, 32 m: dekket av husveggen til nr. 32 i forgrunnen",
+   "pano": "6GZEZGKQVCKk_z_svSWbPQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (5° fra normalen, 32,0 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "veggen mot NØ, nov. 2020, 33°, 61 m: bak trær; ikke lesbar",
+   "pano": "6ri1xfrulX0mG0Ewf5f-9A",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (33° fra normalen, 61,4 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "veggen mot SØ fra Torsnesveien 12, mai 2024, 12°, 41 m: bak biler og løvtrær; ikke lesbar",
+   "pano": "FHAgqA-3MqxGD0AXgaVeow",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (12° fra normalen, 40,8 m)"
+  }
+ ],
+ "maalt_mot": "NV-veggen er lest i Street View apr. 2024 (dDnCoo, 38 m gjennom innkjørselen ved Heibergs gate 30/32). Høyder fra bildet (f 989 px) og DOM.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.77 m, p90 2.9 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.2 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 8 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   110,
+   112,
+   106
+  ],
+  "vegg_merknad": "grå liggende kledning: rå piksler apr. 2024 (dDnCoo, overskyet) 86/86/81; den hvite veggen på nr. 30 i samme bilde 170/166/159 → hvitbalansert ca. 121/121/114. Skråfoto 2024 W 159/166/158. Satt så modellbildet treffer fotoet (se ark). Første prøve 150/152/146 tegnet 140/144/135 mot fotoets 86/86/81 (NV-veggen i skygge, overskyet), satt ned",
+  "listverk": [
+   236,
+   236,
+   232
+  ],
+  "listverk_merknad": "hvit takkant/vindskie (apr. 2024: 123–126/111/102 rå i skygge, skråfoto 2024)",
+  "tak": [
+   78,
+   80,
+   82
+  ],
+  "tak_merknad": "mørk grå takpapp (skråfoto 2024 N/Ø/S/V); modellens 104/104/102 fra ortofoto",
+  "takfot": 2.2,
+  "takfot_merknad": "lav side (SV-enden): apr. 2024 ca. 54 px av veggen ved 38 m og f 989 px = 2,1 m + takkant; DOM 1,7–2,3 langs SV-kanten",
+  "mone": 2.7,
+  "mone_merknad": "høy side (NØ-enden): apr. 2024 ca. 65 px = 2,5 m + takkant; DOM 2,6–2,9 langs NØ-kanten",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     404.8,
+     -203.1
+    ],
+    "b": [
+     408.7,
+     -206.5
+    ]
+   }
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "NV-vegg mot innkjørselen",
+   "vender": "NV, mot innkjørselen mellom Heibergs gate 30 og 32",
+   "venstre": [
+    404.8,
+    -203.1
+   ],
+   "hoyre": [
+    402.1,
+    -206.3
+   ],
+   "lengde": 4.2,
+   "bilde": "b",
+   "kilde": "Street View apr. 2024 (dDnCooMtb1pF8-h1nexNTA), 38 m, 6° fra normalen, sett gjennom innkjørselen; den gule kassen ved foten og plankegjerdet foran SV-enden (ca. 0,5 m) dekker litt",
+   "elementer": [],
+   "merknad": "ingen vinduer eller dører på veggen (apr. 2024, sep. 2026, nov. 2020); liggende grå kledning; hvit vindskie/takkant"
+  },
+  {
+   "navn": "NØ-vegg (høy side)",
+   "vender": "NØ, mot buskene og kiosken bnr-193967132",
+   "venstre": [
+    408.72,
+    -206.51
+   ],
+   "hoyre": [
+    404.76,
+    -203.07
+   ],
+   "lengde": 5.2,
+   "bilde": "skråfoto 2024 mot S og mot W (Urbex 02.05.2024, dorer4-verktoy/skraa/pb-24-2024-S|W.png)",
+   "kilde": "skråfoto 02.05.2024 mot S (flaten rett mot kameraet, i skygge) og mot W (skrått); ingen Street View-standpunkt ser veggen (q0a–q0g 2017–2026: Heibergs gate 32 og kiosken foran, nyeste fra nord sep. 2026 55 m)",
+   "elementer": [
+    {
+     "form": "felt",
+     "u0": 0.9,
+     "u1": 2.0,
+     "z0": 0.3,
+     "z1": 2.2,
+     "farge": [
+      175,
+      178,
+      175
+     ],
+     "merknad": "lyst felt i den mørke veggen (skråfoto mot S: 95/109/110 mot veggens 58/69/76 i skygge; mot W 107/122/128 mot 63/78/85). Dør, port eller vindu kan ikke skilles i 40 px/m, så det er ført som felt, ikke som åpning",
+     "usikker": "u ± 0,3 m, z ± 0,5 m (skråfoto)"
+    },
+    {
+     "form": "felt",
+     "u0": 3.2,
+     "u1": 4.3,
+     "z0": 0.3,
+     "z1": 2.2,
+     "farge": [
+      175,
+      178,
+      175
+     ],
+     "merknad": "lyst felt nr. 2, samme som over",
+     "usikker": "u ± 0,3 m, z ± 0,5 m (skråfoto)"
+    }
+   ],
+   "merknad": "to lyse felt, ca. 1,1 m brede, i ellers mørk grå vegg; u fra SØ-hjørnet målt som andel av veggen i skråfotoet mot S"
+  },
+  {
+   "navn": "SØ-vegg",
+   "vender": "SØ, mot parkeringsplassen ved Torsnesveien 12",
+   "venstre": [
+    405.92,
+    -209.75
+   ],
+   "hoyre": [
+    408.72,
+    -206.51
+   ],
+   "lengde": 4.3,
+   "bilde": "skråfoto 2024 mot W (Urbex 02.05.2024) og mot N",
+   "kilde": "skråfoto 02.05.2024 mot W (veggen i sol rett mot kameraet): lys grå vegg (159/165/159 i sol), hvit takkant, ingen åpninger over det høye gresset (nederste ca. 0,5 m dekket). Street View fra Torsnesveien 12 (mai 2024 q0b/q0c/q1a/q1b 41–60 m, juli 2017 q0g/q1c): buskene og containerne står foran i alle",
+   "elementer": [],
+   "merknad": "blank vegg i skråfotoet; nederste 0,5 m bak gresset"
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View apr. 2024 (dDnCooMtb1pF8-h1nexNTA), hvitbalansert mot nr. 30; skråfoto 2024",
+  "listverk": "Street View apr. 2024 og skråfoto 2024",
+  "tak": "skråfoto 2024 (Urbex N/Ø/S/V)",
+  "takfot": "Street View apr. 2024 (lav side) og DOM",
+  "vinduer_dorer": "NV: ingen åpninger (Street View apr. 2024, 38 m). NØ: to lyse felt (skråfoto 2024 mot S/W, ført som felt). SØ: ingen åpninger over gresset (skråfoto 2024 mot W). SV (221°) ikke sett",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (15 piksler). Dokumentet: pult (skråfoto 2024 retning W og N: én plan takflate med hvit kant, ingen møne; modellen har saltak)",
+  "mone": "Street View apr. 2024 (høy side) og DOM",
+  "takform": "pult",
+  "vegger_ikke_sett": "ikke sett: 221° (SV-veggen mot naboens garasje bnr-193874568, 0,0–0,3 m unna; alle Street View-år og skråfoto 2024 N/E/S/W prøvd, PAG-1966)"
+ },
+ "ukjent": [
+  "veggene mot NØ, SØ og SV: ikke sett fra gata (naboens garasje bnr-193874568 og trær)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "liggende kledning",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "hvit takkant (vindskie) langs pulttaket",
+   "hvorfor": "husarkveien tegner ikke listverk langs takkanten på et pulttak; i modellbildet er kanten takfarget"
+  },
+  {
+   "hva": "modelltreet ved (395,4; −196,6) står i siktlinja fra innkjørselen",
+   "hvorfor": "i fotoet står det en lav rød busk og et naket tre ved siden av boden, ikke foran; treet er tatt ut i kontrollbildet (SKJUL), ikke i data"
+  },
+  {
+   "hva": "de to lyse feltene på NØ-veggen",
+   "hvorfor": "skråfoto 2024 (40 px/m) skiller ikke dør, port og vindu; ført som felt i lys grå, ± 0,3 m langs veggen og ± 0,5 m i høyden (PAG-1966)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "Street View apr. 2024 (takkanten faller langs NV-veggen fra NØ mot SV) og skråfoto 2024 (én plan takflate med hvit kant); DOM 2,6–2,9 mot NØ, 1,7–2,3 mot SV",
+   "dato": "2024-04"
+  }
+ },
+ "usett": false,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-24/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "15 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 4.2,
+   "beste": {
+    "pano": "6GZEZGKQVCKk_z_svSWbPQ",
+    "dato": "11.2020",
+    "vinkel": 5,
+    "avstand": 32.0,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 5.2,
+   "beste": {
+    "pano": "6ri1xfrulX0mG0Ewf5f-9A",
+    "dato": "11.2020",
+    "vinkel": 33,
+    "avstand": 61.4,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 4.3,
+   "beste": {
+    "pano": "FHAgqA-3MqxGD0AXgaVeow",
+    "dato": "05.2024",
+    "vinkel": 12,
+    "avstand": 40.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193874568 (garage, 0.9 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-24",
+   "p": [
+    [
+     402.08,
+     -206.32
+    ],
+    [
+     404.76,
+     -203.07
+    ],
+    [
+     408.72,
+     -206.51
+    ],
+    [
+     405.92,
+     -209.75
+    ]
+   ],
+   "ph": [],
+   "h": 2.3,
+   "r": [
+    405.34,
+    -206.41,
+    5.25,
+    4.28,
+    -40.9
+   ],
+   "rf": 0.98,
+   "tk": [
+    [
+     405.34,
+     -206.41,
+     5.25,
+     4.28,
+     -40.9
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    227,
+    224,
+    206
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      406.74,
+      -204.79,
+      2.623
+     ],
+     [
+      403.96,
+      -208.0,
+      2.623
+     ],
+     [
+      405.92,
+      -209.75,
+      0.0
+     ],
+     [
+      408.72,
+      -206.51,
+      0.0
+     ]
+    ],
+    [
+     [
+      403.96,
+      -208.0,
+      2.623
+     ],
+     [
+      406.74,
+      -204.79,
+      2.623
+     ],
+     [
+      404.76,
+      -203.07,
+      0.0
+     ],
+     [
+      402.08,
+      -206.32,
+      0.097
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      402.08,
+      -206.32,
+      0.097
+     ],
+     [
+      404.76,
+      -203.07,
+      0.0
+     ]
+    ],
+    [
+     [
+      406.74,
+      -204.79,
+      2.623
+     ],
+     [
+      408.72,
+      -206.51,
+      0.0
+     ]
+    ],
+    [
+     [
+      404.76,
+      -203.07,
+      0.0
+     ],
+     [
+      406.74,
+      -204.79,
+      2.623
+     ]
+    ],
+    [
+     [
+      405.92,
+      -209.75,
+      0.0
+     ],
+     [
+      403.96,
+      -208.0,
+      2.623
+     ]
+    ],
+    [
+     [
+      403.96,
+      -208.0,
+      2.623
+     ],
+     [
+      402.08,
+      -206.32,
+      0.097
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193874568 (garage, 0.9 m unna); tak: ortofoto 2024 (mørk grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 371: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193874568 (garage, 0.9 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193874568 (garage, 0.9 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "15 piksler",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "takform_merknad": "Pult med høy side mot NØ (kant k1). Fallet leses i takkanten på NV-veggen i apr. 2024; DOM i 1 m-ruter sier det samme, men svakt (8 piksler)."
+}

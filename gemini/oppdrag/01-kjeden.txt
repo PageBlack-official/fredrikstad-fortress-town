@@ -1,0 +1,11 @@
+Du er utvikler i et kartprosjekt (3D-kart over Gamlebyen i Fredrikstad). Vedlagt er kildefilene fra repoet: LESMEG.md, bygg.py, datalag.py, rask.sh, publiser.sh, verktoy/bygg_merknader.py og et utdrag av data/rettelser.json.
+
+Bakgrunn: Vi lager en ny, enkel utgave av kartet som heter lest. Hvert hus skal tegnes fra to ting og ingenting annet: (1) de målte grunndataene (omriss, høyder, takgeometri) og (2) nye merknader per hus i kilder/bygg-merknader.json (veggfarge, vinduer per etasje i jevn rytme, dør på bakken), laget fra en bildelesing. Eldre fasadelesinger, husark og godkjenninger skal ikke telle i denne utgaven.
+
+Observasjon: Jeg la tre nye hus inn i kilder/bygg-merknader.json og kjørte python verktoy/bygg_merknader.py. Verktøyet skrev data/rettelser.json (61 hus, 131 rettelser), men etter python bygg.py enkel så husene helt like ut, og data/bygg.json var uendret (samme antall vinduer, samme veggfarge).
+
+Svar kort og presist på norsk, i tre nummererte deler:
+1. Årsak: Hvorfor vises ikke rettelsene i bygget? Pek på fil og funksjon. Hvis du ikke kan se det sikkert fra filene, si hvilken fil du mangler.
+2. Utgaven lest: Den minste, framtidssikre måten å bygge en utgave der bare grunndata + de nye merknadene teller. Gi nøyaktige kommandoer i riktig rekkefølge, og fullstendig kode for et eventuelt nytt lite skript. Ikke endre eksisterende filer hvis det kan unngås.
+3. Publisering: Nøyaktige kommandoer for å legge utgaven ut i undermappa lest/ ved siden av rask/ og prove/ på samme GitHub Pages-side, uten å røre rask/ eller prove/.
+Start svaret med en linje som lister filnavnene du faktisk fikk.

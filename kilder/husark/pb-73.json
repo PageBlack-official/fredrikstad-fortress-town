@@ -1,0 +1,446 @@
+{
+ "id": "pb-73",
+ "navn": "Voldgaten 2, sidebygningen bak hovedhuset (SEFRAK 0106-1105-006, trolig også uthus -005)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "Eneste gatefasade er NV-veggen mot Laboratoriegata, sett fra 30 m over parkeringen. I nov. 2020 (løv av) står en trestamme foran veggen, i mai 2024 dekker hekken første etasje og løvtrær resten. Vinduer og dør stemmer med HUS 14-målingen. Huset er to kropper: høy nordre del (DOM 8,8–9,5) og lav søndre del (6,0–7,2) med takterrasse. Arket har én takfot, så modellen tegner én høyde med saltak. Fotoet viser den høye delen med skrå topp til venstre og den lave delen med pipe til høyre. Ingen fri sikt fra noe standpunkt ≥ 6 m.",
+  "gjelder": "PAG-1884 (GODKJENN 8), Studio 25.11.2026. Tidligere: PAG-1760: delt ut av bnr-193870228 (Voldgaten 2). NV-fasaden fra HUS 14 står her, men huset er ikke lest som helhet. Ikke godkjent. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: delt ut av Voldgaten 2 i PAG-1760; bare NV-veggen er lest, huset som helhet er ikke lest."
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": null,
+ "dokumentasjon": [],
+ "arkiv": "kilder/arkiv/pb-73/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py"
+  }
+ },
+ "street_view": [],
+ "kilder": [
+  {
+   "del": "k1w",
+   "fasade": "NV-veggen mot Laboratoriegata, nov. 2020, 7°, 30 m, løv av: okergul vegg i to høyder (høy nordre del, lavere søndre med pipe), dør og tre vinduer nede, to vinduer oppe; plassering stemmer med HUS 14-målingen. En trestamme står foran veggen ved u ca. 6–7, biler foran sokkelen",
+   "pano": "9TLuQPIvsVqVN2gJ7djtnQ",
+   "dato": "nov. 2020",
+   "valgt_av": "GODKJENN 8, eneste vinkelrette løv av-år"
+  },
+  {
+   "del": "k1a",
+   "fasade": "samme vegg, mai 2024, 2°, 31 m: hekken dekker første etasje, løvtrær og stammer foran",
+   "pano": "aiOsf9QRGu7cHupImkHX8A",
+   "dato": "mai 2024",
+   "valgt_av": "kk8 (GODKJENN 8)"
+  }
+ ],
+ "fasader": [
+  {
+   "navn": "baksida (sidebygningens vegg)",
+   "vender": "NV, mot Laboratoriegata",
+   "venstre": [
+    24.73,
+    -142.56
+   ],
+   "hoyre": [
+    18.34,
+    -154.92
+   ],
+   "bilde": "v1k",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.9,
+     "z": 4.68,
+     "b": 1.2,
+     "h": 1.65,
+     "merknad": "2. etasje, delvis bak tre",
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 11.0,
+     "z": 3.28,
+     "b": 1.3,
+     "h": 1.6,
+     "merknad": "mellometasje (trappevindu?) under takfoten",
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.3,
+     "z": 1.48,
+     "b": 0.8,
+     "h": 1.8,
+     "merknad": "smalt vindu",
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.1,
+     "z": 1.28,
+     "b": 1.25,
+     "h": 1.35,
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.6,
+     "z": 1.18,
+     "b": 1.3,
+     "h": 1.25,
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 3.2,
+     "z": 0.48,
+     "b": 1.0,
+     "h": 2.1,
+     "farge": [
+      70,
+      62,
+      48
+     ],
+     "merknad": "mørk dør/luke høyt i veggen (trapp eller rampe ikke synlig bak busker)",
+     "usikker": "v1k nov. 2020, 7°, 30 m, rett forfra: plassering ±0,3 m; trestammer foran u 1–2 og u 5–6; kan være en mørk luke; z målt over kameraets bakke, −0,62 (DTM: bakken ved veggen ligger 0,62 over kameraet)"
+    }
+   ],
+   "merknad": "Flyttet fra arket for bnr-193870228 ved delingen 22.11 (PAG-1760)."
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "ikke_uttrykt": [
+  {
+   "hva": "to kropper: høy nordre del (DOM 8,8–9,5) og lav søndre del (6,0–7,2) med takterrasse",
+   "hvorfor": "arket har én takfot og én takform; omrisset må deles eller få to høyder (PAG-1738)"
+  },
+  {
+   "hva": "takterrassen med rekkverk i den søndre kroppen",
+   "hvorfor": "kartet har ikke form for det"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: Voldgaten 2 (Studio 22.11, PAG-1760 for PAG-1738; CEO 12:59 pkt. 1): omrisset (20,7 × 13,9 m) tar med sidebygningen bak hovedhuset. K",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: husdeling etter tegningen: Voldgaten 2 (Studio 22.11, PAG-1760 for PAG-1738; CEO 12:59 pkt. 1): omri",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2010 (okergul/gyllen gul); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger)",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.58)) (arvet ved husdeling etter tegningen: Voldgaten 2 ()",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-73",
+   "p": [
+    [
+     26.24,
+     -158.47
+    ],
+    [
+     34.52,
+     -148.75
+    ],
+    [
+     33.18,
+     -148.09
+    ],
+    [
+     29.2,
+     -145.27
+    ],
+    [
+     24.73,
+     -142.56
+    ],
+    [
+     18.34,
+     -154.92
+    ]
+   ],
+   "h": 7.4,
+   "r": [
+    26.66,
+    -151.39,
+    13.91,
+    11.54,
+    62.7
+   ],
+   "rf": 0.83,
+   "tk": [
+    [
+     26.66,
+     -151.39,
+     13.91,
+     11.54,
+     62.7
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "type": "house",
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 16.2,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.55,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.58))",
+   "tak_aar": 2024,
+   "vegg_kilde": "Street View 2010 (okergul/gyllen gul); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger)",
+   "vegg_aar": 2010,
+   "farge_kilde": "vegg: Street View 2010 (okergul/gyllen gul); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger); tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.58))",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [],
+   "piper": [],
+   "fasade_fra": "bnr-193870228",
+   "tak2": [
+    [
+     [
+      29.66,
+      -145.6,
+      5.791
+     ],
+     [
+      22.74,
+      -156.9,
+      5.791
+     ],
+     [
+      26.24,
+      -158.47,
+      1.99
+     ],
+     [
+      34.52,
+      -148.75,
+      0.0
+     ],
+     [
+      33.18,
+      -148.09,
+      1.487
+     ]
+    ],
+    [
+     [
+      22.74,
+      -156.9,
+      5.791
+     ],
+     [
+      29.66,
+      -145.6,
+      5.791
+     ],
+     [
+      29.2,
+      -145.27,
+      5.227
+     ],
+     [
+      24.73,
+      -142.56,
+      0.0
+     ],
+     [
+      18.34,
+      -154.92,
+      1.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      26.24,
+      -158.47,
+      1.99
+     ],
+     [
+      22.74,
+      -156.9,
+      5.791
+     ]
+    ],
+    [
+     [
+      22.74,
+      -156.9,
+      5.791
+     ],
+     [
+      18.34,
+      -154.92,
+      1.0
+     ]
+    ],
+    [
+     [
+      18.34,
+      -154.92,
+      1.0
+     ],
+     [
+      24.73,
+      -142.56,
+      0.0
+     ]
+    ],
+    [
+     [
+      24.73,
+      -142.56,
+      0.0
+     ],
+     [
+      29.2,
+      -145.27,
+      5.227
+     ]
+    ],
+    [
+     [
+      29.66,
+      -145.6,
+      5.791
+     ],
+     [
+      33.18,
+      -148.09,
+      1.487
+     ]
+    ],
+    [
+     [
+      29.2,
+      -145.27,
+      5.227
+     ],
+     [
+      29.66,
+      -145.6,
+      5.791
+     ]
+    ],
+    [
+     [
+      33.18,
+      -148.09,
+      1.487
+     ],
+     [
+      34.52,
+      -148.75,
+      0.0
+     ]
+    ],
+    [
+     [
+      34.52,
+      -148.75,
+      0.0
+     ],
+     [
+      26.24,
+      -158.47,
+      1.99
+     ]
+    ]
+   ],
+   "sk": null,
+   "register_ukjent": [
+    "høyde (første høydegjetning for nytt bygg: husdeling etter tegninge)"
+   ]
+  }
+ },
+ "hus": {
+  "vegg": [
+   232,
+   184,
+   92
+  ],
+  "vegg_merknad": "okergult stående panel: Street View nov. 2020 (overskyet, 30 m) 124–136/93–99/55–56 rått; skråfoto 2024 W og N viser samme okergule kulør som hovedhuset Voldgaten 2 (bnr-193870228, [232,184,92]), så hovedhusets tall er beholdt",
+  "listverk": [
+   60,
+   72,
+   52
+  ],
+  "listverk_merknad": "mørkegrønne vinduskarmer og dør (nov. 2020 og mai 2024, tolket)",
+  "tak": [
+   150,
+   152,
+   146
+  ],
+  "tak_merknad": "lys grå platetekking på den høye nordre kroppen: skråfoto 2024 S 162/166/156 i sol (dis), tolket. Den lave søndre kroppen har brun tegl og en takterrasse (skråfoto E/W); arket har én takfarge",
+  "takfot": 6.5,
+  "takfot_merknad": "DOM − DTM: den lave søndre kroppen 6,0–7,2 (platå), den høye nordre 8,8–9,5. Takfoten er satt for den lave kroppen; to høyder kan ikke uttrykkes i arket",
+  "mone": 9.5,
+  "mone_merknad": "DOM − DTM p90 over den nordre kroppen 9,3–9,5 (domkart 1 m)"
+ },
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex W, N) og Street View nov. 2020 (9TLuQPIvsVqVN2gJ7djtnQ), tolket",
+  "listverk": "Street View nov. 2020 og mai 2024",
+  "tak": "skråfoto 2024 S (Urbex)",
+  "takfot": "Kartverket DOM1 − DTM1 (godkj8-verktoy/domkart.py), den lave kroppen",
+  "mone": "Kartverket DOM1 − DTM1, den høye kroppen",
+  "takform": "modellens, ikke lest",
+  "takform_merknad": "Skråfotoet viser to kropper: en høy nordre med lav grå plateflate og en lav søndre med brun tegl og takterrasse (DOM 0–3 m i et felt på ca. 3 × 4 m). Fallretningen på den høye kroppen kan ikke leses sikkert; modellens takform står"
+ }
+}

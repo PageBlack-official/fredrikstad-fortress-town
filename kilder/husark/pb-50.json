@@ -1,0 +1,390 @@
+{
+ "id": "pb-50",
+ "navn": "glasspaviljong (drivhus/orangeri) med glasspyramide i hagen bak plankegjerdet i Smedjegaten 88 (Salamandergården, Kirkegata 32A)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1762 (HUS 16): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "grunn": "PAG-1883: veggene er skjult bak det ca. 2,1 m høye plankegjerdet langs Smedjegaten i alle år (mai 2024 T2CFJcSv 7,3 m, okt. 2019 PU1fLm02 og EkkOzTr3, nov. 2020 goxJpyr3 og 0qRKLDhs, aug. 2010 7WVOD-1M); bare glasspyramiden stikker over (ark pb-50-1-a). Skråfoto 2024 gir form og farge (står i arket). Huset er ikke i bildet, så arket er ikke grunnlag for true; glassvegger og -tak kan ikke tegnes."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v1c, v1k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "fra Smedjegaten 88, mai 2024, 51°, 6,5 m: plankegjerdet (grå/beige stående bord) dekker hele veggen; over gjerdet ses bare toppen av en lys takflate",
+   "pano": "T2CFJcSvhwAlwXGanKPZZg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (51° fra normalen, 6,5 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme sted, aug. 2010, 5°, 6,2 m: gjerdet rett forfra; over det et hvitt telttak (presenning). Paviljongen sto ikke i dagens form i 2010",
+   "pano": "7WVOD-1MRLslWHAH0YqKaQ",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 6,2 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme sted, apr. 2010, 33°: gjerdet og gårdsplenen bak; ingen glasspaviljong, bare stige og plen",
+   "pano": "dCvNh8kTSicqX8MPS2cwbw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (33° fra normalen, 5,0 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "fra Smedjegaten 88, okt. 2019 (kalkylens valg), 29°, 5,1 m: over gjerdet en glasspyramide med lyse ribber og metallbeslag; veggene skjult av gjerdet",
+   "pano": "PU1fLm02oTyDtVlyAkSz8Q",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (29° fra normalen, 5,1 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt: gjerdet står i omrisskanten mot gata og skjuler veggene i alle fire panoramaene. Skråfoto 02.05.2024 og 10.05.2024 (N, Ø, S, V) viser en kvadratisk glasspaviljong med firesidig glasspyramide og hvite ribber i hjørnet innenfor gjerdet, med rød hagebenk ved siden. DOM1 − DTM1 i omrisset p50 2,38, p90 2,51 (4 piksler; glass gir usikre ekko).",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.38 m, p90 2.51 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.4 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler; krympet bare 0.5 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   205,
+   210,
+   210
+  ],
+  "vegg_merknad": "glass i hvite rammer (skråfoto 2024 V/S); veggene er ikke sett fra gata. Tolket lys grå for glass med hvit ramme",
+  "listverk": [
+   238,
+   238,
+   234
+  ],
+  "listverk_merknad": "hvite ribber og rammer (skråfoto 2024 N/S/V, Street View okt. 2019)",
+  "tak": [
+   160,
+   162,
+   158
+  ],
+  "tak_merknad": "glass: skråfoto S 166/163/154, V 156/157/153, N 127/131/130 (skygge); tolket lys grå",
+  "takfot": 2.0,
+  "takfot_merknad": "tolket: takfoten ligger skjult under gjerdetoppen (ca. 2,1 m) i v1k okt. 2019, bare pyramiden stikker over",
+  "mone": 2.5,
+  "mone_merknad": "DOM1 − DTM1 p90 2,51 (4 piksler, glass)",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024, tolket (glass)",
+  "listverk": "skråfoto 2024 og Street View v1k okt. 2019",
+  "tak": "skråfoto 2024 (S, V, N)",
+  "takfot": "Street View v1k okt. 2019, tolket mot gjerdetoppen",
+  "mone": "DOM1 − DTM1",
+  "takform": "valm",
+  "vinduer_dorer": "usett",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (for lite (9 m²)). Dokumentet: valm (skråfoto 02.05.2024 N/S/V: firesidig glasspyramide (valm over kvadratisk grunnflate) med hvite gratribber)"
+ },
+ "ukjent": [
+  "veggene og døra (bak plankegjerdet og i hjørnet mot nabobygget)",
+  "nøyaktig takfot"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "glassvegger og glasstak",
+   "hvorfor": "kartet tegner en lukket kropp i én veggfarge; gjennomsiktig glass med ribber kan ikke uttrykkes"
+  },
+  {
+   "hva": "plankegjerdet langs Smedjegaten foran paviljongen",
+   "hvorfor": "gjerdet finnes ikke i modellen (jf. GAMLEBYEN: hindre som mangler, Smedjegata 88) og hører ikke til arket"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (for lite (9 m²)); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "valm",
+   "kilde": "skråfoto 02.05.2024 N/S/V: firesidig glasspyramide (valm over kvadratisk grunnflate) med hvite gratribber",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-50/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (9 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 3.2,
+   "beste": {
+    "pano": "PU1fLm02oTyDtVlyAkSz8Q",
+    "dato": "10.2019",
+    "vinkel": 29,
+    "avstand": 5.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193972322 (garage, 0.5 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-50",
+   "p": [
+    [
+     147.04,
+     196.82
+    ],
+    [
+     149.08,
+     199.35
+    ],
+    [
+     150.97,
+     196.71
+    ],
+    [
+     148.95,
+     194.68
+    ]
+   ],
+   "ph": [],
+   "h": 2.3,
+   "r": [
+    149.02,
+    197.01,
+    3.4,
+    3.2,
+    45.1
+   ],
+   "rf": 0.84,
+   "tk": [
+    [
+     149.02,
+     197.01,
+     3.4,
+     3.2,
+     45.1
+    ]
+   ],
+   "tak": [
+    150,
+    150,
+    148
+   ],
+   "vegg": [
+    196,
+    198,
+    196
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      150.12,
+      195.85,
+      1.652
+     ],
+     [
+      148.03,
+      198.05,
+      1.652
+     ],
+     [
+      147.04,
+      196.82,
+      0.083
+     ],
+     [
+      148.95,
+      194.68,
+      0.0
+     ]
+    ],
+    [
+     [
+      148.03,
+      198.05,
+      1.652
+     ],
+     [
+      150.12,
+      195.85,
+      1.652
+     ],
+     [
+      150.97,
+      196.71,
+      0.441
+     ],
+     [
+      149.08,
+      199.35,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      147.04,
+      196.82,
+      0.083
+     ],
+     [
+      148.03,
+      198.05,
+      1.652
+     ]
+    ],
+    [
+     [
+      148.03,
+      198.05,
+      1.652
+     ],
+     [
+      149.08,
+      199.35,
+      0.0
+     ]
+    ],
+    [
+     [
+      149.08,
+      199.35,
+      0.0
+     ],
+     [
+      150.97,
+      196.71,
+      0.441
+     ]
+    ],
+    [
+     [
+      150.12,
+      195.85,
+      1.652
+     ],
+     [
+      148.95,
+      194.68,
+      0.0
+     ]
+    ],
+    [
+     [
+      150.97,
+      196.71,
+      0.441
+     ],
+     [
+      150.12,
+      195.85,
+      1.652
+     ]
+    ],
+    [
+     [
+      148.95,
+      194.68,
+      0.0
+     ],
+     [
+      147.04,
+      196.82,
+      0.083
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193972322 (garage, 0.5 m unna); tak: ortofoto 2024 (grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 249: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193972322 (garage, 0.5 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193972322 (garage, 0.5 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "for lite (9 m²)",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

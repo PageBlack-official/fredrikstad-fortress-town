@@ -1,0 +1,37 @@
+Du jobber for Vegar Bakken (Page Black) på iMac-en hans. Oppdraget er bestilt av Fable, en annen Claude-økt som styrer denne appen for Vegar, og gjelder Gamlebykartet. Svar på norsk.
+
+HVOR
+- Kilden: ~/sot-maskin/gemini-ligner (git, gren hovedlinje). Les først LESMEG.md (de første 150 linjene), metode.md og KILDER.md. Python: ~/sot-maskin/py/bin/python (har shapely).
+- Slik bygges kartet i dag: datalag.alle() samler data/ + data/rettelser.json + kilder/husark + utfylling + dom. verktoy/bygg_maalt.py legger målte vegger fra ../gemini-test/maalt-inn oppå (env MAALT og MAALT_TVING) og bygger ut/enkel/index.html. Den eksakte kommandoen står i ~/sot-maskin/gemini-test/bygg-ark.sh. Valget av hvilke målte vegger som slipper inn gjøres i ~/sot-maskin/gemini-test/velg.py (og vegar-vegger.json, fyll-ider.txt, tving-ider.txt der).
+
+MÅLET (Vegar 03.12: «gjør det slik at det er lett å rette oppi fremover»)
+I dag kan fem kilder eie samme vegg, og hvem som vinner ligger spredt i koden. Før noe bygges om, trenger vi et sikkerhetsnett og et kart over hvem som vinner. Denne pakka endrer IKKE hvordan kartet tegnes.
+
+LEVER TRE TING
+1. verktoy/fasit.py
+- «fasit.py lag» skriver kilder/fasit/bygg.json: ett fingeravtrykk per bygg-id av de endelige dataene som tegnes (etter datalag.alle() og etter målt-laget slik bygg_maalt.py gjør det), delt per felt: omriss, høyde, tak, veggfarge, takfarge, vinduer og dører per vegg, trapper, deler, tillegg (markiser, møbler). Pluss tellere: antall bygg, vinduer, dører, trapper.
+- «fasit.py sjekk» sammenligner nå mot fila og skriver hvilke bygg og hvilke felt som er endret, og tellerne før og etter. Returkode 0 når ingenting er endret.
+- Skal gå på under 60 sekunder og ikke tegne noe. bygg_maalt.py har i dag logikken inni seg. Bruk funksjonene derfra ved import hvis det går uten å endre oppførselen. Må du dele opp noe (en funksjon som returnerer dataene før HTML skrives), så bevis at ut/enkel/index.html er byte for byte lik før og etter oppdelingen.
+2. verktoy/hvem.py <bygg-id>
+- Skriver per vegg: lengde, hvilken kilde som har tegnet den nå (Vegars rettelse, vegar-vegger, godkjent husark, kvartaltegning, gatevandring, målt fra Gemini, regelfyll eller tom), antall vinduer og dører, og nøyaktig hvilken fil og hvilket felt som må endres for å rette veggen. Samme for farge, tak og trapper.
+- Test på bnr-193867588 (Dunkejongården), bnr-193867790 (Raadhusgaten 16), bnr-193867987 (Mormors) og pb-2 (Sprøytehuset).
+3. KILDERANG.md i rota
+- Én tabell: felt mot kilde, hvem som vinner i dag, med funksjonsnavn og fil der regelen står.
+- En liste «Motsigelser»: steder der to regler kan gi ulikt svar avhengig av rekkefølge, med ett konkret hus som eksempel der det er mulig.
+- Et forslag på maks 20 linjer til én fast rekkefølge (Vegar, så målt og tegning, så lest, så regel) og hva som må endres i koden for å få den. Ikke gjennomfør forslaget.
+
+REGLER
+- Ikke endre data/, kilder/husark/, data/rettelser.json eller noe i ~/sot-maskin/gemini-test/. Ikke endre hvordan noe tegnes.
+- Aldri git checkout av filer, git reset --hard, git clean, git stash eller force. Ikke push. Ikke publiser (ingen publiser*.sh, ingen rask.sh). Ikke rør gh-pages.
+- Ingen bilder inn i git. Ikke hent noe fra nettet. Ikke bruk Chrome eller Gemini.
+- Små lagringer i git underveis på grenen hovedlinje, med norsk melding som sier hva og hvorfor.
+- All kode skal tåle maskinbytte: ingen hardkodede brukernavn eller absolutte stier. Bruk stier relativt til fila og $HOME.
+- Skriv det du lærer som sparer neste økt tid, nederst i LESMEG.md under overskriften «Fasit og kilderang (03.12)», maks 15 linjer.
+- Budsjett: 45 minutter. Er du ikke ferdig da, stopp, lagre det som virker, og si hva som gjenstår. Står du fast mer enn 10 minutter på ett punkt, hopp over det og noter det.
+
+FERDIG NÅR
+- «~/sot-maskin/py/bin/python verktoy/fasit.py lag» og deretter «sjekk» gir 0 endrede bygg.
+- hvem.py gir lesbart svar for de fire husene.
+- git status er rent, og alt er lagret lokalt på hovedlinje.
+
+SLUTTSVAR (maks 15 linjer): hva som er laget, kommandoene, tallene fra fasit (bygg, vinduer, dører, trapper), de tre viktigste motsigelsene du fant, og hva du ikke rakk. Første linje skal være «PAKKE 3A FERDIG» eller «PAKKE 3A STOPPET».

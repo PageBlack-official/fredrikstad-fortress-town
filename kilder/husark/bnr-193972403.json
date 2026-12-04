@@ -1,0 +1,594 @@
+{
+ "id": "bnr-193972403",
+ "navn": "uthus I (sidebygning) i Tøihusgata 45, langs gata (SEFRAK 0106-1105-010)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3b, v3, v3c, v2b, v2, v2c, v2k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3b",
+   "fasade": "langsida mot Tøihusgata (N), aug. 2010, 31°, 6,3 m: okergul stående panel, 3 vinduer oppe, 2 lave liggende vinduer nede, stor mørkebrun tofløyet port til venstre; målt",
+   "pano": "JMumJPyuYBUoX_LnZ0gBVQ",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (31° fra normalen, 6,3 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "samme langside, mai 2024, 46°, 8,6 m: samme, porten med lykt; i skygge",
+   "pano": "U0z8QrOq8ugyrUGEbFlJKQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (46° fra normalen, 8,6 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, nov. 2020, 51°, 8,2 m: porten (mørkebrun tofløyet fyllingsport, lykt til venstre); målt",
+   "pano": "ryiUT8pVXAXoqgR0nLN7aQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (51° fra normalen, 8,2 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "gavlen mot V (parkeringen ved Voldgaten), aug. 2010, 21°, 17 m: okergul gavl, takkanten faller fra gata (venstre) mot gården: pulttak; vinduer på gavlen bak løv",
+   "pano": "7IRC-1ffRh9Ti_2fJ6YKJQ",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (21° fra normalen, 17,3 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "samme gavl, mai 2024, 13°, 23 m: bak tre i løv",
+   "pano": "Fvv4OKsdMydfPctgH4bqhA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (13° fra normalen, 23,5 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme gavl, nov. 2020, 19°, 17 m: okergul, pulttak, 2 vinduer oppe og 1 nede bak bart tre",
+   "pano": "L-WdSu2ZPoJhHMCh6dYxzA",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (19° fra normalen, 17,4 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "samme, nov. 2020, 5°, 37 m (kalkylen): for langt unna",
+   "pano": "yCDXQH-Oj1cd6v-5h2O3ZA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (5° fra normalen, 36,6 m)"
+  }
+ ],
+ "maalt_mot": "v3b: høyre (Ø) hjørne u 16,6–16,8 (veggen 16,9; SEFRAK 16,8), bakken z −0,02 (DTM +0,05); veggtoppen 8,46–8,58. v2b: gavlens høye hjørne mot gata 8,5 over kameraet, bakken ved veggen +0,21. DOM: møne 7,6, takfot 4,4",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-010 UTHUS I (SIDEBYGNING), TØIHUSGT. 45,",
+  "kvartaltegning Kvartal14, sistekvartal",
+  {
+   "kilde": "SEFRAK 0106-1105-010 (kilder/arkiv/bnr-193972403/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS I (SIDEBYGNING), TØIHUSGT. 45,, 181 - Garasje, uthus, anneks til bolig, Hus i 2 etasjer, Pulttak, Bindingsverk, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1850-1874, 16.8 × 5.2 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.65 m, p90 7.38 m, sikkerhet høy (kalibreringshus)"
+  },
+  {
+   "kilde": "Kartverket DOM − DTM, kilder/husregister/tak_dom.json",
+   "sier": "møne 7,6, takfot 4,4; profilet faller jevnt tvers over: pult"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   214,
+   150,
+   84
+  ],
+  "vegg_merknad": "okergul stående panel; modellens farge (Street View 2024) står (v3c overskyet 126/109/78, v3b 115/99/80, samme kulør)",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "listverk_merknad": "modellens; karmene er små og lyse i v3b, ikke målt",
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, brungrå)",
+  "takfot": 4.4,
+  "takfot_merknad": "lav side mot gården (S): DOM 4,4 (tak_dom.json); ikke sett fra gata",
+  "mone": 8.3,
+  "mone_merknad": "høy side mot Tøihusgata: v3b 8,4–8,5 og v2b 8,3 over foten (to bilder); DOM 7,6 (+0,4 ved takkanten = 8,0)",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     44.44,
+     -114.19
+    ],
+    "b": [
+     61.17,
+     -118.96
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside mot Tøihusgata",
+   "vender": "N, mot Tøihusgata",
+   "venstre": [
+    61.07,
+    -119.01
+   ],
+   "hoyre": [
+    44.72,
+    -114.6
+   ],
+   "bilde": "v3b",
+   "elementer": [
+    {
+     "form": "port",
+     "type": "tofloyet_fylling",
+     "u": 3.8,
+     "z": 0.0,
+     "b": 2.8,
+     "h": 2.9,
+     "farge": [
+      54,
+      31,
+      34
+     ],
+     "merknad": "mørkebrun tofløyet fyllingsport med profilert list over, lykt på veggen til venstre",
+     "usikker": "v3c nov. 2020, 51°, 8,2 m: målt b 2,81, h 3,04 (tett skudd, breddene vokser); ±0,3"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.4,
+     "z": 4.25,
+     "b": 0.9,
+     "h": 1.2,
+     "merknad": "2. etasje, lyse karmer",
+     "usikker": "v3b aug. 2010, 31°, 6,3 m: rutenettet heller mot venstre; plassering ±0,5, bredden ±0,2"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.65,
+     "z": 4.25,
+     "b": 0.9,
+     "h": 1.2,
+     "merknad": "2. etasje",
+     "usikker": "v3b aug. 2010, 31°, 6,3 m: rutenettet heller mot venstre; plassering ±0,5, bredden ±0,2"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 15.4,
+     "z": 4.15,
+     "b": 0.9,
+     "h": 1.2,
+     "merknad": "2. etasje, nær hjørnet",
+     "usikker": "v3b aug. 2010, 31°, 6,3 m: rutenettet heller mot venstre; plassering ±0,5, bredden ±0,2; bredden målt 1,41 ved bildekanten, satt som de andre"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 7.3,
+     "z": 2.05,
+     "b": 0.9,
+     "h": 0.45,
+     "merknad": "lavt liggende vindu i 1. etasje",
+     "usikker": "v3b aug. 2010, 31°, 6,3 m: rutenettet heller mot venstre; plassering ±0,5, bredden ±0,2"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 13.35,
+     "z": 2.0,
+     "b": 0.9,
+     "h": 0.4,
+     "merknad": "lavt liggende vindu i 1. etasje",
+     "usikker": "v3b aug. 2010, 31°, 6,3 m: rutenettet heller mot venstre; plassering ±0,5, bredden ±0,2"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3c nov. 2020 og v3b aug. 2010 (modellens farge fra 2024 stemmer)",
+  "listverk": "modellens, ikke lest",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "DOM − DTM (tak_dom.json), lav side",
+  "mone": "Street View v3b og v2b (to bilder); DOM 7,6 som kontroll",
+  "takform": "pult (SEFRAK 0106-1105-010 (pulttak); Street View v2b/v2c (gavlen) og DOM-profilet: høy side mot Tøihusgata)",
+  "vinduer_dorer": "Street View v3b aug. 2010 og v3c nov. 2020; kvartaltegningene Kvartal14 og sistekvartal",
+  "takform_merknad": "SEFRAK -010: pulttak (dokument); gavlen i v2b og v2c faller fra gata mot gården; DOM-profilet faller fra 7,5 til 1,9 tvers over. Høy side = veggen mot Tøihusgata"
+ },
+ "ukjent": [
+  "vinduene på gavlen mot V: bak løv i 2010 og 2024 og bak bart tre i 2020; sett (2 oppe, 1 nede i v2c), ikke målt; modellens elementer står ikke på gavlen (gavlen er ikke i arket)",
+  "langsida mot S (gården) og enden mot Ø: ingen panorama i noe år",
+  "u 0–2 av langsida mot gata: ved bildekanten i alle tre skuddene"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "profilert list over porten og lykta",
+   "hvorfor": "kartet tegner ikke slike detaljer"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "verdi": "pult",
+   "klasse": "dokument",
+   "kilde": "SEFRAK 0106-1105-010 (pulttak); Street View v2b/v2c (gavlen) og DOM-profilet: høy side mot Tøihusgata"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972403/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 7.6,
+   "takfot": 4.4
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "NV",
+   "lengde": 5.1,
+   "beste": {
+    "pano": "yCDXQH-Oj1cd6v-5h2O3ZA",
+    "dato": "11.2020",
+    "vinkel": 5,
+    "avstand": 36.6,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "N",
+   "lengde": 16.9,
+   "beste": {
+    "pano": "U0z8QrOq8ugyrUGEbFlJKQ",
+    "dato": "05.2024",
+    "vinkel": 46,
+    "avstand": 8.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 8.3 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (okerbrun/gyllen brun stående panel)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.34))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 7, tegning 5"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fra den publiserte /prove/-versjonen 26.10 18.43, "
+  ],
+  "bygg": {
+   "id": "bnr-193972403",
+   "p": [
+    [
+     61.07,
+     -119.01
+    ],
+    [
+     56.39,
+     -123.55
+    ],
+    [
+     42.62,
+     -119.22
+    ],
+    [
+     44.72,
+     -114.6
+    ]
+   ],
+   "h": 4.7,
+   "r": [
+    51.77,
+    -119.4,
+    17.77,
+    5.6,
+    -15.1
+   ],
+   "rf": 0.84,
+   "tk": [
+    [
+     51.77,
+     -119.4,
+     17.77,
+     5.6,
+     -15.1
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    214,
+    150,
+    84
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.62,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.3,
+   "tak2": [
+    [
+     [
+      56.39,
+      -123.55,
+      0.603
+     ],
+     [
+      61.07,
+      -119.01,
+      6.463
+     ],
+     [
+      44.72,
+      -114.6,
+      5.059
+     ],
+     [
+      42.62,
+      -119.22,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      61.07,
+      -119.01,
+      6.463
+     ],
+     [
+      56.39,
+      -123.55,
+      0.603
+     ]
+    ],
+    [
+     [
+      56.39,
+      -123.55,
+      0.603
+     ],
+     [
+      42.62,
+      -119.22,
+      0.0
+     ]
+    ],
+    [
+     [
+      42.62,
+      -119.22,
+      0.0
+     ],
+     [
+      44.72,
+      -114.6,
+      5.059
+     ]
+    ],
+    [
+     [
+      44.72,
+      -114.6,
+      5.059
+     ],
+     [
+      61.07,
+      -119.01,
+      6.463
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     56.68,
+     -118.08,
+     8.33,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     46.86,
+     -115.18,
+     3.06,
+     0.9656,
+     -0.2602,
+     0.2602,
+     0.9656,
+     0.7,
+     0.6,
+     0,
+     0,
+     1
+    ],
+    [
+     49.19,
+     -115.81,
+     3.88,
+     0.9656,
+     -0.2602,
+     0.2602,
+     0.9656,
+     1.13,
+     0.6,
+     0,
+     0,
+     1
+    ],
+    [
+     51.88,
+     -116.53,
+     3.77,
+     0.9656,
+     -0.2602,
+     0.2602,
+     0.9656,
+     1.13,
+     0.6,
+     0,
+     0,
+     1
+    ],
+    [
+     54.86,
+     -117.33,
+     2.05,
+     0.9656,
+     -0.2602,
+     0.2602,
+     0.9656,
+     0.8,
+     0.6,
+     0,
+     0,
+     1
+    ],
+    [
+     57.6,
+     -118.07,
+     2.21,
+     0.9656,
+     -0.2602,
+     0.2602,
+     0.9656,
+     0.8,
+     0.6,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972403,
+     "uuid": "cce762eb-b71b-558b-bc29-db222910bb10",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391085"
+     ]
+    }
+   ],
+   "takform": "pult",
+   "th": 0.62,
+   "vegg_kilde": "Street View 2024 (okerbrun/gyllen brun stående panel)",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.34))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (okerbrun/gyllen brun stående panel); tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen sistekvartal (IoU 0.34))",
+   "register_ukjent": [
+    "vinduer (7 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

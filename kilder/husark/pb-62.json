@@ -1,0 +1,564 @@
+{
+ "id": "pb-62",
+ "navn": "gammelrosa panelhus med uteservering, Smedjegata mot plassen ved Raadhusgaten (stripe 3 × 9,6 m av bnr-193868096)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "OMRISS 3 (PAG-1894): stripa er lagt inn i bnr-193868096 (deler[] type inn i det arket), og fasaden er flyttet dit. Når bnr-193868096 godkjennes, skjules pb-62 og tegnes ikke fra dette arket. Arket skal ikke godkjennes for seg. | OMRISS 2 (PAG-1893): Ikke uttrykkbart med deler[]: stripa er nedre del av valmen i bnr-193868096 (DOM 7,0–7,3 ved den indre kanten, 4,9–5,2 ved takfoten), men bnr-193868096s ark har helvalm med takfot 5,0 på sin egen SØ-kant, og deler[] kan bare trekke fra omrisset. Mønet i stripa er satt til 7,2 (DOM) så takfallet blir som valmflaten; i 1-k1a er stripa likevel et eget legeme der fotoet viser ett takfall fra takfoten langs gata. Forslag false: omrisset må slås sammen med bnr-193868096. Ark omriss2 1-k1a, 2-skraa. | pb-62 er SØ-stripa (3 m) av det gammelrosa huset bnr-193868096 og tegnes som et eget, høyere legeme uten synlig tak (k1a mai 2024, 6,5 m, 18°): fotoet viser ett takfall med mørk grå-brun tegl og takfot langs gata, to vinduer oppe og to nede; i modellen ses bare ett av hvert, resten står bak nabokroppen. Uteserveringen (parasoller, hvitt stakittgjerde, busker) dekker første etasje i 2024. Omrisset må slås sammen med bnr-193868096 (PAG-1738) før godkjenning.",
+  "gjelder": "PAG-1894",
+  "dato": "2026-11-26"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2b, v2, v2c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2b",
+   "fasade": "gateveggen mot SØ, okt. 2018, 0° fra normalen, 6,8 m: gammelrosa/beige stående panel, to etasjer, to vinduer oppe og to nede med hvite profilerte karmer og gesims, lykt på arm ved venstre hjørne, blomsterkasser, benker foran. Ingen dør på denne veggen. Rutenettet treffer bakken, hjørnet til venstre og takfoten; lest og målt",
+   "pano": "88b2ued9q3g8n5IH8dBP5Q",
+   "dato": "okt. 2018",
+   "valgt_av": "mest vinkelrett, alle år (0° fra normalen, 6,8 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "samme vegg, mai 2024, 22°, 6,7 m: samme farge og vinduer, parasoller foran nede. Gavlbord synlig ved venstre hjørne. Brukt til farge i dag",
+   "pano": "Sd81Q3-ZneNCrph4Nqb3mw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (22° fra normalen, 6,7 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme vegg, nov. 2020, 32°: samme hus og farge, ikke målt",
+   "pano": "NrRnHhiZMg_ZFdPyuGT9lw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (32° fra normalen, 6,9 m)"
+  }
+ ],
+ "maalt_mot": "v2b (vinkelrett): rutenettet (89 px/m vannrett, 90 px/m loddrett) mot venstre hjørne (u 0), bakken (z 0, DTM ved veggen +0,03 mot kameraet) og takfoten (z 5,5). Veggen slutter ved u 8,95; magenta (u 9,58) står 0,6 m inn i nabohuset, likt i 2018 og 2024.",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal2BITMP",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.1 m, p90 6.24 m, sikkerhet lav (bare 5 piksler; kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   200,
+   182,
+   172
+  ],
+  "vegg_merknad": "lys gammelrosa/beige panel: okt. 2018 143/140/152 i skygge, hvitbalansert mot de hvite karmene (171/183/212) til ca. 200/184/172; mai 2024 138/124/122 og 158/140/131, nov. 2020 148/135/130. Samme kulør alle år",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite profilerte vinduskarmer, gesims og vindskier (v2b, v2)",
+  "tak": [
+   110,
+   98,
+   92
+  ],
+  "tak_merknad": "mørk grå-brun tegl (v2b 33/35/43 i skygge under himmel; skråfoto 2024 W grå-brun i sol), tolket",
+  "takfot": 5.5,
+  "takfot_merknad": "5,5 over bakken i v2b (takrenna ved y 140 mellom linje 5 og 6). DOM i stripa p50 6,1 / p90 6,24 (5 piksler, lav sikkerhet) ligger over, som ventet for takflaten",
+  "mone": 7.2,
+  "mone_merknad": "OMRISS 2 (PAG-1893): 7,2 = DOM − DTM 7,0–7,3 langs den indre kanten (domkart.py) og mønet i bnr-193868096s ark; takfallet 0,57 som valmflaten (7,3 → 4,9 over 3 m), så takflaten ses fra gata som i k1a. | høy side mot bnr-193868096: DOM p90 6,24 + 0,4 (kanten leser lavt); takfot 5,5 + 3 m × helningen 0,43 (hoyder.json, bnr-193868096) gir 6,8",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     161.1,
+     137.76
+    ],
+    "b": [
+     166.18,
+     146.24
+    ]
+   },
+   "usikker": "stripa er den nedre delen av hovedhusets takfall mot gata (skråfoto 2024 W: ett takfall fra takfoten mot gata opp mot mønet). Som eget legeme er det ett takfall som stiger mot bnr-193868096"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatevegg mot Smedjegata",
+   "vender": "SØ, mot Smedjegata og plassen",
+   "venstre": [
+    163.14,
+    136.71
+   ],
+   "hoyre": [
+    168.66,
+    144.54
+   ],
+   "bilde": "v2b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.17,
+     "z": 1.22,
+     "b": 1.2,
+     "h": 1.65,
+     "merknad": "tofløyet vindu med losholt, hvit profilert karm og gesims"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.08,
+     "z": 1.22,
+     "b": 1.2,
+     "h": 1.65,
+     "merknad": "tofløyet vindu med losholt, hvit profilert karm og gesims"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.88,
+     "z": 3.79,
+     "b": 1.2,
+     "h": 1.5,
+     "merknad": "tofløyet vindu, hvit karm med utskåret gesims"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.24,
+     "z": 3.79,
+     "b": 1.2,
+     "h": 1.5,
+     "merknad": "tofløyet vindu, hvit karm med utskåret gesims"
+    }
+   ],
+   "lest_u": [
+    0,
+    8.95
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2 mai 2024, v2b okt. 2018 og v2c nov. 2020, hvitbalansert",
+  "listverk": "Street View v2b og v2",
+  "tak": "Street View v2b og skråfoto 2024 W",
+  "takfot": "Street View v2b, rutenett (vinkelrett)",
+  "mone": "DOM1 − DTM1 (hoyder.json) og hovedhusets helning",
+  "takform": "pult",
+  "takform_merknad": "Som eget legeme: ett takfall fra bnr-193868096 ned mot gata. Taket som helhet er saltak med gavl mot SV (gavlbord i v2). tak_dom.json kan ikke måle stripa (17 piksler)",
+  "vinduer_dorer": "Street View v2b okt. 2018, målt vinkelrett; v2 mai 2024 samme"
+ },
+ "ukjent": [
+  "mønet: anslått fra DOM i stripa og hovedhusets helning"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-62 er ikke et eget hus. Stripa (3 × 9,6 m) er den ytterste delen av det gammelrosa huset bnr-193868096 mot gata: én vegg og ett takfall i ortofoto, skråfoto 2024 og Street View",
+   "hvorfor": "omrisset til bnr-193868096 står ca. 3 m innenfor gateveggen; de to må slås sammen før godkjenning, og fasaden flyttes da til bnr-193868096"
+  },
+  {
+   "hva": "omrisset er 9,58 m langs gata, veggen 8,95 m; de siste 0,6 m er nabohuset (hvitt panel, lavere takfot) i både 2018 og 2024",
+   "hvorfor": "omrisset tar med en flik av nabohuset; ikke rettet i en data-sak"
+  },
+  {
+   "hva": "lykt på arm ved venstre hjørne (u ca. 0,7, z ca. 2,9), postkasseskilt og blomsterkasser",
+   "hvorfor": "ikke lagt inn; lykt kan legges som `lykt` med ut: true ved godkjenning"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "skråfoto 2024 (Urbex W, 10.05.24) og Street View v2 mai 2024: stripa ligger under hovedhusets takfall mot gata; gavlbord ved SV-hjørnet",
+   "dato": "2024-05-10"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-62/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "17 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 9.6,
+   "beste": {
+    "pano": "Sd81Q3-ZneNCrph4Nqb3mw",
+    "dato": "05.2024",
+    "vinkel": 22,
+    "avstand": 6.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: kontrollen fant to tegnede fasader i ulike farger på én modellvegg, og Kartverkets DOM har sprang i mønet: 1,1 m, 2,9 m fra fasadegre",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "Street View 2024 (lys beige/sandhvit) = 2019-trykket (dømt): tegningens farge (arvet ved husdeling etter tegningen: kontrollen fa)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»): takfargen fra husdelingen (tegningen) beholdes: ortofot",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 4"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "pb-62",
+   "p": [
+    [
+     166.18,
+     146.24
+    ],
+    [
+     161.1,
+     137.76
+    ],
+    [
+     163.14,
+     136.71
+    ],
+    [
+     163.78,
+     137.43
+    ],
+    [
+     168.66,
+     144.54
+    ]
+   ],
+   "h": 5.93,
+   "r": [
+    164.63,
+    141.32,
+    3.0,
+    9.87,
+    -34.4
+   ],
+   "rf": 0.88,
+   "tk": [
+    [
+     164.63,
+     141.32,
+     3.0,
+     9.87,
+     -34.4
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    238,
+    214,
+    198
+   ],
+   "type": "retail",
+   "cov": 0.94,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.2,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.2,
+   "vegg_kilde": "Street View 2024 (lys beige/sandhvit) = 2019-trykket (dømt): tegningens farge",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (lys beige/sandhvit) = 2019-trykket (dømt): tegningens farge; tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+   "dor_farge": "#2f4a38",
+   "karm_farge": "#b0aa96",
+   "takform_lest": "sal",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [
+    [
+     164.57,
+     138.58,
+     1.35,
+     -0.5659,
+     -0.8245,
+     0.8245,
+     -0.5659,
+     1.78,
+     2.3,
+     0,
+     0,
+     1
+    ],
+    [
+     167.62,
+     143.03,
+     1.61,
+     -0.5659,
+     -0.8245,
+     0.8245,
+     -0.5659,
+     1.5,
+     2.1,
+     0,
+     0,
+     1
+    ],
+    [
+     165.01,
+     139.22,
+     4.44,
+     -0.5659,
+     -0.8245,
+     0.8245,
+     -0.5659,
+     1.54,
+     2.0,
+     0,
+     0,
+     1
+    ],
+    [
+     167.09,
+     142.25,
+     4.53,
+     -0.5659,
+     -0.8245,
+     0.8245,
+     -0.5659,
+     1.4,
+     1.94,
+     0,
+     0,
+     1
+    ]
+   ],
+   "piper": [],
+   "fasade_fra": "bnr-193868096",
+   "tak2": [
+    [
+     [
+      167.42,
+      145.39,
+      1.503
+     ],
+     [
+      162.18,
+      137.21,
+      1.503
+     ],
+     [
+      163.14,
+      136.71,
+      0.424
+     ],
+     [
+      163.78,
+      137.43,
+      0.274
+     ],
+     [
+      168.66,
+      144.54,
+      0.0
+     ]
+    ],
+    [
+     [
+      162.18,
+      137.21,
+      1.503
+     ],
+     [
+      167.42,
+      145.39,
+      1.503
+     ],
+     [
+      166.18,
+      146.24,
+      0.0
+     ],
+     [
+      161.1,
+      137.76,
+      0.297
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      167.42,
+      145.39,
+      1.503
+     ],
+     [
+      168.66,
+      144.54,
+      0.0
+     ]
+    ],
+    [
+     [
+      166.18,
+      146.24,
+      0.0
+     ],
+     [
+      167.42,
+      145.39,
+      1.503
+     ]
+    ],
+    [
+     [
+      168.66,
+      144.54,
+      0.0
+     ],
+     [
+      163.78,
+      137.43,
+      0.274
+     ]
+    ],
+    [
+     [
+      163.78,
+      137.43,
+      0.274
+     ],
+     [
+      163.14,
+      136.71,
+      0.424
+     ]
+    ],
+    [
+     [
+      163.14,
+      136.71,
+      0.424
+     ],
+     [
+      162.18,
+      137.21,
+      1.503
+     ]
+    ],
+    [
+     [
+      162.18,
+      137.21,
+      1.503
+     ],
+     [
+      161.1,
+      137.76,
+      0.297
+     ]
+    ],
+    [
+     [
+      161.1,
+      137.76,
+      0.297
+     ],
+     [
+      166.18,
+      146.24,
+      0.0
+     ]
+    ]
+   ],
+   "sk": null,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "3": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [
+      1,
+      2
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "fasade_rett": [
+    2
+   ]
+  }
+ }
+}

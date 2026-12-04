@@ -1,0 +1,30 @@
+{
+ "om": "Fargene Vegar retter med (verktoy/rett.py). Ett ord per materiale; tallene er det kartet tegner, ikke en foto-piksel. Juster tallet her, så følger alle hus med samme ord. materiale styrer teksturen (tegl, panel, puss).",
+ "vegg": {
+  "rød tegl":        {"rgb": [146, 70, 54],   "materiale": "tegl"},
+  "mørk rød tegl":   {"rgb": [118, 56, 46],   "materiale": "tegl"},
+  "gul tegl":        {"rgb": [214, 178, 118], "materiale": "tegl"},
+  "hvit puss":       {"rgb": [238, 234, 224], "materiale": "puss"},
+  "gul puss":        {"rgb": [232, 198, 120], "materiale": "puss"},
+  "okergul puss":    {"rgb": [222, 172, 92],  "materiale": "puss"},
+  "rosa puss":       {"rgb": [228, 180, 160], "materiale": "puss"},
+  "grå puss":        {"rgb": [178, 174, 166], "materiale": "puss"},
+  "hvitt panel":     {"rgb": [242, 240, 234], "materiale": "panel"},
+  "gult panel":      {"rgb": [232, 200, 118], "materiale": "panel"},
+  "okergult panel":  {"rgb": [218, 170, 96],  "materiale": "panel"},
+  "rødt panel":      {"rgb": [150, 54, 42],   "materiale": "panel"},
+  "grått panel":     {"rgb": [170, 170, 164], "materiale": "panel"},
+  "grønt panel":     {"rgb": [120, 140, 108], "materiale": "panel"},
+  "naturstein":      {"rgb": [150, 146, 140], "materiale": "puss"}
+ },
+ "tak": {
+  "rød tegl":        {"rgb": [176, 90, 66]},
+  "brun tegl":       {"rgb": [130, 84, 66]},
+  "svart tegl":      {"rgb": [62, 62, 64]},
+  "skifer":          {"rgb": [84, 88, 94]},
+  "blikk":           {"rgb": [120, 124, 128]},
+  "rødt blikk":      {"rgb": [140, 60, 48]},
+  "papp":            {"rgb": [70, 70, 72]},
+  "kobber":          {"rgb": [96, 150, 128]}
+ }
+}

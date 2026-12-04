@@ -1,0 +1,395 @@
+{
+ "id": "pb-29",
+ "navn": "svartbeiset bod med tegltak nord for Krutthuset (Kruttårnet/Isegran-siden av vollen, ved parkeringen)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1766 (HUS 20): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "mot V, aug. 2010, 38°, 28 m fra parkeringen: rutenettet står på plenen 1 m nord for Krutthusets nordhjørne, og bak det ses åpen plen og trærne. Boden fantes ikke i aug. 2010 (alle tre panoramaene innen 45 m er fra aug. 2010)",
+   "pano": "AOQ8Fy9NXgcGzbYU0cDEcw",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste (38° fra normalen, 28,2 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "nov. 2020, 10°, 77 m fra Smedjegata 91: rutenettet er noen få piksler bak et tak og et gjerde; ingenting kan leses",
+   "pano": "NrRnHhiZMg_ZFdPyuGT9lw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (10° fra normalen, 76,8 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt i Street View: boden er bygd etter aug. 2010, og det finnes ingen nyere panorama innen 45 m (sv_tid + sv_lager). Lest i skråfoto 2 og 10.05.2024 (Blom/Terratec, fire retninger) og ortofoto 2024",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.32 m, p90 2.64 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (~/Library/CloudStorage/Dropbox-PageBlack/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom indeksen (986 filer, 147 foto fra Gamlebyen 2010–2015, ingen med GPS) og åpnet de som kunne vise huset ut fra sted: 0 bilder viser boden (bygd etter aug. 2010). Indeksen har ingen foto fra parkeringen ved Krutthuset; flyfotoene 0311/0553/0958 åpnet (2012, for små)",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  },
+  {
+   "kilde": "Vegars kvartaltegninger (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif, 2015), lesing i kilder/arkiv/pb-29/dropbox-tegning.json",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "svart_ISOgmlbyen: ikke tegnet. ISO-kartet med global H_F5_core: bare trekroner der omrisset faller; Krutthuset-paviljongen ses nede til venstre. Boden er bygd etter 2010 og kan være nyere enn tegningen (2015)",
+   "utsnitt": "hus27-verktoy/syn/C-iso-pb-29.jpg",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   52,
+   50,
+   48
+  ],
+  "vegg_merknad": "svartbeiset/mørk trevegg: skråfoto N 02.05.2024, sørgavlen 69/77/83 og vestveggen (skråfoto E) 46/56/66 i dis og skygge; disen løfter og blåner alt i skråfotoet",
+  "listverk": [
+   52,
+   50,
+   48
+  ],
+  "listverk_merknad": "ingen lyse lister eller vindskier ses i skråfotoet; satt lik veggen",
+  "tak": [
+   196,
+   92,
+   72
+  ],
+  "tak_merknad": "rød tegl: skråfoto N og E 2024 (165/139/120 i dis) og ortofoto 2024; registerarkets/modellens farge står",
+  "takfot": 2.3,
+  "takfot_merknad": "modellens, ikke lest. DOM − DTM p50 2,32, p90 2,64 over omrisset (4 piksler, lav sikkerhet) tilsier lavere takfot"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto N og E 02.05.2024 (foto)",
+  "listverk": "skråfoto (ingen lyse lister sett)",
+  "tak": "skråfoto 2024 og ortofoto 2024",
+  "takfot": "modellens, ikke lest",
+  "takform": "sal",
+  "takform_merknad": "skråfoto N og E 2024; gavlene mot nord og sør",
+  "vinduer_dorer": "usett: ingen vegg er sett vinkelrett i noe panorama (bygd etter aug. 2010); skråfoto N viser en hvit rund plate i sørgavlen, ikke målt; ikke i tegningene",
+  "mone": "ikke lest: DOM − DTM 2,2–2,4 over 13 piksler (B_domkart), mønet kan ikke skilles fra takfoten i 1 m-ruter; modellens tak tegnes"
+ },
+ "ukjent": [
+  "vinduer og dører: ingen vegg er sett vinkelrett; en hvit rund/oval plate eller skive sitter i sørgavlen (skråfoto N), og noe lyst nederst på samme gavl kan være en dør",
+  "takfot og møne (DOM har 4 piksler)",
+  "byggeår: etter aug. 2010 (ikke i Street View da)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser boden; Vegars ISO-kart (2015): ikke tegnet (trekroner)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "boden er bygd etter aug. 2010",
+   "hvorfor": "Street View aug. 2010 (AOQ8Fy9NXgcGzbYU0cDEcw) viser åpen plen der omrisset står; skråfoto og ortofoto 2024 viser boden"
+  },
+  {
+   "hva": "et svart plankegjerde går fra østveggen mot øst (skråfoto N 2024)",
+   "hvorfor": "gjerdet er ikke et eget felt i arket"
+  },
+  {
+   "hva": "identitet: pb-29 er boden i omrisset (ortofoto 2024: rød takflate i omrisset, Krutthuset bnr-193869556 1 m sør)",
+   "hvorfor": "ingen matrikkel eller SEFRAK; omrisset tar ikke med nabobygg"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "sal",
+   "kilde": "skråfoto N og E 02.05.2024 (Fredrikstad kommune, Blom/Terratec)",
+   "dato": "2024-05-02",
+   "merknad": "mønet nord–sør, gavler mot nord og sør (sørgavlen mot Krutthuset), rød tegl"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-29/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "13 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "V",
+   "lengde": 5.9,
+   "beste": {
+    "pano": "NrRnHhiZMg_ZFdPyuGT9lw",
+    "dato": "11.2020",
+    "vinkel": 10,
+    "avstand": 76.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 3.3,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 2,
+   "vender": "Ø",
+   "lengde": 5.9,
+   "beste": null,
+   "stopper": "ingen pano"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193869556 (Krutthuset, 2.6 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-29",
+   "p": [
+    [
+     249.18,
+     138.9
+    ],
+    [
+     250.09,
+     144.78
+    ],
+    [
+     253.41,
+     144.68
+    ],
+    [
+     252.5,
+     138.81
+    ]
+   ],
+   "ph": [],
+   "h": 2.3,
+   "r": [
+    251.29,
+    141.79,
+    6.36,
+    3.29,
+    81.2
+   ],
+   "rf": 0.94,
+   "tk": [
+    [
+     251.29,
+     141.79,
+     6.36,
+     3.29,
+     81.2
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    218,
+    165,
+    125
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      251.62,
+      144.73,
+      1.787
+     ],
+     [
+      250.97,
+      138.85,
+      1.787
+     ],
+     [
+      252.5,
+      138.81,
+      0.265
+     ],
+     [
+      253.41,
+      144.68,
+      0.0
+     ]
+    ],
+    [
+     [
+      250.97,
+      138.85,
+      1.787
+     ],
+     [
+      251.62,
+      144.73,
+      1.787
+     ],
+     [
+      250.09,
+      144.78,
+      0.264
+     ],
+     [
+      249.18,
+      138.9,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      249.18,
+      138.9,
+      0.0
+     ],
+     [
+      250.09,
+      144.78,
+      0.264
+     ]
+    ],
+    [
+     [
+      251.62,
+      144.73,
+      1.788
+     ],
+     [
+      253.41,
+      144.68,
+      0.0
+     ]
+    ],
+    [
+     [
+      250.09,
+      144.78,
+      0.264
+     ],
+     [
+      251.62,
+      144.73,
+      1.788
+     ]
+    ],
+    [
+     [
+      253.41,
+      144.68,
+      0.0
+     ],
+     [
+      252.5,
+      138.81,
+      0.265
+     ]
+    ],
+    [
+     [
+      252.5,
+      138.81,
+      0.265
+     ],
+     [
+      250.97,
+      138.85,
+      1.788
+     ]
+    ],
+    [
+     [
+      250.97,
+      138.85,
+      1.788
+     ],
+     [
+      249.18,
+      138.9,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193869556 (Krutthuset, 2.6 m unna); tak: ortofoto 2024 (rød tegl)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 252: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193869556 (Krutthuset, 2.6 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193869556 (Krutthuset, 2.6 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

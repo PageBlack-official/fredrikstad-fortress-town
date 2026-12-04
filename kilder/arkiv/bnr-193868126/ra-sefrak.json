@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.954636579611563,59.204416133096665,10.955641332188453,59.2049351534566",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": null,
+    "bredde": 600,
+    "bygningsendring": null,
+    "bygningsnummer": 193868126,
+    "bygningstype": "111",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "33",
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "243",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "15",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1040,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 89",
+    "opprinneligSosialtMiljø": null,
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-243",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "174",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "15"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-243",
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 89",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "etasjetall": "2",
+    "lengde_m": 10.4,
+    "bredde_m": 6.0,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "15",
+     "betyr": "Lafteverk"
+    },
+    "fasade": {
+     "kode": "33",
+     "betyr": "Horisontalt trepanel med høvlet kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "174",
+     "betyr": "Mellom årene 1775-1799"
+    },
+    "kjeller": {
+     "kode": "15",
+     "betyr": "Støpt golv direkte på grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "111"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 4.0,
+   "sefrakId": "0106-1105-244",
+   "objektnavn": "UTHUS, SMEDJEGT. 89",
+   "bygningsnummer": 193972314
+  },
+  {
+   "avstand_m": 7.3,
+   "sefrakId": "0106-1105-247",
+   "objektnavn": "UTHUS I, KIRKEGT. 32A",
+   "bygningsnummer": 193972322
+  },
+  {
+   "avstand_m": 9.5,
+   "sefrakId": "0106-1105-245",
+   "objektnavn": "HOVEDBYGNING, KIRKEGT. 32A",
+   "bygningsnummer": 193868134
+  },
+  {
+   "avstand_m": 19.4,
+   "sefrakId": "0106-1105-238",
+   "objektnavn": "SIDEBYGNING, SMEDJEGT. 86",
+   "bygningsnummer": 193867359
+  },
+  {
+   "avstand_m": 19.4,
+   "sefrakId": "0106-1105-236",
+   "objektnavn": "HOVEDBYGNING, SMEDJEGT. 86",
+   "bygningsnummer": 193867359
+  }
+ ]
+}

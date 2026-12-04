@@ -1,0 +1,437 @@
+{
+ "id": "bnr-16300365",
+ "navn": "Garasje ved Cicignongata 5",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1752 (HUS 12): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3b, v3c, v2, v2b, v2c, v2k, v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "gavlen mot Ø (Cicignongata), mai 2024, 11°, 7,5 m: hvit garasje med saltak og gavlgesims, laksrød leddport; lest og målt",
+   "pano": "iJUYkpm655_G9XJgkwYy9A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (11° fra normalen, 7,5 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, sep. 2022, 6°, 6,5 m: samme; bil foran nederst",
+   "pano": "QWpcHA0w4cwwV9DDjO2B2A",
+   "dato": "sep. 2022",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 6,5 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, nov. 2020, 35°: samme, bak biler",
+   "pano": "m_4D7TLEsM3f0cAYHjjNAw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (35° fra normalen, 8,7 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "siden mot N, mai 2024, 34°, 20 m: bak plankegjerdet mot hagen med bassenget; bare taket ses",
+   "pano": "E2jzpwTGtZS_ZQYG2YejyA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (34° fra normalen, 19,9 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "samme, sep. 2022: samme",
+   "pano": "1fyr6npV_qovhIQVuD7fVA",
+   "dato": "sep. 2022",
+   "valgt_av": "mest vinkelrett, alle år (36° fra normalen, 17,0 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme, nov. 2020: samme",
+   "pano": "p7Y3rJJudkH8K4jaDSW8XQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (40° fra normalen, 16,7 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "samme fra Cicignongata 7, sep. 2023 (kalkylen): langt unna bak gjerdet",
+   "pano": "IW_oj2xOyOzJlSYon9UU7Q",
+   "dato": "sep. 2023",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (16° fra normalen, 35,9 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "siden mot V fra Ridehusgata 8, sep. 2023 (kalkylen): bak plankevegg, ikke synlig",
+   "pano": "emG_uBD5eSldL4MJ_OrsQA",
+   "dato": "sep. 2023",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (3° fra normalen, 59,6 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, jul. 2017: samme",
+   "pano": "Jt9i-7Dt7CRAhiEBDfL6bQ",
+   "dato": "juli 2017",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (3° fra normalen, 58,6 m)"
+  }
+ ],
+ "maalt_mot": "v3: bakken ved porten (z 0,25 over kameraets bakke, trukket fra), takfoten (gesimsen) 2,36 og mønet 3,46 over foten. Gavlen er 3,3 m bred i bildet mot omrissets 3,7 (omrisset tar trolig med takutstikket).",
+ "dokumentasjon": [],
+ "hus": {
+  "vegg": [
+   248,
+   246,
+   242
+  ],
+  "vegg_merknad": "hvitmalt (v3 mai 2024 i sol: [254,251,251])",
+  "listverk": [
+   248,
+   246,
+   242
+  ],
+  "listverk_merknad": "hvite gesimser og vindskier med tannsnitt",
+  "tak": [
+   176,
+   122,
+   103
+  ],
+  "tak_merknad": "rød tegl (ortofoto 2024, [176,122,103]); kanten ses i v3",
+  "takfot": 2.36,
+  "takfot_merknad": "målt i v3",
+  "mone": 3.46,
+  "mone_merknad": "målt i v3 (DOM har ikke huset)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl",
+   "vender": "Ø, mot Cicignongata",
+   "venstre": [
+    -414.29,
+    372.75
+   ],
+   "hoyre": [
+    -413.65,
+    376.36
+   ],
+   "bilde": "v3",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 1.68,
+     "z": 0.03,
+     "b": 2.26,
+     "h": 1.99,
+     "farge": [
+      205,
+      120,
+      100
+     ],
+     "merknad": "laksrød leddport med fyllinger (i sol [233,146,125])"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024",
+  "listverk": "Street View v3",
+  "tak": "ortofoto 2024",
+  "takfot": "Street View v3, målt",
+  "mone": "Street View v3, målt",
+  "takform": "saltak med gavl mot gata (v3, v3b)",
+  "vinduer_dorer": "Street View v3 mai 2024",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (19 piksler). Dokumentet: sal (Street View v3 mai 2024 og v3b sep. 2022: gavl mot Cicignongata)"
+ },
+ "ukjent": [
+  "sidene mot N og V: bak plankegjerde og plankevegg i alle panoramaer som er prøvd (2017–2024)",
+  "gavlen mot V: ingen panorama"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gesimsen med tannsnitt i gavlen",
+   "hvorfor": "arket har ikke felt for det (sett i bildet, ikke tegnet)"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (19 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "Street View v3 mai 2024 og v3b sep. 2022: gavl mot Cicignongata",
+   "dato": "2024"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-16300365/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "19 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "V",
+   "lengde": 3.7,
+   "beste": {
+    "pano": "emG_uBD5eSldL4MJ_OrsQA",
+    "dato": "09.2023",
+    "vinkel": 3,
+    "avstand": 59.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "N",
+   "lengde": 7.4,
+   "beste": {
+    "pano": "IW_oj2xOyOzJlSYon9UU7Q",
+    "dato": "09.2023",
+    "vinkel": 16,
+    "avstand": 35.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "Ø",
+   "lengde": 3.7,
+   "beste": {
+    "pano": "QWpcHA0w4cwwV9DDjO2B2A",
+    "dato": "09.2022",
+    "vinkel": 6,
+    "avstand": 6.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "omriss",
+   "tak",
+   "takform",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "hoyde": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "takform": {
+    "klasse": "ukjent",
+    "kilde": "grunndata"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-13415889 (house, 7.7 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-16300365",
+   "p": [
+    [
+     -414.29,
+     372.75
+    ],
+    [
+     -421.62,
+     374.04
+    ],
+    [
+     -420.98,
+     377.66
+    ],
+    [
+     -413.65,
+     376.36
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    -417.63,
+    375.2,
+    7.44,
+    3.67,
+    -10.0
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     -417.04,
+     375.52,
+     8.5,
+     4.5,
+     -10.0
+    ]
+   ],
+   "tak": null,
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 0,
+   "tak2": [
+    [
+     [
+      -414.29,
+      372.75,
+      0.0
+     ],
+     [
+      -421.62,
+      374.04,
+      0.0
+     ],
+     [
+      -421.3,
+      375.85,
+      1.836
+     ],
+     [
+      -413.97,
+      374.55,
+      1.836
+     ]
+    ],
+    [
+     [
+      -420.98,
+      377.66,
+      0.0
+     ],
+     [
+      -413.65,
+      376.36,
+      0.0
+     ],
+     [
+      -413.97,
+      374.55,
+      1.836
+     ],
+     [
+      -421.3,
+      375.85,
+      1.836
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -413.65,
+      376.36,
+      0.0
+     ],
+     [
+      -413.97,
+      374.55,
+      1.836
+     ]
+    ],
+    [
+     [
+      -413.97,
+      374.55,
+      1.836
+     ],
+     [
+      -414.29,
+      372.75,
+      0.0
+     ]
+    ],
+    [
+     [
+      -421.62,
+      374.04,
+      0.0
+     ],
+     [
+      -421.3,
+      375.85,
+      1.836
+     ]
+    ],
+    [
+     [
+      -421.3,
+      375.85,
+      1.836
+     ],
+     [
+      -420.98,
+      377.66,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 16300365,
+     "uuid": "b2161db2-cfe6-5814-bc7f-41fc30cd4f4a",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17385965"
+     ]
+    }
+   ],
+   "veggs": null,
+   "vegg_kilde": "nabohuset bnr-13415889 (house, 7.7 m unna)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: nabohuset bnr-13415889 (house, 7.7 m unna); tak: som før",
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-13415889 (house, 7.7 m unna))"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "19 piksler",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

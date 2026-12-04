@@ -1,0 +1,377 @@
+{
+ "id": "pb-26",
+ "navn": "Lavt skur/tilbygg i bakgården mellom Majorens Kro & Stue (bnr-193868622) og bnr-193972543, mørkt lavt tak, i skygge hele dagen",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1781 (HUS 22): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene , mål med verktoy/husark_maal.py)",
+ "kilder": [],
+ "maalt_mot": "Ingen fasade målt. Høyder fra DOM − DTM i 1 m-ruter over omrisset (B_domkart.py): 2,2–2,6 m over hele omrisset uten noe tydelig fall eller møne (bare 6 piksler i hoyder.json, p50 2,46, p90 2,55).",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.46 m, p90 2.55 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.1 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 6 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal9 (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal9.tif (vektor: Kvartal9.ai), Vegars kvartaltegning, filtid/EXIF 24.06.2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "usikkert om det er tegnet i tegningen (sikkerhet ikke oppgitt). identitet: lav: ved omrisset står et høyt volum (vegg ca. 6 m i tegningen), for høyt for et skur på 2,3 m. Kan være fliken til bnr-193972543",
+   "utsnitt": "hus27-verktoy/syn/f3-o9.jpg, syn/f3-c9C.jpg, syn/f3-c9L.jpg, syn/f3-c9B.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   233,
+   230,
+   222
+  ],
+  "vegg_merknad": "modellens, ikke lest: alle veggene står i skygge mellom de høye nabohusene i skråfotoene (lys grå 64–86 rått med blåstikk i E og S), fargen kan ikke skilles fra hvit eller lys grå. Modellen har nabohusets farge (bnr-193868622)",
+  "tak": [
+   70,
+   70,
+   72
+  ],
+  "tak_merknad": "mørk grå/svart tekking: skråfoto E 2024 69/81/90 og S 65/74/81 i skygge (blåstikk), ortofoto 2024 svart/antrasitt. Modellens 70/70/72 stemmer og er beholdt",
+  "listverk": [
+   233,
+   230,
+   222
+  ],
+  "listverk_merknad": "modellens, ikke lest",
+  "takfot": 2.2,
+  "takfot_merknad": "DOM − DTM 2,2–2,4 langs kantene (minus ca. 0,2 for kanten); ±0,3",
+  "mone": 2.6,
+  "mone_merknad": "DOM − DTM høyeste rute 2,6 (p90 2,55)"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "modellens, ikke lest",
+  "tak": "skråfoto E og S 2024 + ortofoto 2024",
+  "listverk": "modellens, ikke lest",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM"
+ },
+ "ukjent": [
+  "takform (flatt, lavt pult eller lavt sal)",
+  "veggfarge og listverk (i skygge i alle skråfoto)",
+  "alle fasadeelementer: ingen vegg ses fra noe panorama (alle_vegger.py og los.py: ingen panorama med sikt, heller ikke løs)",
+  "hva bygget er (ingen matrikkelpost, ingen SEFRAK, ingen tegning)",
+  "takform: usikkert hvilket tegnet volum dette er; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "vegger: ikke sikkert tegnet; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning Kvartal9: usikker identitet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "identitet: pb-26 har ingen matrikkelpost og ingen SEFRAK- eller tegningskilde. Skråfoto og ortofoto viser et lavt tak med mørk tekking i omrisset, inntil vestveggen til Majorens Kro (bnr-193868622). Nord for det står paviljongtelt med hvite flekker over serveringen (ikke bygg)",
+   "hvorfor": "det er et bygg, men hva slags (skur, tilbygg til kroa, bod) er ukjent"
+  },
+  {
+   "hva": "takformen tegnes som modellens sal skalert til mønet 2,6, men kan være flatt eller pult",
+   "hvorfor": "ikke avgjort, se takform_merknad"
+  }
+ ],
+ "usett": true,
+ "takform_merknad": "Ukjent. DOM er nesten flat (2,2–2,6) uten møne; skråfoto E kan vise et lavt fall mot vest, men flaten ligger i skygge og kan ikke skilles fra flatt tak eller lavt pulttak. Modellen har sal; ingen takform er ført inn.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "usett, tegnes etter nabohus",
+ "arkiv": "kilder/arkiv/pb-26/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "14 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "SV",
+   "lengde": 6.2,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 2,
+   "vender": "NØ",
+   "lengde": 6.3,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193868622 (Majorens Kro & Stue, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-26",
+   "p": [
+    [
+     127.1,
+     33.94
+    ],
+    [
+     125.17,
+     35.22
+    ],
+    [
+     121.91,
+     37.41
+    ],
+    [
+     123.23,
+     40.57
+    ],
+    [
+     128.55,
+     37.22
+    ]
+   ],
+   "ph": [],
+   "h": 2.32,
+   "r": [
+    125.17,
+    37.25,
+    6.81,
+    3.55,
+    -32.2
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     125.17,
+     37.25,
+     6.81,
+     3.55,
+     -32.2
+    ]
+   ],
+   "tak": [
+    70,
+    70,
+    72
+   ],
+   "vegg": [
+    233,
+    230,
+    222
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      127.88,
+      35.71,
+      1.93
+     ],
+     [
+      122.48,
+      38.78,
+      1.93
+     ],
+     [
+      121.91,
+      37.41,
+      0.459
+     ],
+     [
+      125.17,
+      35.22,
+      0.162
+     ],
+     [
+      127.1,
+      33.94,
+      0.0
+     ]
+    ],
+    [
+     [
+      122.48,
+      38.78,
+      1.93
+     ],
+     [
+      127.88,
+      35.71,
+      1.93
+     ],
+     [
+      128.55,
+      37.22,
+      0.291
+     ],
+     [
+      123.23,
+      40.57,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      127.1,
+      33.94,
+      0.0
+     ],
+     [
+      125.17,
+      35.22,
+      0.162
+     ]
+    ],
+    [
+     [
+      125.17,
+      35.22,
+      0.162
+     ],
+     [
+      121.91,
+      37.41,
+      0.459
+     ]
+    ],
+    [
+     [
+      121.91,
+      37.41,
+      0.459
+     ],
+     [
+      122.48,
+      38.78,
+      1.93
+     ]
+    ],
+    [
+     [
+      122.48,
+      38.78,
+      1.93
+     ],
+     [
+      123.23,
+      40.57,
+      0.0
+     ]
+    ],
+    [
+     [
+      123.23,
+      40.57,
+      0.0
+     ],
+     [
+      128.55,
+      37.22,
+      0.291
+     ]
+    ],
+    [
+     [
+      127.88,
+      35.71,
+      1.93
+     ],
+     [
+      127.1,
+      33.94,
+      0.0
+     ]
+    ],
+    [
+     [
+      128.55,
+      37.22,
+      0.291
+     ],
+     [
+      127.88,
+      35.71,
+      1.93
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193868622 (Majorens Kro & Stue, 0.0 m unna); tak: ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 225: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "tak_kilde": "ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193868622 (Majorens Kro & Stue, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193868622 (Majorens Kro & Stue, 0.0 m unna))"
+   ]
+  }
+ },
+ "felt": {}
+}

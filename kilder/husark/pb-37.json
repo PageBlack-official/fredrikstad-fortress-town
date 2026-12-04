@@ -1,0 +1,414 @@
+{
+ "id": "pb-37",
+ "navn": "Bod/leskur ved Gamlebyen brygge (Strandpromenaden), nordligste av bodene i forstøtningsmuren under vollen",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1q1, v1q2, v3, v3c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1q1",
+   "fasade": "brygga, aug. 2010, 67°, 28,9 m: rekka av leskur med plankepulttak langs muren; skrått, rutenettet treffer ikke",
+   "pano": "_LXKUPOAiI59YB3MMUF8sQ",
+   "dato": "aug. 2010",
+   "valgt_av": "ekstra standpunkt (løp C: brygga/nabogate, sv_tid.json) (67° fra normalen, 28,9 m)"
+  },
+  {
+   "del": "v1q2",
+   "fasade": "brygga, aug. 2010, 71°: samme rekke",
+   "pano": "N-Esk0zVmXj-TztRaSu6Nw",
+   "dato": "aug. 2010",
+   "valgt_av": "ekstra standpunkt (løp C: brygga/nabogate, sv_tid.json) (71° fra normalen, 32,6 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "Toldbodgaten, mai 2024: bare gressvollen og trærne",
+   "pano": "7XeejT-h2vn-QkG3IfrMpw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (8° fra normalen, 28,7 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "Toldbodgaten, apr. 2010 (løv av): bare gressvollen",
+   "pano": "qN2L5urbddJfR_3ZIN7Urg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (7° fra normalen, 30,6 m)"
+  }
+ ],
+ "maalt_mot": "ikke målt i bildet: brygga-panoramaene (aug. 2010 og nov. 2020) står 12–33 m unna, og rutenettet treffer ikke boden (Googles posisjon på brygga ligger flere meter feil; rutenettet lander på steinmuren eller oppe på taket). Lengden er omrisset; høyden anslått fra personer og oppslagstavla i bildet.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 0.15 m, p90 0.59 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt -0.6 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 6 piksler; krympet bare 0.5 m; 100 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   68,
+   56,
+   46
+  ],
+  "vegg_merknad": "mørkbeiset/brun plank og stolper (v2q1/v0q1 aug. 2010: stolper 50/46/47, bakvegg 58/50/41 i skygge under taket; nov. 2020: brun plankebod). Endene er pilarer av naturstein i forstøtningsmuren under vollen",
+  "tak": [
+   105,
+   102,
+   92
+  ],
+  "tak_merknad": "gråværet plank (aug. 2010 93/90/79 og 87/83/60 i skygge; skråfoto 02.05.2024: grå, ser ut som plank/papp)",
+  "listverk": [
+   58,
+   50,
+   41
+  ],
+  "listverk_merknad": "samme mørke beis som stolpene",
+  "takfot": 2.2,
+  "takfot_merknad": "frontkanten mot brygga; modellens 2,2, og bildet (sittende og stående personer under taket, v2q1/v0q1) sier ca. 2,2–2,5. DOM − DTM leser 0,6–0,8 (DTM følger vollen, bare 4–9 piksler) og er ikke brukt",
+  "mone": 2.7,
+  "mone_merknad": "bakkanten mot steinmuren; anslått fra takets fall i v0q1/v2q1 (ca. 0,5 over 2,3 m dybde), ikke målt",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     62.27,
+     264.08
+    ],
+    "b": [
+     58.78,
+     258.16
+    ]
+   },
+   "merknad": "faller ut mot brygga (NV), høy side mot forstøtningsmuren"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "front mot brygga",
+   "vender": "NV, mot brygga",
+   "venstre": [
+    60.96,
+    265.47
+   ],
+   "hoyre": [
+    56.83,
+    258.95
+   ],
+   "bilde": "v1q1",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1q1 (aug. 2010) og v2q2 nov. 2020",
+  "tak": "Street View aug. 2010 og skråfoto 02.05.2024",
+  "listverk": "Street View v1q1",
+  "takfot": "modellens 2,2, bekreftet grovt i bildet (personer), ikke målt",
+  "mone": "anslått fra bildet, ikke målt",
+  "takform": "pult",
+  "vinduer_dorer": "ingen vinduer eller dører i fronten (v1q1 aug. 2010: åpen leskur-front / plankevegg med oppslag; nov. 2020: lukket plankefront)"
+ },
+ "ukjent": [
+  "målene på fronten (åpningen, plankeveggen): ingen panorama der rutenettet treffer boden",
+  "endeveggene og bakveggen: står inntil natursteinspilarene og forstøtningsmuren, ikke egne fasader"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "åpent leskur / bod på stolper (pb-37 er ikke et hus)",
+   "hvorfor": "kartet tegner en lukket kasse; åpen front og plankestolper har ingen form i husarket ennå"
+  },
+  {
+   "hva": "natursteinspilarene mellom bodene og forstøtningsmuren under vollen",
+   "hvorfor": "ikke del av omrisset; muren er ikke et hus"
+  },
+  {
+   "hva": "nyeste panorama på brygga er nov. 2020; 2024-bildene fra landsiden (v0/v2/v3) ser bare vollen",
+   "hvorfor": "fasaden mot brygga er usett etter 2020"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "Street View v1q1 og skråfoto 2024 (Blom, retning Ø og S)",
+   "dato": "aug. 2010 / 02.05.2024"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-37/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "6 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NV",
+   "lengde": 7.7,
+   "beste": {
+    "pano": "CIHM0ogKEICAgIDU0cyaAQ",
+    "dato": "08.2019",
+    "vinkel": 57,
+    "avstand": 29.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SØ",
+   "lengde": 6.9,
+   "beste": null,
+   "stopper": "voll"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset pb-27 (yes, 2.4 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-37",
+   "p": [
+    [
+     58.78,
+     258.16
+    ],
+    [
+     56.83,
+     258.95
+    ],
+    [
+     60.96,
+     265.47
+    ],
+    [
+     62.27,
+     264.08
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    59.77,
+    261.66,
+    7.72,
+    2.07,
+    57.7
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     59.77,
+     261.66,
+     7.72,
+     2.07,
+     57.7
+    ]
+   ],
+   "tak": [
+    70,
+    70,
+    72
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      61.64,
+      264.74,
+      1.037
+     ],
+     [
+      57.8,
+      258.56,
+      1.037
+     ],
+     [
+      58.78,
+      258.16,
+      0.0
+     ],
+     [
+      62.27,
+      264.08,
+      0.154
+     ]
+    ],
+    [
+     [
+      57.8,
+      258.56,
+      1.037
+     ],
+     [
+      61.64,
+      264.74,
+      1.037
+     ],
+     [
+      60.96,
+      265.47,
+      0.073
+     ],
+     [
+      56.83,
+      258.95,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      58.78,
+      258.16,
+      0.0
+     ],
+     [
+      57.8,
+      258.56,
+      1.037
+     ]
+    ],
+    [
+     [
+      57.81,
+      258.55,
+      1.037
+     ],
+     [
+      56.83,
+      258.95,
+      0.0
+     ]
+    ],
+    [
+     [
+      56.83,
+      258.95,
+      0.0
+     ],
+     [
+      60.96,
+      265.47,
+      0.073
+     ]
+    ],
+    [
+     [
+      61.64,
+      264.74,
+      1.037
+     ],
+     [
+      62.27,
+      264.08,
+      0.154
+     ]
+    ],
+    [
+     [
+      60.96,
+      265.47,
+      0.073
+     ],
+     [
+      61.64,
+      264.74,
+      1.037
+     ]
+    ],
+    [
+     [
+      62.27,
+      264.08,
+      0.154
+     ],
+     [
+      58.78,
+      258.16,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset pb-27 (yes, 2.4 m unna); tak: ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 237: mangler i modellen)",
+   "bekreftet": true,
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (svart/antrasitt, usikker: falmet/mosegrodd: fotoet skiller ikke tegl fra grått; ingen tegning)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset pb-27 (yes, 2.4 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset pb-27 (yes, 2.4 m unna))",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ }
+}

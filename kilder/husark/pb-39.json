@@ -1,0 +1,359 @@
+{
+ "id": "pb-39",
+ "navn": "pergola med utekjøkken ved bassenget i hagen bak Huitfeldts gate 30 / Heibergs gate 41 (ikke et hus)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio",
+  "dato": "2026-11-25",
+  "gjelder": "PAG-1762 (HUS 16): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": false,
+  "grunn": "PAG-1883: usett, og ikke et hus. Åpen pergola med lekteverk over et utekjøkken ved bassenget (skråfoto 2024). Fra General Ohmes vei 28/32 og Huitfeldts gate 30 (apr./mai 2024) dekker hekken og husene. Kartet tegner en lukket kropp (ikke_uttrykt)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1k",
+   "fasade": "fra Heibergs gate 41, nov. 2020 (kalkylens valg), 35°, 62 m: tett tujahekk og hvitt stakittgjerde; pb-39 står bak hekken og ses ikke",
+   "pano": "oQrSRCzXgTRfHBg_Pl8Zxg",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (35° fra normalen, 62,4 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "fra Huitfeldts gate 30, apr. 2010, 8°, 63 m: hekken og hjørnet av villaen; pb-39 ses ikke",
+   "pano": "znsmbVghRzqxCfpmNsRLSw",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (8° fra normalen, 62,6 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Skråfoto 02.05.2024 og 10.05.2024 (N, Ø, S, V) viser at omrisset er en åpen pergola i mørkt/gråbeiset tre med et lekteverk som tak, langs hekken ved enden av bassenget. DOM1 − DTM1 i omrisset: p50 0,12, p90 0,54 (6 piksler): laseren går gjennom lekteverket, så høyden kan ikke tas fra DOM.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 0.12 m, p90 0.54 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt -0.7 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 6 piksler; krympet bare 0.5 m; 100 % av pikslene under 2 m (gårdsrom, feil omriss eller revet))"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   130,
+   128,
+   120
+  ],
+  "vegg_merknad": "gråbeiset/værbitt tre: skråfoto N i skygge 97/104/104, S og V i sol 164/164/152 og 163/162/155; tolket midt mellom. Pergolaen har ingen vegger, bare stolper",
+  "listverk": [
+   100,
+   100,
+   98
+  ],
+  "listverk_merknad": "samme tre i skygge (skråfoto N), ingen karmer",
+  "tak": [
+   150,
+   148,
+   140
+  ],
+  "tak_merknad": "lekteverk (åpent), grått tre i sol (skråfoto S/V)",
+  "takfot": 2.2,
+  "takfot_merknad": "modellens, ikke lest: DOM kan ikke måle lekteverket; skråfotoet viser en pergola i ca. mannshøyde",
+  "mone": 2.2,
+  "takform": {
+   "form": "flatt"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex N, S, V), tolket",
+  "listverk": "skråfoto 2024 N",
+  "tak": "skråfoto 2024 S/V",
+  "takfot": "modellens, ikke lest",
+  "takform": "flatt",
+  "vinduer_dorer": "ingen (åpen pergola)"
+ },
+ "ukjent": [
+  "høyden (DOM går gjennom lekteverket)",
+  "detaljer i utekjøkkenet under pergolaen"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-39 er en åpen pergola, ikke et lukket hus",
+   "hvorfor": "kartet tegner omrisset som en lukket kropp med vegger; en pergola med stolper og lekteverk finnes ikke som form. Bør vurderes tatt ut eller tegnet som lett konstruksjon (PAG-1738)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "flatt",
+   "kilde": "skråfoto 02.05.2024 N og S: vannrett åpent lekteverk over stolper",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-39/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "9 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "Ø",
+   "lengde": 5.6,
+   "beste": {
+    "pano": "oQrSRCzXgTRfHBg_Pl8Zxg",
+    "dato": "11.2020",
+    "vinkel": 35,
+    "avstand": 62.4,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "første høydegjetning for nytt bygg: kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-13384401 (house, 1.9 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-39",
+   "p": [
+    [
+     273.18,
+     -201.99
+    ],
+    [
+     275.17,
+     -201.31
+    ],
+    [
+     276.99,
+     -206.65
+    ],
+    [
+     274.26,
+     -207.31
+    ]
+   ],
+   "ph": [],
+   "h": 2.2,
+   "r": [
+    274.76,
+    -204.43,
+    5.64,
+    2.79,
+    -71.2
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     274.76,
+     -204.43,
+     5.64,
+     2.79,
+     -71.2
+    ]
+   ],
+   "tak": [
+    150,
+    150,
+    148
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      275.62,
+      -206.98,
+      1.404
+     ],
+     [
+      274.16,
+      -201.66,
+      1.404
+     ],
+     [
+      273.18,
+      -201.99,
+      0.373
+     ],
+     [
+      274.26,
+      -207.31,
+      0.0
+     ]
+    ],
+    [
+     [
+      274.16,
+      -201.66,
+      1.404
+     ],
+     [
+      275.62,
+      -206.98,
+      1.404
+     ],
+     [
+      276.99,
+      -206.65,
+      0.0
+     ],
+     [
+      275.17,
+      -201.31,
+      0.335
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      273.18,
+      -201.99,
+      0.373
+     ],
+     [
+      274.16,
+      -201.66,
+      1.404
+     ]
+    ],
+    [
+     [
+      274.16,
+      -201.66,
+      1.404
+     ],
+     [
+      275.17,
+      -201.31,
+      0.335
+     ]
+    ],
+    [
+     [
+      275.17,
+      -201.31,
+      0.335
+     ],
+     [
+      276.99,
+      -206.65,
+      0.0
+     ]
+    ],
+    [
+     [
+      275.63,
+      -206.98,
+      1.404
+     ],
+     [
+      274.26,
+      -207.31,
+      0.0
+     ]
+    ],
+    [
+     [
+      276.99,
+      -206.65,
+      0.0
+     ],
+     [
+      275.62,
+      -206.98,
+      1.404
+     ]
+    ],
+    [
+     [
+      274.26,
+      -207.31,
+      0.0
+     ],
+     [
+      273.18,
+      -201.99,
+      0.373
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-13384401 (house, 1.9 m unna); tak: ortofoto 2024 (grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 310: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-13384401 (house, 1.9 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-13384401 (house, 1.9 m unna))",
+    "høyde (første høydegjetning for nytt bygg: kommunekart FKB 29.10: m)"
+   ]
+  }
+ }
+}

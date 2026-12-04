@@ -1,0 +1,74 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-175 UTHUS II, TOLDBODGT. 38: 1 1/2 etasje, pulttak, laftet, ingen kledning, 9,6 × 5,6 m, 1825–1849. Huset i bildet er pusset; kledningen stemmer ikke med SEFRAK"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Urbex 2024 (02.05.24), fire retninger, bare lokalt (skraa-C/)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "ikke søkt i denne saken"
+  },
+  {
+   "dor": "Street View 2019+ (PAG-1795, kk4.py)",
+   "hva": "NØ-veggen: okt. 2022 Kqh-0aYLsg8UV2A4CONh0A (27 m, 11°), mai 2024 W0zuvzo1FzUlz0OeC4xuJQ (28,5 m, 5°), aYET62eF4tWbaYD981PE-A (31 m), uiIzf1d-JUzDgKYrHVn6OQ (36 m); hentet vannrett g1a–g1d. g1a og g1b viser fasaden"
+  },
+  {
+   "dor": "skråfoto 2024 (Urbex, fire retninger, 2024-05-02)",
+   "hva": "kamera mot S: hvit N-vegg med dør og vinduer, mørk takflate ca. 4–5 m bak til en lys beslått kant, deretter en lysere takflate (annen kropp)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "B_domkart (1 m): over det meste av omrisset stiger overflaten jevnt fra V (4,5) mot Ø (6,7); ved NØ-fronten topp ca. 6,8"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox (PAG-1795)",
+   "hva": "kilder/arkiv/_dropbox-indeks.json søkt på kirkegat, toldbod, sinding, tamburen, galleri: to treff på «Kirkegata» (julegatebilder 2011, uten GPS). Forsøk på å laste «Julegate Kirkegata foto WSchøffthaler.jpg» fra CloudStorage 23.11 04:02 ga «Operation timed out»; ikke åpnet"
+  },
+  {
+   "dor": "kvartaltegning (PAG-1795)",
+   "hva": "strektegninger/Kvartal4BITMP.tif (Vegar Bakken 2015); HUS 27-utsnittet syn/f5-p-bnr-193971962.jpg (f5_ptover.py, repoets elementpunkter, ca. 2 m rest) viser også 971970; utsnitt hus27-verktoy/syn/f5-p-bnr-193971962.jpg (bare lokalt). Over omrisset viser tegningen bare takflater: en kropp med møne og en lavere takflate ved siden av, som DOM og skråfotoet (to kropper). NØ-veggen mot plassen vender bort fra tegneren og er ikke tegnet."
+  },
+  {
+   "dor": "Vegars bilder i Dropbox, nytt forsøk (PAG-1795, 23.11 04:07)",
+   "hva": "«Julegate Kirkegata foto WSchøffthaler.jpg» (eneste treff på Kirkegata i _dropbox-indeks.json) lest fra ~/Library/CloudStorage/Dropbox-PageBlack med 60 s grense (perl alarm; `timeout` finnes ikke på maskinen): 0 byte etter 60 s. Fila er ikke åpnet. Ingen treff i indeksen på Toldbodgata, Sindinggården eller Tamburen"
+  },
+  {
+   "dor": "Street View rev5",
+   "hva": "Rev5 23.11 (PAG-1798): pano.py 45 m alle år (sv_tid + sv_lager, uten sv_borte); g1b mai 2024 (W0zuvzo1FzUlz0OeC4xuJQ, 28 m, 5°) valgt som ark 1 med modelltreet 63,1/165,6 skjult; c1 okt. 2022 hentet på nytt; SV-endene k3/k4 har 1–3 omriss i siktlinja fra alle standpunkter; DOM − DTM i 1 m-ruter (domkart.py); skråfoto 2024 S og W mot modellen (skraa_mod.py)"
+  }
+ ],
+ "oppdatert": "2026-11-23 (PAG-1795)"
+}

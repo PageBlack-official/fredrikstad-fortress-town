@@ -1,0 +1,142 @@
+{
+ "id": "bnr-193971210",
+ "fasader": [
+  {
+   "vegg": 0,
+   "a": [
+    43.48,
+    162.66
+   ],
+   "b": [
+    46.16,
+    165.91
+   ],
+   "L": 4.21,
+   "bilde": "",
+   "fyll": [
+    [
+     "v4",
+     1
+    ]
+   ],
+   "trygg": true,
+   "elementer": [
+    {
+     "form": "trapp",
+     "type": "stein",
+     "etasje": 0,
+     "u": 0.97,
+     "z": 0.51,
+     "b": 3.9,
+     "h": 0.51,
+     "trinn": 3,
+     "materiale": "stein",
+     "til": "kjeller",
+     "x": 45.54,
+     "y": 165.16,
+     "vinkel": 30
+    }
+   ]
+  },
+  {
+   "vegg": 1,
+   "a": [
+    46.16,
+    165.91
+   ],
+   "b": [
+    50.03,
+    163.83
+   ],
+   "L": 4.39,
+   "bilde": "v4",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "vinkel": 53,
+     "form": "dor",
+     "type": "bue",
+     "etasje": 0,
+     "u": 2.67,
+     "z": 0.0,
+     "b": 1.5,
+     "h": 2.3,
+     "x": 47.68,
+     "y": 165.09
+    },
+    {
+     "vinkel": 54,
+     "form": "vindu",
+     "type": "vanlig",
+     "etasje": 1,
+     "u": 2.2,
+     "z": 5.06,
+     "b": 9.92,
+     "h": 12.1,
+     "x": 48.09,
+     "y": 164.87
+    }
+   ]
+  },
+  {
+   "vegg": 6,
+   "a": [
+    58.94,
+    174.15
+   ],
+   "b": [
+    51.23,
+    158.5
+   ],
+   "L": 17.45,
+   "bilde": "v6",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "vinkel": 30,
+     "form": "port",
+     "type": "vanlig",
+     "etasje": 1,
+     "u": 5.0,
+     "z": 0.81,
+     "b": 3.32,
+     "h": 2.2,
+     "x": 53.44,
+     "y": 162.99
+    }
+   ]
+  }
+ ],
+ "bilder": {
+  "v1": {
+   "bokser": 0,
+   "traff": 0,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  },
+  "v4": {
+   "bokser": 2,
+   "traff": 2,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "v5": {
+   "bokser": 0,
+   "traff": 0,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  },
+  "v6": {
+   "bokser": 1,
+   "traff": 1,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  }
+ }
+}

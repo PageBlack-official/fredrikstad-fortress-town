@@ -1,0 +1,27 @@
+Oppdrag: lag en testkrok i Gamlebyen-kartet som sier hvilket objekt som ligger i et punkt på skjermen, og et lite verktøy som bruker den.
+
+Bakgrunn: tre lyse striper tegnes i en gresskråning, og ingen finner hva som tegner dem. Vi slutter å gjette og spør kartet selv.
+
+Vedlagt: src/00_oppsett.js (scene, cam, map, renderer), src/15_loop.js (testinngangen window.__gate som setter kameraet, og window.__skjerm3), src/16_interaksjon.js (slik kartet allerede skyter en stråle fra et klikk), verktoy/gatekamera.mjs (verktøyet som åpner kartet i Chromium, kaller window.__gate og tar bilde).
+
+Lever ETT Python-skript, oppdrag/22-krok.py, som gjør to ting når det kjøres (det ligger i gemini-test/oppdrag/ og finner ../../gemini-ligner/ fra sin egen plassering). Det skal kunne kjøres flere ganger uten å legge inn noe to ganger.
+
+1. Legger kroken inn i ../../gemini-ligner/src/15_loop.js, rett etter linja der window.__gateHus defineres (sjekk med assert at ankeret finnes nøyaktig én gang; legg kroken mellom to kommentarlinjer «// ---- testkrok __treff (01.12) ----» og «// ---- slutt testkrok ----», og bytt ut det som står mellom dem hvis det finnes fra før):
+   window.__treff = (x, y) => ...  der x, y er CSS-piksler i kartets lerret (samme koordinater som et skjermbilde på 900 x 900).
+   Den skyter en stråle fra kameraet gjennom punktet, på samme måte som klikket i 16_interaksjon.js gjør det (bruk de samme matrisene, så det virker i MapLibre-laget), og treffer ALT i scenen (rekursivt, også objekter som ikke er klikkbare, alle lag).
+   Den returnerer en liste med de inntil 10 nærmeste treffene, nærmest først. For hvert treff: navn (object.name), type, forelder (navnene oppover til scenen), avstand, punkt [x, y, z] i scenen og modell [x, -z] (kartets x og y i meter) og hoyde (y), renderOrder, synlig, materiale {type, navn, farge som hex når den finnes, transparent, opacity, depthTest, depthWrite, vertexColors, har_map, uniforms: navnene}, vertexfarge i treffpunktet når geometrien har fargeattributt (snitt av de tre hjørnene i trekanten som ble truffet, som [r, g, b] 0–255), uv i treffet når den finnes, og userData (bare enkle verdier: tall, tekst, sant/usant).
+   I tillegg window.__lag = () => liste over scenens barn på øverste nivå: navn, type, antall etterkommere, synlig.
+   Kroken skal ikke endre noe i kartet slik brukeren ser det.
+
+2. Skriver verktøyet ../../gemini-ligner/verktoy/treff.mjs (overskrives hver gang). Det er bygd på gatekamera.mjs (samme oppstart, samme pw.mjs, samme miljøvariabler):
+   node verktoy/treff.mjs <index.html> <standpunkter.json> <navn> <x,y> [<x,y> ...]
+   Det åpner kartet, setter kameraet til standpunktet med det navnet (som gatekamera gjør), venter til bildet står stille, kaller window.__treff for hvert punkt og skriver ett JSON-objekt per punkt til stdout: {"punkt": [x, y], "treff": [...]}. Til slutt skriver det {"lag": window.__lag()}.
+
+Skriptet 22-krok.py skriver ut én linje: KROK LAGT INN i 15_loop.js (<n> tegn), treff.mjs skrevet (<n> tegn).
+
+Svar slik: først maks tre korte linjer om hva du gjorde. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/22-krok.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

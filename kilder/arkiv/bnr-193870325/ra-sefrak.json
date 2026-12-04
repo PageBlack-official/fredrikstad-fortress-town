@@ -1,0 +1,116 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.949147736753574,59.20124069638563,10.95034653933049,59.20196221503858",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "kilder/arkiv/_sefrak-kodeliste.json (SOSI produktspesifikasjon 20160503)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": "116956-1",
+    "bredde": 1150,
+    "bygningsendring": null,
+    "bygningsnummer": 193870325,
+    "bygningstype": "641",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 ETITH SAND MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "265",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "11",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 3340,
+    "lokaltNavn": null,
+    "objektnavn": "DET GAMLE SLAVERI, W. COUCHERONSV. 104",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-265",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "172",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "21"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-265",
+    "objektnavn": "DET GAMLE SLAVERI, W. COUCHERONSV. 104",
+    "feltregistrert": "SARPSBORG 20-12-1995 ETITH SAND MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 33.4,
+    "bredde_m": 11.5,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "21",
+     "betyr": "Mur av naturstein fuget eller tørr"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "172",
+     "betyr": "Mellom årene 1725-1749"
+    },
+    "kjeller": {
+     "kode": "11",
+     "betyr": "Grunnen oppfylt. Jordgulv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "641"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 9.0,
+   "sefrakId": "0106-1105-268",
+   "objektnavn": "OFFISERSVAKTEN",
+   "bygningsnummer": 193870309
+  },
+  {
+   "avstand_m": 14.5,
+   "sefrakId": "0106-1105-267",
+   "objektnavn": "SPRØYTEHUSET, WILLWN COUCHERONSV. 106",
+   "bygningsnummer": 193870317
+  },
+  {
+   "avstand_m": 14.5,
+   "sefrakId": "0106-1105-266",
+   "objektnavn": "DET GRUNNMUREDE PROVOANT-HUS, WILLEM COUCHER ONSV. 106",
+   "bygningsnummer": 193870317
+  },
+  {
+   "avstand_m": 22.4,
+   "sefrakId": "0106-1105-270",
+   "objektnavn": "BAKERIBYGNINGEN",
+   "bygningsnummer": 193870295
+  }
+ ]
+}

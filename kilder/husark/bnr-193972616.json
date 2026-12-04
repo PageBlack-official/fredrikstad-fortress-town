@@ -1,0 +1,412 @@
+{
+ "id": "bnr-193972616",
+ "navn": "lavt uthus med brunt pulttak i den lukkede gården bak Voldportgaten 74, inntil gavlen på bnr-193868622 (SEFRAK Uthus, Voldgt. 9)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1782 (HUS 23): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene s1, s2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "s1",
+   "fasade": "mot gården fra Voldportgaten, juli 2017, 29 m: gatehusene (grått panel, galleri «Pepiret», og det hvite pussede huset) dekker gården. Huset ses ikke. Ikke brukt",
+   "pano": "LIpTI7okNXKkoDRqt2k6PQ",
+   "dato": "juli 2017",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste (–° fra normalen, 29,3 m)"
+  },
+  {
+   "del": "s2",
+   "fasade": "samme, apr. 2010, 30 m: grått panelhus og gult hus («Major Stuen»). Huset ses ikke. Ikke brukt",
+   "pano": "yC8Wc-iDUrGrBbfTdm8kYw",
+   "dato": "apr. 2010",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste 2008–2010 (–° fra normalen, 29,9 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt i Street View: ingen vegg har panorama i noe år; gården er lukket av gatehusene i Voldportgaten og Voldgaten. Takform, møne og takfot fra DOM − DTM (B_domkart.py), takfarge fra skråfoto 02.05.2024. Ortofotoet 2024 har huset i slagskyggen fra bnr-193868622.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-147 UTHUS, VOLDGT. 9",
+  "kvartaltegning Kvartal9",
+  {
+   "kilde": "SEFRAK 0106-1105-147 (kilder/arkiv/bnr-193972616/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, VOLDGT. 9, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Betong, 1975-1999, 6.0 × 3.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.7 m, p90 4.47 m, sikkerhet lav (bare 10 piksler)"
+  },
+  {
+   "kilde": "Fredrikstad kommune skråfoto (Blom/Terratec Urbex) 2024, mot N/Ø/S/V (bare lokalt, ikke committet)",
+   "klasse": "foto",
+   "sier": "lavt bygg med brunt pulttak og lys takkant i en smal, lukket gård mellom den høye gavlen på bnr-193868622 og teglhusene i Ø; veggene i skygge"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal9 (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal9.tif (vektor: Kvartal9.ai), Vegars kvartaltegning, filtid/EXIF 24.06.2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "usikkert om det er tegnet i tegningen (sikkerhet ikke oppgitt). identitet: lav: ligger under samme takvolum som pb-14 og bnr-193972624 i tegningen",
+   "utsnitt": "hus27-verktoy/syn/f3-o9.jpg, syn/f3-c9C.jpg, syn/f3-c9L.jpg, syn/f3-c9B.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   226,
+   222,
+   212
+  ],
+  "vegg_merknad": "usett: veggene ligger i skygge i alle skråfotoene (60/69/78 under takkanten mot V) og ses ikke i Street View. Tegnet nøkternt lys (226/222/212); den lyse kanten under takfoten i skråfotoet mot V (178/168/160) kan være en hvit vindski eller beslag",
+  "listverk": [
+   226,
+   222,
+   212
+  ],
+  "listverk_merknad": "usett; satt lik veggen",
+  "tak": [
+   138,
+   116,
+   98
+  ],
+  "tak_merknad": "brunt: skråfoto 2024 mot V 155/138/126 og mot S 144/132/117 (blålig og lyst, tolket mørkere og varmere). Ortofotoet har taket i slagskygge. Modellens 179/102/84 er fra det dømte 2019-trykket",
+  "takfot": 3.0,
+  "takfot_merknad": "DOM − DTM: lav side mot Ø leser 3,0–3,3 i rutene innenfor kanten. Satt 3,0. Lav sikkerhet (20 piksler)",
+  "mone": 4.6,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     139.63,
+     33.58
+    ],
+    "b": [
+     141.12,
+     38.09
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "usett (nøktern farge, ikke lest)",
+  "listverk": "usett, satt lik veggen",
+  "tak": "skråfoto 2024 mot V og S",
+  "takfot": "DOM − DTM (B_domkart.py), lav side mot Ø, ikke lest i bilde",
+  "mone": "DOM − DTM (B_domkart.py), høy side mot V: 4,5–4,8",
+  "takform": "pult",
+  "takform_merknad": "SEFRAK og DOM sier det samme; skråfotoet viser én flate. Høy side mot V, der huset står inntil den høye gavlen på bnr-193868622. Modellen hadde saltak",
+  "vinduer_dorer": "usett"
+ },
+ "ukjent": [
+  "veggfarge, kledning, vinduer og dører: usett i alle panoramaår og i skygge i skråfotoene",
+  "hvilket av de to matrikkelbyggene (193972616 med SEFRAK, 300047842 uten) som er dette omrisset og hvilket som er pb-14",
+  "vegger, vinduer, dører: ikke tegnet som eget hus i Kvartal9; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "takform: ikke skilt ut i tegningen; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning Kvartal9: viser tak (som del av nabovolumet)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-14 ligger inntil i N, og DOM viser samme takflate over begge (4,0–4,5 mot V, 3,1–3,5 mot Ø)",
+   "hvorfor": "trolig ett bygg i to omriss (sammen ca. 66 m² mot SEFRAKs 6,0 × 3,0 m); matrikkelen har to bygg på eiendommen (193972616 og 300047842). Må avgjøres før godkjenning"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pult",
+   "kilde": "SEFRAK 0106-1105-147 (pulttak, 6,0 × 3,0 m, 1 etasje, 1975–99); DOM − DTM faller jevnt fra 4,5–4,8 ved V-veggen (mot gavlen på bnr-193868622) til 3,0–3,2 ved Ø-veggen (B_domkart.py); skråfoto 2024 mot S og V viser en lav, enkel takflate med lys kant"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193972616/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "20 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "Ø",
+   "lengde": 4.9,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt) (ortofoto 2024: taket ligger i slagskygge)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 2"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972616",
+   "p": [
+    [
+     139.63,
+     33.58
+    ],
+    [
+     141.12,
+     38.09
+    ],
+    [
+     146.34,
+     35.97
+    ],
+    [
+     144.86,
+     31.34
+    ]
+   ],
+   "h": 3.73,
+   "r": [
+    142.99,
+    34.71,
+    6.0,
+    4.85,
+    -22.1
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     142.99,
+     34.71,
+     6.0,
+     4.85,
+     -22.1
+    ]
+   ],
+   "tak": [
+    179,
+    102,
+    84
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.8,
+   "tak2": [
+    [
+     [
+      143.84,
+      36.99,
+      2.934
+     ],
+     [
+      142.16,
+      32.5,
+      2.934
+     ],
+     [
+      144.86,
+      31.34,
+      0.0
+     ],
+     [
+      146.34,
+      35.97,
+      0.236
+     ]
+    ],
+    [
+     [
+      142.16,
+      32.5,
+      2.934
+     ],
+     [
+      143.84,
+      36.99,
+      2.934
+     ],
+     [
+      141.12,
+      38.09,
+      0.0
+     ],
+     [
+      139.63,
+      33.58,
+      0.185
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      139.63,
+      33.58,
+      0.185
+     ],
+     [
+      141.12,
+      38.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      143.84,
+      36.99,
+      2.934
+     ],
+     [
+      146.34,
+      35.97,
+      0.236
+     ]
+    ],
+    [
+     [
+      141.12,
+      38.09,
+      0.0
+     ],
+     [
+      143.84,
+      36.99,
+      2.934
+     ]
+    ],
+    [
+     [
+      146.34,
+      35.97,
+      0.236
+     ],
+     [
+      144.86,
+      31.34,
+      0.0
+     ]
+    ],
+    [
+     [
+      144.86,
+      31.34,
+      0.0
+     ],
+     [
+      142.16,
+      32.5,
+      2.934
+     ]
+    ],
+    [
+     [
+      142.16,
+      32.5,
+      2.934
+     ],
+     [
+      139.63,
+      33.58,
+      0.185
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972616,
+     "uuid": "3ee789ab-cb92-5b02-8771-2513a7c6cd2c",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17390399"
+     ]
+    },
+    {
+     "bygningsnummer": 300047842,
+     "uuid": "8e12c3f1-a738-58f0-9550-0077387bad12",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17390399"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: 2019-trykket (dømt) (ortofoto 2024: taket ligger i slagskygge)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "tak_kilde": "2019-trykket (dømt) (ortofoto 2024: taket ligger i slagskygge)",
+   "tak_aar": 2015,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "register_ukjent": [
+    "vinduer (2 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

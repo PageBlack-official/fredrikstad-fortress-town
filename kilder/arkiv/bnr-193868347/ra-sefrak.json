@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.952660989195346,59.20329624347898,10.953817156916923,59.20384419282109",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 3,
+    "askeladdenId": null,
+    "bredde": 1040,
+    "bygningsendring": null,
+    "bygningsnummer": 193868347,
+    "bygningstype": "322",
+    "endingsgrad": null,
+    "etasjetall": "1.5",
+    "fasade": "38",
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "117",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "24",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1440,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, KIRKEGT. 28 B",
+    "opprinneligSosialtMiljø": "24",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-117",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "184",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "13"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-117",
+    "objektnavn": "HOVEDBYGNING, KIRKEGT. 28 B",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "etasjetall": "1.5",
+    "lengde_m": 14.4,
+    "bredde_m": 10.4,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "13",
+     "betyr": "Reisverk"
+    },
+    "fasade": {
+     "kode": "38",
+     "betyr": "Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "184",
+     "betyr": "Mellom årene 1875-1899"
+    },
+    "kjeller": {
+     "kode": "24",
+     "betyr": "Ganghøyde. Rommet overdekket med murt massivhvelv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 3,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "322"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 6.3,
+   "sefrakId": "0106-1105-118",
+   "objektnavn": "HOVEDBYGNING, KIRKEGT. 27",
+   "bygningsnummer": 193868355
+  },
+  {
+   "avstand_m": 6.7,
+   "sefrakId": "0106-1105-116",
+   "objektnavn": "NYBYGG/UTHUS I, KIRKEGT. 28 B",
+   "bygningsnummer": 6275109
+  },
+  {
+   "avstand_m": 13.6,
+   "sefrakId": "0106-1105-113",
+   "objektnavn": "HOVEDBYGNING, KIRKEGT. 28 A",
+   "bygningsnummer": 193868339
+  },
+  {
+   "avstand_m": 15.9,
+   "sefrakId": "0106-1105-120",
+   "objektnavn": "UTHUS (FENGSEL)",
+   "bygningsnummer": 193972470
+  },
+  {
+   "avstand_m": 16.6,
+   "sefrakId": "0106-1105-115",
+   "objektnavn": "UTHUS, KIRKEGT. 28 A",
+   "bygningsnummer": 193971202
+  }
+ ]
+}

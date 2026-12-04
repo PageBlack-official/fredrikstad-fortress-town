@@ -1,0 +1,393 @@
+{
+ "id": "pb-23",
+ "navn": "Rødt bod/uthus i bakgården mellom Torvgaten 64–65 og Raadhusgaten 16–17 (bak pb-70)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1783 (HUS 24): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene n1, n2, n3, n4, n5, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "n1",
+   "fasade": "fra Raadhusgaten, mai 2024, 17 m: blikket treffer fasaden til Raadhusgaten 17 (rød tegl, «hey kiddo»), boden ses ikke",
+   "pano": "6oOr_EcjIdJ4vPBd-W8VrA",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: færrest hus i siktlinja; blikk mot midtpunktet, 1 omriss i siktlinja (pb-70) (20° fra normalen, 17,2 m)"
+  },
+  {
+   "del": "n2",
+   "fasade": "fra Torvgaten 65, mai 2024, 19 m: hvit teglfasade med butikkvinduer, boden skjult bak forhuset",
+   "pano": "t2nc40N0vlLw9y1t5UBCBQ",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: nærmest; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193867863) (3° fra normalen, 19,0 m)"
+  },
+  {
+   "del": "n3",
+   "fasade": "fra Raadhusgaten 17, mai 2024, 21 m: forhusets fasade, boden ses ikke",
+   "pano": "LC0qZZlU4MUy57QRnAgqBA",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: nyeste; blikk mot midtpunktet, 1 omriss i siktlinja (pb-70) (53° fra normalen, 20,7 m)"
+  },
+  {
+   "del": "n4",
+   "fasade": "fra Torvgaten 64, apr. 2010 (løv av), 20 m: hvit fasade, boden skjult",
+   "pano": "UCN6D0E90pnCS-x-1A9QLA",
+   "dato": "apr. 2010",
+   "valgt_av": "Studio HUS 24: løv av (nov.–apr.); blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193867863) (24° fra normalen, 19,8 m)"
+  },
+  {
+   "del": "n5",
+   "fasade": "fra Torvgaten 63, mai 2024, 22 m: portrom med «frontkom»-skilt; gården innenfor ses ikke",
+   "pano": "a9D8stlKJ821fxv7HNl1Dg",
+   "dato": "mai 2024",
+   "valgt_av": "Studio HUS 24: færrest hindre, nyest; blikk mot midtpunktet, 1 omriss i siktlinja (bnr-193867863) (26° fra normalen, 22,2 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyde fra DOM − DTM (1 m-ruter over omrisset: 4,0–4,2 jevnt over hele flaten, ingen helning over 0,2 m), farge og form fra skråfoto 2024.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.17 m, p90 4.24 m, sikkerhet lav (bare 8 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal9 og ISO-kartet (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet som eget hus: omrisset ligger under Torvgaten-rekkas takflate i tegningen",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   150,
+   64,
+   54
+  ],
+  "vegg_merknad": "rødmalt panel (falurød): skråfoto 2024 ser mot N, sørveggen i sol 104/76/73 (dis, blålig; GAMLEBYEN: skråfoto leses tåkete), tolket som falurød. Modellen hadde nabohusets farge 184/98/78 uten egen kilde",
+  "tak": [
+   98,
+   102,
+   102
+  ],
+  "tak_merknad": "grå tekking (papp/plater): skråfoto N 111/117/118, W 100/108/105, tolket litt mørkere for disen",
+  "listverk": [
+   150,
+   64,
+   54
+  ],
+  "listverk_merknad": "ingen lyse lister sett i skråfotoet; satt i veggfargen",
+  "takfot": 4.1,
+  "takfot_merknad": "DOM − DTM 4,0–4,2 over flaten; taket er så godt som flatt, takfot = takflaten (−0,1). Bakken i gården er ikke målt i bilde",
+  "mone": 4.1,
+  "mone_merknad": "flatt/lavt tak: møne = takfot (DOM viser ingen rygg)",
+  "takform": {
+   "form": "flatt"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (N)",
+  "tak": "skråfoto 2024 (N, V)",
+  "listverk": "skråfoto 2024 (ingen list sett)",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "flatt"
+ },
+ "ukjent": [
+  "alle fasadeelementer (dør, vinduer): sørveggen ses bare skrått ovenfra i skråfoto N, ingen åpning kan måles",
+  "bakken ved veggfoten i gården (DTM brukt)",
+  "alt: ikke tegnet i Kvartal9; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning Kvartal9: ikke tegnet som eget hus"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "liten brun trebod med brunt tak inntil østenden (skråfoto N)",
+   "hvorfor": "ligger i nabo-omrisset (bnr-193868614), ikke i pb-23"
+  },
+  {
+   "hva": "høyden 4,1 m er høy for en bod; DOM kan ta med nabohusets gesims i nord",
+   "hvorfor": "bare 8 piksler i hoyder.json (sikkerhet lav); ikke kontrollert mot et bilde fra gården"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "flatt",
+   "kilde": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex) 2024, retning N/Ø/S/V (hus24-verktoy/skraa, ikke committet), og DOM − DTM uten helning",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": true,
+ "takform_merknad": "Skråfotoet viser én grå takflate uten rygg over en rød bod; DOM − DTM er 4,0–4,2 jevnt. Kan være et lavt pulttak (fall under 0,2 m over 3,3 m), men det kan ikke skilles i 1 m-DOM. Tegnet flatt.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "usett, tegnes etter nabohus",
+ "arkiv": "kilder/arkiv/pb-23/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "19 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 8.9,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "arvet: kartet før registeret: /rask, kilde 90467ee (det siste bygget før kart (regelen ga nå [236, 240, 240]; nabohuset bnr-193868614 (garage, 0.0 m unna))",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 6"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-23",
+   "p": [
+    [
+     111.07,
+     28.37
+    ],
+    [
+     112.4,
+     31.66
+    ],
+    [
+     120.27,
+     27.49
+    ],
+    [
+     118.23,
+     24.85
+    ]
+   ],
+   "ph": [],
+   "h": 3.62,
+   "r": [
+    115.51,
+    28.02,
+    8.91,
+    3.52,
+    -27.9
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     115.51,
+     28.02,
+     8.91,
+     3.52,
+     -27.9
+    ]
+   ],
+   "tak": [
+    150,
+    150,
+    148
+   ],
+   "vegg": [
+    184,
+    98,
+    78
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      119.19,
+      26.09,
+      1.765
+     ],
+     [
+      111.73,
+      30.02,
+      1.765
+     ],
+     [
+      111.07,
+      28.37,
+      0.0
+     ],
+     [
+      118.23,
+      24.85,
+      0.217
+     ]
+    ],
+    [
+     [
+      111.73,
+      30.02,
+      1.765
+     ],
+     [
+      119.19,
+      26.09,
+      1.765
+     ],
+     [
+      120.27,
+      27.49,
+      0.028
+     ],
+     [
+      112.4,
+      31.66,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      111.07,
+      28.37,
+      0.0
+     ],
+     [
+      111.74,
+      30.02,
+      1.766
+     ]
+    ],
+    [
+     [
+      111.73,
+      30.01,
+      1.766
+     ],
+     [
+      112.4,
+      31.66,
+      0.0
+     ]
+    ],
+    [
+     [
+      112.4,
+      31.66,
+      0.0
+     ],
+     [
+      120.27,
+      27.49,
+      0.028
+     ]
+    ],
+    [
+     [
+      119.19,
+      26.09,
+      1.766
+     ],
+     [
+      118.23,
+      24.85,
+      0.217
+     ]
+    ],
+    [
+     [
+      120.27,
+      27.49,
+      0.028
+     ],
+     [
+      119.19,
+      26.09,
+      1.766
+     ]
+    ],
+    [
+     [
+      118.23,
+      24.85,
+      0.217
+     ],
+     [
+      111.07,
+      28.37,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193868614 (garage, 0.0 m unna); tak: ortofoto 2024 (grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 248: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.43,
+   "tak_kilde": "ortofoto 2024 (grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193868614 (garage, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "vinduer (6 fylt inn av regel, ikke tegnet)",
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193868614 (garage, 0.0 m unna))"
+   ]
+  }
+ }
+}

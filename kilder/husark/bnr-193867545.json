@@ -1,0 +1,104 @@
+{
+ "id": "bnr-193867545",
+ "takarker": "lest",
+ "takarker_merknad": "satt ved overgangen 22.11.2026 (PAG-1738): arket ble godkjent med modellens takarker tatt ut, og slik står det. Arkene er ikke målt i arket",
+ "navn": "Arnesgården",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio",
+  "dato": "2026-11-21",
+  "gjelder": "PAG-1737: Fable 23:45 «nabohuset til venstre er hvitt med liggende panel og flere vinduer, modellen har en beige flate med ett vindu». Bare gavlen mot gårdsplassen er lest; resten står (behold_ulest)."
+ },
+ "lest_av": "Studio 21.11 (lesebildet v1 fra verktoy/husark_bilde.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "gavl mot gårdsplassen ved Kirkegaten (NØ)",
+   "pano": "XUTsg07CXlrrdhx0PmVKwA",
+   "dato": "mai 2024",
+   "adresse": "26 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (37° fra normalen, 18 m, hele bredden)"
+  },
+  {
+   "del": "z4",
+   "fasade": "samme gavl, nært (fra Ved Torvet-arket)",
+   "pano": "0UxeEgRxvgtPxC6PucY9-w",
+   "dato": "mai 2024"
+  }
+ ],
+ "maalt_mot": "Gavlen i v1: ett vindu i øvre etasje, 2,4 m fra det nordvestre hjørnet, slik modellen hadde det (kvartaltegningen). Ingen andre åpninger i gavlen (søppeldunkene står foran nedre del). «Flere vinduer» i z4 er langsida mot Kirkegaten, som modellen har (behold_ulest).",
+ "dokumentasjon": [
+  {
+   "kilde": "objektteksten i data (Gamlebyen-skiltene)",
+   "sier": "bygningen er fra 1806"
+  },
+  {
+   "kilde": "SEFRAK (api.ra.no/sefrak_kartverket)",
+   "sier": "bygningsnummeret 193867545 står på to ulike SEFRAK-poster; ikke brukt"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   234,
+   233,
+   230
+  ],
+  "vegg_merknad": "lys grå-hvit panel (stående oppe, liggende nederst i gavlen). Fotoet v1: gavlen i skygge 114/110/112, langsida i sol 138/125/120: nøytral, ikke beige",
+  "listverk": [
+   242,
+   242,
+   238
+  ],
+  "tak": [
+   112,
+   110,
+   112
+  ],
+  "tak_merknad": "mørk grå tegl (v1 107/115/118)",
+  "takfot": 4.5
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot gårdsplassen ved Kirkegaten",
+   "venstre": [
+    -10.45,
+    15.39
+   ],
+   "hoyre": [
+    -18.34,
+    18.94
+   ],
+   "bilde": "v1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.3,
+     "z": 2.8,
+     "b": 1.2,
+     "h": 1.24,
+     "merknad": "to rammer, tre ruter hver, hvit karm"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 mai 2024 (farge)",
+  "tak": "Street View v1 mai 2024 (farge); takformen urørt (kvartaltegning/ortofoto)",
+  "takfot": "modellens høyde 4,5 m (kvartaltegning/DOM), ikke målt i arket; v1 gir ca. 4,1 m ved hjørnet",
+  "vinduer_dorer": "gavlen: Street View v1 mai 2024; øvrige fasader: kvartaltegningen (behold_ulest)"
+ },
+ "ikke_uttrykt": [
+  {
+   "hva": "panelet (stående og liggende)",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "langsida mot Kirkegaten og fasadene mot gården",
+   "hvorfor": "ikke lest i denne saken; elementene fra kvartaltegningen står"
+  }
+ ]
+}

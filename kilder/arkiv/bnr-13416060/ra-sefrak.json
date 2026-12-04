@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.944980749863236,59.206389032889206,10.946050770613732,59.20692699867044",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 3,
+    "askeladdenId": null,
+    "bredde": 1220,
+    "bygningsendring": null,
+    "bygningsnummer": 13416060,
+    "bygningstype": "136",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "38",
+    "feltregistrert": "FREDRIKSTAD 03/12-1993 ØYSTEIN HOLME\nSARPSBORG   18/07-1994 HANS ARILD JAKSJØ",
+    "forholdAndreHus": "SS",
+    "fredning": null,
+    "fysiskMiljø": "12",
+    "husløpenr": "011",
+    "registreringkretsnr": "0301",
+    "SEFRAKkommune": "0106",
+    "kjeller": "21",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 2130,
+    "lokaltNavn": null,
+    "objektnavn": "LEIEGÅRD, CICIGNONGATA 9",
+    "opprinneligSosialtMiljø": null,
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-0301-011",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "183",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "13"
+   },
+   "lest": {
+    "sefrakId": "0106-0301-011",
+    "objektnavn": "LEIEGÅRD, CICIGNONGATA 9",
+    "lokalt_navn": null,
+    "feltregistrert": "FREDRIKSTAD 03/12-1993 ØYSTEIN HOLME\nSARPSBORG   18/07-1994 HANS ARILD JAKSJØ",
+    "etasjetall": "2",
+    "lengde_m": 21.3,
+    "bredde_m": 12.2,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "13",
+     "betyr": "Reisverk"
+    },
+    "fasade": {
+     "kode": "38",
+     "betyr": "Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "183",
+     "betyr": "Mellom årene 1850-1874"
+    },
+    "kjeller": {
+     "kode": "21",
+     "betyr": "Ganghøyde. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 3,
+    "forhold_andre_hus": {
+     "kode": "SS",
+     "betyr": "Selvstendig bygning som er sammenbygd med andre"
+    },
+    "bygningstype": "136"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 4.8,
+   "sefrakId": "0106-0301-079",
+   "objektnavn": "BOLIGHUS, BINGSGT. 22",
+   "bygningsnummer": 13416419
+  },
+  {
+   "avstand_m": 10.9,
+   "sefrakId": "0106-0301-080",
+   "objektnavn": "UTHUS, BINGSGT. 22",
+   "bygningsnummer": 193971539
+  },
+  {
+   "avstand_m": 18.5,
+   "sefrakId": "0106-0301-019",
+   "objektnavn": "BOLIGHUS, CICIGNONGATA 7",
+   "bygningsnummer": 13415897
+  },
+  {
+   "avstand_m": 18.9,
+   "sefrakId": "0106-0301-022",
+   "objektnavn": "BOLIGHUS/FORRETNING, CICIGNONGT. 11",
+   "bygningsnummer": 13415935
+  },
+  {
+   "avstand_m": 19.1,
+   "sefrakId": "0106-0301-069",
+   "objektnavn": "BOLIGHUS, BINGS GT. 13",
+   "bygningsnummer": 13416451
+  }
+ ]
+}

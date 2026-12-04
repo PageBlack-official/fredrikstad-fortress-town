@@ -1,0 +1,406 @@
+{
+ "id": "pb-17",
+ "navn": "Isegran, rødmalt bod med saltak og åpent skur ved stien ned til brygga (Mindre-alvs vei); ikke i matrikkelen eller SEFRAK",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": false,
+  "grunn": "MÅL USETT 2 (PAG-1898): boden er bygd etter apr. 2010. Panoramaene fra juli 2019 er borte (svarte), og skråfoto 2024 er eneste kilde: det gir taket (brungrått, saltak), den røde veggfargen og det åpne skuret på østsiden, men ingen vegg kan måles (slagskygge og trekroner). Høyden er modellens. Forslaget er false: ingen fasade er lest."
+ },
+ "lest_av": "Studio, PAG-1898 MÅL USETT 2 (løp C), 26.11.2026",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "fra stien på Isegran, apr. 2010, 23°, 9,7 m: rutenettet står på gresset ved gangbrua til brygga; ingen bygning på stedet i 2010 (boden er satt opp senere)",
+   "pano": "UPZ1TpabuVDRlF51vhdtAQ",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (23° fra normalen, 9,7 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "fra Mindre-alvs vei, apr. 2010, 44°, 40,5 m: åpen plen og trær ved vannet, ingen bygning",
+   "pano": "i3KRb3l-jIMPElVCXXnsxA",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (44° fra normalen, 40,5 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "apr. 2010, 4°, 19,6 m: stien og brygga, ingen bygning i rutenettet",
+   "pano": "1ZPX0YN6fgBfpbFwa4GUFA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (4° fra normalen, 19,6 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "brukerpanorama juli 2019 «Isegran brygge»: «Ingen Street View-bilder er tilgjengelige her» (svart bilde, panoramaet er borte)",
+   "pano": "CIHM0ogKEICAgICUvreXxwE",
+   "dato": "juli 2019",
+   "valgt_av": "nyeste (5° fra normalen, 30,0 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "brukerpanorama juli 2019 «Slepebåten Fix»: svart, borte",
+   "pano": "CIHM0ogKEICAgICUvvmLcQ",
+   "dato": "juli 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (28° fra normalen, 29,2 m)"
+  },
+  {
+   "rang": 5,
+   "dokument": "Street View apr. 2010 (6 bilder) og juli 2019 (4 bilder, borte/svarte)",
+   "resultat": "boden finnes ikke i 2010; 2019 svart",
+   "hentet": "2026-11-26"
+  },
+  {
+   "rang": 6,
+   "dokument": "skråfoto 2024 (Urbex, fire retninger)",
+   "resultat": "tak og farge; veggene i skygge",
+   "hentet": "2026-11-26"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Street View har bare apr. 2010 (før boden sto der) og to brukerpanoramaer fra juli 2019 som er borte. Bygget er lest i skråfoto 2024 (Urbex N/Ø/S/V, 02.05.24) og ortofoto 2024. DOM 2015 viser bare trekronene (6–16 m over bakken) og er trolig eldre enn boden.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.43 m, p90 8.59 m, sikkerhet lav (bare 7 piksler; rest 1.1 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   150,
+   66,
+   56
+  ],
+  "vegg_merknad": "rødmalt trepanel i skråfoto 2024 N (sol, disig: 124/101/96; hvit båt i samme bilde 166/178/175, så bildet er gråtonet og mørkt). Tolket som oksydrød; gavlen mot S i skygge er mørk rød med et rundt hvitt merke",
+  "listverk": [
+   235,
+   232,
+   225
+  ],
+  "listverk_merknad": "modellens, ikke lest (ingen lyse lister synlige i skråfotoet)",
+  "tak": [
+   112,
+   104,
+   92
+  ],
+  "tak_merknad": "brungrått, mosegrodd tak i skråfoto 2024 N/S/V (N 116/115/106, disig); modellens røde tegl (244/120/104) stemmer ikke med fotoet",
+  "takfot": 3.0,
+  "takfot_merknad": "modellens, ikke lest: DOM 2015 leser trekroner og er trolig eldre enn boden; ingen Street View etter 2010"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex N og S), tolket",
+  "listverk": "modellens, ikke lest",
+  "tak": "skråfoto 2024 (Urbex N, S, V), tolket",
+  "takfot": "modellens, ikke lest",
+  "takform": "saltak",
+  "vinduer_dorer": "usett",
+  "vegger_ikke_sett": "MÅL USETT 2 (PAG-1898): ikke sett: SV 247° (5,0 m), NV 337° (4,1 m), NØ 67° (5,0 m), SØ 157° (4,1 m). Boden er bygd etter apr. 2010 (ikke i noe av de seks 2010-bildene k0n, k2n, k3n, u1, u2), og alle panoramaene fra juli 2019 (k1i, k1n, k2i, u0) er borte/svarte. I skråfoto 2024 ligger gavlene i slagskygge (mot S: bare det runde hvite merket ses) eller under trekroner (mot E), og mot N ses bare taket og den røde S-gavlen ovenfra uten åpninger som kan leses"
+ },
+ "ukjent": [
+  "alle fasader og åpninger (ingen Street View etter 2010; boden fantes ikke i apr. 2010)",
+  "takfot og møne (DOM 2015 leser trærne)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "åpent skur med to stolper på østsiden under takutstikket",
+   "hvorfor": "sett bare i skråfoto 2024, ikke målt"
+  },
+  {
+   "hva": "rundt hvitt merke i sørgavlen",
+   "hvorfor": "sett bare i skråfoto, ikke målt"
+  },
+  {
+   "hva": "boden står ikke i Street View 2010; byggeår ukjent (mellom 2010 og 2024)",
+   "hvorfor": "ingen kilde"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 2024 (Urbex S og N, 02.05.24): to takfall med gavl mot S (stien) og et åpent skur med stolper under takutstikket på østsiden",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-17/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "14 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "SV",
+   "lengde": 5.0,
+   "beste": {
+    "pano": "Kn9H5430EAB6TZoV-KR9ag",
+    "dato": "04.2010",
+    "vinkel": 5,
+    "avstand": 67.7,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NV",
+   "lengde": 4.1,
+   "beste": {
+    "pano": "CIHM0ogKEICAgICUvvmLcQ",
+    "dato": "07.2019",
+    "vinkel": 28,
+    "avstand": 29.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "NØ",
+   "lengde": 5.0,
+   "beste": {
+    "pano": "CIHM0ogKEICAgICUvvmLcQ",
+    "dato": "07.2019",
+    "vinkel": 67,
+    "avstand": 30.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SØ",
+   "lengde": 4.1,
+   "beste": {
+    "pano": "1ZPX0YN6fgBfpbFwa4GUFA",
+    "dato": "04.2010",
+    "vinkel": 4,
+    "avstand": 19.6,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 7"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-17",
+   "p": [
+    [
+     -415.85,
+     73.49
+    ],
+    [
+     -417.8,
+     78.13
+    ],
+    [
+     -414.02,
+     79.72
+    ],
+    [
+     -412.06,
+     75.08
+    ]
+   ],
+   "h": 3.0,
+   "r": [
+    -414.93,
+    76.6,
+    5.04,
+    4.11,
+    -67.2
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     -414.33,
+     76.33,
+     6.0,
+     5.0,
+     -67.2
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "roof",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    216,
+    164,
+    124
+   ],
+   "tak2": [
+    [
+     [
+      -415.85,
+      73.49,
+      0.0
+     ],
+     [
+      -417.8,
+      78.13,
+      0.0
+     ],
+     [
+      -415.91,
+      78.93,
+      2.053
+     ],
+     [
+      -413.96,
+      74.28,
+      2.053
+     ]
+    ],
+    [
+     [
+      -414.01,
+      79.72,
+      0.0
+     ],
+     [
+      -412.06,
+      75.08,
+      0.0
+     ],
+     [
+      -413.96,
+      74.28,
+      2.053
+     ],
+     [
+      -415.91,
+      78.93,
+      2.053
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -412.06,
+      75.08,
+      0.0
+     ],
+     [
+      -413.96,
+      74.28,
+      2.053
+     ]
+    ],
+    [
+     [
+      -413.96,
+      74.28,
+      2.053
+     ],
+     [
+      -415.85,
+      73.49,
+      0.0
+     ]
+    ],
+    [
+     [
+      -417.8,
+      78.13,
+      0.0
+     ],
+     [
+      -415.91,
+      78.93,
+      2.053
+     ]
+    ],
+    [
+     [
+      -415.91,
+      78.93,
+      2.053
+     ],
+     [
+      -414.01,
+      79.72,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "register_ukjent": [
+    "vinduer (7 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

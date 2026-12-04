@@ -1,0 +1,45 @@
+{
+ "merknad": "GEOMETRI 7 (PAG-1981, F3): muren og stakittet foran Bakeriet, målt i ortofoto 2024 + Street View f42a/f42c. Ikke lagt i data/gjerder.json: regel 33 sier at begge krysser gateareal eller hus (krysninger 1 -> 3) og presisjonen falt 95,2 % -> 64,3 %. dorer8 med dem: Bakeriet Ø 18 -> 18 frie (begge står under siktlinja). Linjene må kontrolleres mot gatearealet før de tas inn.",
+ "gjerder": [
+  {
+   "id": "gj-520",
+   "typ": "mur",
+   "art": "mur",
+   "p": [
+    [
+     -83.6,
+     -117.8
+    ],
+    [
+     -90.4,
+     -141.0
+    ],
+    [
+     -96.8,
+     -166.5
+    ]
+   ],
+   "h": 2.1,
+   "grunn": "GEOMETRI 7 (PAG-1981, kodehull 6): hvitkalket teglmur med sementavdekning mellom frukthagen ved Bakeriet og Laboratoriegaten. Linja: østkanten av den mørke stripa (muren og skyggen mot NV) i ortofoto 2024 (10 cm-utsnitt, F3/bak-orto2/3.jpg), bekreftet av DOM−DTM-toppen 0,5–0,9 m ved y −136/−142 (muren er for smal for 1 m-rutene). Høyden: Street View f42a mai 2024 (e4o4MxQg, rett bak muren): avdekningen står like under kameraets øyehøyde (2,5 m), ca. 2,1 m (± 0,3); ikke målt i DOM",
+   "kilde": "ortofoto 2024 + Street View f42a mai 2024 + Kartverket DOM−DTM (GEOMETRI 7, PAG-1981)"
+  },
+  {
+   "id": "gj-521",
+   "typ": "gjerde",
+   "art": "stakitt",
+   "p": [
+    [
+     -96.8,
+     -166.8
+    ],
+    [
+     -148.3,
+     -155.6
+    ]
+   ],
+   "h": 1.4,
+   "grunn": "GEOMETRI 7 (PAG-1981, kodehull 6): grått spilestakitt langs Laboratoriegaten foran frukthagen ved Bakeriet. Linja: sørkanten av den mørke stripa (stakittet og skyggen mot N) i ortofoto 2024 (F3/bak-orto3.jpg). Høyden: Street View f42c nov. 2020 (6kBFFn4G, ca. 3 m sør for stakittet): toppen står under øyehøyden, ca. 1,4 m (± 0,2)",
+   "kilde": "ortofoto 2024 + Street View f42c nov. 2020 (GEOMETRI 7, PAG-1981)"
+  }
+ ]
+}

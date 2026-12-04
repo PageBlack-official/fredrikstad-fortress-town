@@ -1,0 +1,25 @@
+Du er utvikler i kartprosjektet (3D-kart over Gamlebyen i Fredrikstad). Lesingen din fra i går ga gode svar på HVA som står på en vegg, men plasseringen ble feil fordi den var anslått med øyet. Nå er det løst slik: du peker ut hvert vindu som en boks i bildet, og verktoy/husark_maal.py (til_fasade) legger boksen på veggen i meter. Mot hus som er målt og godkjent fra før treffer dette innenfor 0,25 m (median). Det som mangler er leddet som legger de målte elementene inn i kartet. Det skal du skrive.
+
+Vedlagt: datalag.py, verktoy/bygg_merknader.py (viser hvordan elementer lages med VR.element og legges på et hus), verktoy/vinduer_regler.py (VR), verktoy/streetview_fasader.py (SV), verktoy/vegger.py (VG), verktoy/bygg_lest.py (viser mønsteret: bytt ut datalag.alle i minnet, kjør bygg.py enkel, kopier til ut/lest/index.html), verktoy/husark_maal.py (definerer u og z), maal.py (lager målefilene, se formatet der), bnr-193918239.json (eksempel på en målefil) og 03-skudd.json (eksempel på kamerapunkter: id, del_, vegg, a, b).
+
+Skriv verktoy/bygg_maalt.py. Den kjøres slik, fra roten av repoet: ~/sot-maskin/py/bin/python verktoy/bygg_maalt.py
+
+Den skal:
+1. Hente kartet nøyaktig slik det er i dag: data = datalag.alle(). Ingenting strippes.
+2. Lese målefilene i ../gemini-test/maalt/*.json (miljøvariabelen MAALT kan peke et annet sted) og skuddene i ../gemini-test/skudd-alle.json (liste; nøkkel er id og del_, feltet vegg sier hvilken vegg, a og b er veggens endepunkter i kartets koordinater).
+3. Bare røre hus som IKKE har godkjent husark og IKKE står i en dom fra Vegar. Godkjente hus og hus tegnet fra oppriss skal være byte for byte som før. Bruk det datalag allerede vet om dette (husark_ark, dom). Er du i tvil om et hus, la det være.
+4. På hus som kan røres, og bare på de veggene som er målt og har minst ett målt element: ta bort elementene kartet har på den veggen i dag (vinduer, dører, porter), og sett inn de målte. Andre vegger på huset røres ikke.
+5. Plassering: u i målefila er meter fra veggens venstre hjørne sett utenfra (samme definisjon som i husark_maal.til_fasade: bruk samme regning for hvilket av a og b som er venstre). z er underkanten i meter over bakken, b er bredde og h er høyde i meter. Elementet lages med samme funksjon og samme format som resten av koden bruker (VR.element), så tegneren behandler det som alle andre elementer.
+6. form: vindu, dor, port, ark, takvindu. type: vanlig, stort, lite, butikk, bue, rundt, kjeller. Oversett til typene tegneren har. En dør og en port står på bakken (z = 0) uansett hva som er målt. Bue tegnes som bue.
+7. Fornuft: hopp over et element som er smalere eller lavere enn 0,3 m, bredere enn 4 m (port og butikk: 6 m), eller som stikker over takfoten på veggen (vindu). To vinduer i samme etasje som overlapper, blir til ett.
+8. ark og takvindu: bruk mekanismen som finnes for arker hvis det kan gjøres trygt. Hvis ikke, hopp over dem i denne versjonen og si det i svaret.
+9. Ingenting skrives til kilder/ eller data/. Alt skjer i minnet, som i bygg_lest.py. Resultatet er ut/lest/index.html.
+10. Skriv én linje per hus til stdout: id, vegg, antall tatt bort, antall satt inn. Siste linje: MAALT: <hus> hus, <vegger> vegger, <elementer> elementer. Ingenting skal stoppe på et enkelt hus: feiler ett hus, skriv FEIL <id> <grunn> og gå videre.
+
+Svar slik: først maks fem korte linjer om hva du gjorde og hva du eventuelt hoppet over. Deretter koden.
+
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

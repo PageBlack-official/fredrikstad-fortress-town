@@ -1,0 +1,453 @@
+{
+ "id": "pb-40",
+ "navn": "kjellernedgang med saltak (overbygd trapp ned til kjellerdør) ved Provianthusets sørgavl, inntil kanonplattformen (kommunekart FKB, kommunehus 316)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1973",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1740: USETT. Ingen fasade er lest; arket skal ikke godkjennes før huset er sett.",
+  "grunn": "GODKJENN G1 (PAG-1973): ikke godkjent: ingen lest fasade (alle vegger ikke sett etter TEGN USETT); et godkjent ark uten lest fasade stopper byggingen. Skråfoto | modell i ark 9-skraa. | PAG-1970 (GEOMETRI 1, verktoy/omriss_dom.py): ingen endring fra DOM/DTM; areal 12.2 → 12.2 m². bakke ved veggene 0.58…1.95 (DTM), kartets fot 1.4 mot DTM-median 0.93. Kan ikke avgjøres fra DOM/DTM: DOM − DTM over 1.8 m i 0 av 13 ruter inne i omrisset (p90 0.88): bygget er for lavt eller for lite for 1 m-rutene. Ikke godkjent: ingen lest fasade (usett etter TEGN USETT). | PAG-1968 (DØRER 5): ikke godkjent, geometri (uendret): omrisset (3,9 × 3,7) er større enn overbygget (ca. 2,5 m bredt). Ny dør: Vegars foto 14.11.2026 viser overbygget (rød tegl med lav, takflaten nesten ned til bakken), som stemmer med arket. Street View etter 2010 ser det ikke (Provianthusets mur 2020–2024, 2019 borte); skråfoto 2024 og ortofoto som før; ingen SEFRAK, Askeladden eller kvartaltegning | PAG-1883: usett i Street View 2019+. Brukerbildene fra aug. 2019 er borte (CIHM0ogKEICAgICMirChugE svart, CIHM0ogKEICAgICMirChXg og -ChRg gir nå andre bilder, CIHM0ogKEICAgICMitCQ8gE «ingen bilder»); bilpanoramaene okt. 2019, nov. 2020 og mai 2024 står øst for bnr-193870325 og ser bare dens vegg (ark pb-40-2-e). Sett i aug. 2010 (ark pb-40-1-c) og skråfoto 2024: farger, takform og høyder er rettet etter dem (hus), men ingen fasade 2019+ kan godkjennes."
+ },
+ "lest_av": "Studio 22.11 (lesebildene v1, v2 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "veggen mot SØ: stedet er tomt i bildet",
+   "pano": "CIHM0ogKEICAgICMirChXg",
+   "dato": "aug. 2019",
+   "adresse": "Fredrikstad (gårdsplassen ved Provianthuset)",
+   "valgt_av": "verktoy/husark_bilde.py (63° fra normalen, 7,6 m, hele bredden)"
+  },
+  {
+   "del": "v2",
+   "fasade": "veggen mot SV: stedet er tomt i bildet",
+   "pano": "CIHM0ogKEICAgICMirChXg",
+   "dato": "aug. 2019",
+   "adresse": "Fredrikstad (gårdsplassen ved Provianthuset)",
+   "valgt_av": "verktoy/husark_bilde.py (39° fra normalen, 6,9 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "Ingenting målt i Street View 2019+. Huset er kjellernedgangen med saltak inntil kanonplattformen ved Provianthusets sørgavl: tydelig i aug. 2010 (Ie0E0HkB 9,8 m, bz3G8JSO 16,9 m) og i skråfoto 2024 (står fortsatt). PAG-1740 leste «tomt» i CIHM0ogKEICAgICMirChXg; det panoramaet gir nå et aug. 2010-bilde mot Provianthusets langvegg.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK (kilder/arkiv/sefrak-gamlebyen-22112026.json)",
+   "sier": "ingen post for bygningsnummeret"
+  },
+  {
+   "kilde": "modellens data",
+   "sier": "kommunekart FKB 29.10 (kommunehus 316: manglet i modellen); veggfargen er lånt fra nabohuset (Provianthuset), takfargen fra ortofoto 2024"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   172,
+   168,
+   157
+  ],
+  "vegg_merknad": "grå naturstein i sidemurene og gavlfoten (aug. 2010 Ie0E0HkB i sol 174/173/163 og 157/155/142); døra i gavlen er brun treplank i sildebein (122/101/72)",
+  "listverk": [
+   62,
+   62,
+   66
+  ],
+  "listverk_merknad": "svarte vindskier (aug. 2010: 81/84/92 i skygge)",
+  "tak": [
+   150,
+   112,
+   92
+  ],
+  "tak_merknad": "forvitret rødbrun tegl med mose: aug. 2010 bz3G8JSO i sol 183/147/118; skråfoto 02.05.2024 V skyggeflate 80/86/89, solflate 146/142/130 med dis; tolket",
+  "takfot": 0.4,
+  "takfot_merknad": "takskjegget ligger nesten nede på gårdsplassen (aug. 2010 c og d); DOM − DTM −0,3–0,6 m ved kantene",
+  "mone": 1.5,
+  "mone_merknad": "DOM − DTM maks 1,1–1,3 i 1 m-ruter (leser ca. 0,4 lavt ved spissen); takfoten til mønet ca. 1,1 m i aug. 2010 c",
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "Street View aug. 2010 (Ie0E0HkB) og skråfoto 02.05.2024",
+  "tak": "Street View aug. 2010 (bz3G8JSO) og skråfoto 02.05.2024 V/Ø/S, tolket",
+  "takfot": "Street View aug. 2010, DOM − DTM",
+  "vinduer_dorer": "aug. 2010: én brun plankedør i gavlen mot SØ nede i trappa; ikke målt (bare 2010)",
+  "listverk": "Street View aug. 2010",
+  "mone": "DOM − DTM (domkart), Street View aug. 2010",
+  "takform": "sal",
+  "tak_kontroll": "Vegars foto 14.11.2026 (EXIF, iPhone 15, uten GPS; hus-2011/rapport/vegar-foto/proviant-gavl-plattform-vegar-22112026.jpg): rød tegl med lav, takflaten nesten ned til bakken på langsida, tregavl i enden (PAG-1968)",
+  "vegger_ikke_sett": "SØ 138° (3,7 m): Street View mai 2024/nov. 2020 fra Toldbodgaten 106 ser bare Provianthusets mur, 2019-brukerbildene er uskarpe eller «Ingen Street View-bilder»; apr./aug. 2010 viser overbygget. SV 219° (3,2 m): takflaten ned mot bakken i Vegars foto 14.11.2026. NV 309° (3,2 m): ikke sett (ett panorama, 2019, borte)"
+ },
+ "ukjent": [
+  "alle felt: stedet er tomt i panoramaet fra aug. 2010; nyere panorama finnes ikke i skuddlista"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "trappa ned til kjellerdøra og de lave sidemurene",
+   "hvorfor": "kartet tegner en lukket kropp; nedgangen ligger under gårdsplassens nivå"
+  },
+  {
+   "hva": "omrisset (3,9 × 3,7 m) er større enn overbygget (ca. 2,5 m bredt i aug. 2010)",
+   "hvorfor": "omrisset fra FKB tar trolig med trappa; ikke rettet"
+  },
+  {
+   "hva": "Vegars foto 14.11.2026: lav kjellernedgang med teglflaten til nesten bakken, foran et åpent skur med grått tak inntil Provianthusets sørgavl",
+   "hvorfor": "stemmer med arkets tak 150/112/92 og takfot 0,4; ikke målt (uten GPS, skrått)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-23",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "foto",
+    "kilde": "PAG-1758, Fables mottakskontroll 22.11 17:10 pkt. 3: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg) v",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "PAG-1758, Fables mottakskontroll 22.11 17:10 pkt. 3: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg) v",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg) (sidene i skygge)",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 122/98/77",
+    "dato": "2026",
+    "hvem": "Studio"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-40",
+   "p": [
+    [
+     -195.61,
+     -140.15
+    ],
+    [
+     -192.35,
+     -142.21
+    ],
+    [
+     -195.13,
+     -144.71
+    ],
+    [
+     -197.65,
+     -142.67
+    ]
+   ],
+   "ph": [],
+   "h": 0.35,
+   "r": [
+    -195.0,
+    -142.44,
+    3.69,
+    3.83,
+    51.0
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     -195.0,
+     -142.44,
+     3.69,
+     3.83,
+     51.0
+    ]
+   ],
+   "tak": [
+    122,
+    98,
+    77
+   ],
+   "vegg": [
+    64,
+    58,
+    52
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": "skrå plate (luke/rampe i tre) foran skuret ved Provianthusets gavl",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -195.61,
+      -140.15,
+      1.35
+     ],
+     [
+      -192.35,
+      -142.21,
+      1.35
+     ],
+     [
+      -195.13,
+      -144.71,
+      0.0
+     ],
+     [
+      -197.65,
+      -142.67,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -192.35,
+      -142.21,
+      1.35
+     ],
+     [
+      -195.13,
+      -144.71,
+      0.0
+     ]
+    ],
+    [
+     [
+      -197.65,
+      -142.67,
+      0.0
+     ],
+     [
+      -195.61,
+      -140.15,
+      1.35
+     ]
+    ],
+    [
+     [
+      -195.61,
+      -140.15,
+      1.35
+     ],
+     [
+      -192.35,
+      -142.21,
+      1.35
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "plate og sider: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 316: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg), median 122/98/77",
+   "tak_aar": 2026,
+   "vegg_kilde": "foto: Vegars foto 22.11.2026 fra vollen (kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg) (sidene i skygge)",
+   "vegg_aar": 2026,
+   "th": 1.0
+  }
+ },
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "sal",
+   "kilde": "Street View aug. 2010 (Ie0E0HkB, bz3G8JSO) og skråfoto 02.05.2024: gavl med svarte vindskier over kjellerdøra",
+   "dato": "2024-05-02"
+  }
+ },
+ "geometri_dom": {
+  "id": "pb-40",
+  "areal_for": 12.2,
+  "kan_ikke": [
+   {
+    "hva": "omriss og kropper",
+    "hvorfor": "DOM − DTM over 1.8 m i 0 av 13 ruter inne i omrisset (p90 0.88): bygget er for lavt eller for lite for 1 m-rutene"
+   }
+  ],
+  "inne_over_terskel": 0.0,
+  "p90_inne": 0.88,
+  "kropper": [],
+  "vegger": [
+   {
+    "a": [
+     -195.61,
+     -140.15
+    ],
+    "b": [
+     -192.35,
+     -142.21
+    ],
+    "L": 3.86,
+    "retn": 32,
+    "mot": "NØ",
+    "punkter": 5,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 5 punkter",
+    "bakke": {
+     "median": 0.61,
+     "min": 0.56,
+     "maks": 0.94,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.57,
+     "median": 0.72,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 92.3
+   },
+   {
+    "a": [
+     -192.35,
+     -142.21
+    ],
+    "b": [
+     -195.13,
+     -144.71
+    ],
+    "L": 3.74,
+    "retn": 138,
+    "mot": "SØ",
+    "punkter": 5,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 5 punkter",
+    "bakke": {
+     "median": 0.58,
+     "min": 0.5,
+     "maks": 0.7,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 17.9
+   },
+   {
+    "a": [
+     -195.13,
+     -144.71
+    ],
+    "b": [
+     -197.65,
+     -142.67
+    ],
+    "L": 3.24,
+    "retn": 219,
+    "mot": "SV",
+    "punkter": 4,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 4 punkter",
+    "bakke": {
+     "median": 1.21,
+     "min": 0.98,
+     "maks": 1.43,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 270.3
+   },
+   {
+    "a": [
+     -197.65,
+     -142.67
+    ],
+    "b": [
+     -195.61,
+     -140.15
+    ],
+    "L": 3.24,
+    "retn": 309,
+    "mot": "NV",
+    "punkter": 4,
+    "maalt": 0,
+    "tak_fortsetter": 0,
+    "status": "kan ikke måles: kant funnet i 0 av 4 punkter",
+    "bakke": {
+     "median": 1.95,
+     "min": 1.8,
+     "maks": 1.98,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.04,
+     "median": 0.32,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 341.8
+   }
+  ],
+  "terreng": {
+   "min": 0.58,
+   "maks": 1.95,
+   "spenn": 1.37,
+   "kilde": "dtm2015",
+   "merknad": "kartets bakke er DTM (data/bakke.json, 2 m), og src/07 regner bakken foran hver lest fasade fra den; tallene per vegg er DTM 1 m 0,5–2 m ut"
+  },
+  "forslag": {
+   "deler": [],
+   "kan_ikke": []
+  },
+  "fot": {
+   "kart": 1.4,
+   "hvordan": "høyeste kartbakke langs veggene med vei innenfor 8 m",
+   "dtm_vegg": {
+    "median": 0.93,
+    "min": 0.55,
+    "maks": 1.69
+   },
+   "kilde": "dtm2015 (veggene), data/bakke.json (kartet)"
+  },
+  "kalibrering": {
+   "D0": 0.21,
+   "sx": 0.19,
+   "sy": 0.35,
+   "rest_p25": -0.26,
+   "rest_p75": 0.21,
+   "n": 288,
+   "hus": 103,
+   "grunn": "kanten i DOM mot veggen på godkjente husark (frie vegger ≥ 4 m, spredning < 0,6 m): d = D0 + sx·sin(retn) + sy·cos(retn) (minste kvadrater). D0 = takutstikk + 1 m-uskarphet; (sx, sy) = DOM 2015 forskjøvet mot modellen (m mot Ø, N)"
+  },
+  "verktoy": "omriss_dom 1 (PAG-1970)",
+  "kilder": {
+   "dom2015": "rapport/hoyder/kilder/dom1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "dtm2015": "rapport/hoyder/kilder/dtm1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "ortofoto2024": "kilder/ortofoto-2024 (kontroll: orto_kant)"
+  }
+ }
+}

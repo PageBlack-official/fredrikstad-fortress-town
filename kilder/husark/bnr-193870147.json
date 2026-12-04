@@ -1,0 +1,358 @@
+{
+ "id": "bnr-193870147",
+ "navn": "Rødmalt bod/garasje bak Lammers gate 2 (bnr-6276822), den østligste av tre uthus i hagen",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1763 (HUS 17): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1768 (Studio 22.11): ikke godkjent. Grunn: usett i alle panoramaene som er prøvd (sep. 2026, apr. 2024, okt. 2022, jul. 2017), bare skråfoto og DOM. Identiteten er sjekket mot geometri og naboskap: omrisset er det østligste av de tre uthusene (bnr-193870120, -139, -147) og står 0,5 m fra bnr-193870139, som står foran det mot gata; huset kalkylen kalte brukbart er naboboden bnr-193870139. Arket står som usett og nøkternt."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0c, v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "NØ-veggen fra Lammers gate ved nr. 2, sep. 2026, 0°, 22 m: rutenettet står bak en parkert bil og i busker/trær ved enden av innkjørselen; veggen ses ikke. Det brune trehuset med gavl og garasjeport til høyre er naboboden bnr-193870139: NØ-veggen til 870139 projisert i samme bilde (rut2.py) treffer den innen ca. 0,5 m",
+   "pano": "bqtaZWhe2VItSKlR4ncZvA",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (0° fra normalen, 22,3 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "samme, apr. 2024: samme (hvit bil foran, boden 870139 til høyre)",
+   "pano": "0DtXp2tJAPAuiSShqFgyzA",
+   "dato": "apr. 2024",
+   "valgt_av": "løv av (nov.–apr.) (4° fra normalen, 22,3 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "SØ-siden fra Heibergs gate 20, okt. 2022, 79 m: rutenettet står i løvtrær; den hvite garasjen til høyre er bnr-193870120",
+   "pano": "UyENtiebuZdShMghA55VTA",
+   "dato": "okt. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (13° fra normalen, 79,5 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, juli 2017: trær og en bil; boden ses ikke",
+   "pano": "zDUKoJVPC2jYZGU-tOkxjg",
+   "dato": "juli 2017",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (15° fra normalen, 79,0 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt (ingen panorama ser veggene). Farge og takform er lest i skråfoto 02.05.2024 (kamera mot N: SV-gavlen; kamera mot V 10.05.2024: Ø-langveggen). Høydene er DOM − DTM tvers over (tvers.py med omrisset etter rettelsene, kant 1).",
+ "dokumentasjon": [],
+ "hus": {
+  "vegg": [
+   140,
+   62,
+   58
+  ],
+  "vegg_merknad": "rødmalt trepanel (skråfoto mot N og V, mai 2024). Bildet er diset: rå 115–122/99–103/96–98 mot hvite vindskier 191/188/182; satt som husrød. Modellens brune (146,104,80) var Street View 2024 «brun/treverk», som er naboboden 870139",
+  "listverk": [
+   235,
+   233,
+   226
+  ],
+  "listverk_merknad": "hvite vindskier og hjørnekasser (skråfoto mot N)",
+  "tak": [
+   72,
+   76,
+   80
+  ],
+  "tak_merknad": "mørk grå/sort tekking (skråfoto mot N, rå 73–84/86–94/90–98)",
+  "takfot": 1.9,
+  "takfot_merknad": "DOM − DTM kant 1: takflaten 7,63–8,02 moh 0,5–2,0 m inn, forlenget til veggen 7,5; bakken 5,62–5,7 → 1,9",
+  "mone": 2.4,
+  "mone_merknad": "DOM 8,02 moh midt over bredden (d 2,0 av 3,6), bakken 5,65–5,8",
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 02.05.2024 mot N og 10.05.2024 mot V",
+  "listverk": "skråfoto 02.05.2024 mot N",
+  "tak": "skråfoto 02.05.2024 mot N",
+  "takfot": "DOM − DTM (tvers.py kant 1)",
+  "mone": "DOM − DTM (tvers.py kant 1)",
+  "takform": "saltak",
+  "vinduer_dorer": "usett"
+ },
+ "ukjent": [
+  "alle fasader usett i Street View: NØ-gavlen står bak naboboden bnr-193870139 og trær ved enden av innkjørselen til Lammers gate 2 (sep. 2026, apr. 2024); SØ/SV-sidene bak løvtrær og hekk fra Heibergs gate (okt. 2022, juli 2017)",
+  "vinduer og dører: ikke sett (SV-gavlen og Ø-veggen ses bare ovenfra i skråfoto, uten lesbare åpninger)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "boden er lavere enn modellen (takfot 1,9 og møne 2,4 mot h 3,2)",
+   "hvorfor": "høydene er satt i arket fra DOM; modellens h er ikke rettet"
+  },
+  {
+   "hva": "kalkylen («alle fasader brukbare») har brukt bildet av naboboden bnr-193870139 for dette huset",
+   "hvorfor": "Street View-panoramaet fra Lammers gate 2 ser 870139; 870147 står bak den"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 02.05.2024 (Urbex, kamera mot N): gavl med hvite vindskier mot SV, møne langs bygget; DOM-profilet tvers over har toppen midt på (kant 1)",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193870147/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "16 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NØ",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "bqtaZWhe2VItSKlR4ncZvA",
+    "dato": "09.2026",
+    "vinkel": 0,
+    "avstand": 22.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 6.2,
+   "beste": {
+    "pano": "UyENtiebuZdShMghA55VTA",
+    "dato": "10.2022",
+    "vinkel": 13,
+    "avstand": 79.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SV",
+   "lengde": 3.6,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "omriss",
+   "tak",
+   "takform",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "hoyde": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "takform": {
+    "klasse": "ukjent",
+    "kilde": "grunndata"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (brun/treverk)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "grunndata (OSM)"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193870147",
+   "p": [
+    [
+     133.67,
+     -317.35
+    ],
+    [
+     136.92,
+     -318.9
+    ],
+    [
+     134.26,
+     -324.47
+    ],
+    [
+     131.01,
+     -322.91
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    133.96,
+    -320.91,
+    3.6,
+    6.17,
+    -25.6
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     134.55,
+     -320.73,
+     4.5,
+     7.0,
+     -25.6
+    ]
+   ],
+   "tak": null,
+   "vegg": [
+    146,
+    104,
+    80
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 0,
+   "tak2": [
+    [
+     [
+      131.01,
+      -322.91,
+      0.0
+     ],
+     [
+      133.67,
+      -317.35,
+      0.0
+     ],
+     [
+      135.29,
+      -318.12,
+      1.802
+     ],
+     [
+      132.64,
+      -323.69,
+      1.802
+     ]
+    ],
+    [
+     [
+      136.92,
+      -318.9,
+      0.0
+     ],
+     [
+      134.26,
+      -324.47,
+      0.0
+     ],
+     [
+      132.64,
+      -323.69,
+      1.802
+     ],
+     [
+      135.29,
+      -318.12,
+      1.802
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      133.67,
+      -317.35,
+      0.0
+     ],
+     [
+      135.29,
+      -318.12,
+      1.802
+     ]
+    ],
+    [
+     [
+      135.29,
+      -318.12,
+      1.802
+     ],
+     [
+      136.92,
+      -318.9,
+      0.0
+     ]
+    ],
+    [
+     [
+      134.26,
+      -324.47,
+      0.0
+     ],
+     [
+      132.64,
+      -323.69,
+      1.802
+     ]
+    ],
+    [
+     [
+      132.64,
+      -323.69,
+      1.802
+     ],
+     [
+      131.01,
+      -322.91,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870147,
+     "uuid": "99193650-96d5-5e22-98bc-855b45bf3b72",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392929"
+     ]
+    }
+   ],
+   "veggs": null,
+   "vegg_kilde": "Street View 2024 (brun/treverk)",
+   "vegg_aar": 2024
+  }
+ }
+}

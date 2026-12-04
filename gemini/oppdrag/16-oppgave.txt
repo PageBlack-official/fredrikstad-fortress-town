@@ -1,0 +1,20 @@
+Vedlagt er maal.py slik den er nå. Den legger Geminis bokser (vinduer, dører, porter, trapper pekt ut i Street View-bilder) på riktig vegg i meter. Én ting skal endres i maal(). Alt som ikke nevnes under skal være som før, også test(), utvalg(), rydd() og formatet på filene i maalt/.
+
+I dag: for hver vegg vinner det ene bildet som ga flest elementer, og bare det bildet brukes. Lange vegger dekkes ikke av ett bilde, så halve veggen blir stående tom (eksempel: bnr-193867588 vegg 0 er 21,8 m og har nå tre bilder, v0, v0b og v0c, som hver ser en del av veggen).
+
+Ny regel, FYLL FRA DE ANDRE BILDENE:
+1. Vinnerbildet for veggen velges som i dag, og elementene derfra står.
+2. Deretter går du gjennom de andre trygge bildene som traff samme vegg, bildet med flest elementer først. Et element fra et slikt bilde tas med bare når det ikke kolliderer med noe som allerede står på veggen:
+   - vindu, dør, port (og ark/takvindu): kolliderer når et element som står overlapper i høyden (z til z+h) og avstanden sideveis mellom midtene er mindre enn (b1 + b2) / 2 + 0,3 m.
+   - trapp: kolliderer når en trapp som står har midten nærmere enn (b1 + b2) / 2 + 0,3 m sideveis.
+3. Reglene som gjelder per element i dag (skrå vinkel over VINKEL, utenfor veggen, bakkefratrekk og så videre) gjelder likt for elementer som fylles inn.
+4. rydd() kjøres til slutt på den samlede lista for veggen, slik at radene blir jevne på tvers av bildene.
+5. I maalt/<id>.json: fasadens «bilde» er fortsatt vinnerbildet. Nytt felt «fyll»: liste med [bilde, antall elementer tatt med] for bildene som bidro (tom liste når ingen).
+6. Oppsummeringen maal() skriver ut får en linje til: FYLL: <n> vegger fikk elementer fra flere bilder, <n> elementer fylt inn.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: maal.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

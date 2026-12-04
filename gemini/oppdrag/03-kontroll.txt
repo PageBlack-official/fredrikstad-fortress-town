@@ -1,0 +1,17 @@
+Du er kontrollør og utvikler i kartprosjektet (3D-kart over Gamlebyen i Fredrikstad).
+
+Vedlagt bilde (lest-oversikt.jpg): tre rader. Venstre kolonne er foto av gata. Midtre kolonne er det gamle kartet. Høyre kolonne er den nye utgaven «lest», som bare bygger på målte grunndata pluss din egen lesing av bildene.
+
+Vedlagt tekst: 03-skjema.json (din lesing av alle bildene av huset bnr-193867952, det røde huset i rad 1), 03-skudd.json (kamerapunktene for de bildene: vegg, a, b, lengde, heading, fov), 03-merknad.json (merknaden omformeren laget av lesingen), skjema-til-merknad.py (omformeren), gemini-les.py (inneholder oppgaveteksten OPPGAVE som bildene ble lest med), verktoy/bygg_merknader.py (leser merknadene), datalag.py, verktoy/streetview_fasader.py, og bnr-193867952.json (det gamle husarket; bare som eksempel på hvilke felt tegneren forstår, tallene i det skal ikke brukes).
+
+Regel for hele jobben: det skal ligne, ikke være hundre prosent. Døra står på bakken. Ingenting skal stoppe på et enkelt hus.
+
+Del 1, kontroll. Sammenlign høyre kolonne med fotoet, rad for rad. Si kort hva som ikke ligner. Jeg ser selv: vinduene er mye mindre og færre enn på fotoet og i det gamle kartet, arkene på taket i rad 1 er borte, de buede vinduene i rad 2 mangler, og hvitt listverk rundt vinduene vises ikke.
+
+Del 2, årsak. Finn årsaken til hvert punkt i de vedlagte filene. Vær konkret: hvilket felt styrer vindusstørrelsen i tegneren, og hvorfor blir den liten? Hvorfor forsvinner arkene når et hus har flere bilder? Brukes b (bredden du leste) til noe? Er u lest som andel av bildet eller av veggen, og hva gjør omformeren når bildet viser en lang vegg på skrå, eller flere hus i samme bilde?
+
+Del 3, rettelse. Skriv et nytt, fullstendig skjema-til-merknad.py (hele fila, i én kodeblokk, kjørbar med /usr/bin/python3 uten ekstra pakker, samme bruk som i dag: python3 skjema-til-merknad.py skudd-alle.json > merknader-gemini.json). Den skal gi vinduer i riktig størrelse og antall, arker som blir med selv om huset har flere bilder, buede vinduer der du leste type bue, og listverkfargen. Bruk bare felt som bygg_merknader.py og tegneren faktisk forstår. Trengs det en endring i bygg_merknader.py for at størrelsen skal slå gjennom, gi den som en egen, minst mulig rettelse (finn-linje og erstatt-linje), i en egen kodeblokk merket RETTELSE.
+
+Del 4. Hvis oppgaveteksten OPPGAVE bør endres for at neste lesing skal gi bedre tegning, si hvilke setninger. Ikke skriv den om hvis det ikke trengs.
+
+Svar kort i del 1, 2 og 4. Koden i del 3 skal være komplett.

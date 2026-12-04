@@ -1,0 +1,25 @@
+Oppdrag: finn hva som tegner tre merkelige striper i Gamlebyen-kartet, og rett det.
+
+Vegar (eier av kartet) ser tre lyse striper i gresskråningen ned mot vannet, under kanonplattformen ved Provianthuset. De finnes ikke i virkeligheten. Vedlagt bilde (prov-foer-1.jpg) viser dem: tre kremhvite, avlange sekskanter (spisse i begge ender) med myke kanter, hver ca. 1,5 m bred og ca. 5 m lang, ca. 2,5 m fra hverandre, med lengderetningen ned skråningen (mot nordvest), på det grønne mellom plattformmuren og stranda.
+
+Sted i kartets koordinater (x, y i meter): plattformens nordvestkant går fra [-218.79, -140.57] til [-209.87, -128.68]. Stripene ligger 3 til 10 m utenfor den kanten, midt på, omtrent ved [-219, -129] (usikkert +/- 5 m). Terrenget der faller fra ca. +2 m ved muren til -7 m (vannflaten ligger på -6,54).
+
+Dette er allerede utelukket (jeg har prøvd, med bilde hver gang):
+- Stripene står der også når hele plattformen (hus.plattform i husarket: dekke, brystning, kanoner, benk) er tatt bort.
+- De står der med alle brytere i adressen slått av, én om gangen: nospeil=1, liv=0, vaer=0, straaler=0, gyllen=0, himmel=0, skyer=0, fugler=0, geiter=0, ferge=0, festival=0, roeyk=0, kran=0, kjolvann=0, kaiskum=0, gloett=0, glott=0, stil=0, punch=0, varm=0. De står der i sol og i regn.
+- Dataene har ingenting på stedet: ingen flater, gront, gardsrom, hull, terrasser, brygger, gjerder, murer, voller, trær, arrangementer eller parkering innen 15 m. Nærmeste er støttemuren (data murer, t retaining_wall) som ender i [-211.42, -128.56], og landskap.fest (festningsterrenget) som går gjennom [-221.2, -140.2] og [-176.0, -84.8].
+- Bakkens høydenett (data bakke, 2 m ruter) er jevnt der, ingen groper.
+
+Vedlagt kode: tegnerne som legger noe på bakken eller i terrenget (03 bakke, vann og grønt, 04 brostein, 08 festningsterrenget, 17 bakkeflater og parkering, 19 gårdsmurer og vinterhager, 09 murer og gjerder).
+
+Det jeg trenger:
+1. Les koden og pek ut hva som mest sannsynlig tegner tre slike former akkurat der: fil, funksjon og linjene, og hvorfor formen blir avlange sekskanter med myke kanter (for eksempel noe som tegnes per mur-ende, per hjørne i festningsterrenget, skyteskår, trapper i vollen, eller en tekstur som strekkes i en bratt skråning).
+2. Lever et Python-skript som retter det med nøyaktige tekstbytter i kildefila (les fila, sjekk at teksten som skal byttes finnes nøyaktig én gang med assert, bytt, skriv). Skriptet ligger i gemini-test/oppdrag/ og finner ../../gemini-ligner/src/ fra sin egen plassering. Rettingen skal fjerne akkurat disse formene uten å ta bort det samme elementet der det hører hjemme andre steder i byen. Er årsaken en regel som slår feil her (for eksempel fordi terrenget er bratt eller ligger under vannflaten), rett regelen.
+3. Er du ikke sikker, lever i stedet et skript som bare skriver ut det jeg må vite for å avgjøre det (for eksempel hvilke elementer koden lager innen 20 m fra [-219, -129]), og si hvilke filer du mangler.
+
+Svar slik: først maks fem korte linjer: hva som tegner stripene, hvor sikker du er (sikker / sannsynlig / gjetning), og hva skriptet gjør. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/21-striper.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

@@ -1,0 +1,122 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.95549155759542,59.203892528413036,10.956588422514095,59.20447092679315",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": "116956-23",
+    "bredde": 600,
+    "bygningsendring": null,
+    "bygningsnummer": 193868053,
+    "bygningstype": "239",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "38",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "288",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "10",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1500,
+    "lokaltNavn": "BRAKKE",
+    "objektnavn": "BRAKKE, SMEDJEGT. 88",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-288",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "184",
+    "underbyggingsKonstr": "21",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "17"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-288",
+    "objektnavn": "BRAKKE, SMEDJEGT. 88",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 15.0,
+    "bredde_m": 6.0,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "17",
+     "betyr": "Bindingsverk"
+    },
+    "fasade": {
+     "kode": "38",
+     "betyr": "Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "184",
+     "betyr": "Mellom årene 1875-1899"
+    },
+    "kjeller": {
+     "kode": "10",
+     "betyr": "Oppfylt (intet rom under 1. etasjes golv)"
+    },
+    "underbygning": {
+     "kode": "21",
+     "betyr": "Punktvis bæring. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "239"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 10.4,
+   "sefrakId": "0106-1105-286",
+   "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (DEN GAMLE SPISES AL)",
+   "bygningsnummer": 193868045
+  },
+  {
+   "avstand_m": 12.2,
+   "sefrakId": "0106-1105-257",
+   "objektnavn": "SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET)",
+   "bygningsnummer": 193868673
+  },
+  {
+   "avstand_m": 12.9,
+   "sefrakId": "0106-1105-256",
+   "objektnavn": "HOVEDBYGNING, RAADHUSGT. 22/23",
+   "bygningsnummer": 193868088
+  },
+  {
+   "avstand_m": 20.3,
+   "sefrakId": "0106-1105-252",
+   "objektnavn": "HOVEDBYGNING, FÆRGEPORTGT. 81",
+   "bygningsnummer": 193868096
+  },
+  {
+   "avstand_m": 26.1,
+   "sefrakId": "0106-1105-262",
+   "objektnavn": "UTHUS, RAADHUSGT. 22/23",
+   "bygningsnummer": 193868681
+  }
+ ]
+}

@@ -1,0 +1,1346 @@
+{
+ "id": "bnr-193868290",
+ "navn": "Kirkegt. 29 B, hovedbygning på hjørnet mot Torvet (Google: Torvgaten 61), med hjørnetårn",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1741 (HUS 5): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v1k, v2, v2b, v2c, v3, v3b, v3k, v4, v4b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "fasaden mot S (Torvet), mai 2024, 3°, 22 m: hele veggen fra bakken til takfoten med 3 + 3 vinduer og hjørnetårnet til venstre, lest og målt",
+   "pano": "Qi_45kyFLWZOiBz2h6bilw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (3° fra normalen, 22,1 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme fasade, apr. 2010, 6°: samme vinduer; samme farger",
+   "pano": "GmB9AAhqJJkshXQXirkC-A",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 15,6 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "samme, okt. 2019 (kalkylens valg): samme",
+   "pano": "mo8CxX3XZlPJhUBPI4qUAg",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (2° fra normalen, 21,7 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "tårnet (vegg mot V, 3,6 m), mai 2024, 39 m: for langt unna",
+   "pano": "yNISg6zR1siWXvtUhzEXYg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (0° fra normalen, 39,1 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "tårnet og veggen mot Kirkegaten, juli 2017: tårn med spir og værhane, to vinduer per etasje i tårnet; sett, ikke målt",
+   "pano": "39ir2gZRS1eCIl7F3a1hdw",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (2° fra normalen, 14,9 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme, nov. 2020: samme",
+   "pano": "6o65k20nBGNv_wxWeELRGA",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (6° fra normalen, 18,0 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "langsida mot NV (Kirkegaten), mai 2024, 49°: for skrått",
+   "pano": "EukcoN02cg_mkHeqVtp-2A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (49° fra normalen, 9,6 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, juli 2017, 21°, 5,7 m: lys panel, okerbrune omramminger, grønne karmer; for tett til mål av hele veggen",
+   "pano": "JVNceQOxkz8JwxWKdwirBg",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (21° fra normalen, 5,7 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "samme, mai 2024 (kalkylen), 4,8 m: for tett",
+   "pano": "N5n_6fMzUma1tWs5BHnXRA",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (33° fra normalen, 4,8 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "veggen mot NØ, mai 2024: bak en teglmur",
+   "pano": "BsZmkH6HKXfqVnUwOFg1NA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (22° fra normalen, 21,3 m)"
+  },
+  {
+   "del": "v4b",
+   "fasade": "samme, apr. 2010: bak teglmuren",
+   "pano": "yRF9zuxAeHtEaZB9l2D4gQ",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (22° fra normalen, 18,9 m)"
+  }
+ ],
+ "maalt_mot": "v1: hjørnene ved bakken (u 1,1 og 10,6) og takfoten (z 8,1 og 8,0 ved hjørnene); bakken z 0,1. DOM-takfoten på denne fløyen 8,1, så skalaen stemmer.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-130 SIDEBYGNING, KIRKEGT. 29B",
+  "kvartaltegning kvartal7, Kvartal8BITMAP",
+  {
+   "kilde": "SEFRAK 0106-1105-129 (kilder/arkiv/bnr-193868290/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, KIRKEGT. 29B, 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Helvalmtak, Reisverk, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1875-1899, 20.0 × 14.0 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-130 (kilder/arkiv/bnr-193868290/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, KIRKEGT. 29B, 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Pulttak, Mur av teglstein, Alle typer sement-/kalkpuss, 1 piper, 8.0 × 6.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 10.45 m, p90 11.48 m, sikkerhet høy (kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   232,
+   226,
+   200
+  ],
+  "vegg_merknad": "lys kremgul stående panel: sol mai 2024 239/234/208 og 244/240/213. Modellens 250/224/171 er gulere",
+  "listverk": [
+   176,
+   128,
+   84
+  ],
+  "listverk_merknad": "okerbrune profilerte vindusomramminger, hjørnelister og gesims (v1 170/129/92); karmene er mørk grønne",
+  "tak": [
+   140,
+   142,
+   142
+  ],
+  "tak_merknad": "grå skifer i rutemønster (v1 144/146/144); modellens 126/128/131 er nær",
+  "takfot": 8.0,
+  "takfot_merknad": "underkant av gesimsen, z 8,1 og 8,0 ved hjørnene (v1), bakken 0,1. DOM 8,1",
+  "mone": 11.8
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade mot Torvet",
+   "vender": "S, mot Torvet",
+   "venstre": [
+    35.84,
+    59.69
+   ],
+   "hoyre": [
+    46.33,
+    56.68
+   ],
+   "bilde": "v1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.3,
+     "z": 5.25,
+     "b": 1.15,
+     "h": 1.7,
+     "merknad": "2. etasje, mørk grønn karm i okerbrun profilert omramming med gesims; selve vinduet (innenfor omrammingen, 0,76 av den ytre bredden målt i 1. etasje)",
+     "usikker": "målt som ytre omramming (b 1,5, h 2,2) og skalert som i 1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.69,
+     "z": 5.25,
+     "b": 1.15,
+     "h": 1.7,
+     "merknad": "2. etasje, mørk grønn karm i okerbrun profilert omramming med gesims; selve vinduet (innenfor omrammingen, 0,76 av den ytre bredden målt i 1. etasje)",
+     "usikker": "målt som ytre omramming (b 1,5, h 2,2) og skalert som i 1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.43,
+     "z": 5.25,
+     "b": 1.15,
+     "h": 1.7,
+     "merknad": "2. etasje, mørk grønn karm i okerbrun profilert omramming med gesims; selve vinduet (innenfor omrammingen, 0,76 av den ytre bredden målt i 1. etasje)",
+     "usikker": "målt som ytre omramming (b 1,5, h 2,2) og skalert som i 1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.26,
+     "z": 1.37,
+     "b": 1.18,
+     "h": 1.96,
+     "merknad": "1. etasje, mørk grønn karm i okerbrun omramming (ytre b 1,55, h 2,6 med gesims)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.68,
+     "z": 1.37,
+     "b": 1.18,
+     "h": 1.96,
+     "merknad": "1. etasje, mørk grønn karm i okerbrun omramming (ytre b 1,55, h 2,6 med gesims)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.43,
+     "z": 1.37,
+     "b": 1.18,
+     "h": 1.96,
+     "merknad": "1. etasje, mørk grønn karm i okerbrun omramming (ytre b 1,55, h 2,6 med gesims)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 mai 2024; SEFRAK -129: vertikalt trepanel (stemmer)",
+  "listverk": "Street View v1",
+  "tak": "Street View v1",
+  "takfot": "Street View v1, målt",
+  "takform": "SEFRAK -129: helvalmtak; v1 viser skifertak som valmer mot hjørnene, hjørnetårn med spir",
+  "vinduer_dorer": "Street View v1 mai 2024, målt; v1b apr. 2010 samme",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 11.8 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 8.1 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl). Dokumentet: valm (husarket: SEFRAK -129: helvalmtak; v1 viser skifertak som valmer mot hjørnene, hjørnetårn med spir)"
+ },
+ "ukjent": [
+  "langsida mot Kirkegaten (sett i v3b og v3k, bare tett og skrått)",
+  "hjørnetårnet (sett i v2b og v2c, ikke målt)",
+  "veggen mot NØ (bak teglmur)",
+  "inngangsdøra (ikke på fasaden mot Torvet)",
+  "mønet (DOM 11,8)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "hjørnetårn med spir og værhane mot Torvet/Kirkegaten",
+   "hvorfor": "kartet har ikke tårn som element; omrisset må ha det som egen kropp"
+  },
+  {
+   "hva": "profilerte omramminger med gesims over vinduene",
+   "hvorfor": "kartet tegner én karm"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193868290/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "fløyer: gavl+halvvalm / helvalm",
+   "ender": [
+    "halvvalm",
+    "gavl",
+    "valm",
+    "valm"
+   ],
+   "gavl": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "mone": 11.8,
+   "takfot": 8.1
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "S",
+   "lengde": 10.9,
+   "beste": {
+    "pano": "mo8CxX3XZlPJhUBPI4qUAg",
+    "dato": "10.2019",
+    "vinkel": 2,
+    "avstand": 21.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "V",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "6o65k20nBGNv_wxWeELRGA",
+    "dato": "11.2020",
+    "vinkel": 6,
+    "avstand": 18.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 16.7,
+   "beste": {
+    "pano": "N5n_6fMzUma1tWs5BHnXRA",
+    "dato": "05.2024",
+    "vinkel": 33,
+    "avstand": 4.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NØ",
+   "lengde": 8.4,
+   "beste": {
+    "pano": "BsZmkH6HKXfqVnUwOFg1NA",
+    "dato": "05.2024",
+    "vinkel": 22,
+    "avstand": 21.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "SØ",
+   "lengde": 5.4,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 7,
+   "vender": "N",
+   "lengde": 4.2,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 9.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal8BITMAP (lys side, IoU 0.76)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (lys grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.76): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 26"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868290",
+   "p": [
+    [
+     51.19,
+     63.18
+    ],
+    [
+     46.33,
+     56.68
+    ],
+    [
+     35.84,
+     59.69
+    ],
+    [
+     34.58,
+     63.05
+    ],
+    [
+     44.2,
+     76.67
+    ],
+    [
+     51.46,
+     72.52
+    ],
+    [
+     48.62,
+     67.93
+    ],
+    [
+     48.59,
+     66.58
+    ],
+    [
+     52.48,
+     65.11
+    ]
+   ],
+   "h": 9.0,
+   "r": [
+    44.55,
+    65.47,
+    19.49,
+    13.49,
+    54.8
+   ],
+   "rf": 0.79,
+   "tk": [
+    [
+     44.55,
+     65.47,
+     19.49,
+     13.49,
+     54.8
+    ]
+   ],
+   "tak": [
+    126,
+    128,
+    131
+   ],
+   "vegg": [
+    250,
+    224,
+    171
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 15.6,
+   "tak2": [
+    [
+     [
+      48.83,
+      60.03,
+      6.751
+     ],
+     [
+      37.17,
+      66.71,
+      6.751
+     ],
+     [
+      34.58,
+      63.05,
+      2.29
+     ],
+     [
+      35.84,
+      59.69,
+      0.0
+     ],
+     [
+      46.33,
+      56.68,
+      2.599
+     ]
+    ],
+    [
+     [
+      48.62,
+      67.8,
+      0.12
+     ],
+     [
+      42.72,
+      66.19,
+      4.438
+     ],
+     [
+      42.72,
+      66.19,
+      4.438
+     ],
+     [
+      41.08,
+      72.25,
+      0.0
+     ],
+     [
+      41.08,
+      72.25,
+      0.0
+     ],
+     [
+      37.17,
+      66.71,
+      6.751
+     ],
+     [
+      48.83,
+      60.03,
+      6.751
+     ],
+     [
+      51.19,
+      63.18,
+      2.847
+     ],
+     [
+      52.48,
+      65.11,
+      0.531
+     ],
+     [
+      48.59,
+      66.58,
+      1.188
+     ]
+    ],
+    [
+     [
+      42.72,
+      66.19,
+      4.438
+     ],
+     [
+      48.62,
+      67.8,
+      0.12
+     ],
+     [
+      48.62,
+      67.93,
+      0.184
+     ],
+     [
+      51.46,
+      72.52,
+      0.0
+     ],
+     [
+      47.61,
+      74.72,
+      4.438
+     ]
+    ],
+    [
+     [
+      42.72,
+      66.19,
+      4.438
+     ],
+     [
+      47.61,
+      74.72,
+      4.438
+     ],
+     [
+      44.2,
+      76.67,
+      0.513
+     ],
+     [
+      41.08,
+      72.25,
+      0.0
+     ],
+     [
+      41.08,
+      72.25,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      48.83,
+      60.03,
+      6.751
+     ],
+     [
+      46.33,
+      56.68,
+      2.599
+     ]
+    ],
+    [
+     [
+      51.19,
+      63.18,
+      2.847
+     ],
+     [
+      48.83,
+      60.03,
+      6.751
+     ]
+    ],
+    [
+     [
+      46.33,
+      56.68,
+      2.599
+     ],
+     [
+      35.84,
+      59.69,
+      0.0
+     ]
+    ],
+    [
+     [
+      35.84,
+      59.69,
+      0.0
+     ],
+     [
+      34.58,
+      63.05,
+      2.29
+     ]
+    ],
+    [
+     [
+      34.58,
+      63.05,
+      2.29
+     ],
+     [
+      37.17,
+      66.71,
+      6.751
+     ]
+    ],
+    [
+     [
+      37.17,
+      66.71,
+      6.751
+     ],
+     [
+      41.08,
+      72.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      41.08,
+      72.25,
+      0.0
+     ],
+     [
+      44.2,
+      76.67,
+      0.513
+     ]
+    ],
+    [
+     [
+      47.61,
+      74.72,
+      4.438
+     ],
+     [
+      51.46,
+      72.52,
+      0.0
+     ]
+    ],
+    [
+     [
+      44.2,
+      76.67,
+      0.513
+     ],
+     [
+      47.61,
+      74.72,
+      4.438
+     ]
+    ],
+    [
+     [
+      51.46,
+      72.52,
+      0.0
+     ],
+     [
+      48.62,
+      67.93,
+      0.184
+     ]
+    ],
+    [
+     [
+      48.62,
+      67.8,
+      0.12
+     ],
+     [
+      48.59,
+      66.58,
+      1.188
+     ]
+    ],
+    [
+     [
+      48.62,
+      67.93,
+      0.184
+     ],
+     [
+      48.62,
+      67.79,
+      0.12
+     ]
+    ],
+    [
+     [
+      48.59,
+      66.58,
+      1.188
+     ],
+     [
+      52.48,
+      65.11,
+      0.531
+     ]
+    ],
+    [
+     [
+      52.48,
+      65.11,
+      0.531
+     ],
+     [
+      51.19,
+      63.18,
+      2.847
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     44.1,
+     63.03,
+     11.4,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     35.07,
+     63.74,
+     1.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     37.95,
+     67.82,
+     1.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     40.83,
+     71.9,
+     1.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     43.71,
+     75.98,
+     1.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     35.07,
+     63.74,
+     4.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     37.95,
+     67.82,
+     4.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     40.83,
+     71.9,
+     4.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     43.71,
+     75.98,
+     4.6,
+     0.5769,
+     0.8168,
+     -0.8168,
+     0.5769,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     44.63,
+     57.17,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.7,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     41.35,
+     58.11,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.74,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     36.64,
+     59.46,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.78,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     45.5,
+     56.92,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.6,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     40.39,
+     58.39,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.89,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     37.55,
+     59.2,
+     1.38,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.6,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     41.44,
+     58.08,
+     3.62,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.78,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     44.6,
+     57.18,
+     3.62,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.7,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     37.58,
+     59.19,
+     3.62,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.67,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     45.5,
+     56.92,
+     3.62,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.6,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     36.59,
+     59.48,
+     3.62,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.89,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     43.26,
+     57.56,
+     5.87,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     45.51,
+     56.92,
+     5.87,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     1.07,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     39.13,
+     58.75,
+     5.87,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     41.63,
+     58.03,
+     5.87,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.89,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     44.79,
+     57.12,
+     8.12,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.81,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     40.6,
+     58.32,
+     8.12,
+     -0.9612,
+     0.2758,
+     -0.2758,
+     -0.9612,
+     0.74,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     50.56,
+     71.06,
+     1.6,
+     -0.5262,
+     -0.8504,
+     0.8504,
+     -0.5262,
+     0.64,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "arker": [
+    [
+     45.7,
+     58.41,
+     10.4,
+     -0.3403,
+     -0.9403,
+     1.25,
+     1.35
+    ],
+    [
+     37.99,
+     61.2,
+     9.88,
+     -0.3403,
+     -0.9403,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    5
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868290,
+     "uuid": "1777af98-6332-55d0-b13f-da5882545d55",
+     "type": 122,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862543"
+     ],
+     "matrikkelenheter": [
+      "336614840",
+      "336614841"
+     ]
+    }
+   ],
+   "takform": "vinkel:sal+sal",
+   "th": 0.37,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [
+      6,
+      5,
+      4,
+      2
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    },
+    "5": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    },
+    "3": {
+     "tegning": "Street View",
+     "rader": [
+      4,
+      4
+     ],
+     "dorer": 0,
+     "notat": [
+      "Street View aug. 2010"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (lys grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.76): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal8BITMAP (lys side, IoU 0.76)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen Kvartal8BITMAP (lys side, IoU 0.76); tak: ortofoto 2024 (lys grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.76): tegningens farge",
+   "karm_farge": "#2f5a57"
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "fløyer: gavl+halvvalm / helvalm",
+  "ender": [
+   "halvvalm",
+   "gavl",
+   "valm",
+   "valm"
+  ],
+  "mone": 11.8,
+  "takfot": 8.1,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

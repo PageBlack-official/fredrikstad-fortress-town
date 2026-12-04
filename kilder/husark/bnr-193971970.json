@@ -1,0 +1,555 @@
+{
+ "id": "bnr-193971970",
+ "navn": "hvitpusset gårdshus med galleri, bak Toldbodgaten 38 mot plassen ved Tamburen (SEFRAK Uthus II, Toldbodgt. 38)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "Revisjon 5 (PAG-1798): nytt ark 1 fra g1b (mai 2024, 28 m, 5° på gavlveggen, ingen omriss i siktlinja) med modelltreet ved 63,1/165,6 tatt ut i modellbildet (det står i siktlinja i modellen, ikke i fotoet). Gavlveggen mot plassen stemmer: hvit puss, mørk dør til venstre og to store vinduer, vannrett takfot. Forslag fortsatt false: omrisset (15,4 m) tar med en bakre kropp med eget takplan (DOM: fronten 2–3 m faller mot Ø, resten stiger mot Ø), så pulttaket tegnes som en lav stripe over hele dybden der fotoet viser en bratt takflate bak fronten. Omrisset rettes i PAG-1738. Andre vegger: Toldbodgata 38-gården er lukket; alle panoramaer mot SV-endene (k3/k4) har 1–3 omriss i siktlinja (pano.py, 45 m)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1k, v1, v1b, v1c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1k",
+   "fasade": "gavlveggen mot NØ, okt. 2022 (kalkylens valg), 11°, 27 m, fra plassen ved Færgeportgaten 77: hvit pussvegg i én etasje, dør til venstre, to store vinduer, skilt «galleri …stad», mørkt teglsteinstak som stiger bakover. Det gule nabohuset til venstre og et hvitt uthus foran til høyre. Lest og målt (bakken ved veggen z 0,91 over kameraets bakke, DTM 7,67 mot 6,60 under kameraet; trukket fra)",
+   "pano": "Kqh-0aYLsg8UV2A4CONh0A",
+   "dato": "okt. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (11° fra normalen, 27,0 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "samme vegg, mai 2024, 25°, 31 m: samme hus, hvit vegg i sol, samme vinduer; trestammer foran. Et mørkt smalt felt ved høyre hjørne (u ca. 6,5), ikke målt",
+   "pano": "aYET62eF4tWbaYD981PE-A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (25° fra normalen, 30,8 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme, juli 2017: veggen skjult av lindetreet og flaggpynt, ikke brukt",
+   "pano": "DDGDHKdu4Zw6eMwqmueUhA",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (26° fra normalen, 29,5 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme, apr. 2010, 40°: lite og skrått bak trær, ikke brukt",
+   "pano": "pAVTCNVEpKyb1D8zw032Nw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (40° fra normalen, 32,6 m)"
+  }
+ ],
+ "maalt_mot": "v1k: bakken ved veggen (z 0,91 i skuddets mål, satt til 0), takfoten (z 4,79 → 3,88 over bakken), venstre hjørne mot det gule nabohuset og høyre hjørne (bredde 7,31 mot omrissets 7,1).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-175 UTHUS II, TOLDBODGT. 38",
+  "kvartaltegning Kvartal4BITMP",
+  {
+   "kilde": "SEFRAK 0106-1105-175 (kilder/arkiv/bnr-193971970/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS II, TOLDBODGT. 38, 181 - Garasje, uthus, anneks til bolig, Hus i 1 1/2 etasje, Pulttak, Lafteverk, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1825-1849, 9.6 × 5.6 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.77 m, p90 6.51 m, sikkerhet middels (rest 0.9 m)"
+  },
+  {
+   "kilde": "Vegars kvartaltegning strektegninger/Kvartal4BITMP.tif (Vegar Bakken 2015) (kilder/arkiv/bnr-193971970/dropbox-tegning.json)",
+   "klasse": "tegning",
+   "sier": "Over omrisset viser tegningen bare takflater: en kropp med møne og en lavere takflate ved siden av, som DOM og skråfotoet (to kropper). NØ-veggen mot plassen vender bort fra tegneren og er ikke tegnet."
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   236,
+   232
+  ],
+  "vegg_merknad": "hvit puss: i skygge okt. 2022 131/139/151 (blåstikk fra himmelen), i sol mai 2024 hvit",
+  "listverk": [
+   80,
+   82,
+   86
+  ],
+  "listverk_merknad": "mørkegrå vinduskarmer og dør (v1k 84/95/109 i skygge, døra 51/52/53)",
+  "tak": [
+   58,
+   64,
+   72
+  ],
+  "tak_merknad": "mørk grå/sort teglstein (v1k 55/67/76), samme i mai 2024 og i skråfoto mai 2024. Modellen hadde falmet tegl 170/108/92 fra ortofotoet",
+  "takfot": 3.9,
+  "takfot_merknad": "3,88 over bakken (v1k). DOM kan ikke brukes foran veggen: lindekronene står over (DOM 15+ moh der DTM er 7,7)",
+  "mone": 6.4,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     46.73,
+     138.83
+    ],
+    "b": [
+     40.17,
+     141.6
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavlvegg mot plassen",
+   "vender": "NØ, mot plassen ved Tamburen",
+   "venstre": [
+    53.77,
+    152.53
+   ],
+   "hoyre": [
+    47.2,
+    155.3
+   ],
+   "bilde": "v1k",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 0.94,
+     "z": 0.15,
+     "b": 1.0,
+     "h": 2.15,
+     "farge": [
+      60,
+      60,
+      62
+     ],
+     "merknad": "mørkegrå dør med glassfelt øverst, skilt med logo og «galleri …stad» over",
+     "usikker": "bredden målt 1,10 med karm"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.66,
+     "z": 0.39,
+     "b": 1.48,
+     "h": 2.5,
+     "merknad": "stort utstillingsvindu, ett glassfelt i mørk karm (ikke krysspost; VINDU_TYPE har ikke butikkvindu)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.78,
+     "z": 0.38,
+     "b": 1.44,
+     "h": 2.48,
+     "merknad": "stort utstillingsvindu, ett glassfelt i mørk karm, plakat innenfor"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1k okt. 2022 og v1 mai 2024",
+  "listverk": "Street View v1k",
+  "tak": "Street View v1k, v1 og skråfoto 2024",
+  "takfot": "Street View v1k, målt",
+  "takform": "pult",
+  "vinduer_dorer": "Street View v1k okt. 2022, målt; v1 mai 2024 samme",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.33, 0.07]; under 0,20 = gavl), møne − takfot 1.9 m. Motsier dokumentet (pult: SEFRAK 0106-1105-175 (pulttak); Street View v1k og skråfoto mai 2024 (S) viser en takflate som stiger bakover fra takfoten mot NØ til en lys beslått kant)"
+ },
+ "ukjent": [
+  "mørkt smalt felt ved høyre hjørne (u ca. 6,5, v1 mai 2024): dør eller nedløp, ikke målt (skjult av uthuset foran i v1k)",
+  "langveggene mot NV og SØ og bakveggen: står inntil nabohus og gårdsrom, ingen panorama",
+  "mønet / den høye kanten: DOM under lindekroner foran; tak_dom 6,4"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset er 15,4 m dypt, men skråfotoet (S, mai 2024) viser bare ca. 4–5 m mørk takflate bak gavlveggen før en lys kant og et gårdsrom; DOM inne i omrisset står 6–6,5 m over bakken",
+   "hvorfor": "omrisset kan ta med mer enn dette lave huset; må kontrolleres mot skråfoto før godkjenning"
+  },
+  {
+   "hva": "skilt «galleri …stad» med logo",
+   "hvorfor": "kartet har ikke skilt"
+  },
+  {
+   "hva": "takfallet bak de første 4–5 m",
+   "hvorfor": "omrisset (15,4 m) tar med en bakre kropp der DOM faller mot V; arket har én takflate for hele omrisset, så pulten tegnes over 15 m fra takfot 3,9 til møne 6,4. Omrisset må deles før godkjenning"
+  },
+  {
+   "hva": "DOM − DTM over omrisset (rev5, domkart.py i 1 m-ruter)",
+   "hvorfor": "de første ca. 2–3 m bak gavlveggen står 5–6,9 m og faller mot Ø; resten av omrisset (y 140–151) er ett plan som stiger jevnt mot Ø fra ca. 4,5 til 6,7 m. Fotoet (g1b) viser en mørk takflate som stiger bratt bak fronten. Arkets pult over 15,4 m (3,9 → 6,4, ca. 9°) gir en tynn takstripe i modellbildet der fotoet viser en høy takflate. Ingen takform i arket kan tegne begge kroppene riktig i ett omriss"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "skråfoto 2024-05-02 (kamera mot S) og Street View g1a okt. 2022 / g1b mai 2024: takflaten stiger fra takfoten på NØ-veggen bakover mot SV; fronten har vannrett takfot",
+   "dato": "2024-05-02"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971970/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 6.4,
+   "takfot": 4.5
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 7.1,
+   "beste": {
+    "pano": "Kqh-0aYLsg8UV2A4CONh0A",
+    "dato": "10.2022",
+    "vinkel": 11,
+    "avstand": 27.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 10.3 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 8"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971970",
+   "p": [
+    [
+     43.72,
+     149.49
+    ],
+    [
+     47.2,
+     155.3
+    ],
+    [
+     53.77,
+     152.53
+    ],
+    [
+     46.73,
+     138.83
+    ],
+    [
+     43.45,
+     140.16
+    ],
+    [
+     40.17,
+     141.6
+    ]
+   ],
+   "h": 4.2,
+   "r": [
+    46.77,
+    147.17,
+    15.93,
+    7.55,
+    62.8
+   ],
+   "rf": 0.94,
+   "tk": [
+    [
+     46.77,
+     147.17,
+     15.93,
+     7.55,
+     62.8
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    250,
+    226,
+    206
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.8,
+   "tak2": [
+    [
+     [
+      50.21,
+      154.03,
+      3.862
+     ],
+     [
+      43.49,
+      140.14,
+      3.862
+     ],
+     [
+      46.73,
+      138.83,
+      0.373
+     ],
+     [
+      53.77,
+      152.53,
+      0.0
+     ]
+    ],
+    [
+     [
+      43.49,
+      140.14,
+      3.862
+     ],
+     [
+      50.21,
+      154.03,
+      3.862
+     ],
+     [
+      47.2,
+      155.3,
+      0.603
+     ],
+     [
+      43.72,
+      149.49,
+      0.0
+     ],
+     [
+      40.17,
+      141.6,
+      0.24
+     ],
+     [
+      43.45,
+      140.16,
+      3.819
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      43.72,
+      149.49,
+      0.0
+     ],
+     [
+      47.2,
+      155.3,
+      0.603
+     ]
+    ],
+    [
+     [
+      50.21,
+      154.03,
+      3.862
+     ],
+     [
+      53.77,
+      152.53,
+      0.0
+     ]
+    ],
+    [
+     [
+      47.2,
+      155.3,
+      0.603
+     ],
+     [
+      50.21,
+      154.03,
+      3.862
+     ]
+    ],
+    [
+     [
+      53.77,
+      152.53,
+      0.0
+     ],
+     [
+      46.73,
+      138.83,
+      0.373
+     ]
+    ],
+    [
+     [
+      46.73,
+      138.83,
+      0.373
+     ],
+     [
+      43.49,
+      140.14,
+      3.862
+     ]
+    ],
+    [
+     [
+      43.45,
+      140.16,
+      3.819
+     ],
+     [
+      40.17,
+      141.6,
+      0.24
+     ]
+    ],
+    [
+     [
+      40.17,
+      141.6,
+      0.24
+     ],
+     [
+      43.72,
+      149.49,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     46.48,
+     146.88,
+     6.05,
+     61.7
+    ],
+    [
+     48.83,
+     151.75,
+     6.04,
+     151.3
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971970,
+     "uuid": "92d12cd0-f22e-5461-a82c-34eefca62535",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391077"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "dor_farge": "#6b4a33",
+   "karm_farge": "#5f6b55",
+   "takform_lest": "valm",
+   "register_ukjent": [
+    "vinduer (8 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.33,
+   0.07
+  ],
+  "mone": 6.4,
+  "takfot": 4.5,
+  "ende_xy": [
+   [
+    50.41,
+    154.26
+   ],
+   [
+    43.12,
+    140.08
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "takform_merknad": "Pult med takfoten på NØ-veggen mot plassen (vannrett i g1a/g1b) og høy side mot den bakre SSV-kanten av omrisset. Skråfotoet (S) viser bare ca. 4–5 m mørk takflate bak NØ-veggen til en lys beslått kant; bak den ligger en lysere takflate. DOM−DTM (B_domkart) stiger jevnt fra V (4,5) til Ø (6,7) over resten av omrisset, altså en annen kropp. tak_dom «gavl+halvvalm» er feil (GAMLEBYEN: pult leses som halvvalm). hoy_side er satt slik at den leste fasaden tegnes med vannrett takfot; bakre del av omrisset står i ikke_uttrykt."
+}

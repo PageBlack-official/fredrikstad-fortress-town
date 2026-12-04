@@ -1,0 +1,67 @@
+{
+ "kilde": "verktoy/husark_bilde.py + kalkylens panoramaer fra alle år og nabogater (kilder/gate/sv_tid.json, rapport/hus2/kalkyle.json), hentet med verktoy/sv_hent.mjs",
+ "hentet": "2026-11-22",
+ "kalkylen": {
+  "per_fasade": "v2 NØ 15.7 m: 10.2022, 1°, 4.6 m",
+  "sett_i_dag": "1/1"
+ },
+ "bilder": [
+  {
+   "del_": "v2",
+   "vender": "NØ",
+   "mot": "gate",
+   "lengde_m": 15.7,
+   "pano": "uHAPdTmsXD0fK5ecfKTZYg",
+   "dato": "aug. 2010",
+   "lat": 59.2040554,
+   "lon": 10.955473,
+   "heading": 250.1,
+   "avstand_m": 9.1,
+   "skraa_grader": 44,
+   "kilde": "verktoy/husark_bilde.py",
+   "bilde_lokalt": "rapport/hus/sv/bnr-6242812-v2.jpg (gitignorert, Googles vilkår)"
+  },
+  {
+   "del_": "k2",
+   "vender": "NØ",
+   "mot": "gate",
+   "lengde_m": 15.7,
+   "pano": "BbwbIGaj5XIOjuQHrIcCPA",
+   "dato": "okt. 2022",
+   "lat": 59.20406559135164,
+   "lon": 10.95535705981498,
+   "heading": 204.6,
+   "avstand_m": 4.6,
+   "skraa_grader": 1,
+   "kilde": "kalkyle idag",
+   "bilde_lokalt": "rapport/hus/sv/bnr-6242812-k2.jpg (gitignorert, Googles vilkår)"
+  }
+ ],
+ "sett": [
+  {
+   "fasade": "langsida mot Færgeportgata (NØ, 15,7 m)",
+   "bilde": "k2",
+   "pano": "BbwbIGaj5XIOjuQHrIcCPA",
+   "dato": "okt. 2022",
+   "avstand_m": 4.6,
+   "skraa": 1,
+   "lest": "lys grå-hvit liggende panel; vinduer med gråbrune omramminger og hvite rammer; fem tofløyete vinduer i 2. etasje, tre mindre vinduer i øverste etasje under takfoten, store vinduer i 1. etasje (bare toppen ses)"
+  },
+  {
+   "fasade": "samme vegg i 2010",
+   "bilde": "v2",
+   "pano": "uHAPdTmsXD0fK5ecfKTZYg",
+   "dato": "aug. 2010",
+   "avstand_m": 9.1,
+   "skraa": 44,
+   "lest": "tre vindusrader; rød tegl på taket; samme farge og panel"
+  }
+ ],
+ "usett": [],
+ "PAG-1792": {
+  "dato": "2026-11-23",
+  "brukt": "v2 (aug. 2010) og k2 (okt. 2022) lest; k2 brukt til farge, skråfoto mot S til vindusakser",
+  "vannrette_kontrollbilder": "<del>h (pitch 88,5) hentet på nytt i rapport/hus/sv",
+  "skraafoto": "Urbex 02.05.2024 N/E/S/W (ikke committet, lisens ikke avklart)"
+ }
+}

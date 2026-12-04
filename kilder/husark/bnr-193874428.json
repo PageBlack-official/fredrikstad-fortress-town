@@ -1,0 +1,430 @@
+{
+ "id": "bnr-193874428",
+ "navn": "garasje/bod inntil General Ohmes vei 30 (lavt tilbygg på NV-gavlen av det røde huset bnr-6276016)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "enden mot NØ (innkjørselen), mai 2024, 19°, 12,6 m: bak hekk og bil; bare taket og den røde husveggen bak ses",
+   "pano": "afFSmnOOrjtUMs9b5prISQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (19° fra normalen, 12,6 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme ende, apr. 2010, 19°, 11,9 m: hvit port i enden, rød liggende panel på sida, lavt grått tak med hvit vindski; bak en bar busk; målt",
+   "pano": "iGzv5iWu-_KeYGCrt32auw",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (19° fra normalen, 11,9 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "enden mot SV, sep. 2023, 50°, 59 m (kalkylen): for langt unna og bak gjerde/hekk",
+   "pano": "coccif0L3ieqcSWsR4MMmQ",
+   "dato": "sep. 2023",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (50° fra normalen, 58,8 m)"
+  }
+ ],
+ "maalt_mot": "v1b: bakken ved veggen ligger 0,40 over kameraet (DTM 6,49 mot 6,09); porten 0,33–2,12 over kameraet = 0–1,7 over foten; takkanten 2,09 (venstre) og 2,51 (høyre) over kameraet = 1,7–2,1 over foten",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.38 m, p90 2.51 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.1 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 6 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   176,
+   74,
+   62
+  ],
+  "vegg_merknad": "rød liggende panel som huset (v1b, skråfoto N og V); farge fra husets modell (Street View 2024, rød/rødbrun). Modellens farge for tilbygget (lys grå, «nabohuset») er feil",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "listverk_merknad": "hvite vindskier og hjørnebord (v1b, skråfoto)",
+  "tak": [
+   150,
+   150,
+   148
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, grå); skråfoto viser lys grå takpapp",
+  "takfot": 2.1,
+  "takfot_merknad": "v1b: takkanten 1,7–2,1 over foten; DOM p50 2,38 / p90 2,51 (6 piksler, lav sikkerhet). Satt 2,1"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "ende mot innkjørselen",
+   "vender": "NØ, mot innkjørselen",
+   "venstre": [
+    313.37,
+    -185.93
+   ],
+   "hoyre": [
+    310.75,
+    -183.15
+   ],
+   "bilde": "v1b",
+   "elementer": [
+    {
+     "form": "port",
+     "type": "vippeport",
+     "u": 1.85,
+     "z": 0.0,
+     "b": 2.4,
+     "h": 1.75,
+     "farge": [
+      244,
+      245,
+      243
+     ],
+     "merknad": "hvit port som fyller nesten hele enden",
+     "usikker": "v1b apr. 2010 bak bar busk; høyden ±0,2 (z regnet om med DTM +0,40)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1b apr. 2010 og skråfoto mai 2024: samme røde panel som huset; fargen fra husets modell (Street View 2024)",
+  "listverk": "Street View v1b og skråfoto",
+  "tak": "ortofoto 2024 (modellens) og skråfoto",
+  "takfot": "Street View v1b med DTM-korreksjon; DOM som kontroll",
+  "takform": "ikke avgjort i arket (se takform_merknad)",
+  "vinduer_dorer": "Street View v1b: én hvit port i enden",
+  "takform_merknad": "skråfoto mai 2024: lavt, nesten flatt tak med hvit vindski; formen (pult eller flatt) kan ikke avgjøres, og DOM har 16 piksler. Ikke satt; modellen har saltak"
+ },
+ "ukjent": [
+  "takformen: lavt, nesten flatt tak (skråfoto), pult eller flatt kan ikke avgjøres; modellens saltak står",
+  "langsida mot NV (mot garasjen i bnr-193874401): bak hekken i 2010 og 2024; skråfoto V viser rød vegg uten åpninger",
+  "enden mot SV: bare fra 59 m (v3k sep. 2023), bak gjerde og hekk"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "tilbygget er en del av huset General Ohmes vei 30 (samme panel og farge), men står som eget omriss",
+   "hvorfor": "riktig i matrikkelen (eget bygningsnummer 193874428, garasje)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193874428/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "16 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 3.8,
+   "beste": {
+    "pano": "afFSmnOOrjtUMs9b5prISQ",
+    "dato": "05.2024",
+    "vinkel": 19,
+    "avstand": 12.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 3.3,
+   "beste": {
+    "pano": "coccif0L3ieqcSWsR4MMmQ",
+    "dato": "09.2023",
+    "vinkel": 50,
+    "avstand": 58.8,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-6276016 (house, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193874428",
+   "p": [
+    [
+     310.11,
+     -183.87
+    ],
+    [
+     310.75,
+     -183.15
+    ],
+    [
+     313.37,
+     -185.93
+    ],
+    [
+     308.57,
+     -190.34
+    ],
+    [
+     305.93,
+     -188.3
+    ]
+   ],
+   "h": 2.3,
+   "r": [
+    309.73,
+    -187.03,
+    7.06,
+    3.82,
+    46.9
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     309.73,
+     -187.03,
+     7.06,
+     3.82,
+     46.9
+    ]
+   ],
+   "tak": [
+    150,
+    150,
+    148
+   ],
+   "vegg": [
+    176,
+    74,
+    62
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      312.06,
+      -184.54,
+      1.908
+     ],
+     [
+      307.33,
+      -189.39,
+      1.908
+     ],
+     [
+      308.57,
+      -190.34,
+      0.357
+     ],
+     [
+      313.37,
+      -185.93,
+      0.0
+     ]
+    ],
+    [
+     [
+      307.33,
+      -189.39,
+      1.908
+     ],
+     [
+      312.06,
+      -184.54,
+      1.908
+     ],
+     [
+      310.75,
+      -183.15,
+      0.0
+     ],
+     [
+      310.11,
+      -183.87,
+      0.045
+     ],
+     [
+      305.93,
+      -188.3,
+      0.145
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      310.11,
+      -183.87,
+      0.045
+     ],
+     [
+      310.75,
+      -183.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      312.06,
+      -184.54,
+      1.908
+     ],
+     [
+      313.37,
+      -185.93,
+      0.0
+     ]
+    ],
+    [
+     [
+      310.75,
+      -183.15,
+      0.0
+     ],
+     [
+      312.06,
+      -184.54,
+      1.908
+     ]
+    ],
+    [
+     [
+      313.37,
+      -185.93,
+      0.0
+     ],
+     [
+      308.57,
+      -190.34,
+      0.357
+     ]
+    ],
+    [
+     [
+      308.57,
+      -190.34,
+      0.357
+     ],
+     [
+      307.33,
+      -189.39,
+      1.908
+     ]
+    ],
+    [
+     [
+      307.33,
+      -189.39,
+      1.908
+     ],
+     [
+      305.93,
+      -188.3,
+      0.145
+     ]
+    ],
+    [
+     [
+      305.93,
+      -188.3,
+      0.145
+     ],
+     [
+      310.11,
+      -183.87,
+      0.045
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 193874428,
+     "uuid": "eb4b6512-b06e-52ef-bfbc-50a43b824ddd",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392041"
+     ]
+    }
+   ],
+   "vind": [],
+   "sk": null,
+   "takform": "sal",
+   "taks": null,
+   "tak_kilde": "ortofoto 2024 (grå)",
+   "tak_aar": 2024,
+   "veggs": null,
+   "vegg_kilde": "nabohuset bnr-6276016 (house, 0.0 m unna)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: nabohuset bnr-6276016 (house, 0.0 m unna); tak: ortofoto 2024 (grå)",
+   "fasade_kilde": "antatt",
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-6276016 (house, 0.0 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

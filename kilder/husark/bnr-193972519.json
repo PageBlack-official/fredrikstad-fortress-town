@@ -1,0 +1,747 @@
+{
+ "id": "bnr-193972519",
+ "navn": "Uthusene bak Voldportgaten 75 (kvartal 9): uthus I (SEFRAK -151, nordfløya, hvit, lys grå pulttak) og uthus II (SEFRAK -152, sørfløya, tegl, mørkt pulttak) i ett omriss",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1781 (HUS 22): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene , mål med verktoy/husark_maal.py)",
+ "kilder": [],
+ "maalt_mot": "Ingen fasade målt (ingen panorama ser noen vegg: alle_vegger.py og los.py, alle år). Høyder fra DOM − DTM, planfit per fløy (planB.py): nordfløya faller mot 115° (Ø, mot gården), 8,1 ved vestveggen mot bnr-193868622 og 4,9 ved østveggen (rest std 0,18); sørfløya faller mot 25° (mot gården), 6,7 ved sørveggen og 3,4 ved nordveggen (rest std 0,61).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-151 UTHUS I, VOLDPORTGT. 75",
+  "kvartaltegning Kvartal9",
+  {
+   "kilde": "SEFRAK 0106-1105-152 (kilder/arkiv/bnr-193972519/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS II, VOLDPORTGT. 75, 181 - Garasje, uthus, anneks til bolig, Hus i 2 etasjer, Pulttak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 6.5 × 5.0 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-151 (kilder/arkiv/bnr-193972519/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS I, VOLDPORTGT. 75, 181 - Garasje, uthus, anneks til bolig, Pulttak, Mur av teglstein, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1875-1899, 12.0 × 6.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.96 m, p90 7.3 m, sikkerhet middels (rest 0.9 m)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal9 (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal9.tif (vektor: Kvartal9.ai), Vegars kvartaltegning, filtid/EXIF 24.06.2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet i tegningen (sikkerhet ikke oppgitt). identitet: middels: høy kasse med ett takplan mellom Majorens Kro (bnr-193868622) og sidebygningen. takform: ett takplan (pult/flatt), ingen møne. SØ-veggen: ingen åpninger tegnet",
+   "utsnitt": "hus27-verktoy/syn/f3-o9.jpg, syn/f3-c9C.jpg, syn/f3-c9L.jpg, syn/f3-c9B.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   237,
+   233,
+   231
+  ],
+  "vegg_merknad": "hvit vegg mot gården (nordfløyas østvegg med dør og vindu): skråfoto N 02.05.2024 rå 204/211/208 i sol, hvitbalansert mot nabohusets hvite vegg i skråfoto N for bnr-193972624 (×1,16/1,10/1,11). Gjelder nordfløya (uthus I); sørfløya er grå/lys tegl, se ikke_uttrykt. Modellen hadde 236/240/240 fra 2019-trykket (dømt)",
+  "tak": [
+   140,
+   144,
+   143
+  ],
+  "tak_merknad": "lys grå tekking på nordfløya: skråfoto N 114/123/124 (balansert 132/136/138) og skråfoto W 155/162/160 i sol; sørfløya har mørkere grå tekking (N 100/108/104). Ortofoto lys grå. Modellen hadde 145/147/150",
+  "listverk": [
+   78,
+   51,
+   41
+  ],
+  "listverk_merknad": "modellens karmfarge #4e3329, ikke lest (karmene kan ikke skilles i skråfotoet)",
+  "takfot": 4.5,
+  "takfot_merknad": "nordfløyas lave side (østveggen mot gården): DOM-planet 4,9 ved veggen, minus ca. 0,4 ved takkanten",
+  "mone": 8.1,
+  "mone_merknad": "nordfløyas høye side (vestveggen inntil bnr-193868622): DOM-planet 8,1; DOM-rutene 7,9–8,1"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto N 2024",
+  "tak": "skråfoto N og W 2024",
+  "listverk": "modellens, ikke lest",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "pult"
+ },
+ "ukjent": [
+  "alle fasadeelementer: ingen vegg ses fra noe panorama (alle år, alle frie vegger prøvd); skråfotoet viser en dør og et vindu i nordfløyas østvegg, ikke målbart",
+  "listverk og karmfarge",
+  "elementer: tegnet uten åpninger; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "listverk og karmfarge: strek uten farge; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning Kvartal9: viser tak, vegg mot SØ"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset slår sammen to uthus: nordfløya (uthus I, SEFRAK 0106-1105-151, 12 × 6 m, panel, pult) og sørfløya (uthus II, SEFRAK -152, 6,5 × 5 m, 2 etasjer, tegl uten kledning, pult). Begge SEFRAK-postene står på bygningsnummer 193972519",
+   "hvorfor": "omrisset må deles før godkjenning (to takflater med ulik fallretning, ulik vegg); ikke gjort i en data-sak"
+  },
+  {
+   "hva": "sørfløya: grå/lys tegl uten puss mot lysgården (skråfoto N rå 110/114/113, sørveggen v7) og tegl over pb-14s tak (rosa-grå), mørk grå tekking",
+   "hvorfor": "arket har én veggfarge og ett tak; nordfløyas hvite vegg er valgt"
+  },
+  {
+   "hva": "nordfløyas vestvegg står inntil bnr-193868622, og taket der er høyere (8,1) enn naboens takfot (DOM 6,7–7,0 like vest for)",
+   "hvorfor": "kontroll av naboskap: omrisset tar ikke med bnr-193868622 (DOM-planet er rent, std 0,18)"
+  },
+  {
+   "hva": "pulttakene (se takform_merknad)",
+   "hvorfor": "ikke satt i hus.takform før omrisset er delt"
+  }
+ ],
+ "usett": true,
+ "takform_merknad": "To pulttak i omrisset: nordfløya (13 × 6 m) faller mot gården i øst fra 8,1 til 4,9 (DOM-plan, rest std 0,18; skråfoto N og W viser flaten falle mot gården med hvit vegg under takfoten); sørfløya (ca. 6,5 × 6,5 m) faller mot gården i nord fra 6,7 til 3,4. SEFRAK sier pulttak for begge (-151 og -152). Modellen har vinkel:valm+valm. hus.takform er ikke satt, fordi én pultflate over hele omrisset ville gitt sørfløya feil fallretning; omrisset må deles først.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193972519/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "fløyer: saltak / saltak",
+   "ender": [
+    "gavl",
+    "gavl",
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "mone": 7.6,
+   "takfot": 3.3
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "Ø",
+   "lengde": 6.3,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 7,
+   "vender": "SV",
+   "lengde": 7.2,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 10.1 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå) = kvartaltegningen Kvartal9 (IoU 0.52): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 8"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972519",
+   "p": [
+    [
+     146.9,
+     55.14
+    ],
+    [
+     148.19,
+     53.13
+    ],
+    [
+     151.35,
+     51.69
+    ],
+    [
+     151.31,
+     50.46
+    ],
+    [
+     149.17,
+     44.5
+    ],
+    [
+     149.95,
+     45.83
+    ],
+    [
+     155.77,
+     42.95
+    ],
+    [
+     155.12,
+     41.74
+    ],
+    [
+     153.02,
+     37.13
+    ],
+    [
+     147.11,
+     41.23
+    ],
+    [
+     141.27,
+     43.37
+    ]
+   ],
+   "h": 4.8,
+   "r": [
+    149.96,
+    46.13,
+    13.86,
+    13.03,
+    -28.0
+   ],
+   "rf": 0.63,
+   "tk": [
+    [
+     149.96,
+     46.13,
+     13.86,
+     13.03,
+     -28.0
+    ]
+   ],
+   "tak": [
+    145,
+    147,
+    150
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.5,
+   "tak2": [
+    [
+     [
+      151.34,
+      51.69,
+      1.173
+     ],
+     [
+      148.45,
+      50.69,
+      3.336
+     ],
+     [
+      145.68,
+      44.94,
+      3.336
+     ],
+     [
+      145.84,
+      44.49,
+      2.994
+     ],
+     [
+      149.64,
+      45.81,
+      0.149
+     ],
+     [
+      151.31,
+      50.46,
+      0.666
+     ],
+     [
+      151.35,
+      51.69,
+      1.164
+     ]
+    ],
+    [
+     [
+      141.29,
+      43.41,
+      0.046
+     ],
+     [
+      145.68,
+      44.94,
+      3.336
+     ],
+     [
+      148.45,
+      50.69,
+      3.336
+     ],
+     [
+      146.9,
+      55.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      145.68,
+      44.94,
+      3.336
+     ],
+     [
+      141.29,
+      43.41,
+      0.046
+     ],
+     [
+      141.27,
+      43.37,
+      0.0
+     ],
+     [
+      144.45,
+      42.2,
+      0.333
+     ],
+     [
+      145.5,
+      44.37,
+      2.738
+     ],
+     [
+      145.61,
+      44.6,
+      2.994
+     ],
+     [
+      145.84,
+      44.49,
+      2.994
+     ]
+    ],
+    [
+     [
+      146.9,
+      55.14,
+      0.0
+     ],
+     [
+      148.45,
+      50.69,
+      3.336
+     ],
+     [
+      151.34,
+      51.69,
+      1.173
+     ],
+     [
+      148.19,
+      53.13,
+      1.249
+     ],
+     [
+      146.9,
+      55.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      153.02,
+      37.13,
+      0.0
+     ],
+     [
+      151.51,
+      41.47,
+      3.25
+     ],
+     [
+      145.5,
+      44.37,
+      3.25
+     ],
+     [
+      144.45,
+      42.2,
+      0.846
+     ],
+     [
+      147.11,
+      41.23,
+      1.123
+     ]
+    ],
+    [
+     [
+      145.61,
+      44.6,
+      2.994
+     ],
+     [
+      145.5,
+      44.37,
+      3.25
+     ],
+     [
+      151.51,
+      41.47,
+      3.25
+     ],
+     [
+      155.76,
+      42.95,
+      0.064
+     ],
+     [
+      149.95,
+      45.83,
+      0.0
+     ],
+     [
+      149.17,
+      44.5,
+      1.537
+     ],
+     [
+      149.64,
+      45.81,
+      0.149
+     ],
+     [
+      145.84,
+      44.49,
+      2.994
+     ],
+     [
+      145.84,
+      44.49,
+      2.994
+     ]
+    ],
+    [
+     [
+      151.51,
+      41.47,
+      3.25
+     ],
+     [
+      153.02,
+      37.13,
+      0.0
+     ],
+     [
+      153.02,
+      37.13,
+      0.0
+     ],
+     [
+      155.12,
+      41.74,
+      0.113
+     ],
+     [
+      155.77,
+      42.95,
+      0.053
+     ],
+     [
+      155.76,
+      42.95,
+      0.064
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      146.9,
+      55.14,
+      0.0
+     ],
+     [
+      148.19,
+      53.13,
+      1.249
+     ]
+    ],
+    [
+     [
+      148.19,
+      53.13,
+      1.249
+     ],
+     [
+      151.34,
+      51.69,
+      1.173
+     ]
+    ],
+    [
+     [
+      151.35,
+      51.69,
+      1.164
+     ],
+     [
+      151.31,
+      50.46,
+      0.666
+     ]
+    ],
+    [
+     [
+      151.31,
+      50.46,
+      0.666
+     ],
+     [
+      149.64,
+      45.81,
+      0.149
+     ]
+    ],
+    [
+     [
+      149.64,
+      45.81,
+      0.148
+     ],
+     [
+      149.17,
+      44.5,
+      1.537
+     ]
+    ],
+    [
+     [
+      149.17,
+      44.5,
+      1.537
+     ],
+     [
+      149.95,
+      45.83,
+      0.0
+     ]
+    ],
+    [
+     [
+      149.95,
+      45.83,
+      0.0
+     ],
+     [
+      155.76,
+      42.95,
+      0.064
+     ]
+    ],
+    [
+     [
+      155.77,
+      42.95,
+      0.053
+     ],
+     [
+      155.12,
+      41.74,
+      0.113
+     ]
+    ],
+    [
+     [
+      155.12,
+      41.74,
+      0.113
+     ],
+     [
+      153.02,
+      37.13,
+      0.0
+     ]
+    ],
+    [
+     [
+      153.02,
+      37.13,
+      0.0
+     ],
+     [
+      147.11,
+      41.23,
+      1.123
+     ]
+    ],
+    [
+     [
+      144.45,
+      42.2,
+      0.333
+     ],
+     [
+      141.27,
+      43.37,
+      0.0
+     ]
+    ],
+    [
+     [
+      147.11,
+      41.23,
+      1.123
+     ],
+     [
+      144.45,
+      42.2,
+      0.846
+     ]
+    ],
+    [
+     [
+      141.29,
+      43.41,
+      0.046
+     ],
+     [
+      146.9,
+      55.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      144.45,
+      42.2,
+      0.846
+     ],
+     [
+      145.5,
+      44.37,
+      3.25
+     ]
+    ],
+    [
+     [
+      145.5,
+      44.37,
+      3.25
+     ],
+     [
+      145.61,
+      44.6,
+      2.994
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     146.29,
+     46.78,
+     6.37,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972519,
+     "uuid": "31624db8-7d94-5588-beef-571654fad9e9",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876058"
+     ],
+     "matrikkelenheter": [
+      "17391120"
+     ]
+    }
+   ],
+   "takform": "vinkel:valm+valm",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (grå) = kvartaltegningen Kvartal9 (IoU 0.52): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (grå) = kvartaltegningen Kvartal9 (IoU 0.52): tegningens farge",
+   "dor_farge": "#4e3329",
+   "karm_farge": "#4e3329",
+   "register_ukjent": [
+    "vinduer (8 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "felt": {
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "ett takplan (pult/flatt), ingen møne",
+   "kilde": "Vegars kvartaltegning Kvartal9, 2015 (Dropbox)",
+   "dato": "2015",
+   "sikkerhet": null,
+   "merknad": null
+  }
+ }
+}

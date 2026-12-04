@@ -1,0 +1,208 @@
+{
+ "id": "bnr-193867901",
+ "navn": "Voldgata 9, Vognmann Hansens gård (SEFRAK: hovedbygning)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1746: lest og målt av Studio 22.11, ikke mottakskontrollert (bare data)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1b, v1c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "fasaden mot SØ (Voldgata/Torsnesveien), mai 2024, 4°, 23 m: hele fasaden fra plassen",
+   "pano": "7ImUX2pO3TaNq744wWH-ag",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (4° fra normalen, 23,1 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme, okt. 2019, 5°, 7,5 m: hele fasaden; lest og målt",
+   "pano": "_yt-MvBVgjDqINkgqiaMpg",
+   "dato": "okt. 2019",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 7,5 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme, apr. 2010, 4°, 19 m: hele fasaden, samme vinduer",
+   "pano": "Z94keZ8_EXZNz7ZQDs_88A",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (4° fra normalen, 19,0 m)"
+  }
+ ],
+ "maalt_mot": "v1b: hjørnene ved bakken (u −0,27 og 8,03: 8,3 m, SEFRAK 8,8), bakken (0,29–0,69 over kameraet, 0,5 trukket fra), takfoten (5,83/5,62).",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-146 (kilder/arkiv/bnr-193867901/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, VOLDGT. 9 (VOGNMANN HANSEN'S G ÅRD), 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Pulttak, Lafteverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1825-1849, 8.8 × 14.4 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 8.01 m, p90 9.92 m, sikkerhet høy"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   232,
+   140,
+   84
+  ],
+  "vegg_merknad": "Vegars farge 06.11 (oransje) står; v1b okt. 2019 viser okergul/oransje liggende panel (144/101/63 i sol, motlys), samme kulør",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite vinduskarmer og hjørnebord (v1b). Modellen hadde ingen karmfarge",
+  "tak": [
+   96,
+   84,
+   76
+  ],
+  "tak_merknad": "Vegars farge 06.11 (mørk brun tegl, mosegrodd) står; v1b 122/95/82",
+  "takfot": 5.2,
+  "takfot_merknad": "v1b 5,62–5,83 minus bakken 0,5. Modellen hadde 6,2; DOM-forslaget 5,1",
+  "mone": 10.2
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade",
+   "vender": "SØ, mot Voldgata",
+   "venstre": [
+    167.06,
+    20.86
+   ],
+   "hoyre": [
+    171.22,
+    28.61
+   ],
+   "bilde": "v1b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 0.94,
+     "z": 3.42,
+     "b": 1.25,
+     "h": 1.33,
+     "merknad": "2. etasje, hvit karm, 2 × 3 ruter",
+     "usikker": "målt 1,41 ytterst, satt som de andre"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.17,
+     "z": 3.44,
+     "b": 1.28,
+     "h": 1.31
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.96,
+     "z": 3.44,
+     "b": 1.19,
+     "h": 1.25
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.8,
+     "z": 3.41,
+     "b": 1.29,
+     "h": 1.24
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.17,
+     "z": 0.9,
+     "b": 1.33,
+     "h": 1.4,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.96,
+     "z": 0.92,
+     "b": 1.26,
+     "h": 1.38
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.8,
+     "z": 0.95,
+     "b": 1.33,
+     "h": 1.34
+    },
+    {
+     "form": "port",
+     "u": 0.66,
+     "z": 0.0,
+     "b": 2.0,
+     "h": 2.4,
+     "farge": [
+      56,
+      70,
+      100
+     ],
+     "merknad": "blågrå tofløyet port/dør med fyllinger",
+     "usikker": "målt 2,33 med karm"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Vegar 06.11 (står), kontrollert mot Street View v1b okt. 2019; SEFRAK -146: liggende høvlet panel",
+  "listverk": "Street View v1b",
+  "tak": "Vegar 06.11 (står)",
+  "takfot": "Street View v1b, målt",
+  "takform": "SEFRAK -146: pulttak (dokument); modellen saltak. Fra gata ses bare takflaten mot Voldgata med to piper; ortofotoet (nærutsnitt) viser en grå takflate mot gata og et rødere tak bak, uten tydelig møne: ikke avgjort, hus.takform ikke satt",
+  "vinduer_dorer": "Street View v1b okt. 2019 (4 + 3 og port; kvartaltegningen Kvartal9 hadde 3/3 og 1 dør)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 10.2 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 7.3 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: helvalm (endefall [1.81, 1.04]; under 0,20 = gavl), møne − takfot 2.9 m. Motsier dokumentet (pult: husarket: SEFRAK -146: pulttak (dokument); )"
+ },
+ "ukjent": [
+  "takform: SEFRAK sier pulttak, modellen saltak; ingen kilde her avgjør",
+  "veggene mot NV (v3, v5): ingen panorama i noe år (hus foran); modellens elementer står",
+  "møne (DOM p90 9,9)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takformen",
+   "hvorfor": "dokumentet sier pult, men høydemodellen viser et møne med fall mot endene. Motsagt: ingen hus.takform, huset står rødt til en kilde avgjør (SEFRAK-posten kan gjelde et annet bygg)"
+  }
+ ],
+ "tak_dom": {
+  "status": "målt",
+  "form": "helvalm",
+  "ender": [
+   "valm",
+   "valm"
+  ],
+  "endefall": [
+   1.81,
+   1.04
+  ],
+  "mone": 10.2,
+  "takfot": 7.3,
+  "ende_xy": [
+   [
+    155.58,
+    30.89
+   ],
+   [
+    169.29,
+    24.47
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

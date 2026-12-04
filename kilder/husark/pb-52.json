@@ -1,0 +1,431 @@
+{
+ "id": "pb-52",
+ "navn": "Portbygg i tegl mellom murhuset bnr-193868711 og Sindinggården (bnr-193972411), Toldbodgaten ved nr. 36",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0q2, v0q1, v0c, v0, v0q3, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0q2",
+   "fasade": "Toldbodgaten, nov. 2020, 14°, 2,2 m: lavt portbygg i rød tegl med brun tofløyet plankeport midt i, oker vindskie/gesimsbord og rødt teglpulttak (mosegrodd) som faller mot gata; murhuset til venstre (nord), det gule panelhuset til høyre (sør). Målt med homografi fra de fire hjørnene",
+   "pano": "jwabRcjdY47183FRIkyL3Q",
+   "dato": "nov. 2020",
+   "valgt_av": "ekstra standpunkt (løp C: brygga/nabogate, sv_tid.json) (14° fra normalen, 2,2 m)"
+  },
+  {
+   "del": "v0q1",
+   "fasade": "Toldbodgaten, mai 2024, 37°, 3,1 m (nyeste): uendret: samme tegl, brun port, oker gesims",
+   "pano": "PFhltyhjrKPLlTnDhgB9hQ",
+   "dato": "mai 2024",
+   "valgt_av": "ekstra standpunkt (løp C: brygga/nabogate, sv_tid.json) (37° fra normalen, 3,1 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "Toldbodgaten, apr. 2010, 60°: samme bygg; teglpulttaket ses mellom murhuset og panelhuset",
+   "pano": "P0sZKMN0xpo3sH-WRhQukQ",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (60° fra normalen, 4,7 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "aug. 2010, 4,7 m: treffer panelhuset ved siden av, ikke portbygget",
+   "pano": "CIHM0ogKEICAgIDu-OuqxgE",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste (24° fra normalen, 13,9 m)"
+  },
+  {
+   "del": "v0q3",
+   "fasade": "mai 2024, 79°, 11,9 m: langs panelhuset; portbygget skjult",
+   "pano": "8To8r_V0HDAwQauUGzQMwg",
+   "dato": "mai 2024",
+   "valgt_av": "ekstra standpunkt (løp C: brygga/nabogate, sv_tid.json) (79° fra normalen, 11,9 m)"
+  }
+ ],
+ "maalt_mot": "v0q2 nov. 2020: veggens fire hjørner (venstre fot 405/628 og topp 402/290, høyre topp 1040/262 og fot 1030/640; u 0–4,4 etter omrisset, takfot 3,0) med homografi (hom.py). Takfoten 3,0 fra rutenettet på venstre hjørne der bakken treffer z 0, kontrollert med ca. 37 teglskift à 8 cm. Rutenettet heller i det nære skuddet.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.77 m, p90 4.19 m, sikkerhet lav (bare 8 piksler; krympet bare 0 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   165,
+   92,
+   72
+  ],
+  "vegg_merknad": "umalt rød tegl; v0q2 nov. 2020 143/103/88 i skygge (overskyet, gråere enn veggen), mai 2024 i halvskygge 101/89/101; tolket som rød tegl som murhuset ved siden av",
+  "listverk": [
+   200,
+   160,
+   80
+  ],
+  "listverk_merknad": "oker gesimsbord under takfoten, samme kulør som det gule panelhuset i sør (v0q1 mai 2024; skyggesiden leses 77/55/29)",
+  "tak": [
+   150,
+   88,
+   66
+  ],
+  "tak_merknad": "rød tegl, mosegrodd (v0q2: 74/49/30 i skygge under overskyet himmel; skråfoto 2024 rødbrun)",
+  "takfot": 3.0,
+  "takfot_merknad": "v0q2 nov. 2020 venstre hjørne (rutenett, bakken på z 0) og teglskift; ±0,2",
+  "mone": 3.8,
+  "mone_merknad": "DOM − DTM p50 3,77, p90 4,19 (8 piksler, sikkerhet lav): høy side mot gården",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     -75.0,
+     50.34
+    ],
+    "b": [
+     -77.7,
+     46.36
+    ]
+   },
+   "merknad": "teglpulttak som faller mot Toldbodgaten (NV), høy side mot gården (SØ)"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "NV, mot Toldbodgaten",
+   "venstre": [
+    -76.95,
+    51.01
+   ],
+   "hoyre": [
+    -79.03,
+    47.13
+   ],
+   "bilde": "v0q2",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 1.99,
+     "z": 0.15,
+     "b": 2.06,
+     "h": 2.72,
+     "farge": [
+      95,
+      55,
+      42
+     ],
+     "merknad": "tofløyet port i liggende plank, brun, med postspalte og liten gangdør i høyre fløy; homografi v0q2"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0q2 nov. 2020 og v0q1 mai 2024",
+  "listverk": "Street View v0q1 mai 2024",
+  "tak": "Street View v0q2 og skråfoto 2024",
+  "takfot": "Street View v0q2 (rutenett + teglskift)",
+  "mone": "DOM − DTM (rapport/hoyder/hoyder.json)",
+  "takform": "pult",
+  "vinduer_dorer": "Street View v0q2 nov. 2020, homografi; v0q1 mai 2024 samme"
+ },
+ "ukjent": [
+  "gårdsfasaden (SØ): ingen panorama i gården; skråfoto 2024 viser bare taket",
+  "dybden: omrisset 2,2 m er ikke kontrollert"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-52 er et eget lite portbygg (port, egen tegl og eget pulttak) mellom to hus, ikke en del av Sindinggården; omrisset følger åpningen mellom husene",
+   "hvorfor": "funn, omrisset kan stå"
+  },
+  {
+   "hva": "lykt på arm på murhusets hjørne til venstre",
+   "hvorfor": "hører til nabohuset"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "Street View v0q2 nov. 2020 og v0c apr. 2010; skråfoto 02.05.2024 retning Ø",
+   "dato": "nov. 2020 / 02.05.2024"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-52/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "for lite (8 m²)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 4.4,
+   "beste": {
+    "pano": "CIHM0ogKEICAgIDu-OuqxgE",
+    "dato": "08.2022",
+    "vinkel": 24,
+    "avstand": 13.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 4.8,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193972411 (Sindinggården, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 2"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-52",
+   "p": [
+    [
+     -79.03,
+     47.13
+    ],
+    [
+     -76.95,
+     51.01
+    ],
+    [
+     -75.0,
+     50.34
+    ],
+    [
+     -77.7,
+     46.36
+    ]
+   ],
+   "ph": [],
+   "h": 3.14,
+   "r": [
+    -77.08,
+    48.77,
+    2.02,
+    4.8,
+    -30.3
+   ],
+   "rf": 0.84,
+   "tk": [
+    [
+     -77.08,
+     48.77,
+     2.02,
+     4.8,
+     -30.3
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -75.97,
+      50.67,
+      1.014
+     ],
+     [
+      -78.22,
+      46.66,
+      1.014
+     ],
+     [
+      -77.7,
+      46.36,
+      0.409
+     ],
+     [
+      -75.0,
+      50.34,
+      0.0
+     ]
+    ],
+    [
+     [
+      -78.22,
+      46.66,
+      1.014
+     ],
+     [
+      -75.97,
+      50.67,
+      1.014
+     ],
+     [
+      -76.95,
+      51.01,
+      0.0
+     ],
+     [
+      -79.03,
+      47.13,
+      0.083
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -79.03,
+      47.13,
+      0.083
+     ],
+     [
+      -76.95,
+      51.01,
+      0.0
+     ]
+    ],
+    [
+     [
+      -75.98,
+      50.68,
+      1.014
+     ],
+     [
+      -75.0,
+      50.34,
+      0.0
+     ]
+    ],
+    [
+     [
+      -76.95,
+      51.01,
+      0.0
+     ],
+     [
+      -75.97,
+      50.67,
+      1.014
+     ]
+    ],
+    [
+     [
+      -75.0,
+      50.34,
+      0.0
+     ],
+     [
+      -77.7,
+      46.36,
+      0.409
+     ]
+    ],
+    [
+     [
+      -77.7,
+      46.36,
+      0.409
+     ],
+     [
+      -78.22,
+      46.66,
+      1.014
+     ]
+    ],
+    [
+     [
+      -78.22,
+      46.66,
+      1.014
+     ],
+     [
+      -79.03,
+      47.13,
+      0.083
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193972411 (Sindinggården, 0.0 m unna); tak: ortofoto 2024 (rød tegl)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 223: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.96,
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193972411 (Sindinggården, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "vinduer (2 fylt inn av regel, ikke tegnet)",
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193972411 (Sindinggården, 0.0 m unna))"
+   ]
+  }
+ }
+}

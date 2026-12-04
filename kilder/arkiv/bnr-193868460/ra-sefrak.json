@@ -1,0 +1,108 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.950185009448127,59.2024302733331,10.951302051355956,59.20301227261575",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": "116956-30",
+    "bredde": 900,
+    "bygningsendring": null,
+    "bygningsnummer": 193868460,
+    "bygningstype": "311",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "278",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "20",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1900,
+    "lokaltNavn": null,
+    "objektnavn": "SIDEBYGNING, TOLBODGT. 35",
+    "opprinneligSosialtMiljø": "24",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 0,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-278",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "173",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-278",
+    "objektnavn": "SIDEBYGNING, TOLBODGT. 35",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": "1",
+    "lengde_m": 19.0,
+    "bredde_m": 9.0,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": null,
+    "tidsangivelse": {
+     "kode": "173",
+     "betyr": "Mellom årene 1750-1774"
+    },
+    "kjeller": {
+     "kode": "20",
+     "betyr": "Rom i ganghøyde (innbygd og lukket rom med utnyttbar høyde)"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "311"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 17.1,
+   "sefrakId": "0106-1105-277",
+   "objektnavn": "HOVEDBYGNING, TOLDBODGT. 35",
+   "bygningsnummer": 193867502
+  },
+  {
+   "avstand_m": 21.3,
+   "sefrakId": "0106-1105-275",
+   "objektnavn": "UTHUS, TOLDBODGT. 34",
+   "bygningsnummer": 193867499
+  },
+  {
+   "avstand_m": 21.3,
+   "sefrakId": "0106-1105-276",
+   "objektnavn": "BRYGGERHUS, TOLDBODGT. 34",
+   "bygningsnummer": 193867499
+  },
+  {
+   "avstand_m": 21.3,
+   "sefrakId": "0106-1105-274",
+   "objektnavn": "HOVEDBYGNING, TOLDBODGT. 34",
+   "bygningsnummer": 193867499
+  }
+ ]
+}

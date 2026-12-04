@@ -1,0 +1,34 @@
+ADRESSER Toldbodgaten 24-29: {}
+Toldbodgaten 26 = []
+SENTER -186.1 -113.4
+=== BYGG innen 70 m (id | adresse/navn | h | fasade_kilde | type | skjul | areal | senter | vind | polygon)
+bnr-193870317 | ['Toldbodgaten 106'] | h 5.9 | husark | civic | skjul False | areal 972 | senter -186.1 -113.4 | vind 56 | vegg [168, 164, 156] | p [[-176.9, -87.1], [-169.8, -92.6], [-169.5, -92.2], [-169.2, -92.7], [-164.5, -96.3], [-158.7, -89.3], [-164.6, -96.6], [-162.7, -98.7], [-195.2, -139.7], [-209.9, -128.7]]
+bnr-193870325 | ['Toldbodgaten 104'] | h 3.5 | husark | civic | skjul False | areal 434 | senter -171.4 -137.5 | vind 31 | vegg [150, 134, 120] | p [[-182.6, -151.1], [-172.5, -119.7], [-160.1, -124.0], [-170.2, -155.4]]
+bnr-193870309 | ['Toldbodgaten 105'] | h 4.2 | husark | warehouse | skjul False | areal 30 | senter -160.6 -113.4 | vind 4 | vegg [166, 146, 137] | p [[-163.8, -115.8], [-161.6, -109.4], [-157.7, -110.7], [-159.2, -117.3]]
+pb-31 | None | h 2.2 | antatt | yes | skjul False | areal 18 | senter -190.2 -139.1 | vind 0 | vegg [50, 47, 45] | p [[-192.8, -136.9], [-190.2, -135.6], [-187.7, -141.7], [-190.4, -142.3]]
+pb-1 | Brannbatteriet | h 6.0 | antatt | civic | skjul True | areal 317 | senter -207.7 -140.9 | vind 32 | vegg [252, 188, 144] | p [[-195.3, -139.7], [-207.2, -154.3], [-219.5, -140.8], [-209.9, -128.8], [-209.4, -128.5], [-208.8, -128.7]]
+pb-2 | Sprøytehuset / Proviantboden | h 3.9 | streetview | yes | skjul False | areal 63 | senter -164.0 -90.6 | vind 6 | vegg [236, 240, 240] | p [[-158.4, -89.0], [-158.7, -89.3], [-164.5, -96.3], [-169.2, -92.7], [-169.5, -92.2], [-163.5, -84.7], [-163.3, -85.0]]
+pb-40 | skrå plate (luke/rampe i tre) foran skuret ved Provianthusets gavl | h 0.35 | antatt | yes | skjul False | areal 12 | senter -195.1 -142.4 | vind 0 | vegg [64, 58, 52] | p [[-195.6, -140.2], [-192.3, -142.2], [-195.1, -144.7], [-197.7, -142.7]]
+bnr-193870295 | ['Toldbodgaten 107'] | h 3.6 | antatt | civic | skjul False | areal 353 | senter -141.7 -107.8 | vind 28 | vegg [254, 190, 146] | p [[-150.8, -124.8], [-141.8, -88.7], [-132.6, -90.9], [-141.6, -127.1]]
+pb-68 | ['Tøihusgaten 41'] | h 4.3 | husark | office | skjul False | areal 2395 | senter -70.9 -92.9 | vind 93 | vegg [176, 106, 88] | p [[-136.6, -67.7], [-141.0, -84.2], [-21.4, -114.0], [-21.5, -114.2], [-5.3, -118.2], [-1.3, -101.3]]
+=== OVERLAPP mellom byggene (areal > 0,5 m2, ikke skjulte)
+=== ANDRE EMNER innen 90 m av senteret (emne | id | type/art | kort)
+brygger | br-27 | fast  | skjul False | {"id": "br-27", "typ": "fast", "p": [[-174.25, -63.45], [-173.75, -62.15], [-184.25, -58.15], [-184.75, -59.45]], "z": 1.0, "retning": 2.778, "flate": "tre", "omraade": "toldbodgaten", "navn": "stikker sør for båtopplaget"}
+gardsrom | ga-1 | gress  | skjul False | {"id": "ga-1", "p": [[-144.6, -65.0], [-67.2, -84.0], [2.4, -101.8], [-13.4, -177.5], [-89.4, -166.0], [-156.5, -153.6], [-159.9, -152.9], [-151.9, -121.9], [-151.9, -121.8], [-149.1, -110.3], [-149.0, -109.7], [-147.0, -89.6], [-146.0, -78.9]], "typ": "gress", "g": 25867, "b": 28840, "gress": [[[-8 ...
+gardsrom | ga-2 | belagt  | skjul False | {"id": "ga-2", "p": [[-68.1, -75.6], [-142.1, -57.4], [-141.8, -57.0], [-141.8, -57.0], [-128.8, -34.0], [-103.0, 9.9], [-32.3, -17.9]], "typ": "belagt", "g": 6697, "b": 5267, "gress": [[[-92.0, -62.7], [-90.5, -62.2], [-84.2, -65.2], [-81.2, -65.5], [-79.2, -64.7], [-79.7, -66.2], [-79.0, -67.5], [ ...
+gjerder | gj-113 | gjerde gjerde | skjul False | {"id": "gj-113", "typ": "gjerde", "art": "gjerde", "p": [[-148.5, -148.69], [-148.5, -147.38]], "h": 1.2}
+gjerder | gj-114 | gjerde gjerde | skjul False | {"id": "gj-114", "typ": "gjerde", "art": "gjerde", "p": [[-157.88, -101.12], [-157.88, -96.62]], "h": 1.2}
+gjerder | gj-203 | mur mur | skjul False | {"id": "gj-203", "typ": "mur", "art": "mur", "p": [[-147.0, -146.12], [-147.0, -142.88]], "h": 1.0}
+gjerder | gj-454 | hekk hekk | skjul False | {"id": "gj-454", "typ": "hekk", "art": "hekk", "p": [[-125.6, -94.0], [-121.0, -95.3], [-114.0, -96.0], [-106.0, -96.9]], "h": 1.6}
+gjerder | gj-455 | hekk hekk | skjul False | {"id": "gj-455", "typ": "hekk", "art": "hekk", "p": [[-105.0, -105.6], [-90.6, -108.8]], "h": 1.4}
+gjerder | gj-38 | gjerde gjerde | skjul True | {"id": "gj-38", "typ": "gjerde", "art": "gjerde", "p": [[-146.65, -152.03], [-139.15, -154.03]], "h": 1.2, "skjul": "Claude 2026-10-30: ikke funnet igjen ved ny kjøring av verktoy/bakke.py gjerder (fotoet viser ikke linja, den står i gata eller et hus, eller den er slått sammen med et annet stykke)" ...
+gjerder | gj-204 | gjerde gjerde | skjul True | {"id": "gj-204", "typ": "gjerde", "art": "gjerde", "p": [[-137.12, -154.88], [-133.12, -154.88]], "h": 1.2, "skjul": "Claude 2026-10-30: ikke funnet igjen ved ny kjøring av verktoy/bakke.py gjerder (fotoet viser ikke linja, den står i gata eller et hus, eller den er slått sammen med et annet stykke) ...
+gjerder | gj-281 | gjerde gjerde | skjul True | {"id": "gj-281", "typ": "gjerde", "art": "gjerde", "p": [[-148.6, -162.38], [-145.85, -162.63]], "h": 1.2, "skjul": "Claude 2026-10-30: ikke funnet igjen ved ny kjøring av verktoy/bakke.py gjerder (fotoet viser ikke linja, den står i gata eller et hus, eller den er slått sammen med et annet stykke)" ...
+murer | None | None  | skjul False | {"p": [[-141.78, -126.94], [-149.19, -153.07], [-97.38, -165.04], [-78.09, -99.05]], "t": "wall"}
+murer | None | None  | skjul False | {"p": [[-68.96, 73.05], [-83.21, 79.26], [-88.86, 81.1], [-96.81, 75.42], [-103.85, 65.96], [-107.97, 51.88], [-107.97, 43.47], [-98.03, 34.47], [-120.5, 5.58], [-134.57, -11.24], [-143.58, -23.01], [-156.27, -39.87]], "t": "retaining_wall"}
+murer | None | None  | skjul False | {"p": [[-159.44, -43.57], [-170.82, -60.54], [-164.95, -72.42], [-177.17, -87.39], [-211.42, -128.56]], "t": "retaining_wall"}
+murer | None | None  | skjul False | {"p": [[-207.07, -154.41], [-247.22, -258.9]], "t": "retaining_wall"}
+parkering | parkering-1-4604 | Grønn sone  | skjul False | {"id": "parkering-1-4604", "navn": "Kirkegaten/Tøihusgaten", "x": -128.1, "y": -69.7, "type": "Grønn sone", "antall_kilde": "ukjent: ANTALL er tomt i Fredrikstad kommune, TekniskDrift/Parkering lag 1", "pris_laget": "Grønn sone: Kr 30 pr time", "elbil": "Må betale avgift", "automat": "65", "easypark ...
+parkering | parkering-1-15942 | Grønn sone  | skjul False | {"id": "parkering-1-15942", "navn": "Laboratoriegaten", "x": -146.2, "y": -167.5, "type": "Grønn sone", "antall_kilde": "ukjent: ANTALL er tomt i Fredrikstad kommune, TekniskDrift/Parkering lag 1", "pris_laget": "Grønn sone: Kr 30 pr time", "elbil": "Må betale avgift", "automat": "65", "easypark": " ...
+=== ORDET kanon / speil / stripe i dataene (emne: antall treff)
+bygg kanon 20

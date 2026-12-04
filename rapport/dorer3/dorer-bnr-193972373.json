@@ -1,0 +1,80 @@
+{
+ "id": "bnr-193972373",
+ "navn": "Sidebygningen i Smedjegata 91 (SEFRAK: sidebygning, lager)",
+ "del": "B",
+ "vegger": [
+  {
+   "vegg": "NØ 47°, 12,2 m (gatefasade)",
+   "dorer_provd": [
+    {
+     "dor": "Street View",
+     "hva": "b1/b2/k1h mai 2024, nov. 2020",
+     "funn": "lest før (REVISJON 7)"
+    },
+    {
+     "dor": "skråfoto 2024",
+     "hva": "mot W 10.05.2024 og mot S 02.05.2024",
+     "funn": "3 vinduer, port, 2 takarker, knekktak stemmer; tak grå-brunt, ingen pipe på mønet"
+    }
+   ],
+   "utfall": "lest",
+   "grunn": "kontroll i skråfoto (ingen standpunkt ≥ 6 m)"
+  },
+  {
+   "vegg": "SØ 128°, 9,0 m (gavl)",
+   "dorer_provd": [
+    {
+     "dor": "Street View",
+     "hva": "b3 (13,7 m, 34°), k2a, k2b mai 2024",
+     "funn": "hvit gavl, ingen åpninger over gjerdet; nedre ca. 2 m bak plankegjerde og rødt naboskur"
+    },
+    {
+     "dor": "skråfoto 2024",
+     "hva": "mot N og W",
+     "funn": "hvit 235/237/231 i sol, ingen åpninger"
+    }
+   ],
+   "utfall": "lest",
+   "grunn": "blank gavl i egen farge (felt)"
+  },
+  {
+   "vegg": "SV 227°/221°, 11,75 m (bakvegg mot gården; regel 44: 45°)",
+   "dorer_provd": [
+    {
+     "dor": "Street View alle år innen 60 m (sv_lager* + sv_tid, uten sv_borte; dorer3.py)",
+     "hva": "97 panoramaer 2010–2024, ingen fri linje",
+     "funn": "gatehus og uthus foran"
+    },
+    {
+     "dor": "gårdsrom/smug",
+     "hva": "ingen panorama i gården",
+     "funn": "—"
+    },
+    {
+     "dor": "skråfoto 2024 fire retninger + ortofoto",
+     "hva": "mot N og E ser veggsiden",
+     "funn": "det oransje teglaket på huset bak står helt inntil; veggen ses ikke"
+    },
+    {
+     "dor": "DOM/DTM",
+     "hva": "hoyder.json",
+     "funn": "gir bare taket"
+    },
+    {
+     "dor": "kvartaltegning, SEFRAK, Askeladden, Matrikkel",
+     "hva": "felles-dorer3.json",
+     "funn": "ingen fasade for veggen"
+    },
+    {
+     "dor": "Vegars bilder, Dropbox",
+     "hva": "vegar-foto (22 filer), dropbox-indeks",
+     "funn": "ingen av huset"
+    }
+   ],
+   "utfall": "usett",
+   "grunn": "TEGN USETT: blank i veggfargen, vegger_ikke_sett"
+  }
+ ],
+ "godkjent": true,
+ "grunn": "PAG-1960 (DEL B, skråfoto-kontroll, Fable 27.11): gatefasaden (NØ) stemmer i skråfoto 2024 mot W og S: 3 vinduer, port, to takarker (liten mot SØ, stor over porten), knekktak (ark 1–2). Rettet etter skråfotoet: taket grå-brunt (var tegnet oliven), ingen pipe på mønet. SØ-gavlen (128°) er lest fra b3/k2a/k2b mai 2024 og skråfoto mot N/W: hvit, ingen åpninger over gjerdet, ført som to fasader fordi omrisset knekker (ark 3). Bakveggen mot gården (SV) er usett i alle dører og står blank i veggfargen etter TEGN USETT-regelen. 44/48/52 grønne for huset i kopi, dom_sjekk OPPFYLT. Godkjent."
+}

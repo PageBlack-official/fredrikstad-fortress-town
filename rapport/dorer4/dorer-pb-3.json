@@ -1,0 +1,58 @@
+{
+ "id": "pb-3",
+ "navn": "Garasjen ved Bings gate 24",
+ "vegger": [
+  {
+   "vegg": "S 188°, 4,3 m",
+   "utfall": "usett",
+   "grunn": "husene foran i alle år; skråfoto bare toppen",
+   "dorer_provd": [
+    {
+     "dor": "1 panoramaår/standpunkter",
+     "hva": "Street View alle panoramaår innen 60 m og ≤ 80° (dorer4.json, sv_lager* + sv_tid uten sv_borte): 66 panoramaer 2009–2024 (29 med fri linje i modellen); skudd q0a–q0i (mai 2024, sep. 2023, sep. 2022, nov. 2020, jul. 2017, 37–57 m)",
+     "funn": "alle ni viser fasadene i Ove Ramms gate 11 og Ridehusgata 5/6/10 rett foran kameraet (husene mangler i modellens omriss); veggen ses ikke"
+    },
+    {
+     "dor": "2 gårdsrom/smug",
+     "hva": "pano.py pb-3 30: ingen panorama i hagen eller gangen; k1/k3 bare med omriss i siktlinja",
+     "funn": "ingenting"
+    },
+    {
+     "dor": "3 skråfoto 2024 + ortofoto",
+     "hva": "Urbex 02.05.2024 N/E/S/W (skraa-d4), ortofoto kart-pb-3.jpg",
+     "funn": "mot N: kremgul sørvegg, bare toppen fri, én mørk åpning ca. u 0,8–1,7 høyt; ikke målbar. mot N og S: pulttaket faller mot ØST"
+    },
+    {
+     "dor": "4 DOM/DTM",
+     "hva": "hoyde.py-profil y 399–407",
+     "funn": "takflate 3,6–4,0 ved V-kanten, 1,6–2,5 ved Ø-kanten: høy side mot V (arket sa Ø)"
+    },
+    {
+     "dor": "5 dokumenter",
+     "hva": "SEFRAK innen 8 m, Askeladden fredabygninger + brukerminner innen 10 m, Matrikkel, kvartaltegning (kilder/fasade-tegning) – felles-dorer4.json",
+     "funn": "SEFRAK -068 (0,0 m, uthus Bings gt. 15, annen adresse), -066, -077; ingen Askeladden; ingen kvartaltegning"
+    },
+    {
+     "dor": "6 Vegar/Dropbox",
+     "hva": "Vegars bilder (hus-2011/rapport/vegar-foto, 22 filer) og Dropbox-indeksen (kilder/arkiv/_dropbox-indeks.json, ingen GPS)",
+     "funn": "ingen av huset"
+    }
+   ]
+  },
+  {
+   "vegg": "N 8° (lest før), kontroll",
+   "utfall": "lest",
+   "grunn": "a1n/a2n/a3n viser høy side mot V; ark 1–2",
+   "dorer_provd": [
+    {
+     "dor": "Street View",
+     "hva": "a1n mai 2024 (6,8 m), a2n sep. 2023 (6,3 m), a3n nov. 2020 (4 m)",
+     "funn": "gavlen stiger mot V (høyre i bildet); takformen rettet"
+    }
+   ]
+  }
+ ],
+ "godkjent": false,
+ "grunn": "geometri: front 3,2 m mot omrisset 4,3 m",
+ "minutter": null
+}

@@ -1,0 +1,397 @@
+{
+ "id": "bnr-193867316",
+ "navn": "Tennishuset",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1742). Ingen fasade er lest fra bilde med mål. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1742): dokumentene i rekkefølge fredningsdokument → SEFRAK/kulturminneplan → gamle foto → Street View",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193867316/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren) og kulturminneplanen",
+   "resultat": "1 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193867316/ra-sefrak.json",
+    "kilder/arkiv/bnr-193867316/kulturminneplan.json",
+    "kilder/arkiv/bnr-193867316/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193867316/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View",
+   "resultat": "ingen brukbar gatefasade (kalkylen)",
+   "arkiv": "kilder/arkiv/bnr-193867316/street-view.json"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-28 Tennishuset (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-28",
+   "datering": null,
+   "sier": "Inventar nr 0031. En etasje. Muligens oppført i forbindelse med en tennisbane som lå på Gyldenløves bastion frem til 1980-tallet. En enkel og upretensiøs, men tidstypisk bygning som funksjonelt og arkitektonisk er en oppsluttende del av verkstedmiljøet i Gyldenløves bastion. Den viderefører tradisjonen med blankmur som man finner i mange av Forsvarets 1700- og 1800-talls bygninger i Gamlebyen.",
+   "arkiv": "kilder/arkiv/bnr-193867316/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-292 UTHUS II, SMEDJEGT. 87",
+   "sier": "Hus i 1 etasje, 6.0 × 5.0 m, Vanlig saltak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), Mellom årene 1900-1999",
+   "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193867316/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "Ingenting målt i bilde. Feltverdiene er dokumentenes ord; mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": null,
+  "tak": null,
+  "takfot": 3.2,
+  "merknad": "modellens verdier, uendret; se felt for hva kildene sier"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-292: 6.0 × 5.0 m; modellen 6.7 × 5.4 m"
+  },
+  "hoyde": {
+   "klasse": "ukjent",
+   "kilde": "registeret: tegnet_h/1,72 (utfylling, ikke kilde)",
+   "etasjer": "1 etasje",
+   "etasjer_kilde": "RA 116956-28: «En etasje»; SEFRAK: «Hus i 1 etasje». Ingen målt høyde (registeret: tegnet_h/1,72 = utfylling)"
+  },
+  "takform": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-292: «Vanlig saltak», 6,0 × 5,0 m",
+   "dato": "SEFRAK",
+   "registeret_hadde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "rang": 1,
+   "verdi": "teglmur, blankmur (upusset)",
+   "kilde": "RA 116956-28: «viderefører tradisjonen med blankmur»; SEFRAK: «Mur av teglstein», «Ingen kledning»",
+   "dato": "RA 2026"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (brungrå)",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-292",
+   "dato": "SEFRAK"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": 0,
+   "kilde": "SEFRAK 0106-1105-292: ingen skorsteiner oppgitt",
+   "dato": "SEFRAK"
+  },
+  "vinduer": {
+   "klasse": "ukjent",
+   "kilde": "registeret: ingen vinduer i modellen (utfylling, ikke kilde)"
+  }
+ },
+ "ukjent": [
+  "hoyde",
+  "vinduer"
+ ],
+ "ikke_lest": [
+  "hoyde i meter: ingen måling (registeret har utfylling)",
+  "veggfarge: blank tegl, men tonen er ikke sett",
+  "vinduer: ingen kilde",
+  "gamle foto: ingen funnet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "modellen har ingen veggfarge og ingen takfarge for huset",
+   "hvorfor": "tegl er materialet; fargen settes når et bilde er lest"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   6.7,
+   5.4
+  ],
+  "h": 3.2,
+  "vinduer_dorer": 10,
+  "kilde": "data/bygg.json (fotavtrykk, h) og ut/server/data/by.json (vinduer/dører) i hus-2011 2b47869"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "tegnet_h/1,72"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193867308 (Artillerismiens uthus, 1.5 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193867316",
+   "p": [
+    [
+     139.57,
+     261.86
+    ],
+    [
+     144.39,
+     267.01
+    ],
+    [
+     148.23,
+     263.57
+    ],
+    [
+     144.14,
+     258.4
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    144.0,
+    262.84,
+    7.03,
+    5.73,
+    51.7
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     144.0,
+     262.84,
+     7.03,
+     5.73,
+     51.7
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    217,
+    110,
+    94
+   ],
+   "navn": "Tennishuset",
+   "type": "warehouse",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tegnet_h": 1.8,
+   "tak2": [
+    [
+     [
+      146.25,
+      265.34,
+      2.862
+     ],
+     [
+      141.86,
+      260.13,
+      2.862
+     ],
+     [
+      144.14,
+      258.4,
+      0.0
+     ],
+     [
+      148.23,
+      263.57,
+      0.209
+     ]
+    ],
+    [
+     [
+      141.86,
+      260.13,
+      2.862
+     ],
+     [
+      146.25,
+      265.34,
+      2.862
+     ],
+     [
+      144.39,
+      267.01,
+      0.361
+     ],
+     [
+      139.57,
+      261.86,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      139.57,
+      261.86,
+      0.0
+     ],
+     [
+      144.39,
+      267.01,
+      0.361
+     ]
+    ],
+    [
+     [
+      146.25,
+      265.34,
+      2.862
+     ],
+     [
+      148.23,
+      263.57,
+      0.209
+     ]
+    ],
+    [
+     [
+      144.39,
+      267.01,
+      0.361
+     ],
+     [
+      146.25,
+      265.34,
+      2.862
+     ]
+    ],
+    [
+     [
+      148.23,
+      263.57,
+      0.209
+     ],
+     [
+      144.14,
+      258.4,
+      0.0
+     ]
+    ],
+    [
+     [
+      144.14,
+      258.4,
+      0.0
+     ],
+     [
+      141.85,
+      260.13,
+      2.862
+     ]
+    ],
+    [
+     [
+      141.86,
+      260.13,
+      2.862
+     ],
+     [
+      139.57,
+      261.86,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867316,
+     "uuid": "9ead5020-bba4-5b89-8ba4-0217447140b5",
+     "type": 239,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391136"
+     ]
+    }
+   ],
+   "vind": [],
+   "sk": null,
+   "takform": "sal",
+   "taks": null,
+   "tak_kilde": "ortofoto 2024 (brungrå)",
+   "tak_aar": 2024,
+   "veggs": null,
+   "vegg_kilde": "nabohuset bnr-193867308 (Artillerismiens uthus, 1.5 m unna)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: nabohuset bnr-193867308 (Artillerismiens uthus, 1.5 m unna); tak: ortofoto 2024 (brungrå)",
+   "fasade_kilde": "antatt",
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193867308 (Artillerismiens uthus, 1.5 m unna))"
+   ]
+  }
+ }
+}

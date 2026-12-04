@@ -1,0 +1,49 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Street View nabogater",
+   "hva": "Heibergs gate (v7k nov. 2020, v7k2 apr. 2010): skjult; parkeringsplassen ved Kongstenbadet (v4k apr. 2024): SV-gavlen øverst. Veien langs gjerdet i SØ har ingen panorama"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger, form, farge og porter lest"
+  },
+  {
+   "dor": "SEFRAK/kvartaltegning",
+   "hva": "ingen post, ingen tegning (utenfor festningsbyen)"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox (PAG-1788)",
+   "hva": "indeks kilder/arkiv/_dropbox-indeks.json (filene lest via ~/Library/CloudStorage/Dropbox-PageBlack): 0 bilder viser huset. Indeksen har ingen foto fra Heibergs gate eller Kongstenbadet; flyfotoene 0311/0553/0958 åpnet (for små, ikke kalibrert)"
+  },
+  {
+   "dor": "Vegars kvartaltegninger (PAG-1788)",
+   "hva": "ingen tegning: ikke i tegningen. Heibergs gate ligger utenfor kvartaltegningene (kvartal-kobling.json har ingen nabo innen 30 m) og utenfor ISO-kartet (svart_ISOgmlbyen.tif: utsnittet er tomt, projisert med H_F5_core)"
+  }
+ ]
+}

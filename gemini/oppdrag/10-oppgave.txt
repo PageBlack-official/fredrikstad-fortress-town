@@ -1,0 +1,25 @@
+Du skrev verktoy/bygg_maalt.py (vedlagt slik den er nå). Den skal få to regler til. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), datalag.py (formatet på x['vind'], x['trapper'] og feltet fasade_kilde), og en målefil som eksempel (maalt-inn/bnr-13414904.json).
+
+Bakgrunn: I Torvgaten ble fem hus stående uten dør. Gemini fant ingen dør i bildene, og da forsvant døra kartet hadde fra før, fordi alt på veggen byttes ut. I tillegg er målte vinduer for brede (skrå bilder blåser opp bredden): vanlige vinduer kommer ut 1,7 til 2,0 m brede og nesten kvadratiske, mens vinduene i denne byen er høyere enn de er brede.
+
+Regel 1, DØR BEHOLDES:
+a) Når elementene kartet har på en vegg tas bort fordi målte elementer skal inn: se på hver dør og port som tas bort. Finnes det en målt dør eller port på samme vegg med midten innenfor 1,5 m fra den gamle dørens midte, erstatter den målte den gamle (som i dag). Finnes det ikke, settes den gamle døra/porten tilbake på veggen, uendret.
+b) Et målt vindu som overlapper en dør som er satt tilbake (avstand mellom midtene mindre enn halve dørbredden + halve vindusbredden + 0,1 m, og vinduets underkant lavere enn dørens overkant) tas ikke med.
+c) Gjelder alle hus der målte vegger settes inn, også tvungne (MAALT_TVING).
+d) Bare for hus i MAALT_TVING: har en dør som er satt tilbake ingen trapp i x['trapper'] innenfor 0,8 m sideveis på samme vegg, legges en steintrapp under den: 2 trinn, øverste trinn 0,34 m over bakken, bredde = dørbredden + 0,4 m, i nøyaktig samme format som fila allerede bruker for målte trapper, og døra løftes slik fila allerede gjør for en målt dør med trapp.
+e) Ny linje i oppsummeringen, rett før TRAPPER-linja: DØR BEHOLDT: <n> dører på <n> vegger, <n> trapper lagt under.
+
+Regel 2, VINDUSSTØRRELSE FRA BYENS EGNE TEGNINGER:
+a) Regn én gang ut en norm fra kartet selv: medianbredde og medianhøyde for vanlige vinduer i hus der fasade_kilde er 'kvartaltegning' (de er tegnet fra oppmålte fasader). Vanlig vindu betyr: ikke dør, ikke port, ikke butikkvindu, ikke kjellervindu, ikke ark eller takvindu. Bruk de feltene datalag og VR bruker for å skille dem. Kan du ikke skille typene sikkert, bruk elementer som er 0,6 til 1,6 m brede og 0,9 til 2,2 m høye og ikke er dør eller port. Finner du færre enn 30 slike vinduer, er normen bredde 1,10 m og høyde 1,50 m.
+b) For hvert målt element med form 'vindu' og type 'vanlig', før det settes inn: er bredden mer enn 20 % over normbredden, settes bredden til normbredden. Avviker høyden mer enn 25 % fra normhøyden, settes høyden til normhøyden. Midtpunktet til vinduet skal stå der det sto, både sideveis og i høyden. Fila vet allerede om z i målefila er underkant eller midt; ikke endre den konvensjonen, bare regn slik at midtpunktet bevares.
+c) Andre typer (butikk, kjeller, lite, stort, bue) og dører røres ikke av regel 2.
+d) Ny linje i oppsummeringen, rett etter DØR BEHOLDT-linja: VINDU-NORM: b=<bredde> h=<høyde> (<n> vinduer fra kvartaltegning), <n> bredder rettet, <n> høyder rettet.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

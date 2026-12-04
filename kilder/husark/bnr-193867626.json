@@ -1,0 +1,1073 @@
+{
+ "id": "bnr-193867626",
+ "navn": "Hovedbygningen, Torvgaten 59A",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "dato": "2026-11-23",
+  "grunn": "PAG-1794 (Fables mottak 23.11: foto rød, modell rosa). Veggen var lest i skygge og tegnet rosa (222/166/160, R:G:B 1:0,75:0,72). Hvitbalansert på nytt mot karmer og hjørnebord i tre bilder (mai 2024 langsida, nov. 2020 langsida og sørgavlen): kuløren er 1:0,62:0,55 i alle. Vegg 170/106/94: modellbildet leser 149/85/73 mot fotoets rå 146/88/76 (nov. 2020). Tak 180/128/120 (rød tegl; modellen 171/111/101 mot fotoets 155/116/114). Modellens to takarker på sørenden tatt ut (takarker: lest; ingen arker i noe bilde). Panel, ikke murt tegl: vegg_monster tegl er ikke satt. Alt som er sett på langsida og sørgavlen stemmer ellers med arkene i rapport/rev4/ark; gavlbredden og gesimsen står i ikke_uttrykt som før. + Fable mottak 23.11 05:25: ark lest",
+  "gjelder": "PAG-1794: bare data; godkjennes av mottaket"
+ },
+ "lest_av": "Studio 22.11 (fork, verktoy/husark_maal.py på v2 og v3); Studio PAG-1794 23.11 03:35–05:15 (fork B): farge og takarker",
+ "dokumentasjon": {
+  "sefrakId": "0106-1105-107",
+  "objektnavn": "HOVEDBYGNINGEN, TORVGT. 59",
+  "feltregistrert": "SARPSBORG 15-12-1995 E.S. MELUMSVIK",
+  "etasjetall": "2",
+  "lengde_m": 19.8,
+  "bredde_m": 9.4,
+  "skorsteiner": 2,
+  "takform": "11 Vanlig saltak",
+  "yttervegg": "15 Lafteverk",
+  "fasade": "33 Horisontalt trepanel med høvlet kantprofil",
+  "tidsangivelse": "182 Mellom årene 1825-1849",
+  "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+  "kjeller": "14 Tregolv mindre enn ca. 50 cm over grunnen",
+  "fredet": "nei (RA Freda bygninger)",
+  "kulturminneplan": "ingen egen oppføring (nærmeste: Kirkegaten 27, 13,7 m)",
+  "gamle_foto": "ingen funnet (foto-sok.json)",
+  "sefrak_valg": "Tre SEFRAK-poster har dette bygningsnummeret: HOVEDBYGNINGEN TORVGT. 59 (0106-1105-107), UTHUS I (-108, 11,6×4,0, 1½ etg, helvalm) og UTHUS II (-109, 8,4×4,0, pulttak). Fotavtrykket (19,9 × 11,1 m) og v2/v3 er hovedbygningen: to fulle etasjer, 7 vinduer i rekka, liggende panel, saltak med gavl mot sør. Uthusene ses ikke fra gata.",
+  "andre_poster": [
+   {
+    "sefrakId": "0106-1105-108",
+    "objektnavn": "UTHUS I, TORVGT. 59",
+    "feltregistrert": "SARPSBORG 15-12-1995 EDITH SAND MELUMSVIK",
+    "etasjetall": "1.5",
+    "lengde_m": 11.6,
+    "bredde_m": 4.0,
+    "skorsteiner": null,
+    "takform": "22 Helvalmtak",
+    "yttervegg": "10 Trekonstruksjon",
+    "fasade": "38 Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil",
+    "tidsangivelse": null,
+    "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+    "kjeller": "14 Tregolv mindre enn ca. 50 cm over grunnen"
+   },
+   {
+    "sefrakId": "0106-1105-109",
+    "objektnavn": "UTHUS II, TORVGT. 59",
+    "feltregistrert": "SARPSBORG 15-12-1995 EDITH S. MELUMSVIK",
+    "etasjetall": "1.5",
+    "lengde_m": 8.4,
+    "bredde_m": 4.0,
+    "skorsteiner": null,
+    "takform": "31 Pulttak",
+    "yttervegg": "10 Trekonstruksjon",
+    "fasade": "35 Vertikalt over-og underliggerpanel, med eller uten kantskjæring",
+    "tidsangivelse": null,
+    "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+    "kjeller": "14 Tregolv mindre enn ca. 50 cm over grunnen"
+   }
+  ]
+ },
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "langsida mot Kirkegaten/Torvet (SØ)",
+   "pano": "0UHwGLHCz1e7IiKqueKNtQ",
+   "dato": "mai 2024",
+   "adresse": "61 Torvgaten",
+   "valgt_av": "verktoy/husark_bilde.py (15° fra normalen, 28,6 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "gavlen mot sør",
+   "pano": "XUTsg07CXlrrdhx0PmVKwA",
+   "dato": "mai 2024",
+   "adresse": "26 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (37°, 30,4 m); farge i sol og mønet, gavlens vinduer ikke målt (for skrått)"
+  }
+ ],
+ "maalt_mot": "Langsida i v2: hjørne til hjørne 19,19 m mot fotavtrykkets 19,9 m og SEFRAK lengde 19,8 m (faktor 1,03; målene står uskalert, vindusbreddene vokser 1,3→1,7 m innover i bildet, dvs. målestokkfeil med avstanden). Fot z 0,08 (snitt av hjørnene). Mønet fra v2: takets topp regnet tilbake 4,7 m (halve SEFRAK-bredden 9,4) gir 10,8 m; gavltoppen i v3 (direkte i gavlplanet, men 37° skrått) gir ca. 9,2 m. Sprik 1,5 m: v2 valgt (minst skrått), usikker.",
+ "hus": {
+  "vegg": [
+   170,
+   106,
+   94
+  ],
+  "vegg_merknad": "rødmalt liggende panel (rød tegl i kulør, ikke murt: panelbordene ses i alle årganger). Hvitbalansert mot hvite karmer/hjørnebord i tre bilder (PAG-1794, 23.11): langsida mai 2024 m3HWU3jN (vegg 120/77/70, karm 150/149/151 → 193/122/108), langsida nov. 2020 overskyet 6o65k20n (146/88/76, karm 146/144/144 → 241/145/121), sørgavlen nov. 2020 sL7p5iGh (123/74/66, hjørnebord 162/159/156 → 182/111/99). Kuløren er lik i alle tre (R:G:B ≈ 1 : 0,62 : 0,55); valgt 195/121/106. Rettet fra 222/166/160 (1 : 0,75 : 0,72), som tegnet huset rosa: den ble lest i v2 med skygge og blått himmellys og hvitbalansert mot karmene i samme skygge. Kontroll i prøvebygging (PAG-1794): med 195/121/106 tegnet renderen veggen 174/99/83 mot fotoets rå 146/88/76 (nov. 2020, overskyet) og 121/77/70 (mai 2024): riktig kulør, men ca. 25 for lys. Satt ned til 170/106/94 (samme kulør, nedre del av de hvitbalanserte verdiene, sørgavlen 182/111/99), så modellbildet leser fotoets rå piksler innen ca. 10.",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "listverk_merknad": "hvite karmer og hjørnebord (øyet, v2/v3)",
+  "tak": [
+   180,
+   128,
+   120
+  ],
+  "tak_merknad": "rød tegl. Sørgavlbildet nov. 2020 (overskyet, sL7p5iGh): tak 153/98/91 mot hjørnebordet 162/159/156 → 226/147/136. Rettet fra 231/170/148 (lest i sol mai 2024, bleket mot oransje). I motlys mai 2024 leser taket mørkt rødbrunt (107/93/106) med lysglans på pannene. Kontroll i prøvebygging: 226/147/136 tegnet taket 218/129/116 mot fotoets rå 155/116/114 (nov. 2020), for mettet rødt. Satt til 180/128/120 (rød tegl, kuløren fra 2020-bildet).",
+  "takfot": 6.8,
+  "mone": 10.6,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      -7.99,
+      54.28
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      -0.02,
+      73.64
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 8.81
+  },
+  "etasjer": 2,
+  "sokkel": {
+   "h": 0.84,
+   "type": "naturstein",
+   "farge": [
+    220,
+    208,
+    190
+   ],
+   "merknad": "lav lys natursteinsokkel langs sørgavlen og langsida (v3)"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Kirkegaten og Torvet",
+   "venstre": [
+    -2.73,
+    52.81
+   ],
+   "hoyre": [
+    5.05,
+    71.15
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.56,
+     "z": 3.77,
+     "b": 1.32,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.58,
+     "z": 3.77,
+     "b": 1.46,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.05,
+     "z": 3.77,
+     "b": 1.46,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.6,
+     "z": 3.77,
+     "b": 1.45,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.05,
+     "z": 3.77,
+     "b": 1.54,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 15.62,
+     "z": 3.77,
+     "b": 1.63,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 18.13,
+     "z": 3.77,
+     "b": 1.71,
+     "h": 2.37
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.53,
+     "z": 0.84,
+     "b": 1.34,
+     "h": 2.2
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.58,
+     "z": 0.84,
+     "b": 1.36,
+     "h": 2.2
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.08,
+     "z": 0.84,
+     "b": 1.35,
+     "h": 2.2
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 10.54,
+     "z": 0.41,
+     "b": 1.52,
+     "h": 2.35,
+     "merknad": "mørk tofløyet dør med skilt ved siden, trapp foran",
+     "usikker": "typen tofloyet_overlys ikke sikker"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.0,
+     "z": 0.84,
+     "b": 1.51,
+     "h": 2.2
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 15.47,
+     "z": 0.84,
+     "b": 1.44,
+     "h": 2.2
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 18.2,
+     "z": 0.84,
+     "b": 1.7,
+     "h": 2.2
+    }
+   ]
+  },
+  {
+   "navn": "sørgavl",
+   "vender": "S/SV, mot Kirkegaten",
+   "venstre": [
+    -13.2,
+    56.4
+   ],
+   "hoyre": [
+    -2.73,
+    52.81
+   ],
+   "bilde": "v3",
+   "merknad": "målt 23.11 (PAG-1791) med homografi fra gavlens fire hjørner i v3 (LB 566,482; LT 566,336; RT 733,322; RB 733,484; L = omrisset 11,08, H = takfot 6,8). Bredder fra langsidas vinduer (1,45), fordi omrisset (11,1 m) er lengre enn SEFRAK-bredden 9,4 og homografien gir 1,6–1,7",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.25,
+     "z": 7.02,
+     "b": 1.2,
+     "h": 1.3,
+     "merknad": "loftsvindu i gavltrekanten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.45,
+     "z": 7.03,
+     "b": 1.2,
+     "h": 1.3,
+     "merknad": "loftsvindu i gavltrekanten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.25,
+     "z": 4.0,
+     "b": 1.45,
+     "h": 2.2
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.39,
+     "z": 3.97,
+     "b": 1.45,
+     "h": 2.25
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.25,
+     "z": 1.38,
+     "b": 1.45,
+     "h": 2.17
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.42,
+     "z": 1.23,
+     "b": 1.45,
+     "h": 2.3
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "tre piper (to på mønet, én ved gavlen)",
+   "hvorfor": "pipe er ikke felt i husarket; SEFRAK sier 2 skorsteiner"
+  },
+  {
+   "hva": "den lave teglfløyen med port mot nord (v2, til høyre for huset)",
+   "hvorfor": "utenfor dette fotavtrykket"
+  },
+  {
+   "hva": "sørgavlens bredde",
+   "hvorfor": "omrisset er 11,1 m mot SEFRAK-bredden 9,4 m (tak_dom B 11,3); vinduene står i omrissets meter. Omrisset er ikke endret (krever omrissretting, ikke arket)"
+  },
+  {
+   "hva": "den hvite tannsnittgesimsen under takfoten på langsida",
+   "hvorfor": "lest i v3, ikke målt; bånd ikke satt"
+  },
+  {
+   "hva": "fargen i sterk sol (sørgavlen mai 2024 leser blekt laksrosa)",
+   "hvorfor": "solbleking i fotoet; arket bruker overskyet nov. 2020 og hvitbalansert mai 2024, og renderen legger på egen sol"
+  },
+  {
+   "hva": "hvite karmer rundt vinduene",
+   "hvorfor": "modellen tegner vinduene med grå karm og mørkt glass; listverk 240/240/234 står i arket, men karmfargen følger ikke med i tegningen (sett i kontrollarkene, ikke rettet: kode)"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "nord- og vestsida",
+   "hvorfor": "ingen panorama ser dem"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana/NB 0 treff"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 8.4 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2010 (laksrød/terrakotta); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger)",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal7 (IoU 0.64): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "dom",
+    "kilde": "Vegars dom 09.11.2026 (nr 7, 26/27 Kirkegaten): «Taket skal ha to piper»",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 18"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193867626",
+   "p": [
+    [
+     -5.4,
+     75.39
+    ],
+    [
+     4.46,
+     71.79
+    ],
+    [
+     5.05,
+     71.15
+    ],
+    [
+     -2.73,
+     52.81
+    ],
+    [
+     -13.2,
+     56.43
+    ]
+   ],
+   "h": 7.2,
+   "r": [
+    -4.01,
+    63.96,
+    20.92,
+    11.28,
+    67.6
+   ],
+   "rf": 0.97,
+   "tk": [
+    [
+     -4.01,
+     63.96,
+     20.92,
+     11.28,
+     67.6
+    ]
+   ],
+   "tak": [
+    244,
+    123,
+    106
+   ],
+   "vegg": [
+    206,
+    112,
+    82
+   ],
+   "navn": null,
+   "type": "commercial",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.5,
+   "tak2": [
+    [
+     [
+      -0.2,
+      73.49,
+      5.742
+     ],
+     [
+      -7.77,
+      54.55,
+      5.742
+     ],
+     [
+      -2.73,
+      52.81,
+      0.418
+     ],
+     [
+      5.05,
+      71.15,
+      0.0
+     ],
+     [
+      4.46,
+      71.79,
+      0.785
+     ]
+    ],
+    [
+     [
+      -7.77,
+      54.55,
+      5.742
+     ],
+     [
+      -0.2,
+      73.49,
+      5.742
+     ],
+     [
+      -5.4,
+      75.39,
+      0.207
+     ],
+     [
+      -13.2,
+      56.43,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -0.2,
+      73.49,
+      5.742
+     ],
+     [
+      4.46,
+      71.79,
+      0.785
+     ]
+    ],
+    [
+     [
+      -5.4,
+      75.39,
+      0.207
+     ],
+     [
+      -0.2,
+      73.49,
+      5.742
+     ]
+    ],
+    [
+     [
+      4.46,
+      71.79,
+      0.785
+     ],
+     [
+      5.05,
+      71.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      5.05,
+      71.15,
+      0.0
+     ],
+     [
+      -2.73,
+      52.81,
+      0.418
+     ]
+    ],
+    [
+     [
+      -2.73,
+      52.81,
+      0.418
+     ],
+     [
+      -7.77,
+      54.55,
+      5.742
+     ]
+    ],
+    [
+     [
+      -7.77,
+      54.55,
+      5.742
+     ],
+     [
+      -13.2,
+      56.43,
+      0.0
+     ]
+    ],
+    [
+     [
+      -13.2,
+      56.43,
+      0.0
+     ],
+     [
+      -5.4,
+      75.39,
+      0.207
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -3.81,
+     65.14,
+     10.66,
+     -113.1
+    ],
+    [
+     -1.78,
+     70.21,
+     10.66,
+     -113.1
+    ]
+   ],
+   "vind": [
+    [
+     -1.98,
+     54.59,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.34,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -0.85,
+     57.25,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.4,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     0.1,
+     59.48,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.38,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     1.11,
+     61.86,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.46,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     2.12,
+     64.25,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.46,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     3.16,
+     66.69,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.56,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     4.29,
+     69.35,
+     4.96,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.66,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -2.0,
+     54.54,
+     1.88,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.35,
+     2.35,
+     0,
+     0,
+     1
+    ],
+    [
+     -0.86,
+     57.22,
+     1.88,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.38,
+     2.35,
+     0,
+     0,
+     1
+    ],
+    [
+     0.1,
+     59.48,
+     1.85,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.4,
+     2.4,
+     0,
+     0,
+     1
+    ],
+    [
+     1.16,
+     61.97,
+     1.57,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.8,
+     3.05,
+     1,
+     0,
+     1
+    ],
+    [
+     2.13,
+     64.27,
+     1.8,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.54,
+     2.6,
+     0,
+     0,
+     1
+    ],
+    [
+     3.15,
+     66.68,
+     1.79,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.63,
+     2.67,
+     0,
+     0,
+     1
+    ],
+    [
+     4.3,
+     69.39,
+     1.76,
+     -0.3905,
+     -0.9206,
+     0.9206,
+     -0.3905,
+     1.58,
+     2.72,
+     0,
+     0,
+     1
+    ],
+    [
+     -10.08,
+     55.35,
+     2.53,
+     -0.9451,
+     0.3268,
+     -0.3268,
+     -0.9451,
+     1.6,
+     2.35,
+     0,
+     0,
+     1
+    ],
+    [
+     -6.14,
+     53.99,
+     2.48,
+     -0.9451,
+     0.3268,
+     -0.3268,
+     -0.9451,
+     1.65,
+     2.35,
+     0,
+     0,
+     1
+    ],
+    [
+     -10.08,
+     55.35,
+     5.4,
+     -0.9451,
+     0.3268,
+     -0.3268,
+     -0.9451,
+     1.6,
+     2.3,
+     0,
+     0,
+     1
+    ],
+    [
+     -6.18,
+     54.0,
+     5.36,
+     -0.9451,
+     0.3268,
+     -0.3268,
+     -0.9451,
+     1.65,
+     2.32,
+     0,
+     0,
+     1
+    ]
+   ],
+   "arker": [
+    [
+     -3.67,
+     54.61,
+     8.43,
+     -0.3255,
+     -0.9455,
+     1.25,
+     1.35
+    ],
+    [
+     -11.55,
+     57.33,
+     7.96,
+     -0.3255,
+     -0.9455,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    0,
+    3,
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867626,
+     "uuid": "25f5a596-55b4-5cf3-ab55-57df47ce9f15",
+     "type": 329,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17930652"
+     ],
+     "matrikkelenheter": [
+      "17391099"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: Street View 2010 (laksrød/terrakotta); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger); tak: ortofoto 2024 (rød tegl) = kvartaltegningen kvartal7 (IoU 0.64): tegningens farge",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.63,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "kvartal7",
+     "rader": [
+      2,
+      1,
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "kvartal7",
+     "rader": [
+      6,
+      6
+     ],
+     "dorer": 0,
+     "notat": [
+      "1 vindu(er) over gesims i tegningen (gavl/ark)"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal7 (IoU 0.64): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "Street View 2010 (laksrød/terrakotta); eldre enn tegningen, men tegningens flate på huset er liten og har en annen kulør (feil fasade, tak_farge.tegning_farger)",
+   "vegg_aar": 2010,
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#e6e8e4",
+   "fasade_rett": [
+    2,
+    3
+   ]
+  }
+ },
+ "takform_merknad": "Sørenden er halvvalm: gavltrekant med to loftsvinduer og et lite valmfelt øverst (Street View mai 2024 v3, lest 23.11 i PAG-1791). Høydemodellen (kilder/husregister/tak_dom.json) sier det samme: halvvalm i sørenden, gavl i nordenden, møne 10,6, gavl_til 8,81 etter tak_til_ark-formelen. SEFRAK 0106-1105-107 takform 11 Vanlig saltak er motsagt av foto og DOM. Kontrollarket viste saltak med gavl i sør før rettingen.",
+ "takarker": "lest",
+ "felt_kilder": {
+  "vegg": "Street View mai 2024 og nov. 2020 (tre bilder, hvitbalansert mot karmer og hjørnebord), PAG-1794; se vegg_merknad",
+  "listverk": "Street View v2/v3, øyet",
+  "tak": "Street View nov. 2020 sørgavl (overskyet), hvitbalansert mot hjørnebordet, PAG-1794",
+  "takfot": "Street View v2: 6,79/6,98 over kameraets bakke ved hjørnene − fot 0,08",
+  "mone": "DOM − DTM (tak_dom.json) 10,6; Street View v2 regnet tilbake ga 10,8 (rettet 23.11 fra 10,76: dokumentasjon vinner mål)",
+  "takform": "halvvalm",
+  "etasjer": "SEFRAK etasjetall 2; to vindusrader i v2",
+  "sokkel": "Street View mai 2024 v3, homografi på sørgavlen (L 11,08, H 6,8): overkant stein z 0,84; farge median 229/215/196 i sol, satt litt mørkere",
+  "takarker": "lest: ingen takarker på noen takflate i Street View mai 2024 og nov. 2020 (langsida og sørgavlen); modellens to arker på sørenden tatt ut (PAG-1794)"
+ }
+}

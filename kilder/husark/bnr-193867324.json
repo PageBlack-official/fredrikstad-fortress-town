@@ -1,0 +1,841 @@
+{
+ "id": "bnr-193867324",
+ "navn": "Artillerismien / Gyldenløves corps de garde (Smedjegata 87)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio etter TEGN USETT 1-regelen (PAG-1914, bestilt av Fable/døgnvakta)",
+  "dato": "2026-11-26",
+  "gjelder": "PAG-1743 (HUS 7): lest av Studio 22.11, bare data. Ikke mottakskontrollert; godkjenning og fletting: PAG-1738.",
+  "forslag": true,
+  "grunn": "TEGN USETT 1 (PAG-1914): godkjent etter den nye utvalgsregelen (døgnvakta 26.11). Lest: SV-langsida mot plassen ved Smedjegata (Street View u0 mai 2024, åtte vinduer og porten; ark 1-u0), tre takvinduer og to piper (u0 + skråfoto 2024 mot N, u ± 1 m), takfargen rettet så modellbildet treffer fotoet (214/175/139 mot 215/169/138). Takform gavl NV / halvvalm SØ fra DOM og SEFRAK. Usett: NØ-langsida 41°, NV-gavlen 309° og SØ-gavlen 131°; tegnet blanke i husets veggfarge (behold_ulest false, ark 4-usett). Med arket godkjent: 44, 48 og 52 OK, dom_sjekk OPPFYLT. | MÅL USETT 3 (PAG-1903): SV-langsida (220°) er sett nesten vinkelrett i u0 mai 2024 på 21,5 m og står lest fra HUS 7 (v3 mai 2024). De tre andre veggene er ikke lest: NØ-langsida 41° (27,3 m) har ingen panorama og står i slagskygge under trærne i skråfoto 2024 mot S; NV-gavlen ses bare i k0i nov. 2020 på 52 m, og SØ-gavlen i k2n aug. 2010 på 38 m og k2i okt. 2019 på 51 m bak parkerte biler. Gavlene fyller ikke bildet, og halvvalm-endene er ikke målt. Ark 1-u0 viser kartet slik det tegnes nå (arket ikke godkjent i kopi): rosa-laks vegg i modellen mot rød tegl i fotoet."
+ },
+ "lest_av": "Studio 22.11 (PAG-1743): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (lesebildene fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193867324/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen",
+   "resultat": "1 SEFRAK-post(er); kvartaltegningen Kvartal3 (Vegars kontroll 29.10: rundbuet tofløyet port midt, 8 vinduer, tre takvinduer, ingen arker; SØ-enden valmet)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193867324/ra-sefrak.json",
+    "kilder/arkiv/bnr-193867324/kulturminneplan.json",
+    "kilder/arkiv/bnr-193867324/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, Vegars Dropbox)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193867324/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "fasade": "langsida mot SV (26,9 m), 17° fra normalen, 23,6 m, hele bredden",
+   "pano": "22NAKY_mA2x6yn5Y-z174w",
+   "dato": "mai 2024",
+   "adresse": "87 Smedjegaten",
+   "valgt_av": "verktoy/husark_bilde.py (17° fra normalen, 23,6 m, hele bredden)",
+   "del": "v3"
+  },
+  {
+   "rang": 4,
+   "fasade": "ikke lest: 58° fra normalen, 36 m; bildet viser bare at enden er valmet",
+   "pano": "RtPz90b_mj5vmCYIgcve5A",
+   "dato": "mai 2024",
+   "adresse": null,
+   "valgt_av": "verktoy/husark_bilde.py (58° fra normalen, 36,4 m, hele bredden)",
+   "del": "v2"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-26 Artillerismien / Gyldenløves corps de garde (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "klasse": "dokument",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-26",
+   "datering": "1746",
+   "sier": "Inventar nr 00229. 1,5 etasjer. Opprinnelig vaktstue, idag verksteder og kontorer. Fremstod i sin opprinnelige skikkelse som en meget velformet barokkbygning, i tidstypisk utforming for militære vaktbygninger med åpen pilarhall i forkant. Ved ombyggingen til kanonsmie er bygningen snarere kommet til å representere den såkalte harsdorffskeklassisisme, slik tidligere riksantikvar Harry Fett tolket denne (jfr. bl.a. 0027, Marketenteriet).",
+   "arkiv": "kilder/arkiv/bnr-193867324/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-290 SMIE, SMEDJEGT. 87 (ARTILLERISMIEN)",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 26.9 × 10.0 m, Halvvalmtak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 skorsteiner, Mellom årene 1725-1749",
+   "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193867324/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "v3 (mai 2024, 17°, 23,6 m, hele bredden): bakken z 0,01 (u 14,4), takfoten 2,91 (u 7) og 2,88 (u 23,8). Vinduenes underkant stiger 0,5→0,8 fra NV mot SØ (bakken faller litt mot NV eller veggen heller i bildet).",
+ "hus": {
+  "vegg": [
+   207,
+   175,
+   160
+  ],
+  "vegg_merknad": "rosa-rød blank tegl i sterk sol (v3 207/190/175 nede; fotoet er lyst). Modellen hadde 248/224/204",
+  "listverk": [
+   174,
+   161,
+   130
+  ],
+  "listverk_merknad": "beige-oliven karmer (v3)",
+  "tak": [
+   212,
+   181,
+   156
+  ],
+  "tak_merknad": "TEGN USETT 1 (PAG-1914): modellbildet (ark 1-u0) tegnet [205,140,110] som mettet oransje 211/131/92 mot fotoets 215/169/138–216/183/148 (mai 2024, sol). Prøvd [214,198,188] (tegnet 217/194/178, for blekt); ført [212,181,156], interpolert mellom de to prøvene (renderen metter tegl). Før: [205, 140, 110] | rød tegl i sol (v3 217/182/156 er overeksponert; satt mørkere). Modellen hadde 244/120/104",
+  "takfot": 2.9,
+  "takfot_merknad": "takfoten 2,88–2,91 over bakken (v3, to punkter). Modellen hadde 5,3",
+  "mone": 7.8,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      135.4,
+      257.14
+     ],
+     "form": "sal"
+    },
+    {
+     "xy": [
+      156.04,
+      239.33
+     ],
+     "form": "halvvalm"
+    }
+   ],
+   "gavl_til": 5.01
+  },
+  "takvinduer": [
+   {
+    "fasade": "langside_sv",
+    "u": 8.5,
+    "inn": 2.1,
+    "b": 0.7,
+    "h": 0.9
+   },
+   {
+    "fasade": "langside_sv",
+    "u": 13.6,
+    "inn": 2.0,
+    "b": 0.7,
+    "h": 0.9
+   },
+   {
+    "fasade": "langside_sv",
+    "u": 17.4,
+    "inn": 2.0,
+    "b": 0.7,
+    "h": 0.9
+   }
+  ],
+  "piper": [
+   {
+    "fasade": "langside_sv",
+    "u": 8.0,
+    "inn": 5.45,
+    "farge": [
+     176,
+     92,
+     74
+    ]
+   },
+   {
+    "fasade": "langside_sv",
+    "u": 18.6,
+    "inn": 5.45,
+    "farge": [
+     176,
+     92,
+     74
+    ]
+   }
+  ]
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside_sv",
+   "vender": "SV, mot plassen ved Smedjegata",
+   "venstre": [
+    132.05,
+    252.85
+   ],
+   "hoyre": [
+    152.71,
+    235.65
+   ],
+   "bilde": "v3",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.88,
+     "z": 0.55,
+     "b": 1.15,
+     "h": 1.46,
+     "merknad": "to rammer med tre ruter, beige-oliven karm"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.67,
+     "z": 0.6,
+     "b": 1.15,
+     "h": 1.44
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.62,
+     "z": 0.66,
+     "b": 1.13,
+     "h": 1.45
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.52,
+     "z": 0.72,
+     "b": 1.1,
+     "h": 1.4
+    },
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 14.5,
+     "z": 0.02,
+     "b": 2.31,
+     "h": 2.4,
+     "farge": [
+      200,
+      175,
+      135
+     ],
+     "merknad": "rundbuet tofløyet port med fyllinger, lys beige"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 17.37,
+     "z": 0.78,
+     "b": 1.1,
+     "h": 1.42
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 20.2,
+     "z": 0.79,
+     "b": 1.15,
+     "h": 1.45
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 23.09,
+     "z": 0.8,
+     "b": 1.2,
+     "h": 1.48
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 26.01,
+     "z": 0.81,
+     "b": 1.2,
+     "h": 1.48,
+     "merknad": "nær SØ-hjørnet"
+    }
+   ]
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-290: 26.9 × 10.0 m; modellen 27.2 × 10.6 m"
+  },
+  "hoyde": {
+   "klasse": "dokument",
+   "verdi": "1,5 etasjer; takfot 2,9",
+   "kilde": "RA 116956-26 «1,5 etasjer»; Street View v3 mai 2024, målt",
+   "dato": "2024",
+   "registeret_hadde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 5.3 m"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "halvvalm",
+   "kilde": "SEFRAK 0106-1105-290: «Halvvalmtak»; v3 og v2 viser valmede ender (SØ-enden helt valmet, jf. Vegars dom 29.10)",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10 (tilbygg på høyre ende); ortofoto 2024 (rapport/bygg/se/artillerismien-se."
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "mur av teglstein, ingen kledning (rød blank tegl)",
+   "kilde": "SEFRAK 0106-1105-290; RA 116956-26 (barokk vaktbygning, ombygd til kanonsmie); Street View v3 mai 2024",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: kvartaltegningen Kvartal3 (lys side, IoU 0.53)"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen Kvartal3 (IoU 0.53))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-290",
+   "dato": "1995"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": 2,
+   "kilde": "SEFRAK 0106-1105-290: antallSkorsteiner 2; v3 viser to",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10: hovedhuset mangler port med buet topp (tegningen og Street View: stor run"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "hele SV-langsida fra Street View v3 mai 2024; resten: modellens elementer (behold_ulest)",
+   "dato": "2024",
+   "registeret_hadde": "registeret: foto 9"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024 (sol, korrigert)",
+  "listverk": "Street View v3 mai 2024",
+  "tak": "Street View v3 mai 2024 (korrigert)",
+  "takfot": "Street View v3 mai 2024, målt",
+  "vinduer_dorer": "hele SV-langsida fra Street View v3 mai 2024; resten: modellens elementer (behold_ulest)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 7.8 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.1 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.05, 0.32]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: SEFRAK 0106-1105-290: «Halvvalmtak»; v3 og v2 viser valmede ender (SØ-enden helt valmet, jf. Vegars dom 29.10))",
+  "vegger_ikke_sett": "TEGN USETT 1 (PAG-1914) / MÅL USETT 3 (PAG-1903): ikke sett, tegnet blanke: NØ-langsida 41° (27,3 m): ingen panorama innen 60 m med fri sikt, skråfoto 2024 mot S viser den i slagskygge under trær; NV-gavlen 309° (10,9 m) bare i k0i nov. 2020 på 52 m; SØ-gavlen 131° (10,4 m) bare i k2n aug. 2010 på 38 m og k2i okt. 2019 på 51 m bak biler",
+  "takvinduer": "TEGN USETT 1 (PAG-1914): tre takvinduer på SV-takflaten, lest i Street View u0 mai 2024 (u ca. 9,4 / 14,4 / 17,9 som andel av takfoten) og skråfoto 2024 mot N (7,6 / 12,9 / 16,9 langs takfoten, 2,0–2,2 m inn); ført som snittet, u ± 1 m. Modellens tre takvinduer i samme punkt er tatt ut. NØ-takflaten er i skygge og ses ikke",
+  "takform": "halvvalm",
+  "takform_merknad": "DOM (tak_dom): NV-enden gavl, SØ-enden halvvalm (endefall 0,32); skråfoto 2024 mot N viser SØ-gavlveggen høyt opp med en avskåret topp; SEFRAK halvvalm",
+  "piper": "TEGN USETT 1 (PAG-1914): to piper på mønet i Street View u0 mai 2024 (u ca. 8,0 og 18,6 som andel av takfoten, ± 1 m) og skråfoto 2024 mot N; rød tegl. Modellen hadde én"
+ },
+ "ukjent": [
+  "mønehøyde og om NV-enden er halv- eller helvalmet (derfor ingen hus.takform)",
+  "takvinduene: v3 viser 2, tegningen 3 (ikke målt)"
+ ],
+ "usett": [
+  "NØ-langsida og NV-gavlen: ingen panorama (kalkylen: ingen pano / 10.2019 løvtid, 51°)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "NØ-langsida 41° (27,3 m), NV-gavlen 309° (10,9 m) og SØ-gavlen 131° (10,4 m): USETT, tegnet blanke i husets veggfarge",
+   "hvorfor": "TEGN USETT 1 (PAG-1914): NØ-langsida har ingen panorama innen 60 m med fri sikt og ligger i slagskygge under trær i skråfoto 2024 mot S; NV-gavlen ses bare 52 m unna (k0i nov. 2020), SØ-gavlen bare 38–51 m unna bak biler (k2n aug. 2010, k2i okt. 2019); i skråfoto mot N ses vinduer i SØ-gavlen ovenfra, ikke målt. Ingen åpninger er gjettet (behold_ulest false). Prøvde dører: Street View alle år innen 60 m, skråfoto 2024 fire retninger, SEFRAK og registerarkets dokumentasjon"
+  }
+ ],
+ "modell": {
+  "takform_ord": "saltak (gavler i modellen)",
+  "tegnet_takform": [
+   "gavler",
+   5.29
+  ],
+  "fotavtrykk_m": [
+   27.2,
+   10.6
+  ],
+  "h": 5.3,
+  "vegg": [
+   248,
+   224,
+   204
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "vinduer_dorer": 23,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b; tegnet takform med husregister/datalag.tegnet_takform"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "gavl",
+   "halvvalm"
+  ],
+  "endefall": [
+   0.05,
+   0.32
+  ],
+  "mone": 7.8,
+  "takfot": 3.1,
+  "ende_xy": [
+   [
+    135.4,
+    257.14
+   ],
+   [
+    156.04,
+    239.33
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 5.3 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10 (tilbygg på høyre ende); ortofoto 2024 (rapport/bygg/se/artillerismien-se.",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal3 (lys side, IoU 0.53)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen Kvartal3 (IoU 0.53))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10: hovedhuset mangler port med buet topp (tegningen og Street View: stor run",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 9"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193867324",
+   "p": [
+    [
+     132.05,
+     252.85
+    ],
+    [
+     138.94,
+     261.26
+    ],
+    [
+     159.58,
+     243.45
+    ],
+    [
+     152.71,
+     235.65
+    ]
+   ],
+   "h": 3.5,
+   "r": [
+    145.71,
+    248.24,
+    27.27,
+    10.87,
+    -40.8
+   ],
+   "rf": 0.97,
+   "tk": [
+    [
+     145.71,
+     248.24,
+     27.27,
+     10.87,
+     -40.8
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    218,
+    165,
+    125
+   ],
+   "navn": "Artillerismien",
+   "type": "commercial",
+   "adr": null,
+   "cov": 0.76,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 9.2,
+   "tak2": [
+    [
+     [
+      138.94,
+      261.26,
+      0.004
+     ],
+     [
+      135.49,
+      257.05,
+      5.44
+     ],
+     [
+      152.02,
+      243.04,
+      5.25
+     ],
+     [
+      159.58,
+      243.45,
+      0.006
+     ]
+    ],
+    [
+     [
+      152.71,
+      235.65,
+      0.008
+     ],
+     [
+      152.02,
+      243.04,
+      5.25
+     ],
+     [
+      135.49,
+      257.05,
+      5.44
+     ],
+     [
+      132.05,
+      252.85,
+      0.009
+     ]
+    ],
+    [
+     [
+      159.58,
+      243.45,
+      0.006
+     ],
+     [
+      152.02,
+      243.04,
+      5.25
+     ],
+     [
+      152.71,
+      235.65,
+      0.008
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      138.94,
+      261.26,
+      0.004
+     ],
+     [
+      135.49,
+      257.05,
+      5.44
+     ]
+    ],
+    [
+     [
+      135.49,
+      257.05,
+      5.44
+     ],
+     [
+      132.05,
+      252.85,
+      0.009
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     144.2,
+     249.71,
+     8.06,
+     140.5
+    ]
+   ],
+   "vind": [
+    [
+     133.23,
+     251.87,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.03,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     135.35,
+     250.1,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.04,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     137.5,
+     248.31,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.08,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     139.63,
+     246.54,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.08,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     141.89,
+     244.66,
+     1.54,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     2.34,
+     3.08,
+     2,
+     1,
+     1
+    ],
+    [
+     144.14,
+     242.79,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.11,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     146.46,
+     240.85,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.2,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     148.77,
+     238.93,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.18,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     151.12,
+     236.97,
+     1.91,
+     -0.7685,
+     0.6398,
+     -0.6398,
+     -0.7685,
+     1.23,
+     1.62,
+     0,
+     0,
+     1
+    ]
+   ],
+   "arker": [],
+   "nr": 31,
+   "tekst": "Fra 1746, opprinnelig vaktstue (Corps de Garde). I dag verksteder for Forsvarsbygg.",
+   "tegnet_vegger": [
+    0
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867324,
+     "uuid": "d1932271-449b-55e2-9980-8eebccc41d38",
+     "type": 212,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17872410"
+     ],
+     "matrikkelenheter": [
+      "17391136"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: kvartaltegningen Kvartal3 (lys side, IoU 0.53); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen Kvartal3 (IoU 0.53))",
+   "sk": null,
+   "takform": "valm",
+   "th": 0.86,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal3",
+     "rader": [
+      8
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "Kvartal3",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød tegl)); tegningen har rød (kvartaltegningen Kvartal3 (IoU 0.53))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal3 (lys side, IoU 0.53)",
+   "vegg_aar": 2015,
+   "takvinduer": [
+    [
+     133.88,
+     255.01,
+     0.6,
+     0.8
+    ],
+    [
+     133.86,
+     254.99,
+     0.6,
+     0.8
+    ],
+    [
+     133.84,
+     254.96,
+     0.6,
+     0.8
+    ]
+   ],
+   "fasade_rett": [
+    3
+   ]
+  }
+ }
+}

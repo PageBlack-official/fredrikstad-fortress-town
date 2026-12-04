@@ -1,0 +1,370 @@
+{
+ "id": "pb-35",
+ "navn": "Glasstak (pergola/overbygd terrasse) i gården vest for bnr-6251765, bak Toldbodgata 37",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1780 (HUS 21): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene , mål med verktoy/husark_maal.py)",
+ "kilder": [],
+ "maalt_mot": "Ingen fasade målt; ingen panorama ser inn i gården (skudd_alle: ingen panorama for v0, v1, v3 i noe år). DOM − DTM 1,8–2,2 m jevnt over omrisset.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.15 m, p90 2.22 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal7 og ISO-kartet (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet som eget hus: pergolaen er ikke tegnet",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   124,
+   120,
+   115
+  ],
+  "vegg_merknad": "ingen lukkede vegger sett: grå stolper/rammer under et gjennomskinnelig tak (skråfoto S og W 2024); fargen er tatt fra taket og rammene. Modellen hadde 236/240/240 fra nabohuset bnr-6251765",
+  "tak": [
+   124,
+   120,
+   115
+  ],
+  "tak_merknad": "grått gjennomskinnelig tak (glass eller polykarbonat) i rammer: skråfoto S 2024 120/112/104, W 127/128/127",
+  "listverk": [
+   124,
+   120,
+   115
+  ],
+  "listverk_merknad": "grå rammer som taket (skråfoto S og W)",
+  "takfot": 2.0,
+  "takfot_merknad": "DOM − DTM 1,8–2,2 (et gjennomskinnelig tak kan gi lav DOM); ±0,3",
+  "mone": 2.2,
+  "mone_merknad": "DOM − DTM høyeste 2,2; nesten flatt",
+  "takform": {
+   "form": "flatt"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto S og W 2024 (rammer, ingen vegg)",
+  "tak": "skråfoto S og W 2024",
+  "listverk": "skråfoto S og W 2024",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "flatt"
+ },
+ "ukjent": [
+  "om noen sider er lukket: ser ut som åpen konstruksjon, bare sett ovenfra",
+  "alt: kvartal7: ikke tegnet; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning kvartal7: ikke tegnet som eget hus"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pb-35 er ikke et hus, men et glasstak/pergola over en terrasse i gården",
+   "hvorfor": "husarket har ingen form for åpne konstruksjoner; kartet tegner en lukket kasse (som pb-39)"
+  },
+  {
+   "hva": "ingen matrikkel, SEFRAK eller adresse",
+   "hvorfor": "eierskap ikke kontrollert"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "flatt",
+   "kilde": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex) 02.05.2024, S og W (hus21-verktoy/skraa, ikke committet): nesten flatt glasstak i rammer; DOM 1,8–2,2",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": true,
+ "takform_merknad": "Glasstaket har trolig et lite fall (pult), men retningen kan ikke leses i skråfotoet og DOM er jevn innen 0,4 m; ført som flatt.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "usett, tegnes etter nabohus",
+ "arkiv": "kilder/arkiv/pb-35/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "11 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "V",
+   "lengde": 3.5,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 4.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 3,
+   "vender": "S",
+   "lengde": 4.1,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-6251765 (garage, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-35",
+   "p": [
+    [
+     -26.48,
+     77.97
+    ],
+    [
+     -25.16,
+     81.25
+    ],
+    [
+     -21.12,
+     80.52
+    ],
+    [
+     -22.59,
+     76.62
+    ]
+   ],
+   "ph": [],
+   "h": 2.3,
+   "r": [
+    -23.8,
+    79.24,
+    4.28,
+    4.12,
+    69.4
+   ],
+   "rf": 0.89,
+   "tk": [
+    [
+     -23.8,
+     79.24,
+     4.28,
+     4.12,
+     69.4
+    ]
+   ],
+   "tak": [
+    150,
+    150,
+    148
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -21.86,
+      78.57,
+      2.082
+     ],
+     [
+      -25.73,
+      79.83,
+      2.082
+     ],
+     [
+      -26.48,
+      77.97,
+      0.086
+     ],
+     [
+      -22.59,
+      76.62,
+      0.0
+     ]
+    ],
+    [
+     [
+      -25.73,
+      79.83,
+      2.082
+     ],
+     [
+      -21.86,
+      78.57,
+      2.082
+     ],
+     [
+      -21.12,
+      80.52,
+      0.0
+     ],
+     [
+      -25.16,
+      81.25,
+      0.55
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -26.48,
+      77.97,
+      0.086
+     ],
+     [
+      -25.73,
+      79.83,
+      2.082
+     ]
+    ],
+    [
+     [
+      -25.73,
+      79.83,
+      2.082
+     ],
+     [
+      -25.16,
+      81.25,
+      0.55
+     ]
+    ],
+    [
+     [
+      -25.16,
+      81.25,
+      0.55
+     ],
+     [
+      -21.12,
+      80.52,
+      0.0
+     ]
+    ],
+    [
+     [
+      -21.85,
+      78.57,
+      2.082
+     ],
+     [
+      -22.59,
+      76.62,
+      0.0
+     ]
+    ],
+    [
+     [
+      -21.12,
+      80.52,
+      0.0
+     ],
+     [
+      -21.86,
+      78.57,
+      2.082
+     ]
+    ],
+    [
+     [
+      -22.59,
+      76.62,
+      0.0
+     ],
+     [
+      -26.48,
+      77.97,
+      0.086
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-6251765 (garage, 0.0 m unna); tak: ortofoto 2024 (grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 230: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-6251765 (garage, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-6251765 (garage, 0.0 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

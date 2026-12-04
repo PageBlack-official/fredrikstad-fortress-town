@@ -1,0 +1,181 @@
+{
+ "id": "bnr-193868495",
+ "takarker": "lest",
+ "takarker_merknad": "satt ved overgangen 22.11.2026 (PAG-1738): arket ble godkjent med modellens takarker tatt ut, og slik står det. Arkene er ikke målt i arket",
+ "navn": "Uthus II, Torvgaten 60 A (det lave røde huset ved Torvet)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio",
+  "dato": "2026-11-21",
+  "gjelder": "PAG-1737: Vegar 21.11 «du dømmer og pusher selv»; lest og målt av Studio fra Street View mai 2024. Fasit fra Fable: lavt rødt hus med saltak i tegl (modellen hadde h 10,1 = tegnet_h/1,72, aldri målt)."
+ },
+ "lest_av": "Studio 21.11 (verktoy/husark_maal.py på lesebildene z4, a4 og z3)",
+ "kilder": [
+  {
+   "del": "z4",
+   "fasade": "langside mot gårdsplassen ved Kirkegaten",
+   "pano": "0UxeEgRxvgtPxC6PucY9-w",
+   "dato": "mai 2024",
+   "adresse": "26 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py-rangeringen (5° fra normalen, 14 m); birka står foran høyre del"
+  },
+  {
+   "del": "z3",
+   "fasade": "gavl mot Torvgaten",
+   "pano": "HMirfv0oBDhq7DdBSktrnQ",
+   "dato": "mai 2024",
+   "adresse": "59 Torvgaten",
+   "valgt_av": "Studio (36° fra normalen, 36 m, bak birka og gjerdet)"
+  }
+ ],
+ "maalt_mot": "Langsida: hjørnene i z4 ga 5,27 m mot 5,7 m i fotavtrykket (birka og naboens hjørne skjærer kantene), vinduene lest fra venstre hjørne. Takfot 3,8 over foten (z4 4,15 − 0,38 bakke; a4 likt). Mønet 6,7: takets topp i a4 og z4 er lest på fasadeplanet og regnet tilbake 4,5 m inn til mønet (halve gavlbredden). Gavlen z3 er 36 m unna bak treet: Googles posisjon ga veggen 11,3 m mot 9,0 m, så døra og vinduet der er skalert med 0,8 og usikre.",
+ "hus": {
+  "vegg": [
+   158,
+   72,
+   60
+  ],
+  "vegg_merknad": "rødt stående panel (SEFRAK: vertikalt over- og underliggerpanel). Fotoet z4 i skygge 69/49/45: mørkere og mindre mettet enn byens røde (176/74/62), lysheten satt etter modellens nivå",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "tak": [
+   110,
+   88,
+   78
+  ],
+  "tak_merknad": "teglstein, mørk og forvitret brun (eksisterende takfarge, 6 hus)",
+  "takfot": 3.8,
+  "mone": 6.7,
+  "takform": {
+   "form": "valm",
+   "ende": "gavl",
+   "andre_ende": "valm",
+   "mone_langs": "langside"
+  },
+  "sokkel": {
+   "h": 0.25,
+   "type": "naturstein",
+   "farge": [
+    174,
+    168,
+    160
+   ],
+   "skygge": [
+    118,
+    114,
+    110
+   ]
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot gårdsplassen ved Kirkegaten",
+   "venstre": [
+    -18.34,
+    18.94
+   ],
+   "hoyre": [
+    -16.1,
+    24.17
+   ],
+   "bilde": "z4",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.45,
+     "z": 1.15,
+     "b": 1.2,
+     "h": 1.3,
+     "merknad": "to sprossevinduer tett i tett, hvit karm"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.05,
+     "z": 1.15,
+     "b": 1.2,
+     "h": 1.3
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "N, mot Torvgaten",
+   "venstre": [
+    -16.1,
+    24.17
+   ],
+   "hoyre": [
+    -24.63,
+    26.99
+   ],
+   "bilde": "z3",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.0,
+     "z": 1.0,
+     "b": 0.9,
+     "h": 1.2,
+     "usikker": "36 m bak birka; plass skalert"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 4.7,
+     "z": 0.3,
+     "b": 0.85,
+     "h": 2.05,
+     "farge": [
+      226,
+      222,
+      212
+     ],
+     "usikker": "hvit dør, delvis bak gjerdet; plass skalert"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "vestveggen og sørgavlen mot naboene",
+   "hvorfor": "ingen panorama ser dem (står mot gårdsrom og naboens vegg); tegnes uten åpninger"
+  },
+  {
+   "hva": "den lave røde tilbygningen til høyre i z4 (takfot ca. 2,8 m)",
+   "hvorfor": "står utenfor dette fotavtrykket (u 5,7–7,6); hører til nabobygget"
+  },
+  {
+   "hva": "pipa på mønet ved venstre gavl",
+   "hvorfor": "husarket har ikke pipe som felt ennå, og modellen hadde ingen pipe på dette huset"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-037 «Uthus II, Torvgt. 60 A» (api.ra.no/sefrak_kartverket, bygningsnummer 193868495)",
+   "sier": "1½ etasje, helvalmtak, vertikalt over- og underliggerpanel, 8,40 × 5,60 m, grunnmur i betong, én skorstein, sammenbygd; ikke fredet. Registrert 18.12.1995"
+  },
+  {
+   "kilde": "kulturminneplan, lokalhistoriewiki, digitaltmuseum",
+   "sier": "ikke funnet på nett 21.11"
+  }
+ ],
+ "felt_kilder": {
+  "takform": "SEFRAK 0106-1105-037 «Uthus II, Torvgt. 60 A» (api.ra.no/sefrak_kartverket, bygningsnummer 193868495) (helvalm); gavlen i z3 viser ingen gavltrekant, taket går ned over enden. Før: saltak (lest av z4 alene)",
+  "maal_fotavtrykk": "SEFRAK 0106-1105-037 «Uthus II, Torvgt. 60 A» (api.ra.no/sefrak_kartverket, bygningsnummer 193868495) 8,40 × 5,60 m = modellens fotavtrykk ca. 9,0 × 5,7 m",
+  "takfot": "Street View z4/a4 mai 2024 (målt 3,8 m); SEFRAK: 1½ etasje",
+  "mone": "Street View z4/a4 mai 2024 (regnet 6,7 m)",
+  "vegg": "Street View z4 mai 2024 (farge); kledningen fra SEFRAK 0106-1105-037 «Uthus II, Torvgt. 60 A» (api.ra.no/sefrak_kartverket, bygningsnummer 193868495)",
+  "tak": "Street View z4 mai 2024: mørk forvitret tegl",
+  "vinduer_dorer": "Street View z4 (langsida) og z3 (gavlen, usikker) mai 2024",
+  "sokkel": "Street View z4 (naturstein synlig); SEFRAK oppgir grunnmur i betong"
+ }
+}

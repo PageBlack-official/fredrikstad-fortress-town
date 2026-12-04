@@ -1,0 +1,292 @@
+{
+ "id": "pb-1",
+ "navn": "Brannbatteriet",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1742). Ingen fasade er lest fra bilde med mål. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1742): dokumentene i rekkefølge fredningsdokument → SEFRAK/kulturminneplan → gamle foto → Street View",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/pb-1/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren) og kulturminneplanen",
+   "resultat": "0 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/pb-1/ra-sefrak.json",
+    "kilder/arkiv/pb-1/kulturminneplan.json",
+    "kilder/arkiv/pb-1/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/pb-1/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View",
+   "resultat": "ingen brukbar gatefasade (kalkylen)",
+   "arkiv": "kilder/arkiv/pb-1/street-view.json"
+  }
+ ],
+ "dokumentasjon": [],
+ "foto": [],
+ "maalt_mot": "Ingenting målt i bilde. Feltverdiene er dokumentenes ord; mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   252,
+   188,
+   144
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "takfot": 6.0,
+  "merknad": "modellens verdier, uendret; se felt for hva kildene sier"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "ukjent",
+   "kilde": "registeret: standardhøyde 6,0 (grunndata) (utfylling, ikke kilde)"
+  },
+  "takform": {
+   "klasse": "tegning",
+   "kilde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+   "dato": "2026-10-30"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "kilde": "registeret: trykkfila 2015 (grunndata)",
+   "dato": "2015"
+  },
+  "tak": {
+   "klasse": "tegning",
+   "kilde": "registeret: 2019-trykket, dømt visuelt (rapport/farger-dom/ark-NN.png)",
+   "dato": "2019"
+  },
+  "sokkel": {
+   "klasse": "ukjent",
+   "kilde": "ingen kilde"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+   "dato": "2015"
+  },
+  "vinduer": {
+   "klasse": "ukjent",
+   "kilde": "registeret: utfylling 32 (utfylling, ikke kilde)"
+  }
+ },
+ "ukjent": [
+  "hoyde",
+  "sokkel",
+  "vinduer"
+ ],
+ "ikke_lest": [
+  "alt utenom omriss: «Brannbatteriet» har ingen post i RA (fredet/SEFRAK/lokaliteter) innen 30 m, ingen i kulturminneplanen, ingen gamle foto med navnet. Navnet står bare i modellens data; ingen kilde sier at det er en bygning"
+ ],
+ "ikke_uttrykt": [],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   18.5,
+   17.9
+  ],
+  "h": 6.0,
+  "vinduer_dorer": 32,
+  "kilde": "data/bygg.json (fotavtrykk, h) og ut/server/data/by.json (vinduer/dører) i hus-2011 2b47869"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket, dømt visuelt (rapport/farger-dom/ark-NN.png)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 32"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-1",
+   "p": [
+    [
+     -195.29,
+     -139.67
+    ],
+    [
+     -207.22,
+     -154.32
+    ],
+    [
+     -219.49,
+     -140.81
+    ],
+    [
+     -209.92,
+     -128.75
+    ],
+    [
+     -209.36,
+     -128.54
+    ],
+    [
+     -208.82,
+     -128.74
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -208.33,
+    -141.24,
+    18.89,
+    18.24,
+    50.9
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     -208.33,
+     -141.24,
+     18.89,
+     18.24,
+     50.9
+    ]
+   ],
+   "tak": [
+    243,
+    150,
+    132
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": "Brannbatteriet",
+   "type": "civic",
+   "adr": null,
+   "cov": 0.91,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": [
+    216,
+    164,
+    124
+   ],
+   "tegnet_h": 10.4,
+   "tak2": [
+    [
+     [
+      -207.22,
+      -154.32,
+      0.0
+     ],
+     [
+      -195.29,
+      -139.67,
+      0.0
+     ],
+     [
+      -208.82,
+      -128.74,
+      0.0
+     ],
+     [
+      -209.36,
+      -128.54,
+      0.0
+     ],
+     [
+      -209.92,
+      -128.75,
+      0.0
+     ],
+     [
+      -219.49,
+      -140.81,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [],
+   "ph": [],
+   "piper": [
+    [
+     -203.75,
+     -136.49,
+     6.0,
+     -128.8
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "2019-trykket (visuelt)",
+   "takform": "flatt",
+   "register_ukjent": [
+    "vinduer (32 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

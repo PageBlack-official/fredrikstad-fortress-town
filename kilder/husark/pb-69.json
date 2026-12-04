@@ -1,0 +1,714 @@
+{
+ "id": "pb-69",
+ "navn": "Tøihuset, sørfløya (Askeladden 116956-7)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "PAG-1756: Vegars foto og ord 22.11 14:14–14:15 («Kun sten og slike vinduer/innganger»), lest av Fable i oppdraget",
+  "dato": "2026-11-22",
+  "gjelder": "Tøihuset, alle tre fløyene med samme konstruksjon. Studio monterte 22.11."
+ },
+ "lest_av": "Studio 22.11 (PAG-1756) fra Vegars tre foto; rekkefølge og avstand mot HUS 12-målingen av pb-69 (PAG-1752, ikke flettet) og kvartaltegningen",
+ "kilder": [
+  {
+   "del": "foto1",
+   "fasade": "sørveggen mot vollen, vest og midt: hvitt felt med rundbuet glassdør, 3 + 4 rundbuevinduer, takvinduer, ark og pipe",
+   "dato": "22.11.2026",
+   "fil": "kilder/arkiv/pb-69/toihuset-langside-vegar-22112026.jpg",
+   "valgt_av": "Vegar (fasit)"
+  },
+  {
+   "del": "foto2",
+   "fasade": "sørveggen mot vollen, øst: tettet rundbue, blekgul plankeport i felt, felt mot hjørnet, valm/hjørnet til høyre",
+   "dato": "22.11.2026",
+   "fil": "kilder/arkiv/pb-69/toihuset-port-valm-vegar-22112026.jpg",
+   "valgt_av": "Vegar (fasit)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme vegg, apr. 2010 (HUS 12): feltet, 7 vinduer, pipe, ark og takluker",
+   "pano": "XH2x0ZmVqlk4nyWVP9bjyA",
+   "dato": "apr. 2010",
+   "valgt_av": "kontroll av ståstedet"
+  }
+ ],
+ "maalt_mot": "foto 1: takfoten 4,3 over foten, vinduene som andel av veggen (underkant 1,5, høyde 2,05, bredde 1,35), feltet rundt glassdøra 4,1 m. foto 3: gavlen 17,06 m = 740 px (43,4 px/m), høydene fra takfoten. u på sørveggen forankret i HUS 12s felt (u 17,9–22,0) og tegningens port (u 48,6).",
+ "dokumentasjon": [
+  "Askeladden 116956-7 Tøyhuset (forskriftsfredet 2008)",
+  "kvartaltegningen Toihuset (kilder/fasade-tegning/Toihuset.json)",
+  {
+   "kilde": "Vegar 22.11 14:14",
+   "klasse": "foto",
+   "sier": "Her kan du se hvordan dørene mot gatene er laget og hvordan huset til Tøihusplassen er konstruert for Tøihuset. Kun sten og slike vinduer/innganger."
+  },
+  {
+   "kilde": "Vegar 22.11 14:15",
+   "klasse": "foto",
+   "sier": "Helt i enden så er det noen ramper som går fra det som er nå vinduer nedover mot vannet."
+  }
+ ],
+ "hus": {
+  "vegg": [
+   176,
+   106,
+   88
+  ],
+  "vegg_merknad": "rød tegl over hele veggen, ingen panel og ingen puss utenom feltene rundt inngangene (Vegar: «Kun sten og slike vinduer/innganger»). Fotoene 1 og 2 er tatt i lav ettermiddagssol (tegl 216–220/157–164/91–107 rått, trekker mot oransje); fotoet av gavlen i skygge gir 171/125/103. Tonen er hvitbalansert mot de pussede feltene og satt til varm rød tegl, ikke oransje: 176/106/88 (modellens 184/98/78 ble for mettet i kartets sollys).",
+  "vegg_monster": "tegl",
+  "vegg_monster_merknad": "murstein tegnet i veggflaten (skift 8,2 cm, stein 27 cm, lyse fuger), borte på avstand",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvitmalte karmer og sprosser (alle tre fotoene)",
+  "tak": [
+   122,
+   110,
+   100
+  ],
+  "tak_forvitret": true,
+  "tak_merknad": "gammel, forvitret tegl: grå-brun med mose og røde flekker (foto 1 i sol 149/117/89, foto 2 130/107/73, foto 3 i skygge 108/101/104). Dempet grå-brun med varm undertone 122/110/100; røde flekker og mose tegnes som store, myke flekker i takflaten (tak_forvitret)",
+  "takfot": 4.3,
+  "takfot_merknad": "4,34 over foten (HUS 12, v1b, pb-69); foto 1: takfoten ca. 4,4 over gresset ved sokkelen (lest som andel mot sokkel og vinduer). Samme takfot på alle tre fløyene: taket er felles for hele omrisset (husdeling felles_tak) og beholdes, bare fargen er arkets",
+  "sokkel": {
+   "h": 0.5,
+   "type": "naturstein",
+   "farge": [
+    150,
+    142,
+    130
+   ],
+   "skygge": [
+    104,
+    98,
+    90
+   ]
+  },
+  "sokkel_merknad": "lav sokkel av grå naturstein, 0,4–0,6 m i foto 1 og 2; går ned til bakken der terrenget faller (vestgavlen på nordfløya: ca. 2,3 m i foto 3)",
+  "baand": {
+   "z": 4.05,
+   "h": 0.25,
+   "farge": [
+    232,
+    228,
+    218
+   ],
+   "ut": 0.08,
+   "merknad": "lys pusset gesims/list under takfoten (foto 1, 2 og 3)"
+  },
+  "etasjer": 1,
+  "felt_erstatter": true,
+  "takarker": [
+   {
+    "fasade": "sørveggen mot vollen",
+    "u": 29.5,
+    "inn": 3.5,
+    "b": 1.5,
+    "h": 0.9,
+    "farge": [
+     214,
+     212,
+     204
+    ]
+   }
+  ],
+  "takvinduer": [
+   {
+    "fasade": "sørveggen mot vollen",
+    "u": 25.0,
+    "inn": 6.8,
+    "b": 0.9,
+    "h": 0.7
+   },
+   {
+    "fasade": "sørveggen mot vollen",
+    "u": 29.2,
+    "inn": 6.3,
+    "b": 0.6,
+    "h": 0.5
+   }
+  ],
+  "piper": [
+   {
+    "fasade": "sørveggen mot vollen",
+    "u": 30.9,
+    "inn": 7.6,
+    "farge": [
+     170,
+     86,
+     68
+    ]
+   }
+  ],
+  "tak_merknad_sor": "foto 1 og v3c: to flate takvinduer, ett lite takoppbygg (ark) med eget tak og én pipe i rød tegl; u korrigert for at de står 3,5–7,6 m inn fra veggen (kameraet ca. 30 m unna)"
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "sørveggen mot vollen",
+   "vender": "S, mot vollen og veien langs vollen",
+   "venstre": [
+    -83.58,
+    -157.89
+   ],
+   "hoyre": [
+    -18.6,
+    -173.66
+   ],
+   "bilde": "foto 1 (vest og midt), foto 2 (øst mot hjørnet), HUS 12 v3c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 1.9,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 1 viser tre vinduer vest for feltet; de to ytterste etter samme avstand (3,42 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 5.3,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 1 viser tre vinduer vest for feltet; de to ytterste etter samme avstand (3,42 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 8.7,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 1 viser tre vinduer vest for feltet; de to ytterste etter samme avstand (3,42 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 12.1,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 1 viser tre vinduer vest for feltet; de to ytterste etter samme avstand (3,42 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 15.5,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 1 viser tre vinduer vest for feltet; de to ytterste etter samme avstand (3,42 m)"
+    },
+    {
+     "form": "felt",
+     "u": 20.0,
+     "z": 0.5,
+     "b": 4.1,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "hvitt pusset rektangulært felt rundt glassdøra (foto 1; HUS 12 u 17,9–22,0)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 20.0,
+     "z": 0.5,
+     "b": 2.2,
+     "h": 3.1,
+     "merknad": "stor rundbuet dør ned til sokkelen: tofløyet, hvit, glass i 2 x 4 ruter per fløy over hvite fyllinger, midtfals, losholt og rundbuet overlys i tre felt; fyller feltet nedover (foto 1, Fable 22.11 15:00 og 17:10: døra står fra sokkelen, toppen 0,45 m under feltets overkant)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 24.45,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 27.87,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 31.29,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 34.71,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 38.13,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 41.55,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 44.97,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "7 vinduer mellom glassdøra og porten (HUS 12 v3c + foto 1 og 2); avstand 3,42 m fra feltet til porten"
+    },
+    {
+     "form": "tettet_rund",
+     "u": 43.26,
+     "z": 1.6,
+     "b": 1.1,
+     "h": 1.9,
+     "farge": [
+      176,
+      106,
+      88
+     ],
+     "merknad": "tettet rundbuevindu: murt igjen, buen synes i murverket (foto 2), mellom 6. og 7. vindu"
+    },
+    {
+     "form": "felt",
+     "u": 48.6,
+     "z": 0.5,
+     "b": 4.3,
+     "h": 3.55,
+     "farge": [
+      228,
+      222,
+      192
+     ],
+     "merknad": "blekgult pusset felt rundt porten (foto 2)"
+    },
+    {
+     "form": "port_rund",
+     "u": 48.6,
+     "z": 0.05,
+     "b": 2.4,
+     "h": 3.3,
+     "farge": [
+      174,
+      160,
+      108
+     ],
+     "merknad": "stor rundbuet plankeport, tofløyet, i samme blekgule farge (foto 2); u fra tegningens port"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 53.9,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 2: avstand mot porten og hjørnet lest med perspektivet, ±1 m"
+    },
+    {
+     "form": "felt",
+     "u": 59.1,
+     "z": 0.5,
+     "b": 5.6,
+     "h": 3.55,
+     "farge": [
+      228,
+      222,
+      192
+     ],
+     "merknad": "større blekgult felt mot hjørnet (foto 2)",
+     "usikker": "±1 m"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 58.3,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "i det blekgule feltet (foto 2), ±1 m"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 62.9,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "foto 2, ±1 m"
+    },
+    {
+     "form": "nedlop",
+     "u": 66.45,
+     "z": 0.0,
+     "b": 0.1,
+     "h": 4.2,
+     "farge": [
+      40,
+      40,
+      42
+     ],
+     "merknad": "nedløp ved hjørnet (foto 2)",
+     "usikker": "u ±0,3"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "nordveggen mot gården",
+   "vender": "N, mot gårdsplassen",
+   "venstre": [
+    -31.16,
+    -152.76
+   ],
+   "hoyre": [
+    -79.17,
+    -141.54
+   ],
+   "bilde": "HUS 12 v1b aug. 2010 (ikke i Vegars foto)",
+   "elementer": [
+    {
+     "form": "felt",
+     "u": 3.85,
+     "z": 0.5,
+     "b": 2.6,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "lyst felt rundt døra (som på gatesida)",
+     "usikker": "feltet ikke målt i v1b"
+    },
+    {
+     "form": "port_rund",
+     "u": 3.85,
+     "z": 0.85,
+     "b": 1.6,
+     "h": 3.0,
+     "farge": [
+      60,
+      58,
+      50
+     ],
+     "merknad": "mørk dør med rundbue ved hjørnet mot østfløya (HUS 12 v1b)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 8.25,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 11.71,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 15.18,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 18.46,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 21.66,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 28.76,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 32.01,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 35.16,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 42.62,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 45.76,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra HUS 12 (v1b, rutenettet ±2 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 38.21,
+     "z": 1.5,
+     "b": 1.0,
+     "h": 2.05,
+     "usikker": "to vinduer tett sammen i v1b (u 38,2 og 39,5); bredden 1,0 så de ikke går i hverandre"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 39.46,
+     "z": 1.5,
+     "b": 1.0,
+     "h": 2.05,
+     "usikker": "se over"
+    },
+    {
+     "form": "felt",
+     "u": 25.23,
+     "z": 0.5,
+     "b": 4.6,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "hvitpusset portfelt (HUS 12 v1b)"
+    },
+    {
+     "form": "port_rund",
+     "u": 25.23,
+     "z": 0.81,
+     "b": 2.55,
+     "h": 2.96,
+     "farge": [
+      70,
+      72,
+      50
+     ],
+     "merknad": "grønn tofløyet port (HUS 12 v1b: med rundbuet overlys); trappa ikke uttrykt"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "vestgavlen",
+   "vender": "V, mot hagen og vollen",
+   "venstre": [
+    -79.17,
+    -141.54
+   ],
+   "hoyre": [
+    -83.58,
+    -157.89
+   ],
+   "bilde": "HUS 12 v2 mai 2024",
+   "elementer": [
+    {
+     "form": "felt",
+     "u": 4.98,
+     "z": 0.5,
+     "b": 4.8,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "hvitpusset felt (HUS 12 v2 mai 2024)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 4.98,
+     "z": 0.74,
+     "b": 2.6,
+     "h": 2.77,
+     "merknad": "stort rundbuevindu i hvitt felt (HUS 12 v2)"
+    },
+    {
+     "form": "felt",
+     "u": 11.98,
+     "z": 0.5,
+     "b": 4.8,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "samme, høyre felt"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 11.98,
+     "z": 0.74,
+     "b": 2.6,
+     "h": 2.77,
+     "merknad": "samme"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "østenden mot gata",
+   "vender": "Ø, mot gata (hjørnet mot østfløya)",
+   "venstre": [
+    -18.6,
+    -173.66
+   ],
+   "hoyre": [
+    -14.56,
+    -156.81
+   ],
+   "bilde": "HUS 12 v4b apr. 2010 (lest der), ikke i Vegars foto",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 2.89,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra modellens rad (fasade_rett), formen fra Vegars foto"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 6.19,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra modellens rad (fasade_rett), formen fra Vegars foto"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 9.45,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra modellens rad (fasade_rett), formen fra Vegars foto"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 12.47,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra modellens rad (fasade_rett), formen fra Vegars foto"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 15.57,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "u fra modellens rad (fasade_rett), formen fra Vegars foto"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Vegars foto 1–3 (22.11), hvitbalansert",
+  "tak": "Vegars foto 1–3 (22.11)",
+  "takfot": "HUS 12 v1b + foto 1",
+  "takform": "felles tak for hele omrisset (husdeling), uendret",
+  "vinduer_dorer": "Vegars foto 1–3; vegger uten foto: kvartaltegningens rad med fotoets form"
+ },
+ "ukjent": [
+  "takarker mot gården (HUS 12 så fire på pb-69 i v1b, ikke målt)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gatelykt på stolpe og lite skilt ved porten (foto 1 og 2)",
+   "hvorfor": "kartet har ingen gatelykter som form (oppdraget: ta med bare om formen finnes)"
+  },
+  {
+   "hva": "snøfangere langs takfoten og mørke takrenner (foto 3)",
+   "hvorfor": "ingen form for det i kartet, og det felles taket har ingen takfotkant å henge dem på uten ny geometri langs hele omrisset; nedløpene på gavlen mot vannet er med (Fable 22.11 15:00 punkt 4: står som ikke uttrykt)"
+  },
+  {
+   "hva": "fire takarker mot gården og arken i vestvalmen (HUS 12)",
+   "hvorfor": "ikke målt; bare arken mot vollen er med"
+  }
+ ]
+}

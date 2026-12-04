@@ -1,0 +1,75 @@
+{
+ "tegning": "Toihuset",
+ "par": {
+  "az": -14.7,
+  "el": 45.46,
+  "s": 5.0493,
+  "K": 5.2531,
+  "kz": 1.483,
+  "K_kilde": "tegnede vegger"
+ },
+ "A": [
+  [
+   4.76391831475217,
+   1.2496405088381517,
+   0.0,
+   731.2487408272509
+  ],
+  [
+   1.6712968533738273,
+   -3.376318933340671,
+   -5.253144290789383,
+   15.984673467218357
+  ]
+ ],
+ "forskyvning": {
+  "bnr-193870279": [
+   0.0,
+   0.0
+  ]
+ },
+ "blokker": [
+  {
+   "ids": [
+    "bnr-193870279"
+   ],
+   "d": [
+    0.0,
+    0.0
+   ],
+   "kant_for": 3.18,
+   "kant_etter": 3.18
+  }
+ ],
+ "maal": {
+  "bunn": 2.0,
+  "topp": 6.0,
+  "iou": 0.6663181368149307,
+  "bare": 10,
+  "kant": 3.353324055671692,
+  "omriss": 15.389315229803081
+ },
+ "bygg": [
+  "bnr-193870279"
+ ],
+ "utenfor_tegningen": [],
+ "enhet": "PDF-punkt (tegningens side), y ned; [x, y, z, 1] modellmeter -> punkt; forskyvning i pt per bygg",
+ "hus_forskyvning": {
+  "bnr-193870279": {
+   "median_pt": 2.58,
+   "median_px": 7.8,
+   "andel_innen_2pt": 0.41,
+   "beste_forskyvning_pt": [
+    -0.5,
+    0.5
+   ],
+   "median_etter_pt": 2.61
+  }
+ },
+ "registrering": {
+  "median_pt": 2.58,
+  "median_px": 7.7,
+  "andel_under_3pt": 1.0,
+  "R": 3.0
+ }
+}

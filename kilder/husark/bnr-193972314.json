@@ -1,0 +1,537 @@
+{
+ "id": "bnr-193972314",
+ "navn": "Feiergården, uthus/bod mot Smedjegata (SEFRAK: uthus, Smedjegt. 89)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "Revisjon 5 (PAG-1798): rettet tak (lys grå takstein, sett over plankegjerdet i c2z mai 2024 og c1z nov. 2020; modellen hadde mørk grå fra ortofoto) og veggfarge (104/52/47 mot hvit karm i samme bilde). Nye standpunkter fra Smedjegata nord (12 m, ingen nærplanklipping) viser boden, gjerdet og taket i både foto og modell. Forslag fortsatt false: omrisset er sammensatt (9 hjørner, ca. 10 m dypt med det hvite bygget og glasshuset bak), så pulttaket som faller langs gateveggen kan ikke tegnes uten å legge feil tak over hele omrisset. Omrisset rettes i PAG-1738. Alle panoramaer foran gateveggen står 1–7 m ut fra veggplanet, så porten er ikke målt på nytt."
+ },
+ "lest_av": "Studio 22.11 (lesebildene v7 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v7",
+   "fasade": "veggen mot Smedjegata (NØ)",
+   "pano": "RtPz90b_mj5vmCYIgcve5A",
+   "dato": "mai 2024",
+   "adresse": "89 Smedjegaten",
+   "valgt_av": "verktoy/husark_bilde.py (61° fra normalen, 4,2 m, hele bredden)"
+  },
+  {
+   "del": "g7a",
+   "fasade": "veggen mot Smedjegata, nov. 2020, 52° fra normalen, 4,3 m: hele veggen med tofløyet port og skrå takkant",
+   "pano": "At4gYu5-ys4savMYzSjv8Q",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen idag (eneste panorama 2019+ foran veggen; ingen står ≥ 6 m)"
+  }
+ ],
+ "maalt_mot": "v7: hjørnet ved bakken (u 0,00) og takrenna (z 2,37–2,39 over 1,2 m av veggen). Den røde veggen fortsetter ca. 0,7 m til venstre for modellens hjørne.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-244 (kilder/arkiv/bnr-193972314/sefrak.json)",
+   "sier": "UTHUS, SMEDJEGT. 89, lokalt navn bod, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Alle typer sement-/kalkpuss, Grunnmur. Betong, 1975-1999, 3.6 × 2.8 m"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   104,
+   52,
+   47
+  ],
+  "vegg_merknad": "rødmalt stående plank. c2z mai 2024: gateveggen i skygge 84/45/41, det røde plankegjerdet i sol 100/45/40, hvit karm 170/174/176 (nøytral). Satt 104/52/47 (var 107/68/70, lest i skygge v7 og for rosa). SEFRAK sier puss; fotoet viser tre",
+  "listverk": [
+   104,
+   52,
+   47
+  ],
+  "listverk_merknad": "ingen hvite lister; samme røde som veggen",
+  "tak": [
+   130,
+   120,
+   104
+  ],
+  "tak_merknad": "lys grå/gråbrun takstein, sett fra Smedjegata i c2z (mai 2024, sol, 11,9 m): rå 148/135/116 mot hvit vinduskarm på nabohuset 170/174/176 i samme bilde (nesten nøytral, ingen hvitbalanse nødvendig); satt ca. 15–20 under fotoets rå piksler fordi renderen lysner. Modellen hadde mørk grå 104/104/102 fra ortofoto («taket ses ikke fra gata» var feil: det ses over plankegjerdet i c1z og c2z)",
+  "takfot": 2.4,
+  "takfot_merknad": "takrenna mot Smedjegata 2,37–2,39 m over bakken (v7); modellen hadde 2,51"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatevegg",
+   "vender": "NØ, mot Smedjegata",
+   "venstre": [
+    147.23,
+    203.34
+   ],
+   "hoyre": [
+    144.59,
+    205.5
+   ],
+   "bilde": "v7",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 1.7,
+     "z": 0.0,
+     "b": 3.1,
+     "h": 2.25,
+     "farge": [
+      104,
+      60,
+      62
+     ],
+     "merknad": "tofløyet plankeport i veggens røde farge, fyller veggen fra den pussede pilaren til nedløpet (g7a nov. 2020 og v7 mai 2024: hengselbånd ytterst på begge fløyer, midtfals og regel ved u ca. 1,7, liggende list over porten i 2,25 m)",
+     "usikker": "bredden er lest som «hele veggen» mellom pilaren og nedløpet; Googles posisjon ligger ca. 0,8 m feil (avstanden fra portens høyde 5,3 m mot 4,5 m fra posisjonen), så kantene kan ikke måles i meter"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View c2z mai 2024 (sol/skygge, hvit karm som referanse) og v7 mai 2024, rev5 23.11 (PAG-1798)",
+  "listverk": "Street View c2z mai 2024: ingen hvite lister, samme røde som veggen",
+  "tak": "Street View c2z mai 2024 (pano -3Fy0tgCm8vudtb9drW0Xw, sol) og c1z nov. 2020 (ZJAZbCUbg6tElOfljz6Rng, overskyet), rev5 23.11 (PAG-1798)",
+  "takfot": "Street View v7 mai 2024, målt",
+  "vinduer_dorer": "Street View g7a nov. 2020 og v7 mai 2024 (porten: to fløyer, hele veggbredden)",
+  "takform": "pult",
+  "takform_merknad": "g7a og v7: takkanten faller jevnt langs gateveggen fra pilaren (venstre, ca. 4 m) til nedløpet (høyre, takrenna 2,4 m). SEFRAK -244: pulttak. Ikke satt i hus.takform, fordi omrisset er sammensatt (68 %) og pult over hele omrisset ville tegnet feil tak"
+ },
+ "ukjent": [
+  "mone",
+  "høy side på pulttaket: ca. 4 m (lest som andel av porthøyden ved pilaren, usikker)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "stående plankekledning",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "rund skiltplate på gavlen",
+   "hvorfor": "ikke en form i kartet"
+  },
+  {
+   "hva": "pulttaket som faller langs gateveggen (høy ved pilaren, lav ved nedløpet)",
+   "hvorfor": "omrisset er sammensatt (68 %, 9 hjørner, ca. 10 m dypt med det hvite bygget og glasshuset bak); pult med hoy_side over hele omrisset ville vært feil. Omrisset må deles (PAG-1738) før taket kan settes"
+  },
+  {
+   "hva": "det røde plankegjerdet mellom boden og huset, gangporten",
+   "hvorfor": "ikke en del av huset; står i modellen som et lyst gjerde"
+  },
+  {
+   "hva": "ingen vinkelrett standpunkt ≥ 6 m foran gateveggen",
+   "hvorfor": "Smedjegata er smal her: alle panoramaer 2010–2024 står 1–7 m ut fra veggplanet (pano.py, 45 m). De beste er c2z/c1z fra Smedjegata nord (11,9–12,3 m, 61–67° på veggen); de viser porten skrått, taket og fargen, men porten kan ikke måles derfra. Porten står som lest i v7/g7a (hele veggen mellom pilaren og nedløpet)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972314",
+   "p": [
+    [
+     147.23,
+     203.34
+    ],
+    [
+     143.04,
+     198.91
+    ],
+    [
+     140.37,
+     195.66
+    ],
+    [
+     136.39,
+     198.36
+    ],
+    [
+     138.55,
+     201.0
+    ],
+    [
+     140.46,
+     198.98
+    ],
+    [
+     141.73,
+     200.3
+    ],
+    [
+     141.15,
+     201.54
+    ],
+    [
+     144.59,
+     205.5
+    ]
+   ],
+   "h": 2.51,
+   "r": [
+    141.75,
+    200.9,
+    10.94,
+    4.91,
+    48.2
+   ],
+   "rf": 0.68,
+   "tk": [
+    [
+     141.75,
+     200.9,
+     10.94,
+     4.91,
+     48.2
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": "Feiergården",
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 8.1,
+   "tak2": [
+    [
+     [
+      140.27,
+      199.18,
+      2.498
+     ],
+     [
+      138.38,
+      197.01,
+      2.498
+     ],
+     [
+      140.37,
+      195.66,
+      0.113
+     ],
+     [
+      143.04,
+      198.91,
+      0.241
+     ],
+     [
+      147.23,
+      203.34,
+      0.0
+     ],
+     [
+      145.3,
+      204.92,
+      2.498
+     ],
+     [
+      141.56,
+      200.65,
+      2.498
+     ],
+     [
+      141.73,
+      200.3,
+      2.142
+     ],
+     [
+      140.46,
+      198.98,
+      2.23
+     ]
+    ],
+    [
+     [
+      141.56,
+      200.65,
+      2.498
+     ],
+     [
+      145.3,
+      204.92,
+      2.498
+     ],
+     [
+      144.59,
+      205.5,
+      1.588
+     ],
+     [
+      141.15,
+      201.54,
+      1.603
+     ]
+    ],
+    [
+     [
+      138.38,
+      197.01,
+      2.498
+     ],
+     [
+      140.27,
+      199.18,
+      2.498
+     ],
+     [
+      138.55,
+      201.0,
+      0.0
+     ],
+     [
+      136.39,
+      198.36,
+      0.11
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      147.23,
+      203.34,
+      0.0
+     ],
+     [
+      143.04,
+      198.91,
+      0.241
+     ]
+    ],
+    [
+     [
+      143.04,
+      198.91,
+      0.241
+     ],
+     [
+      140.37,
+      195.66,
+      0.113
+     ]
+    ],
+    [
+     [
+      140.37,
+      195.66,
+      0.113
+     ],
+     [
+      138.38,
+      197.01,
+      2.499
+     ]
+    ],
+    [
+     [
+      138.38,
+      197.01,
+      2.499
+     ],
+     [
+      136.39,
+      198.36,
+      0.11
+     ]
+    ],
+    [
+     [
+      136.39,
+      198.36,
+      0.11
+     ],
+     [
+      138.55,
+      201.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      140.27,
+      199.18,
+      2.499
+     ],
+     [
+      140.46,
+      198.98,
+      2.23
+     ]
+    ],
+    [
+     [
+      138.55,
+      201.0,
+      0.0
+     ],
+     [
+      140.27,
+      199.18,
+      2.499
+     ]
+    ],
+    [
+     [
+      140.46,
+      198.98,
+      2.23
+     ],
+     [
+      141.73,
+      200.3,
+      2.142
+     ]
+    ],
+    [
+     [
+      141.73,
+      200.3,
+      2.142
+     ],
+     [
+      141.56,
+      200.65,
+      2.499
+     ]
+    ],
+    [
+     [
+      141.56,
+      200.65,
+      2.499
+     ],
+     [
+      141.15,
+      201.54,
+      1.603
+     ]
+    ],
+    [
+     [
+      141.15,
+      201.54,
+      1.603
+     ],
+     [
+      144.59,
+      205.5,
+      1.588
+     ]
+    ],
+    [
+     [
+      145.3,
+      204.92,
+      2.499
+     ],
+     [
+      147.23,
+      203.34,
+      0.0
+     ]
+    ],
+    [
+     [
+      144.59,
+      205.5,
+      1.588
+     ],
+     [
+      145.3,
+      204.92,
+      2.499
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "nr": 32,
+   "tekst": "Oppført i 1784. I 1814 var festningens kommandant, oberstløytnant Niels Hals eier av huset. I dag i privat eie.",
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972314,
+     "uuid": "34d1ad67-fec8-55ae-8c7e-05507a4aa484",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391138"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.2,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+   "dor_farge": "#4a3238",
+   "karm_farge": "#5a4640",
+   "takform_lest": "sal"
+  }
+ }
+}

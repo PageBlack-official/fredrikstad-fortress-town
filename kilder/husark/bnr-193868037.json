@@ -1,0 +1,1026 @@
+{
+ "id": "bnr-193868037",
+ "navn": "Marketenteriet / Slaveriets marketenterilokale (Smedjegata 88)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1978 (F1)",
+  "dato": "2026-11-28",
+  "gjelder": "PAG-1743 (HUS 7): lest av Studio 22.11, bare data. Ikke mottakskontrollert; godkjenning og fletting: PAG-1738.",
+  "forslag": false,
+  "grunn": "GEOMETRI 8 (PAG-1982): Ark 1-v0h (prøvebygd, godkjent i kopi): veggen tegnes laksrosa mot rødbrun tegl i fotoet. ikke godkjent: NØ-gavlen er fortsatt usett (digitaltmuseum:021017998009 viser NV og SV, ikke NØ). Takfargen er prøvd mot Smedjegt. 89 i v0h: råverdiene er ikke like, så nabometoden gir ingen verdi; taket står på 195/165/143 som traff v0h. Det som hindret godkjenning i GEOMETRI 5/6 står: SØ-vinduene har lyse karmer mot grønne ellers (én listverkfarge per hus), SV-arket kan ikke kontrolleres fra bakken. | GEOMETRI 7 (PAG-1981): takfargen kan ikke avgjøres med skript mot en godkjent nabo i samme skråfoto: skråfotoene (ca. 26 m brede) har ingen godkjent tegltaknabo i bildet (nærmeste godkjente teglak, Færgeportgt. 81, står 43 m unna; bnr-193868126 26 m unna har grått tak). Fargen står som GEOMETRI 5 (195/165/143, traff v0h). NØ-gavlen er fortsatt usett. | GEOMETRI 5 (PAG-1978): SØ-langsida (frontispis, dør, tre vinduer) og SV-gavlen (vindu, gavlvindu med klipp: tak) er nå lest: u fra skråfoto 2024 mot N + 1D-projektiv i Street View (SØ, rest ≤ 0,26) og to kameraer løst sammen (SV, rest ≤ 0,11); hus.tak = tillegg.tak. Ikke godkjent: NØ-gavlen 47° er usett etter alle dører; vinduet til venstre på SØ er bare sett i skråfoto (bak kronen i alle Street View-år); SV-arket (gwd) er ikke sammenlignbart fordi Googles posisjon ligger ca. 1 m feil 2,6 m fra veggen; SØ-vinduene har lyse karmer mot grønne ellers (én listverkfarge per hus); taket er lysere i renderen enn i skråfotoet (166/141/121) med verdien som traff v0h. Forslag: Fable avgjør",
+  "merknad": "GEOMETRI 6 (PAG-1980): ikke godkjent. NØ-gavlen er usett etter alle dører (tegnes ikke som lest). Venstre SØ-vindu er lest fra bakken i m6b mai 2024 (u 2,90). Står fortsatt: SV-arket kan ikke kontrolleres fra bakken, listverket har én farge per hus, takfargen står mellom skråfoto og v0h."
+ },
+ "lest_av": "Studio 22.11 (PAG-1743): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (lesebildene fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193868037/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen",
+   "resultat": "1 SEFRAK-post(er); kvartaltegningen Kvartal3 (Vegars kontroll 29.10: to vinduer på hver side og inngangsdør i midten, arken mot SØ, ingen pipe)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193868037/ra-sefrak.json",
+    "kilder/arkiv/bnr-193868037/kulturminneplan.json",
+    "kilder/arkiv/bnr-193868037/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, Vegars Dropbox)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193868037/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "fasade": "langsida mot NV (14,0 m), 16° fra normalen, 30 m; to sypresser foran",
+   "pano": "22NAKY_mA2x6yn5Y-z174w",
+   "dato": "mai 2024",
+   "adresse": "87 Smedjegaten",
+   "valgt_av": "verktoy/husark_bilde.py (16° fra normalen, 30,2 m, hele bredden)",
+   "del": "v0"
+  },
+  {
+   "rang": 4,
+   "fasade": "ikke lest: bare aug. 2010, og rutenettet treffer 3–4 m ved siden av huset (posisjonen i 2010-panoramaet er feil). Bildet viser samme oppbygning som mot NV: frontispis med dør, vinduer på hver side",
+   "pano": "yLjr-1srbaSsUbpf6nzr2w",
+   "dato": "aug. 2010",
+   "adresse": null,
+   "valgt_av": "verktoy/husark_bilde.py (41° fra normalen, 11,2 m, hele bredden)",
+   "del": "v2"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-25 Marketenteriet / Slaveriets marketenterilokale (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "klasse": "dokument",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-25",
+   "datering": "1838",
+   "sier": "Inventar nr 0027. 1,5 etasjer. Opprinnelig Marketenteri for slaveriet, idag lokaler for barnekultur. Huset er, som de fleste andre militærbygninger etter 1764, bygget i teglstein og med avstumpet valmtak. Hals bemerker at bygningen ennå er fullstendig preget av 1700-tallets arkitektoniske innstilling. Tidligere riksantikvar Harry Fett mente at den harsdorffske klassisisme, som Infanterikasernen er det tydeligste eksempel på, også finner nedslag i bl.a. Marketenteriet: Han påpeker den «sobre og elskverdige enkelhet» og de «avvalmede gavlspisser» som man finner begge steder.",
+   "arkiv": "kilder/arkiv/bnr-193868037/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-289 HOVEDBYGNING, SMEDJEGT. 88 (MARKETENTERIET)",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 13.7 × 7.6 m, Halvvalmtak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 skorsteiner, Mellom årene 1825-1849",
+   "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193868037/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "v0 (mai 2024, 16°, 30 m): bakken z 0,00, takfoten 4,06 i begge ender (u 3 og u 11,8), frontispisens vegg til 6,05–6,21 og gavlspiss 7,39. Plassering ±0,3 m (30 m unna).",
+ "hus": {
+  "vegg": [
+   236,
+   190,
+   166
+  ],
+  "vegg_merknad": "rød blank tegl i sol (v0 229/187/156 lyst i sol; nær kanten 202/171/142). Satt mørkere enn prøven fordi fotoet er overeksponert. Modellen hadde 252/188/144. PAG-1976: 236/190/166 gir modellbildet 229/180/149 mot fotoets rå 228/180/150 (v0h, teglveggen i sol); samme verdi står i tillegg.vegg, så kartet tegner den også uten godkjenning",
+  "listverk": [
+   110,
+   120,
+   90
+  ],
+  "listverk_merknad": "grønne karmer (v0 130/113/100 blandet med tegl; grønne for øyet, usikker)",
+  "tak": [
+   195,
+   165,
+   143
+  ],
+  "tak_merknad": "GEOMETRI 5 (PAG-1978): satt lik tillegg.tak [195,165,143], som er kalibrert mot renderen (PAG-1977: modellbildet 199/159/126 mot v0h 179–210/152–164/125–135). Før: [200,110,80] | oransjerød tegl (v0); fargen er ikke målt rent (blandet med lys). Modellen hadde 244/120/104. PAG-1976: rå piksler i v0h 180–205/146–164/120–132 (brunrød tegl i sol). Kartet tegner registerets 244/120/104 (oransje); tak kan ikke settes i tillegg, og hus.tak er ikke kalibrert mot renderen (krever godkjenning i kopi) PAG-1977: kartet tegner nå tillegg.tak",
+  "takfot": 4.06,
+  "takfot_merknad": "takfoten 4,06 i begge ender (v0). Modellen hadde 3,0",
+  "mone": 7.5,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      167.51,
+      209.08
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      157.35,
+      199.45
+     ],
+     "form": "halvvalm"
+    }
+   ],
+   "gavl_til": 5.64
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside_nv",
+   "vender": "NV, mot plassen ved Smedjegata",
+   "venstre": [
+    164.58,
+    212.18
+   ],
+   "hoyre": [
+    154.46,
+    202.51
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.75,
+     "z": 1.5,
+     "b": 1.16,
+     "h": 1.75,
+     "merknad": "grønn karm, to rammer med tre ruter"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.85,
+     "z": 1.51,
+     "b": 1.1,
+     "h": 1.73,
+     "usikker": "delvis bak sypressen; bredden satt som nabovinduet"
+    },
+    {
+     "form": "dor",
+     "u": 7.62,
+     "z": 0.76,
+     "b": 1.29,
+     "h": 2.54,
+     "farge": [
+      50,
+      45,
+      42
+     ],
+     "merknad": "inngangsdør med overlys i frontispisen, steintrapp",
+     "usikker": "z: trappen dekker bunnen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.08,
+     "z": 1.56,
+     "b": 1.06,
+     "h": 1.73
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.38,
+     "z": 1.52,
+     "b": 1.11,
+     "h": 1.74
+    },
+    {
+     "form": "ark",
+     "u": 7.67,
+     "b": 4.75,
+     "vegg_h": 2.1,
+     "reis": 1.3,
+     "dyp": 3.8,
+     "gavl": [
+      205,
+      140,
+      115
+     ],
+     "merknad": "murt frontispis i fasadelivet med saltak og pipe bak; vegg 4,0–6,1, gavlspiss 7,4",
+     "usikker": "dyp er ikke sett (satt til halve husbredden etter SEFRAK 7,6 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.55,
+     "z": 4.85,
+     "b": 1.09,
+     "h": 1.21,
+     "i": "ark",
+     "merknad": "vindu i frontispisen"
+    }
+   ]
+  },
+  {
+   "navn": "langside_so",
+   "vender": "SØ, mot hagen og Smedjegata",
+   "venstre": [
+    160.19,
+    196.44
+   ],
+   "hoyre": [
+    170.43,
+    205.99
+   ],
+   "bilde": "gsc",
+   "kilde": "u: skråfoto 2024 mot N (Blom 02.05.24, affint langs veggen mellom S-hjørnet px 530 og Ø-hjørnet px 1000 = 14,0 m) + 1D-projektiv tilpasning i Street View gsc apr. 2010 og gsb nov. 2020 (rest ≤ 0,26 m); z: gsc apr. 2010, skala fra takfoten 4,06 (arket) og veggfoten",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.9,
+     "z": 1.08,
+     "b": 1.12,
+     "h": 1.63,
+     "usikker": "bare i skråfoto 2024 mot N (u, b); bak kronen i alle Street View-år, z og h som vinduene til høyre",
+     "merknad": "venstre vindu, grønnbrun karm, 2 × 2 ruter: m6b mai 2024 (Co9G-qtA4WpH, 12,6 m, 53°) fra bakken. u 2,90 (kantene 2,36–3,48) med 1D-projektiv tilpasning på S-hjørnet (px 380 = 0), døra (6,70), vinduene 9,38 og 11,91 og Ø-hjørnet (14,0), rest ≤ 0,06 m. Før: u 2,76 fra skråfoto alene. Nedre del bak stakittet; z/h som før (skråfoto og gsc)"
+    },
+    {
+     "form": "dor",
+     "u": 6.7,
+     "z": 0.14,
+     "b": 1.01,
+     "h": 2.43,
+     "farge": [
+      86,
+      104,
+      80
+     ],
+     "merknad": "grønn dør under frontispisen, steintrapp (gsc apr. 2010, gsb nov. 2020)",
+     "usikker": "z: trappa dekker bunnen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.38,
+     "z": 1.08,
+     "b": 0.9,
+     "h": 1.63,
+     "merknad": "to rammer, lyse karmer (gsc)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.91,
+     "z": 1.08,
+     "b": 0.9,
+     "h": 1.63
+    },
+    {
+     "form": "ark",
+     "u": 7.32,
+     "b": 3.28,
+     "vegg_h": 1.95,
+     "reis": 0.9,
+     "dyp": 3.8,
+     "gavl": [
+      205,
+      140,
+      115
+     ],
+     "merknad": "murt frontispis i fasadelivet: veggene u 5,68–8,96 (gsc/gsb, projektiv), vegg til 6,0, gavlspiss 6,9 (gsc, skala fra takfoten)",
+     "usikker": "dyp er ikke sett (som NV-frontispisen: halve husbredden etter SEFRAK 7,6 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.13,
+     "z": 4.25,
+     "b": 1.0,
+     "h": 1.17,
+     "i": "ark",
+     "merknad": "vindu i frontispisen (u: snitt av skråfoto 6,97, gsc 7,24, gsb 7,18)"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_sv",
+   "vender": "SV, mot Smedjegata",
+   "venstre": [
+    154.46,
+    202.51
+   ],
+   "hoyre": [
+    160.19,
+    196.44
+   ],
+   "bilde": "gwd",
+   "kilde": "u: gwa mai 2024 (V-hjørnet px 410) og gwd apr. 2010 (S-hjørnet px 1035) løst sammen med Googles heading (to kameraer, 18 observasjoner av hjørner, to ventiler, den gjenmurte døra, vinduet og gavlvinduet; rest ≤ 0,11 m; kameraene 3,8 og 3,6 m fra veggen); z: gwd apr. 2010 med øye 2,5 og pitch 85 (kontroll: S-hjørnets takfot gir 4,07 mot arkets 4,06)",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.76,
+     "z": 1.02,
+     "b": 1.34,
+     "h": 2.08,
+     "merknad": "olivengrønn karm, 2 × 3 ruter (gwa mai 2024)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.07,
+     "z": 5.17,
+     "b": 1.14,
+     "h": 1.25,
+     "klipp": "tak",
+     "merknad": "gavlvindu",
+     "usikker": "toppen er utenfor bildet i gwa/gwd; h 1,25 fra forholdet til vinduet under i skråfoto 2024 mot N (40 mot 65 px)"
+    }
+   ]
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-289: 13.7 × 7.6 m; modellen 13.9 × 8.4 m"
+  },
+  "hoyde": {
+   "klasse": "dokument",
+   "verdi": "1,5 etasjer",
+   "kilde": "RA 116956-25 «1,5 etasjer»; takfot 4,06 målt i v0",
+   "dato": "2024",
+   "registeret_hadde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.0 m"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "rang": 1,
+   "verdi": "halvvalm",
+   "kilde": "RA 116956-25: «avstumpet valmtak»; SEFRAK 0106-1105-289: «Halvvalmtak»; v0 viser halvvalm i begge ender",
+   "dato": "RA / 1995 / 2024",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "rang": 1,
+   "verdi": "tegl, ingen kledning (rød blank tegl)",
+   "kilde": "RA 116956-25: «bygget i teglstein»; SEFRAK: mur av teglstein, ingen kledning; Street View v0 2024",
+   "dato": "RA / 2024",
+   "registeret_hadde": "registeret: Street View 2024 (rød tegl, umalt (lys laksrød i sol, med lyse fuger)): umalt tegl = kvartaltegningen Kvartal3 (skygge side, IoU 0.51): tegningens farge"
+  },
+  "tak": {
+   "klasse": "tegning",
+   "kilde": "registeret: ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-289",
+   "dato": "1995"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": 2,
+   "kilde": "SEFRAK 0106-1105-289: antallSkorsteiner 2; v0 viser to piper (bak frontispisen og ved mønet). Vegars dom 29.10 sier ingen pipe: motsier SEFRAK og 2024-bildet",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10: mangler vinduet i taket (arken mot SØ), skal ikke ha pipe; to vinduer på "
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "NV-sida med frontispis fra Street View v0 mai 2024; SØ-sida: modellens elementer (Vegars tegningskontroll, behold_ulest)",
+   "dato": "2024",
+   "registeret_hadde": "registeret: dom 5, foto 5, tegning 1"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 (sol, korrigert)",
+  "listverk": "Street View v0 mai 2024 (usikker)",
+  "tak": "GEOMETRI 8 (PAG-1982): takfargen prøvd mot nærmeste godkjente teglnabo i SAMME panorama (skråfotoene har ingen): v0h mai 2024 ser Marketenteriet (34 m) og Smedjegt. 89 bnr-193868126 (godkjent, «brunt tegltak», tak 148/148/152). Råverdiene er ikke like: Marketenteriet 182/155/128 (høyre flate i sol) og 207/164/135 (venstre), Smedjegt. 89 143–149/133/115–122. Nabometoden (lik råverdi = naboens farge) gir derfor ingen ny verdi; taket er rødere enn naboens. Verdien 195/165/143 står (kalibrert mot v0h i PAG-1977). | tillegg.tak (PAG-1977): skråfoto 2024 mot S og v0h mai 2024, kalibrert mot renderen",
+  "takfot": "Street View v0 mai 2024, målt",
+  "vinduer_dorer": "NV-sida med frontispis fra Street View v0 mai 2024; SØ-sida (GEOMETRI 5, PAG-1978): u: skråfoto 2024 mot N (Blom 02.05.24, affint langs veggen mellom S-hjørnet px 530 og Ø-hjørnet px 1000 = 14,0 m) + 1D-projektiv tilpasning i Street View gsc apr. 2010 og gsb nov. 2020 (rest ≤ 0,26 m); z: gsc apr. 2010, skala fra takfoten 4,06 (arket) og veggfoten; SV-gavlen: gwa mai 2024 + gwd apr. 2010 (to kameraer løst sammen)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 7.5 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.06, 0.29]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: RA 116956-25: «avstumpet valmtak»; SEFRAK 0106-1105-289: «Halvvalmtak»; v0 viser halvvalm i begge ender)",
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): NØ-gavlen 47° (k1, 8,5 m) fortsatt usett. Ny dør: digitaltmuseum:021017998009 (udatert, «Marketenteriet fra 1838», lokalt i rapport/geometri7/digitaltmuseum/) åpnet: kameraet står i Smedjegata ved Smedjegt. 86 (NØ-gavlen til 86 i høyre kant) og ser NV-langsida nesten rett på (frontispis med vindu, dør med overlys, ett vindu til venstre og to til høyre) og SV-gavlen skrått i høyre ende (halvvalm). NØ-enden står til venstre bak et uthus, en busk og trærne, og NØ-gavlen vender bort fra kameraet (47° mot kameraretningen 293°: 114°). Fotoet viser altså ikke NØ. Andre dører som i GEOMETRI 7 (dorer8 0 panoramaer, skråfoto 2024 fire retninger, ortofoto, DOM−DTM, Kvartal3, SEFRAK -289, Askeladden). | GEOMETRI 7 (PAG-1981): NØ-gavlen 47° (k1, 8,5 m) usett etter alle dører: dorer8.py: 0 panoramaer innen 60 m / ≤ 80°; gårdsrom: ingen panoramaer; skråfoto 2024 åpnet på nytt i alle fire retninger (geometri7-verktoy/F1/mk-skraa.jpg, mk-W.jpg, mk-S.jpg): mot W ligger gavlen i slagskygge bak valmen (ikke lesbar), mot S bak en løvløs krone og i skygge, mot N og E vender den bort; ortofoto 2024 og DOM−DTM: bare tak; Kvartal3: ingen gavlfasade; SEFRAK -289: ingen fasade; Askeladden: bare huset selv; digitaltmuseum: søkelenker i rapport/geometri7/digitaltmuseum-F1.md (Fable åpner dem, Cloudflare) | GEOMETRI 6 (PAG-1980): NØ-gavlen 47° (8,5 m) usett etter alle dører: dorer7.py med voll-hinder: 0 panoramaer innen 60 m / ≤ 80° (alle år 2009–2026); gårdsrom: ingen panoramaer; skråfoto 2024 mot S (slagskygge under løvløs krone), W (skygge bak valmen), N og E (ses ikke), som GEOMETRI 5; ortofoto 2024 og DOM−DTM: bare takfot ca. 4,5; kvartaltegning Kvartal3: ingen gavlfasade; SEFRAK -289: 13,7 × 7,6 m, halvvalm, tegl; Askeladden: bare huset selv; Commons 80 m: én fil, annen bygning; digitaltmuseum ikke prøvd (Cloudflare, krever et menneske i nettleser på iMac). Venstre SØ-vindu er nå sett fra bakken (m6b mai 2024) og flyttet til u 2,90 | GEOMETRI 5 (PAG-1978): ikke sett: NØ-gavlen 47° (8,5 m), alle dører prøvd (se rapport/geometri5/F1.md). DØRER 6 (PAG-1975): ikke sett: NØ-gavlen 47° (8,5 m). Prøvd: Street View alle år 2009–2026 (0 panoramaer innen 60 m / ≤ 80°; nærmeste i vid søk 128 m+), v0h mai 2024 rett på NV-langsida (gavlen ses ikke, bare valmen), skråfoto 2024 mot S (gavlen i slagskygge under en stor løvløs krone) og mot W (gavlen i skygge bak valmen), ortofoto 2024, DOM/DTM (takfot ca. 4,5), SEFRAK -289 (13,7 × 7,6 m, halvvalm, tegl), Askeladden (bare huset selv), kvartaltegning Kvartal3, Vegars bilder og Dropbox-indeksen (ingen treff)",
+  "takform": "halvvalm"
+ },
+ "ukjent": [
+  "mønehøyde og halvvalmens gavlhøyde (derfor ingen hus.takform)",
+  "frontispisens dybde"
+ ],
+ "usett": [
+  "SØ-sida: bare aug. 2010 med feil posisjon",
+  "gavlene mot NØ og SV: ingen panorama (kalkylen: NØ ingen pano; SV ikke valgt)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pipene: Vegars dom 29.10 (ingen pipe) mot SEFRAK og 2024-bildet (to)",
+   "hvorfor": "arket endrer ikke piper; PAG-1738/Vegar avgjør | GEOMETRI 8 (PAG-1982): digitaltmuseum:021017998009 (udatert) viser også to piper på Marketenteriets tak (én til venstre for frontispisen, én til høyre for mønet), samme som SEFRAK og 2024-bildet. Vegar avgjør fortsatt"
+  },
+  {
+   "hva": "modellens takark mot SØ",
+   "hvorfor": "står (takarker ikke merket lest); frontispisen mot NV legges til"
+  },
+  {
+   "hva": "tverrgavlen midt på SØ-langsida (DOM: senter u 7,5 fra SV-hjørnet, topp 7,29, b ca. 4,4)",
+   "hvorfor": "SØ-langsida er ikke en lest fasade i arket; hus.takarker krever en fasade (et kant-felt som i deler[] finnes ikke for hovedkroppen). Tegningen har fortsatt modellens lille takark (b 1,25) der. VERKTØY MANGLER (PAG-1976)"
+  },
+  {
+   "hva": "taket tegnes oransje (registerets 244/120/104) mot fotoets brunrøde tegl",
+   "hvorfor": "tillegg tar vegg, ikke tak; taket følger arket først ved godkjenning"
+  },
+  {
+   "hva": "takformen i kartet",
+   "hvorfor": "arket er ikke godkjent, og tak_etter_kilde tegner ikke halvvalm om (GAMLEBYEN); kartet tegner tegningens tak til arket godkjennes"
+  },
+  {
+   "hva": "den gjenmurte døra i SV-gavlen (u 1,77–3,14, topp 2,9, teglbue over; gwa/gwd)",
+   "hvorfor": "GEOMETRI 5 (PAG-1978): samme tegl som veggen; et felt i egen farge ville tegne den tydeligere enn fotoet"
+  },
+  {
+   "hva": "lyse karmer på SØ-vinduene (gsc/gsb) mot grønne på NV og SV",
+   "hvorfor": "GEOMETRI 5: arket har én listverkfarge per hus (listverk per fasade er verktøyhull 5b)"
+  }
+ ],
+ "modell": {
+  "takform_ord": "saltak (gavler i modellen)",
+  "tegnet_takform": [
+   "gavler",
+   4.19
+  ],
+  "fotavtrykk_m": [
+   13.9,
+   8.4
+  ],
+  "h": 3.0,
+  "vegg": [
+   252,
+   188,
+   144
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "vinduer_dorer": 14,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b; tegnet takform med husregister/datalag.tegnet_takform"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "gavl",
+   "halvvalm"
+  ],
+  "endefall": [
+   0.06,
+   0.29
+  ],
+  "mone": 7.5,
+  "takfot": 4.5,
+  "ende_xy": [
+   [
+    167.51,
+    209.08
+   ],
+   [
+    157.35,
+    199.45
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.0 m",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (rød tegl, umalt (lys laksrød i sol, med lyse fuger)): umalt tegl = kvartaltegningen Kvartal3 (skygge side, IoU 0.51): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10: mangler vinduet i taket (arken mot SØ), skal ikke ha pipe; to vinduer på ",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "dom",
+    "kilde": "dom 5, foto 5, tegning 1"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "dom",
+    1
+   ],
+   [
+    "dom",
+    1
+   ],
+   [
+    "dom",
+    1
+   ],
+   [
+    "dom",
+    1
+   ],
+   [
+    "dom",
+    1
+   ],
+   [
+    "foto",
+    2
+   ],
+   [
+    "foto",
+    2
+   ],
+   [
+    "foto",
+    2
+   ],
+   [
+    "foto",
+    2
+   ],
+   [
+    "foto",
+    2
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "merknad på huset (kilder/bygg-merknader.json): Vegar, kvartalskontroll Kvartal3 29.10: mangler vinduet i taket (arken mot SØ), skal ikke ha pipe; to vinduer på ",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868037",
+   "p": [
+    [
+     154.46,
+     202.51
+    ],
+    [
+     164.58,
+     212.18
+    ],
+    [
+     170.43,
+     205.99
+    ],
+    [
+     160.19,
+     196.44
+    ]
+   ],
+   "h": 4.7,
+   "r": [
+    162.42,
+    204.28,
+    8.52,
+    14.0,
+    -46.7
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     162.42,
+     204.28,
+     8.52,
+     14.0,
+     -46.7
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    251,
+    190,
+    143
+   ],
+   "navn": "Marketenteriet",
+   "type": "office",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      167.51,
+      209.09,
+      4.258
+     ],
+     [
+      157.33,
+      199.47,
+      4.258
+     ],
+     [
+      160.19,
+      196.44,
+      0.086
+     ],
+     [
+      170.43,
+      205.99,
+      0.0
+     ]
+    ],
+    [
+     [
+      157.33,
+      199.47,
+      4.258
+     ],
+     [
+      167.51,
+      209.09,
+      4.258
+     ],
+     [
+      164.58,
+      212.18,
+      0.0
+     ],
+     [
+      154.46,
+      202.51,
+      0.083
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      154.46,
+      202.51,
+      0.083
+     ],
+     [
+      164.58,
+      212.18,
+      0.0
+     ]
+    ],
+    [
+     [
+      167.5,
+      209.09,
+      4.259
+     ],
+     [
+      170.43,
+      205.99,
+      0.0
+     ]
+    ],
+    [
+     [
+      164.58,
+      212.18,
+      0.0
+     ],
+     [
+      167.51,
+      209.08,
+      4.259
+     ]
+    ],
+    [
+     [
+      170.43,
+      205.99,
+      0.0
+     ],
+     [
+      160.19,
+      196.44,
+      0.086
+     ]
+    ],
+    [
+     [
+      160.19,
+      196.44,
+      0.086
+     ],
+     [
+      157.33,
+      199.47,
+      4.259
+     ]
+    ],
+    [
+     [
+      157.33,
+      199.47,
+      4.259
+     ],
+     [
+      154.46,
+      202.51,
+      0.083
+     ]
+    ]
+   ],
+   "ph": [],
+   "taks": null,
+   "veggs": null,
+   "vind": [
+    [
+     156.9,
+     199.92,
+     1.6,
+     -0.6864,
+     0.7272,
+     -0.7272,
+     -0.6864,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     165.31,
+     201.22,
+     1.1,
+     -0.7313,
+     -0.682,
+     0.682,
+     -0.7313,
+     1.4,
+     2.2,
+     1,
+     0,
+     0
+    ],
+    [
+     169.81,
+     205.41,
+     1.6,
+     -0.7313,
+     -0.682,
+     0.682,
+     -0.7313,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     167.56,
+     203.31,
+     1.6,
+     -0.7313,
+     -0.682,
+     0.682,
+     -0.7313,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     163.06,
+     199.12,
+     1.6,
+     -0.7313,
+     -0.682,
+     0.682,
+     -0.7313,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     160.81,
+     197.02,
+     1.6,
+     -0.7313,
+     -0.682,
+     0.682,
+     -0.7313,
+     0.85,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     163.2,
+     210.86,
+     2.71,
+     0.723,
+     0.6908,
+     -0.6908,
+     0.723,
+     1.17,
+     2.22,
+     0,
+     0,
+     1
+    ],
+    [
+     161.43,
+     209.17,
+     2.75,
+     0.723,
+     0.6908,
+     -0.6908,
+     0.723,
+     1.2,
+     2.3,
+     0,
+     0,
+     1
+    ],
+    [
+     159.63,
+     207.45,
+     2.2,
+     0.723,
+     0.6908,
+     -0.6908,
+     0.723,
+     1.4,
+     3.5,
+     1,
+     0,
+     1
+    ],
+    [
+     157.69,
+     205.6,
+     2.73,
+     0.723,
+     0.6908,
+     -0.6908,
+     0.723,
+     1.15,
+     2.45,
+     0,
+     0,
+     1
+    ],
+    [
+     155.88,
+     203.87,
+     2.7,
+     0.723,
+     0.6908,
+     -0.6908,
+     0.723,
+     1.23,
+     2.5,
+     0,
+     0,
+     1
+    ]
+   ],
+   "arker": [
+    [
+     164.36,
+     202.24,
+     5.65,
+     0.682,
+     -0.7313,
+     1.25,
+     1.35
+    ]
+   ],
+   "osm_navn": "Markententeriet",
+   "nr": 30,
+   "tekst": "Bygget i 1838 som marketenteri for slavene. I dag holder barnekultursenteret Qulthus til her.",
+   "tegnet_vegger": [
+    2,
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868037,
+     "uuid": "286a0b0e-648d-5238-b31b-b32dc6c82f9b",
+     "type": 319,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17872411"
+     ],
+     "matrikkelenheter": [
+      "6513599606"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.66,
+   "vegg_kilde": "Street View 2024 (rød tegl, umalt (lys laksrød i sol, med lyse fuger)): umalt tegl = kvartaltegningen Kvartal3 (skygge side, IoU 0.51): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "Kvartal3",
+     "rader": [
+      4
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "3": {
+     "tegning": "Kvartal3",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (rød tegl, umalt (lys laksrød i sol, med lyse fuger)): umalt tegl = kvartaltegningen Kvartal3 (skygge side, IoU 0.51): tegningens farge; tak: ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "piper": [],
+   "dor_farge": "#47453f",
+   "karm_farge": "#c9beaa",
+   "takform_lest": "vinkel",
+   "fasade_rett": [
+    0
+   ]
+  }
+ },
+ "tillegg": {
+  "vegg": [
+   236,
+   190,
+   166
+  ],
+  "vegg_klasse": "foto",
+  "farge_kilde": "vegg: Street View v0h mai 2024 (NV-langsida i sol): rå piksler 228/184/155 og 228/177/146 i teglveggen mellom vinduene; verdien er satt så modellbildet treffer fotoet (PAG-1976).  tak (PAG-1977, tillegg.tak): brunrød tegl, skråfoto 2024 mot S (02.05.2024) i sol 166/141/121 (NV-flata), 129–136/113–121/102–107 (V og tverrgavlen); v0h mai 2024 180–205/146–164/120–132. Verdien er satt så modellbildet treffer fotoet (runde 1: 165/150/140 tegnet 165/144/127 mot fotoets 179–210/152–164/125–135 i v0h; runde 2: 195/165/143)",
+  "tak": [
+   195,
+   165,
+   143
+  ],
+  "tak_klasse": "foto"
+ },
+ "takform_merknad": "PAG-1976: begge ender halvvalm. Street View v0h mai 2024 viser NØ-enden (venstre i bildet, blikk 120°) avstumpet som SV-enden; RA 116956-25 og SEFRAK -289 sier halvvalm. tak_dom 22.11 leste NØ-enden som gavl (endefall 0,06), men den enden står under en stor krone (DØRER 6: slagskygge under løvløs krone i skråfoto mot S), og DOM 2015 er tatt med løv. Fotoet avgjør formen (GAMLEBYEN).",
+ "tverrgavler_dom": {
+  "kilde": "dom2015−dtm2015, profil langs langsidene 1,5 m inn fra veggen, bånd 1 m (geometri3-verktoy/A/tverr.py, PAG-1976). s fra NØ-hjørnet langs veggen. Forskyvningen i DOM (ca. 0,38 m mot NØ langs veggen, omriss_dom-kalibreringen) er lagt til.",
+  "NV": {
+   "senter_s": 7.1,
+   "toppen": 7.17,
+   "bredde_halv_hoyde_1_5m_inn": 3.7,
+   "takflaten_ved_siden": 5.45,
+   "merknad": "stemmer med arkets element ark (u 7,67, b 4,75 fra v0h) innen 0,6 m"
+  },
+  "SO": {
+   "senter_s": 6.5,
+   "senter_u_fra_SV": 7.5,
+   "toppen": 7.29,
+   "bredde_halv_hoyde_1_5m_inn": 3.4,
+   "takflaten_ved_siden": 5.22,
+   "b_anslag": 4.4,
+   "merknad": "b skalert fra NV-gavlen (4,75 × 3,4/3,7); skråfoto 2024 mot W viser en tverrgavl med møne i hovedmønets høyde midt på SØ-langsida"
+  },
+  "mone_hovedtak": {
+   "p50": 7.25,
+   "maks": 7.59,
+   "profil": "langs mønet: 7,2–7,6, høyest ved tverrgavlene"
+  }
+ }
+}

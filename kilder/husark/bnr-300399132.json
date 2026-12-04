@@ -1,0 +1,400 @@
+{
+ "id": "bnr-300399132",
+ "navn": "garasje/uthus i hagen bak Smedjegata 89–91",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1966",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1754 (HUS 14): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett, bygger på skråfoto (CEO 12:59 pkt. 5).",
+  "forslag": false,
+  "grunn": "PAG-1966 (DØRER 4): usett. NV (306°) og NØ (28°) er prøvd i alle dører: 167 panoramaer innen 60 m (2010–2024; bare 10 med fri linje i modellen, og de viser plankegjerdet og plankeveggen i Smedjegata 89), ingen gårdsrompanoramaer, skråfoto 2024 N/E/S/W (begge veggene i slagskygge, mot E bare rød vegg og noe hvitt foran, trolig hagemøbler), DOM (2,9–3,3), SEFRAK (-258/-251 er nabobygg 4,5–5,7 m unna), Askeladden 0, Matrikkel, kvartaltegning 0, Vegars bilder og Dropbox 0. Blank etter TEGN USETT. Ingen lest fasade, så arket kan ikke godkjennes."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0k, v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0k",
+   "fasade": "mot NV fra Smedjegata, nov. 2020, 70°, 30 m: rutenettet står bak det høye grå plankegjerdet og porten; huset ses ikke",
+   "pano": "At4gYu5-ys4savMYzSjv8Q",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (70° fra normalen, 30,5 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "mot NØ fra Smedjegata 89, okt. 2019, 15°, 28 m: bak plankegjerdet; over gjerdet ses et paviljongtelt, ikke huset",
+   "pano": "EkkOzTr3DSlccVVoEpuRsQ",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (15° fra normalen, 27,8 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, juli 2017, 15°, 27 m: bak gjerdet, stripete telt; ikke huset",
+   "pano": "3vEMFCmrc4stM1QEE8CzHg",
+   "dato": "juli 2017",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (15° fra normalen, 26,8 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt: huset står i den lukkede hagen og ses ikke i noe panorama",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal2BITMP",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.54 m, p90 3.93 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.6 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 13 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   240,
+   240
+  ],
+  "vegg_merknad": "modellens (2019-trykket, dømt), ikke lest i Street View. Skråfoto E mai 2024 viser mørk rødbrun langvegg (96/80/79 i skygge) og en lys ende; ikke avgjort",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, brungrå); skråfoto E: grå/brun tegl (134/130/119)",
+  "takfot": 3.29,
+  "takfot_merknad": "modellens (h 3,29), ikke lest; DOM p50 3,54 / p90 3,93 (13 piksler, lav sikkerhet)"
+ },
+ "behold_ulest": false,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "modellens, ikke lest",
+  "tak": "ortofoto 2024 og skråfoto mai 2024",
+  "takfot": "modellens, ikke lest",
+  "takform": "ikke avgjort i arket (se takform_merknad)",
+  "takform_merknad": "skråfoto E og V mai 2024: én takflate mot V og én mot Ø, saltak som modellen; DOM kan ikke måle (24 piksler)",
+  "vegger_ikke_sett": "ikke sett: 306°, 28° (NV mot hagen bak Smedjegata 89 og NØ mot hagen/Smedjegata: plankegjerdet og plankeveggen i Smedjegata 89 står foran i alle år 2010–2024; skråfoto 2024 mot E viser NV-veggen i slagskygge under takskjegget, mot S NØ-veggen i slagskygge; PAG-1966)",
+  "behold_ulest": "false etter TEGN USETT (PAG-1966): ingen vegg er sett"
+ },
+ "ukjent": [
+  "alle fasader: huset står i den lukkede hagen mellom Smedjegata 89–91, Færgeportgata 79–80 og Kirkegata 32A; Street View ser bare plankegjerdet (2017, 2019, 2020). USETT. Tegnes nøkternt etter modellen og skråfotoet",
+  "veggfargen: skråfoto viser rødbrun langvegg og en lys ende; modellens hvite står"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "skråfoto 2024: ett takfall (brungrå takstein, ingen gavltopp i noen av de fire retningene), rød langvegg og en hvit endevegg",
+   "hvorfor": "usett fra gata; hvilken vegg som er rød og fallretningen kan ikke leses sikkert, så vegg, takform og hoy_side er ikke satt"
+  },
+  {
+   "hva": "NV- og NØ-veggen (gatefasadene i kalkylen) er usett etter alle dørene i DØRER 4",
+   "hvorfor": "plankegjerde/plankevegg i Smedjegata 89 foran i alle panoramaår (2010, 2017, 2018, 2019, 2020, 2022, 2024); skråfoto 2024 viser begge i slagskygge; tegnes blanke i veggfargen (TEGN USETT)"
+  },
+  {
+   "hva": "veggfargen: skråfoto 2024 mot E og N viser rød NV- og SV-vegg, mot W og N hvit vegg mot Ø/SØ; arket har én farge (hvit 236/240/240)",
+   "hvorfor": "to farger på ett hus kan ikke uttrykkes uten felt per fasade, og de røde veggene er bare sett i slagskygge/skrått; ikke rettet i DØRER 4"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-300399132/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "24 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 4.8,
+   "beste": {
+    "pano": "At4gYu5-ys4savMYzSjv8Q",
+    "dato": "11.2020",
+    "vinkel": 70,
+    "avstand": 30.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 5.9,
+   "beste": {
+    "pano": "EkkOzTr3DSlccVVoEpuRsQ",
+    "dato": "10.2019",
+    "vinkel": 15,
+    "avstand": 27.8,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 10"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-300399132",
+   "p": [
+    [
+     140.33,
+     173.16
+    ],
+    [
+     143.15,
+     177.01
+    ],
+    [
+     148.36,
+     174.28
+    ],
+    [
+     144.89,
+     169.09
+    ]
+   ],
+   "h": 3.29,
+   "r": [
+    144.11,
+    173.36,
+    6.24,
+    6.05,
+    56.2
+   ],
+   "rf": 0.87,
+   "tk": [
+    [
+     144.11,
+     173.36,
+     6.24,
+     6.05,
+     56.2
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 8.9,
+   "tak2": [
+    [
+     [
+      146.63,
+      171.69,
+      3.121
+     ],
+     [
+      141.74,
+      175.09,
+      3.121
+     ],
+     [
+      140.33,
+      173.16,
+      0.735
+     ],
+     [
+      144.89,
+      169.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      141.74,
+      175.09,
+      3.121
+     ],
+     [
+      146.63,
+      171.69,
+      3.121
+     ],
+     [
+      148.36,
+      174.28,
+      0.0
+     ],
+     [
+      143.15,
+      177.01,
+      0.736
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      140.33,
+      173.16,
+      0.735
+     ],
+     [
+      141.74,
+      175.09,
+      3.121
+     ]
+    ],
+    [
+     [
+      141.74,
+      175.09,
+      3.121
+     ],
+     [
+      143.15,
+      177.01,
+      0.736
+     ]
+    ],
+    [
+     [
+      143.15,
+      177.01,
+      0.736
+     ],
+     [
+      148.36,
+      174.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      146.63,
+      171.69,
+      3.121
+     ],
+     [
+      144.89,
+      169.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      148.36,
+      174.28,
+      0.0
+     ],
+     [
+      146.62,
+      171.68,
+      3.121
+     ]
+    ],
+    [
+     [
+      144.89,
+      169.09,
+      0.0
+     ],
+     [
+      140.33,
+      173.16,
+      0.735
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     144.71,
+     172.72,
+     3.86,
+     144.1
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 300399132,
+     "uuid": "107c5505-c442-5e88-a597-cd8bf4981fed",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "393231221"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "register_ukjent": [
+    "vinduer (10 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

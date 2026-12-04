@@ -1,0 +1,446 @@
+{
+ "id": "bnr-193820565",
+ "navn": "Uthus/garasje i bakgården mellom Bings gate og Glacisgata",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1968",
+  "grunn": "PAG-1968 (DØRER 5): ingen lest fasade, kan ikke godkjennes. N, Ø og S usett etter alle dørene (48–72 panoramaer per vegg 2009–2024, ingen gårdsrompanorama, skråfoto 2024 N/E/S/W, ortofoto, DOM 2,66, SEFRAK -018 flatt tak 6,5 × 3,5, Askeladden 0, Matrikkel, kvartaltegning 0, Vegars bilder 0, Dropbox 0). Blank etter TEGN USETT (behold_ulest false) | Usett: ingen vegg ses fra noe panorama (Bings gate 41 m, Ove Ramms gate 32–42 m også nov. 2020 med løv av, Cicignongata 20 m, Glacisgata 56 m). Rettet: takfargen til svart etter skråfoto og ortofoto 2024 (var 150/144/138).",
+  "gjelder": "PAG-1752 (HUS 12): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett (lukket bakgård ved Bings gate 11) (CEO 13:00).",
+  "dato": "2026-11-27"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0k, v1k, v2k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0k",
+   "fasade": "veggen mot N, fra Bings gate 11, sep. 2022 (kalkylen), 41 m: en lav hvit vegg i stående panel med flat gesims bak en søppeldunk og busker i hagen; ingen åpninger ses i den delen som er synlig",
+   "pano": "Rxu31pfY2tQD3edI4d9Uug",
+   "dato": "sep. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (3° fra normalen, 41,2 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "veggen mot Ø, fra Glacisgata 7, okt. 2019 (kalkylen), 57 m: bak stakitt, busker og trær; bare et glimt",
+   "pano": "a7DhQoMO-ImDfjc8q_smKA",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (7° fra normalen, 56,9 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "veggen mot S, fra Ove Ramms gate 10, nov. 2020 (kalkylen), 37 m: bak et styvet tre og en skråning; ikke lesbar",
+   "pano": "pAvj_1ru2FQxvdwuHA-Ldw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (22° fra normalen, 36,8 m)"
+  },
+  {
+   "del": "k0a",
+   "fasade": "N-veggen fra Bings gate 11, mai 2024, 41 m: gårdsrommet med det hvite huset (svart dør) og et hvitt uthus med svart teglsaltak og busker foran; uthuset i omrisset står bak og ses ikke fritt",
+   "pano": "ziq4WXpNqz-GlfJoI07ikw",
+   "dato": "mai 2024",
+   "valgt_av": "kk8.py"
+  },
+  {
+   "del": "k1a/k1b",
+   "fasade": "Ø-veggen fra Ove Ramms gate 8, mai 2024, 32–42 m, 40–49°: brunt stakitt, skråning, hekk og en mørk plankevegg; uthuset ses ikke",
+   "pano": "L97rMLD9OWcEqqvVob0YUw, OgjBNstWfDfchsPZyX6diA",
+   "dato": "mai 2024",
+   "valgt_av": "kk8.py"
+  },
+  {
+   "del": "k2a/k2b",
+   "fasade": "S-veggen fra Ove Ramms gate 10, mai 2024 og nov. 2020 (løv av), 34–35 m: stakitt, gressbakke, styvet tre og hekk; uthuset ses ikke",
+   "pano": "3RLUhSS96yRVoEogjLB7og, pAvj_1ru2FQxvdwuHA-Ldw",
+   "dato": "2020–2024",
+   "valgt_av": "kk8.py"
+  },
+  {
+   "del": "k3a/k3b",
+   "fasade": "V-veggen fra Cicignongata, sep. 2023 (20 m) og mai 2024: hvitt stakitt og naboens åpne skur med brunt tak (bnr-193820557) foran; uthuset ses ikke",
+   "pano": "pkN_Hh_rCMsWcpw8iPc-5w, -VQ4YIaZi71MF5CBC0dU7w",
+   "dato": "2023–2024",
+   "valgt_av": "kk8.py"
+  }
+ ],
+ "maalt_mot": "ingenting målt: huset står i en lukket bakgård. Ingen panorama ser noen vegg rett; kalkylens tre er prøvd.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.76 m, p90 3.01 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.8 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 8 piksler; krympet bare 0.5 m)"
+  },
+  {
+   "kilde": "skråfoto 2024 (Urbex, kamera mot N, Ø, S, V)",
+   "klasse": "foto",
+   "sier": "lite uthus inntil bnr-193820557 i Ø; svart tak, lys grå/hvit vegg mot S med dør; takformen kan ikke avgjøres (ett mørkt plan sett fra S)"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 i 1 m-ruter (domkart.py 25.11)",
+   "klasse": "dokument",
+   "sier": "2,5–3,1 m over bakken, høyest mot N (2,7–3,1) og lavest mot S (2,5–2,8); 8 piksler, formen kan ikke leses"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   236,
+   230
+  ],
+  "vegg_merknad": "hvit stående panel (v0k sep. 2022, bare en del av N-veggen); skråfoto 2024 mot N viser lys grå/hvit vegg mot S",
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "tak": [
+   62,
+   62,
+   66
+  ],
+  "tak_merknad": "svart tak i skråfoto 2024 (alle fire retninger) og ortofoto 2024 (60/61/67). Modellens 150/144/138 var ikke lest",
+  "takfot": 2.4,
+  "takfot_merknad": "modellens, ikke lest; DOM p50 2,76 / p90 3,01 (sikkerhet lav)"
+ },
+ "behold_ulest": false,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "Street View v0k sep. 2022 (delvis sett) og skråfoto 2024",
+  "tak": "skråfoto 2024 (Urbex) og ortofoto 2024",
+  "takfot": "modellens, ikke lest",
+  "listverk": "Street View v0k",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (8 piksler). Dokumentet: ingen form ",
+  "vegger_ikke_sett": "ikke sett: 2° (N, 4,6 m), 92° (Ø, 3,3 m), 191° (S, 4,6 m). Street View 2009–2024: N bak uthusene bnr-193820549 (16 m) og bnr-193820522 fra Bings gate 11 (mai 2024, sep. 2022, sep. 2009: bare takkanten skimtes på 41 m); Ø fra Cicignongata 8 viser bare nabohusets vegg; S og V fra Ove Ramms gate 8–10 og Glacisgata 7: linder, hekk, frukttrær og drivhus. Skråfoto 2024: svart flatt tak, lys vegg i slagskygge"
+ },
+ "ukjent": [
+  "alle fasader: huset står i en lukket bakgård; N-veggen ses delvis fra Bings gate (41 m), de andre ikke",
+  "takformen (DOM 8 piksler, skråfotoet avgjør ikke); takfargen er lest (svart)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (8 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  },
+  {
+   "hva": "hele huset usett fra gata",
+   "hvorfor": "lukket bakgård: stakitt, hekk, skråning, gatehus og naboskuret foran på alle sider i alle panoramaår (2009, 2019–2024)"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193820565/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "8 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 4.6,
+   "beste": {
+    "pano": "Rxu31pfY2tQD3edI4d9Uug",
+    "dato": "09.2022",
+    "vinkel": 3,
+    "avstand": 41.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "Ø",
+   "lengde": 3.3,
+   "beste": {
+    "pano": "a7DhQoMO-ImDfjc8q_smKA",
+    "dato": "10.2019",
+    "vinkel": 7,
+    "avstand": 56.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 4.6,
+   "beste": {
+    "pano": "pAvj_1ru2FQxvdwuHA-Ldw",
+    "dato": "11.2020",
+    "vinkel": 22,
+    "avstand": 36.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "tak",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: skilt ut fra bnr-193820557",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193820557 (garage, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "utfylling",
+    "kilde": "nøytral farge for nytt bygg: kommunekart FKB 29.10: skilt ut fra bnr-193820557",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 4"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193820565",
+   "p": [
+    [
+     -386.54,
+     374.91
+    ],
+    [
+     -381.99,
+     374.78
+    ],
+    [
+     -382.09,
+     371.47
+    ],
+    [
+     -386.62,
+     372.33
+    ]
+   ],
+   "ph": [],
+   "h": 2.66,
+   "r": [
+    -384.32,
+    373.19,
+    4.55,
+    3.32,
+    -1.6
+   ],
+   "rf": 0.89,
+   "tk": [
+    [
+     -384.32,
+     373.19,
+     4.55,
+     3.32,
+     -1.6
+    ]
+   ],
+   "tak": [
+    150,
+    144,
+    138
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "taks": [
+    112,
+    108,
+    104
+   ],
+   "veggs": null,
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -382.04,
+      373.13,
+      1.654
+     ],
+     [
+      -386.58,
+      373.48,
+      1.654
+     ],
+     [
+      -386.62,
+      372.33,
+      0.508
+     ],
+     [
+      -382.09,
+      371.47,
+      0.0
+     ]
+    ],
+    [
+     [
+      -386.58,
+      373.48,
+      1.654
+     ],
+     [
+      -382.04,
+      373.13,
+      1.654
+     ],
+     [
+      -381.99,
+      374.78,
+      0.0
+     ],
+     [
+      -386.54,
+      374.91,
+      0.221
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -386.54,
+      374.91,
+      0.221
+     ],
+     [
+      -381.99,
+      374.78,
+      0.0
+     ]
+    ],
+    [
+     [
+      -382.04,
+      373.13,
+      1.654
+     ],
+     [
+      -382.09,
+      371.47,
+      0.0
+     ]
+    ],
+    [
+     [
+      -381.99,
+      374.78,
+      0.0
+     ],
+     [
+      -382.04,
+      373.12,
+      1.654
+     ]
+    ],
+    [
+     [
+      -382.09,
+      371.47,
+      0.0
+     ],
+     [
+      -386.62,
+      372.33,
+      0.508
+     ]
+    ],
+    [
+     [
+      -386.62,
+      372.33,
+      0.508
+     ],
+     [
+      -386.58,
+      373.48,
+      1.654
+     ]
+    ],
+    [
+     [
+      -386.58,
+      373.48,
+      1.654
+     ],
+     [
+      -386.54,
+      374.91,
+      0.221
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193820557 (garage, 0.0 m unna); tak: som før",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193820565,
+     "uuid": "1ba5c166-a11f-5f0a-a7ca-95699dfed177",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17388571"
+     ]
+    }
+   ],
+   "kilde": "kommunekart FKB 29.10 (kommunehus 9: skilt ut fra bnr-193820557)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "vegg_kilde": "nabohuset bnr-193820557 (garage, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "vinduer (4 fylt inn av regel, ikke tegnet)",
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193820557 (garage, 0.0 m unna))",
+    "takfarge (arvet, ikke lest: nøytral farge for nytt bygg: kommunekart FKB 29.10: skilt ut)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "8 piksler",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

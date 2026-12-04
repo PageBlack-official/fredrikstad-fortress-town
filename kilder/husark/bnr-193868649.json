@@ -1,0 +1,436 @@
+{
+ "id": "bnr-193868649",
+ "navn": "el-hus i bakgården bak Voldgaten 10, inntil bnr-193972160 (SEFRAK El-hus, Voldgt. 11)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1782 (HUS 23): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene s1, s2, s3, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "s1",
+   "fasade": "sikt mot tyngdepunktet fra Voldgaten, mai 2024, 20,6 m: det røde panelhuset Voldgaten 10 med porten «10» og tegl-nabohuset står foran. Bakgården og el-huset ses ikke. Ikke brukt",
+   "pano": "GHxXugDW-rMv5h61jNNk_w",
+   "dato": "mai 2024",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste (–° fra normalen, 20,6 m)"
+  },
+  {
+   "del": "s2",
+   "fasade": "sikt, apr. 2010, 21,3 m: samme gatefasader (Voldgaten 10–12), porten lukket. Ikke brukt",
+   "pano": "xx1QBY2fArcwjCxBjzgXVg",
+   "dato": "apr. 2010",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste 2008–2010 (–° fra normalen, 21,3 m)"
+  },
+  {
+   "del": "s3",
+   "fasade": "sikt, nov. 2020 (løv av), 20,9 m: samme som s1, porten lukket. Ikke brukt",
+   "pano": "dgFN2xjWsr-3HIfVOCzGsA",
+   "dato": "nov. 2020",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste løv av (–° fra normalen, 20,9 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt i Street View: ingen panorama i noe år ser inn i bakgården (porten i Voldgaten 10 er lukket i 2010, 2020 og 2024). Takform, takfot og møne fra DOM (B_domkart.py), takfarge fra ortofoto 2024; skråfotoene 2024 viser bakgården, men el-huset kan ikke skilles sikkert der.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-213 EL-HUS, VOLDGT. 11",
+  {
+   "kilde": "SEFRAK 0106-1105-213 (kilder/arkiv/bnr-193868649/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "EL-HUS, VOLDGT. 11, 999 - Ukjent bygningstype, Hus i 1 etasje, Pulttak, Annen type massiv steinmur, se merknad, Alle typer sement-/kalkpuss, Annen type grunnmur, se merknad, 1975-1999, 4.0 × 3.8 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.23 m, p90 3.79 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 10 piksler)"
+  },
+  {
+   "kilde": "Fredrikstad kommune skråfoto (Blom/Terratec Urbex) 2024, mot N/Ø/S/V",
+   "klasse": "foto",
+   "sier": "bakgården mellom bnr-193972160 (grått flatt tak) og bnr-193867962 ses ovenfra, men el-huset kan ikke skilles sikkert; ikke brukt til farge eller form"
+  },
+  {
+   "kilde": "ortofoto 2024 (kommunen)",
+   "klasse": "foto",
+   "sier": "to tak i omrisset: N-delen nesten hvit (253/253/239), S-delen lys rødbrun (228/187/153, bleket)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal6 (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/kvartal6.ai (raster kvartal6.tif), Vegar Bakken 2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "usikkert om det er tegnet i tegningen (lav). identitet: I SØ-enden av midtfløya (868630) har tegningen et lavere, trappet volum der el-huset står; ikke skilt tydelig fra fløya. takform: usikker (lavere tilbygg mot fløyas ende). 1 etasjer",
+   "utsnitt": "hus27-verktoy/syn/f2-t-bnr-193868649.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   244,
+   244,
+   244
+  ],
+  "vegg_merknad": "usett. Modellens farge (fra nabohuset bnr-193971296) beholdes; SEFRAK -213 sier steinmur med sement-/kalkpuss, som stemmer med en lys pusset vegg, men fargen er ikke sett",
+  "listverk": [
+   244,
+   244,
+   244
+  ],
+  "listverk_merknad": "usett; satt lik veggen",
+  "tak": [
+   196,
+   140,
+   108
+  ],
+  "tak_merknad": "S-delen (el-huset) i ortofoto 2024: 228/187/153 i full sol, bleket; tolket som lys rødbrun (tegl eller papp, ikke avgjort). N-delen av omrisset har et nesten hvitt tak (253/253/239). Modellens 246/147/129 er tegningens farge",
+  "takfot": 3.0,
+  "takfot_merknad": "DOM: lav side mot Ø; S-delen faller fra 4,1–4,5 ved V-veggen til 3,2 ved Ø-kanten (B_domkart rader 84,9–85,9); forlenget ca. 3,4, minus 0,4 = 3,0",
+  "mone": 4.5,
+  "mone_merknad": "DOM: høy side mot V-veggen (inntil bnr-193972160, som står 6–7 m), 4,1–4,5 i kantpikslene, satt 4,5",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     177.49,
+     84.02
+    ],
+    "b": [
+     181.66,
+     91.9
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "usett: modellens farge (nabohuset bnr-193971296), ikke lest",
+  "listverk": "usett: satt lik veggen",
+  "tak": "ortofoto 2024 (S-delen), tolket",
+  "takfot": "DOM (B_domkart.py), ikke lest i bilde",
+  "mone": "DOM (B_domkart.py) ved V-veggen",
+  "takform": "pult",
+  "takform_merknad": "Ingen bilde viser taket tydelig. DOM faller fra V mot Ø: S-delen 4,5 → 3,2, N-delen 2,9 → 2,2. SEFRAK sier pulttak. Modellens «sal» er ikke støttet",
+  "vinduer_dorer": "usett: lukket bakgård, ingen panorama i noe år"
+ },
+ "ukjent": [
+  "alle fasader og veggfarge: lukket bakgård bak Voldgaten 10; porten er lukket i alle panoramaårene (2010, 2020, 2024)",
+  "takfarge: bare ortofotoet (bleket); skråfotoene 2024 viser bakgården, men el-huset kan ikke skilles sikkert fra naboene",
+  "vinduer_dorer: tegningen viser ingen vegg med åpninger for dette huset; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning kvartal6: viser SØ-ende (lavere volum)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset (9,2 × 4,4 m) dekker to deler: S-delen ca. 4 × 4 m med pulttak 4,5 → 3,2 m (stemmer med SEFRAK El-hus 4,0 × 3,8 m) og N-delen ca. 5 × 3,5 m med et lavere, nesten hvitt tak 2,9 → 2,2 m",
+   "hvorfor": "arket har ett tak og én høyde; omrisset må deles før godkjenning (SEFRAK-punktet står ved grensen mellom delene, u ca. 85,9)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pult",
+   "kilde": "SEFRAK 0106-1105-213 (pulttak, 4,0 × 3,8 m, 1 etasje); DOM faller jevnt fra V-veggen mot Ø i begge delene av omrisset"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193868649/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "22 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 4.4,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193971296 (garage, 0.0 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal6 (IoU 0.48): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 4"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193868649",
+   "p": [
+    [
+     181.66,
+     91.9
+    ],
+    [
+     184.94,
+     90.45
+    ],
+    [
+     182.22,
+     85.85
+    ],
+    [
+     181.37,
+     81.94
+    ],
+    [
+     177.49,
+     84.02
+    ]
+   ],
+   "ph": [],
+   "h": 2.94,
+   "r": [
+    181.57,
+    87.03,
+    9.19,
+    4.4,
+    62.1
+   ],
+   "rf": 0.81,
+   "tk": [
+    [
+     181.57,
+     87.03,
+     9.19,
+     4.4,
+     62.1
+    ]
+   ],
+   "tak": [
+    246,
+    147,
+    129
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      183.38,
+      91.14,
+      2.199
+     ],
+     [
+      179.43,
+      82.98,
+      2.199
+     ],
+     [
+      181.37,
+      81.94,
+      0.0
+     ],
+     [
+      182.22,
+      85.85,
+      0.939
+     ],
+     [
+      184.94,
+      90.45,
+      0.495
+     ]
+    ],
+    [
+     [
+      179.43,
+      82.98,
+      2.199
+     ],
+     [
+      183.38,
+      91.14,
+      2.199
+     ],
+     [
+      181.66,
+      91.9,
+      0.32
+     ],
+     [
+      177.49,
+      84.02,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      183.38,
+      91.14,
+      2.199
+     ],
+     [
+      184.94,
+      90.45,
+      0.495
+     ]
+    ],
+    [
+     [
+      181.66,
+      91.9,
+      0.32
+     ],
+     [
+      183.38,
+      91.14,
+      2.199
+     ]
+    ],
+    [
+     [
+      184.94,
+      90.45,
+      0.495
+     ],
+     [
+      182.22,
+      85.85,
+      0.939
+     ]
+    ],
+    [
+     [
+      182.22,
+      85.85,
+      0.939
+     ],
+     [
+      181.37,
+      81.94,
+      0.0
+     ]
+    ],
+    [
+     [
+      181.37,
+      81.94,
+      0.0
+     ],
+     [
+      179.43,
+      82.98,
+      2.199
+     ]
+    ],
+    [
+     [
+      179.43,
+      82.98,
+      2.199
+     ],
+     [
+      177.49,
+      84.02,
+      0.0
+     ]
+    ],
+    [
+     [
+      177.49,
+      84.02,
+      0.0
+     ],
+     [
+      181.66,
+      91.9,
+      0.32
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193971296 (garage, 0.0 m unna); tak: ortofoto 2024 (rød tegl) = kvartaltegningen kvartal6 (IoU 0.48): tegningens farge",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868649,
+     "uuid": "f3cf2338-34a2-5d39-a6f6-e5f5f0e45629",
+     "type": 999,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391033"
+     ]
+    }
+   ],
+   "kilde": "kommunekart FKB 29.10 (kommunehus 186: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.2,
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen kvartal6 (IoU 0.48): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193971296 (garage, 0.0 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "vinduer (4 fylt inn av regel, ikke tegnet)",
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193971296 (garage, 0.0 m unna))"
+   ]
+  }
+ }
+}

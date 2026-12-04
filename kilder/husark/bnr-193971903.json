@@ -1,0 +1,564 @@
+{
+ "id": "bnr-193971903",
+ "navn": "Toldbodgaten 36 B, smal sidebygning/portbygg mellom det gule huset og det store grå trehuset, med lang fløy inn i gården",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio",
+  "dato": "2026-11-23",
+  "gjelder": "PAG-1755 (HUS 15): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: ingen lest fasade i arket. | PAG-1796 (GODKJENN 5, Studio 23.11): gatefasaden målt i e1d (port, tre vinduer), takfot 4,6.",
+  "forslag": false,
+  "grunn": "Gatefasaden mot Toldbodgata er målt (port, tre vinduer, takfot 4,6), men arket kan ikke stemme med fotoet: kartet tegner gavl mot gata der fotoet viser takfall (raft) mot gata, fordi omrisset slår sammen gatebygget og fløya inn i gården (70 % sammensatt) og takformen ikke kan settes per fløy. Ingen panorama står over 6,2 m fra fasaden under 40°, så nærplanet og modellens trær i gata dekker i alle kontrollbildene. Omrisset må deles (gatebygg + fløy) før godkjenning."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1k, v1x2, v1, v1x1, v1x3, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1k",
+   "fasade": "kortveggen mot NV (Toldbodgaten), nov. 2020 (kalkylens valg), 61°, 3,9 m: gråfiolett stående panel, stor tofløyet kjøreport med utskåret gesims, et lite vindu til venstre i 1. etasje, et vindu i 2. etasje over porten, lykt på arm; for skrått til mål (porten går ut over omrissets ende i rutenettet, bakkens z leses -0,01 ved u 0,35)",
+   "pano": "aVyTWsdjyzyF6SS25-pcJw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (61° fra normalen, 3,9 m)"
+  },
+  {
+   "del": "v1x2",
+   "fasade": "samme vegg, mai 2024 (68°, 5,5 m, ekstra standpunkt): samme, lys gråfiolett i sol; ikke målt",
+   "pano": "NSuxyLDmThYGdbpGCiVvQQ",
+   "dato": "mai 2024",
+   "valgt_av": "ekstra standpunkt (Studio fork B, alle panoramaer innen 30 m) (68° fra normalen, 5,5 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "aug. 2010 (Googles brukerbilde, 48°, 16 m): rutenettet havner på den beige plankeveggen til nabohuset; ikke brukt",
+   "pano": "CIHM0ogKEICAgIDu-OuqxgE",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (48° fra normalen, 16,4 m)"
+  },
+  {
+   "del": "v1x1",
+   "fasade": "fra Kasernegaten 46, nov. 2020 (53°, 29 m): fløyen inn i gården står bak et plankegjerde og nabohusets hjørne; ikke lesbar",
+   "pano": "jsrCNgmQqJOtEAw0_2P4Hw",
+   "dato": "nov. 2020",
+   "valgt_av": "ekstra standpunkt (Studio fork B, alle panoramaer innen 30 m) (53° fra normalen, 29,1 m)"
+  },
+  {
+   "del": "v1x3",
+   "fasade": "fra Kasernegaten 46, nov. 2020 (71°, 25 m): rutenettet faller på nabohusets vegg; huset ses ikke",
+   "pano": "rxjHTrFXWJri7z0YQ3kyyg",
+   "dato": "nov. 2020",
+   "valgt_av": "ekstra standpunkt (Studio fork B, alle panoramaer innen 30 m) (71° fra normalen, 25,3 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt: alle panoramaer mot Toldbodgaten står 61–77° på veggen (Toldbodgaten er smal), og fra Kasernegaten skjuler nabohuset fløyen.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-053 UTHUS II, TOLDBODGT. 36B",
+  "kvartaltegning Kvartal10",
+  {
+   "kilde": "SEFRAK 0106-1105-045 (kilder/arkiv/bnr-193971903/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, TOLDBODGT. 36 B, 181 - Garasje, uthus, anneks til bolig, Hus i 2 etasjer, Vanlig saltak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1 piper, 1875-1899, 6.0 × 7.6 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-053 (kilder/arkiv/bnr-193971903/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS II, TOLDBODGT. 36B, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Punktvis bæring. Naturstein uten bindemiddel (tørrmur), 1875-1899, 6.0 × 2.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.48 m, p90 7.77 m, sikkerhet middels (21 piksler; rest 1.4 m; tegnet_h 3.5 gir 2.0 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   170,
+   166,
+   174
+  ],
+  "vegg_merknad": "lys gråfiolett panel: v1k nov. 2020 139/136/141 (overskyet), v1x2 mai 2024 141/140/141; tolket lysere",
+  "listverk": [
+   226,
+   226,
+   222
+  ],
+  "listverk_merknad": "lyse grå-hvite karmer og port (e1d apr. 2010, v1k nov. 2020, e1e mai 2024). Før [120,120,128]: porten i skygge",
+  "tak": [
+   145,
+   141,
+   130
+  ],
+  "tak_merknad": "grå takflate med fire takvinduer: ortofoto 2024 i sol 180/174/162, skråfoto 2024 V 141/140/128",
+  "takfot": 4.6,
+  "takfot_merknad": "målt i e1d (apr. 2010): takfoten mot gata står 4,6 m over bakken, skalert mot Vennehaabets etasjebånd (z 3,95–4,3) ved samme hjørne; DOM takfot 4,7 (kantbåndet). Før: 5,5 (modellens)",
+  "mone": 9.0
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade mot Toldbodgata",
+   "vender": "NV, mot Toldbodgata",
+   "venstre": [
+    -85.97,
+    36.76
+   ],
+   "hoyre": [
+    -88.07,
+    32.14
+   ],
+   "bilde": "e1d",
+   "merknad": "homografi i e1d (apr. 2010, 6,2 m, 69° mot normalen): hjørnene mot det gule huset (u 0) og mot Vennehaabet (u 5,1), bakke og takfot 4,6. Høydene er skalert så porten står på bakken. Kontroll v1k nov. 2020 og e1e mai 2024: samme port, to vinduer oppe og ett høyt vindu nede",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 3.8,
+     "z": 0.0,
+     "b": 2.4,
+     "h": 2.4,
+     "merknad": "tofløyet kjøreport med fyllinger, utskåret gesims over (ikke tegnet)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.4,
+     "z": 0.65,
+     "b": 0.95,
+     "h": 1.75,
+     "merknad": "høyt vindu i 1. etasje med overstykke"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.9,
+     "z": 2.95,
+     "b": 0.9,
+     "h": 1.4,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.7,
+     "z": 2.95,
+     "b": 0.85,
+     "h": 1.35,
+     "merknad": "2. etasje"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1k nov. 2020 og v1x2 mai 2024 (skrått, bare farge)",
+  "listverk": "Street View e1d, v1k, e1e",
+  "tak": "ortofoto 2024 og skråfoto 2024 V",
+  "takfot": "Street View e1d apr. 2010 (mot Vennehaabets etasjebånd), DOM 4,7",
+  "takform": "ukjent: skråfoto 2024 V viser ett grått takfall med fire takvinduer langs fløyen",
+  "vinduer_dorer": "gatefasaden: e1d apr. 2010 (homografi), kontroll v1k nov. 2020 og e1e mai 2024",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 9.0 m over bakken (mønet og takfoten over hele omrisset (p90 / p20 i kantbåndet); formen er ikke lest); takfot i DOM 4.7 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (sammensatt fotavtrykk (70%), ingen fløy kan måles). Dokumentet: ingen form (SEFRAK har flere poster på bygningsnummeret: ['Pulttak', 'Vanlig saltak'])"
+ },
+ "ukjent": [
+  "mål på kortveggen mot Toldbodgaten: kjøreport, lite vindu i 1. etasje til venstre, vindu over porten, lykt (sett i v1k og v1x2, for skrått)",
+  "takfoten og mønet",
+  "takformen på den lange fløyen",
+  "fløyen inn i gården (16 m) fra alle sider: bak plankegjerde og nabohus"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "fire takvinduer",
+   "hvorfor": "kartet tegner ikke takvinduer"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (sammensatt fotavtrykk (70%), ingen fløy kan måles); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  },
+  {
+   "hva": "utskåret gesims over porten og vinduet, overstykker",
+   "hvorfor": "ingen form for det"
+  },
+  {
+   "hva": "fløya inn i gården (omrisset er sammensatt, 70 %) og dens vegger",
+   "hvorfor": "ikke gatefasader, ses ikke fra noe panorama (gjerde og hekk mot Kasernegata, se e2a–e2f); modellens elementer står"
+  },
+  {
+   "hva": "ingen panorama står mer enn 6,2 m fra gatefasaden og under 40°",
+   "hvorfor": "Toldbodgata er smal; e1g/e1i (15–18 m, 40°) ser fasaden bak Vennehaabets hjørne"
+  },
+  {
+   "hva": "takformen på gatebygget: saltak med raft mot Toldbodgata (e1d, v1k), kartet tegner gavl mot gata",
+   "hvorfor": "omrisset er sammensatt (gatebygg + fløy); takform per fløy krever omrissdeling (PAG-1738)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971903/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (70%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NV",
+   "lengde": 5.1,
+   "beste": {
+    "pano": "aVyTWsdjyzyF6SS25-pcJw",
+    "dato": "11.2020",
+    "vinkel": 61,
+    "avstand": 3.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.0 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971903",
+   "p": [
+    [
+     -80.88,
+     29.97
+    ],
+    [
+     -88.07,
+     32.14
+    ],
+    [
+     -85.97,
+     36.76
+    ],
+    [
+     -70.9,
+     30.29
+    ],
+    [
+     -72.33,
+     27.75
+    ],
+    [
+     -74.87,
+     29.18
+    ],
+    [
+     -80.84,
+     31.32
+    ]
+   ],
+   "h": 5.5,
+   "r": [
+    -79.49,
+    31.22,
+    16.5,
+    5.07,
+    -23.2
+   ],
+   "rf": 0.7,
+   "tk": [
+    [
+     -79.49,
+     31.22,
+     16.5,
+     5.07,
+     -23.2
+    ]
+   ],
+   "tak": [
+    135,
+    135,
+    135
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 3.5,
+   "tak2": [
+    [
+     [
+      -71.99,
+      28.36,
+      2.535
+     ],
+     [
+      -87.02,
+      34.45,
+      2.535
+     ],
+     [
+      -88.07,
+      32.14,
+      0.0
+     ],
+     [
+      -80.88,
+      29.97,
+      0.688
+     ],
+     [
+      -80.84,
+      31.32,
+      1.954
+     ],
+     [
+      -74.87,
+      29.18,
+      2.212
+     ],
+     [
+      -72.33,
+      27.75,
+      1.84
+     ]
+    ],
+    [
+     [
+      -87.02,
+      34.45,
+      2.535
+     ],
+     [
+      -71.99,
+      28.36,
+      2.535
+     ],
+     [
+      -70.9,
+      30.29,
+      0.339
+     ],
+     [
+      -85.97,
+      36.76,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -80.88,
+      29.97,
+      0.688
+     ],
+     [
+      -88.07,
+      32.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      -88.07,
+      32.14,
+      0.0
+     ],
+     [
+      -87.02,
+      34.45,
+      2.535
+     ]
+    ],
+    [
+     [
+      -87.02,
+      34.45,
+      2.535
+     ],
+     [
+      -85.97,
+      36.76,
+      0.0
+     ]
+    ],
+    [
+     [
+      -85.97,
+      36.76,
+      0.0
+     ],
+     [
+      -70.9,
+      30.29,
+      0.339
+     ]
+    ],
+    [
+     [
+      -71.99,
+      28.36,
+      2.535
+     ],
+     [
+      -72.33,
+      27.75,
+      1.84
+     ]
+    ],
+    [
+     [
+      -70.9,
+      30.29,
+      0.339
+     ],
+     [
+      -71.99,
+      28.36,
+      2.535
+     ]
+    ],
+    [
+     [
+      -72.33,
+      27.75,
+      1.84
+     ],
+     [
+      -74.87,
+      29.18,
+      2.212
+     ]
+    ],
+    [
+     [
+      -74.87,
+      29.18,
+      2.212
+     ],
+     [
+      -80.84,
+      31.32,
+      1.954
+     ]
+    ],
+    [
+     [
+      -80.84,
+      31.32,
+      1.954
+     ],
+     [
+      -80.88,
+      29.97,
+      0.688
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -78.11,
+     31.11,
+     6.67,
+     -23.3
+    ],
+    [
+     -73.86,
+     29.39,
+     6.66,
+     -23.3
+    ]
+   ],
+   "vind": [],
+   "tegnet_vegger": [
+    5
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971903,
+     "uuid": "c1fc74d5-1a6f-5ae6-bb37-a3214525a382",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391075"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+   "takform": "sal",
+   "th": 0.51,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal10",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "sammensatt fotavtrykk (70%), ingen fløy kan måles",
+  "mone": 9.0,
+  "takfot": 4.7,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

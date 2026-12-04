@@ -1,0 +1,91 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.946176631237744,59.20304247338198,10.947215596970151,59.20357021205236",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "kilder/arkiv/_sefrak-kodeliste.json (SOSI produktspesifikasjon 20160503)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": null,
+    "bredde": 860,
+    "bygningsendring": null,
+    "bygningsnummer": 193867448,
+    "bygningstype": "529",
+    "endingsgrad": null,
+    "etasjetall": "1.5",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 16/05-1994 HANS ARILD JAKSJØ",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "12",
+    "husløpenr": "099",
+    "registreringkretsnr": "0301",
+    "SEFRAKkommune": "0106",
+    "kjeller": "31",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1010,
+    "lokaltNavn": "ANNEKSET",
+    "objektnavn": "BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+    "opprinneligSosialtMiljø": null,
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-0301-099",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "191",
+    "underbyggingsKonstr": "12",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-0301-099",
+    "objektnavn": "BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+    "feltregistrert": "SARPSBORG 16/05-1994 HANS ARILD JAKSJØ",
+    "etasjetall": {
+     "kode": "1.5",
+     "betyr": "Hus i 1 1/2 etasje"
+    },
+    "lengde_m": 10.1,
+    "bredde_m": 8.6,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "191",
+     "betyr": "Mellom årene 1900-1924"
+    },
+    "kjeller": {
+     "kode": "31",
+     "betyr": "Kryperom. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "12",
+     "betyr": "Grunnmur. Naturstein med bindemiddel og fuging"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "529"
+   }
+  }
+ ],
+ "naer_ikke_koblet": []
+}

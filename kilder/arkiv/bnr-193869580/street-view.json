@@ -1,0 +1,61 @@
+{
+ "kilde": "verktoy/husark_bilde.py (panoramaene i kilder/gate/sv_lager*.json, nyeste først) + rapport/hus2/kalkyle.csv (tidsmaskinen, alle år)",
+ "hentet": "2026-11-22",
+ "kalkyle": {
+  "per_fasade": "v0 NV 9.0 m: 10.2022, 52°, 71.2 m (løv av) | v5 NØ 5.6 m: – (ingen pano) | v10 SØ 7.5 m: 10.2022, 61°, 51.6 m (løv av) | v11 SV 10.8 m: 05.2024, 5°, 14.6 m",
+  "sett_i_dag": "3/4"
+ },
+ "skudd": [
+  {
+   "fasade": "v0",
+   "vender": "NV",
+   "lengde_m": 9.0,
+   "pano": "j1MvdXOtON3VYMoL9hJ6FA",
+   "dato": "aug. 2010",
+   "skraa": 43,
+   "avstand": 13.8,
+   "alternativer": [],
+   "lest": false,
+   "funn": "ikke lest: bare aug. 2010, 43°, bak en bjørk"
+  },
+  {
+   "fasade": "v11",
+   "vender": "SV",
+   "lengde_m": 10.8,
+   "pano": "cew0O-AUSaaUz25v_18pFA",
+   "dato": "mai 2024",
+   "skraa": 5,
+   "avstand": 14.6,
+   "alternativer": [
+    {
+     "pano": "CI04N-mTKX2KURoBYDmCLg",
+     "dato": "aug. 2010",
+     "skraa": 9,
+     "avstand": 22.6,
+     "fov": 60.0,
+     "hel_bredde": true
+    },
+    {
+     "pano": "Zcq0iI19uLuTuf5gF45TFQ",
+     "dato": "aug. 2010",
+     "skraa": 21,
+     "avstand": 35.9,
+     "fov": 60.0,
+     "hel_bredde": true
+    },
+    {
+     "pano": "1MdcUnRVq1WtuTWhP_2igQ",
+     "dato": "aug. 2010",
+     "skraa": 63,
+     "avstand": 9.1,
+     "fov": 74,
+     "hel_bredde": true
+    }
+   ],
+   "lest": true,
+   "funn": "langsida mot SV (10,8 m), 5° fra normalen, 14,6 m"
+  }
+ ],
+ "uten_skudd": "fasader uten panorama som ser hele høyden: se kalkylen",
+ "merknad": "Lesebildene ligger lokalt i rapport/hus/sv/ (gitignorert, Googles vilkår); de publiseres ikke."
+}

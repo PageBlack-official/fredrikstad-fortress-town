@@ -1,0 +1,401 @@
+{
+ "id": "bnr-193972381",
+ "navn": "anneks i Tøihusgata 45 (SEFRAK 0106-1105-011), i hjørnet bak uthusene",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1966",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1754 (HUS 14): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: usett, bygger på skråfoto (CEO 12:59 pkt. 5).",
+  "grunn": "DØRER 4 (PAG-1966): de to uleste gatefasadene (NV 311°, NØ 47°) er usett etter alle dører: alle panoramaår 2010–2024 (plankegjerdet og uthuset bnr-193870244 foran), skråfoto 2024 N/E/S/W (veggene i dyp skygge under taket), ortofoto, DOM (2,5 m, 11 piksler), SEFRAK -011 (pult), Askeladden (ingen), Matrikkel, kvartaltegning (ingen), Vegars bilder (ingen), Dropbox-indeksen (bare Tøihuset-mappa 2017, ikke annekset). Ingen lest fasade, så arket kan ikke godkjennes; takform pult uten fallretning."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2, v2b, v3k, v3k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "mot NV (parkeringen ved Laboratoriegata), mai 2024, 21°, 45 m: rutenettet står ved enden av det røde uthuset (bnr-193870244); annekset er bak",
+   "pano": "4TvfWdPsVeBODKUp6aagfQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (21° fra normalen, 44,8 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "samme, apr. 2010, 17°, 31 m: samme, bak rød kornell",
+   "pano": "jkiyXTHseTNwwtFr1Oh22A",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (17° fra normalen, 31,4 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "mot NØ fra Tøihusgata, mai 2024, 66°, 28 m: bak høyt plankegjerde",
+   "pano": "MiRAXhS0vLacAeabSOsK_A",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (66° fra normalen, 27,6 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme, apr. 2010, 61°, 27 m: over gjerdet ses en hvit pergola og husveggen bak (bnr-193870252), ikke annekset",
+   "pano": "UMAWEMpX8ry30AgqKLmgoA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (61° fra normalen, 26,5 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt: annekset ses ikke i noe panorama",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-011 ANNEKS, TØYHUSGT. 45",
+  {
+   "kilde": "SEFRAK 0106-1105-011 (kilder/arkiv/bnr-193972381/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "ANNEKS, TØYHUSGT. 45, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Bindingsverk, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1850-1874, 5.6 × 3.2 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.4 m, p90 3.48 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.9 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   226,
+   222,
+   212
+  ],
+  "vegg_merknad": "skråfoto S mai 2024: hvite/lyse vegger; modellens farge står (ikke lest i Street View)",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "tak": [
+   150,
+   150,
+   148
+  ],
+  "tak_merknad": "skråfoto S: lys grå takflate; ortofoto 2024",
+  "takfot": 3.0,
+  "takfot_merknad": "DOM p50 3,4 (4 piksler, lav sikkerhet); ikke lest"
+ },
+ "behold_ulest": false,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto S mai 2024 (lys vegg), ikke Street View",
+  "tak": "skråfoto og ortofoto 2024",
+  "takfot": "modellens, ikke lest",
+  "takform": "ikke avgjort i arket (se takform_merknad)",
+  "takform_merknad": "SEFRAK -011: pulttak (dokument); skråfoto S viser en lys, nesten flat takflate; DOM kan ikke måle (11 piksler) | DØRER 4: skråfoto 02.05.2024 mot S viser én lys plateflate (bølgeplater) uten møne, forenlig med SEFRAKs pult; fallretningen kan ikke leses, så hus.takform er ikke satt",
+  "vegger_ikke_sett": "ikke sett: 311°, 47°, 138°, 220° (DØRER 4, PAG-1966). Alle panoramaår innen 60 m / ≤ 80° prøvd for 311° og 47° (2010, 2017, 2019, 2020, 2024; q0a–q0h, q1a–q1e): det brune plankegjerdet rundt hagen og det røde uthuset bnr-193870244 står foran; annekset ses ikke. Skråfoto 2024 mot S: de nordvendte veggene under taket i dyp skygge, ingen åpning kan skilles; mot N/E/W: nabotakene og trær. 138° og 220° er usett fra før (PAG-1754/1816)"
+ },
+ "ukjent": [
+  "alle fasader: annekset står i hjørnet mellom uthuset bnr-193870244, bnr-193870252 og plankegjerdet mot Tøihusgata; ingen panorama i noe år (2010–2024) ser det. USETT. Tegnes nøkternt etter modellen og skråfotoet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "DØRER 4: alle fire vegger usett; ingen fasade kan føres",
+   "hvorfor": "TEGN USETT: blank i veggfargen. Et ark uten lest fasade kan ikke godkjennes (stopper byggingen); hus.takform (pult) mangler fordi fallretningen ikke ses"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972381/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "11 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "NV",
+   "lengde": 4.3,
+   "beste": {
+    "pano": "yCDXQH-Oj1cd6v-5h2O3ZA",
+    "dato": "11.2020",
+    "vinkel": 7,
+    "avstand": 43.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "NØ",
+   "lengde": 4.7,
+   "beste": {
+    "pano": "MiRAXhS0vLacAeabSOsK_A",
+    "dato": "05.2024",
+    "vinkel": 66,
+    "avstand": 27.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (svart/antrasitt)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972381",
+   "p": [
+    [
+     45.54,
+     -133.2
+    ],
+    [
+     42.76,
+     -135.7
+    ],
+    [
+     39.51,
+     -133.02
+    ],
+    [
+     42.31,
+     -129.78
+    ]
+   ],
+   "h": 2.5,
+   "r": [
+    42.68,
+    -132.93,
+    4.28,
+    4.67,
+    49.2
+   ],
+   "rf": 0.89,
+   "tk": [
+    [
+     42.68,
+     -132.93,
+     4.28,
+     4.67,
+     49.2
+    ]
+   ],
+   "tak": [
+    70,
+    70,
+    72
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.8,
+   "tak2": [
+    [
+     [
+      44.12,
+      -134.47,
+      2.138
+     ],
+     [
+      40.91,
+      -131.4,
+      2.138
+     ],
+     [
+      39.51,
+      -133.02,
+      0.0
+     ],
+     [
+      42.76,
+      -135.7,
+      0.308
+     ]
+    ],
+    [
+     [
+      40.91,
+      -131.4,
+      2.138
+     ],
+     [
+      44.12,
+      -134.47,
+      2.138
+     ],
+     [
+      45.54,
+      -133.2,
+      0.241
+     ],
+     [
+      42.31,
+      -129.78,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      44.12,
+      -134.47,
+      2.139
+     ],
+     [
+      42.76,
+      -135.7,
+      0.308
+     ]
+    ],
+    [
+     [
+      45.54,
+      -133.2,
+      0.241
+     ],
+     [
+      44.12,
+      -134.47,
+      2.139
+     ]
+    ],
+    [
+     [
+      42.76,
+      -135.7,
+      0.308
+     ],
+     [
+      39.51,
+      -133.02,
+      0.0
+     ]
+    ],
+    [
+     [
+      39.51,
+      -133.02,
+      0.0
+     ],
+     [
+      40.91,
+      -131.4,
+      2.139
+     ]
+    ],
+    [
+     [
+      40.91,
+      -131.4,
+      2.139
+     ],
+     [
+      42.31,
+      -129.78,
+      0.0
+     ]
+    ],
+    [
+     [
+      42.31,
+      -129.78,
+      0.0
+     ],
+     [
+      45.54,
+      -133.2,
+      0.241
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     42.01,
+     -132.72,
+     3.41,
+     134.9
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "skjul": null,
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972381,
+     "uuid": "b57546f8-784b-5124-9be8-422389057904",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391085"
+     ]
+    }
+   ],
+   "bekreftet": true,
+   "sk": null,
+   "takform": "sal",
+   "th": 0.47,
+   "tak_kilde": "ortofoto 2024 (svart/antrasitt)",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (svart/antrasitt)"
+  }
+ }
+}

@@ -1,0 +1,750 @@
+{
+ "id": "bnr-193870236",
+ "navn": "Voldgata 3, hovedbygning (SEFRAK: hovedhus)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "grunn": "Eneste gatefasade (SØ mot Voldgata) stemmer med g1a (okt. 2019, hele fasaden fra NØ, bak-panelet) og v1h/g1b (mai 2024): seks vinduer oppe, fire vinduer og to dører nede (NØ-døra var et vindu, SV-vinduene manglet), frontispis over inngangen, trapp, etasjebånd, natursteinssokkel, lys gråhvit panel, grønne karmer, brungrå tegl og møne 9,4 (DOM). Øvre modellpanel er klippet av nærplanet fordi panoramaene står 5–7 m fra veggen; les bak-panelet. Ikke uttrykt: vinduet i frontispisen, omramminger og dørfyllinger. + Fable mottak 23.11 05:25: ark lest",
+  "dato": "2026-11-23"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v1 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "langsida mot Voldgata (SØ)",
+   "pano": "uPXLiDR95TI4g3sASCAsug",
+   "dato": "mai 2024",
+   "adresse": "3 Voldgaten",
+   "valgt_av": "verktoy/husark_bilde.py (47° fra normalen, 7,1 m, ikke hele bredden)"
+  }
+ ],
+ "maalt_mot": "v1: høyre hjørne ved bakken (u 15,24 av 15,5 m) og fagdelingen (2,4–2,5 m mellom vinduene). Vindusbreddene vokser med avstanden (1,53 → 2,33 m), så veggplanet ligger trolig litt feil i modellen: bredden er satt fra det nærmeste vinduet (1,53 m med karm, 1,3 uten), høyden fra de nærmeste (1,84 nede, 1,9 oppe; de fjerne er fortegnet). Plasseringen u og underkanten z er målt for hvert vindu. Venstre del av veggen (u 0–3) er utenfor bildet. PAG-1795: SV-enden (u 0–3) og NØ-døra lest i g1a (okt. 2019, fra NØ) og v1h.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-007 (kilder/arkiv/bnr-193870236/sefrak.json)",
+   "sier": "HOVEDBYGNING, VOLDGT. 3, lokalt navn hovedhus, 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Vanlig saltak, Lafteverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1850-1874, 14.8 × 8.0 m"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   186,
+   184,
+   180
+  ],
+  "vegg_merknad": "lys gråhvit stående panel med et grønnlig skjær. Skråfoto mai 2024 (W, sol): 215/219/207; Street View i skygge 140–155 (v1h, g1a okt. 2019). Forrige ark hadde skyggeverdien 158/163/162, som tegnet huset mellomgrått/blått i modellbildet. PAG-1795: satt til 186/184/180 så modellbildet (gatekamera) leser fotoets rå piksler: med 200/203/194 ble veggen 168/183/176 (for lys og grønn) mot fotoets 140–155 i skygge",
+  "listverk": [
+   93,
+   110,
+   98
+  ],
+  "listverk_merknad": "grønne karmer og vindusomramminger (v1 93/110/98)",
+  "tak": [
+   112,
+   102,
+   92
+  ],
+  "tak_merknad": "brungrå tegl, skråfoto mai 2024 (W, sol 147/140/124 med dis; i skygge 90/93/94). Ses ikke fra gata",
+  "takfot": 7.0,
+  "takfot_merknad": "takrenna 7,04 m over bakken ved u 8,5 (v1, 8,5 m unna); 7,43 ved u 15,2 (13 m unna). Modellen hadde 6,5",
+  "mone": 9.4,
+  "mone_merknad": "DOM − DTM, mønelinja 9,3–9,4 m langs hele huset (B_domkart 1 m)",
+  "sokkel": {
+   "h": 0.4,
+   "type": "naturstein",
+   "farge": [
+    120,
+    118,
+    112
+   ]
+  },
+  "sokkel_merknad": "lav tørrmur av naturstein under vannbordet (g1a okt. 2019, v1h), SEFRAK: naturstein uten bindemiddel",
+  "baand": {
+   "z": 3.55,
+   "h": 0.18,
+   "farge": [
+    196,
+    196,
+    188
+   ],
+   "ut": 0.06,
+   "merknad": "profilert etasjebånd i veggfargen mellom etasjene (v1, g1a)"
+  },
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Voldgata",
+   "venstre": [
+    42.24,
+    -153.64
+   ],
+   "hoyre": [
+    53.14,
+    -142.64
+   ],
+   "bilde": "v1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.55,
+     "z": 1.3,
+     "b": 1.3,
+     "h": 1.84,
+     "merknad": "nærmeste vindu i SV-enden, utenfor forrige lesebilde; sett i v1h og g1a (okt. 2019)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.03,
+     "z": 1.27,
+     "b": 1.3,
+     "h": 1.84,
+     "merknad": "to rammer med tre ruter, grønn karm"
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_overlys",
+     "u": 6.21,
+     "z": 0.66,
+     "b": 1.2,
+     "h": 2.6,
+     "farge": [
+      71,
+      89,
+      83
+     ],
+     "merknad": "grønn tofløyet fyllingsdør med overlys, trapp foran (bak busk)",
+     "usikker": "bredde: målt 1,51 med karmen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.95,
+     "z": 1.27,
+     "b": 1.3,
+     "h": 1.84
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.41,
+     "z": 1.14,
+     "b": 1.3,
+     "h": 1.84
+    },
+    {
+     "form": "dor",
+     "u": 13.82,
+     "z": 0.25,
+     "b": 1.2,
+     "h": 2.35,
+     "farge": [
+      78,
+      98,
+      90
+     ],
+     "merknad": "grønn fyllingsdør med glass i overlyset i NØ-enden (v1h, g1a okt. 2019); forrige ark hadde et vindu her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.86,
+     "z": 4.25,
+     "b": 1.3,
+     "h": 1.9
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.27,
+     "z": 4.32,
+     "b": 1.3,
+     "h": 1.9
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.05,
+     "z": 4.27,
+     "b": 1.3,
+     "h": 1.9
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.65,
+     "z": 4.21,
+     "b": 1.3,
+     "h": 1.9
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 14.23,
+     "z": 4.16,
+     "b": 1.3,
+     "h": 1.9
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.45,
+     "z": 4.27,
+     "b": 1.3,
+     "h": 1.9,
+     "merknad": "over SV-vinduet, g1a okt. 2019"
+    },
+    {
+     "form": "trapp",
+     "u": 6.21,
+     "z": 0.66,
+     "b": 1.7,
+     "dyp": 1.0,
+     "trinn": 3,
+     "farge": "sokkel",
+     "merknad": "tre trinn i naturstein foran inngangsdøra (v1, g1a)"
+    },
+    {
+     "form": "ark",
+     "u": 6.3,
+     "b": 3.0,
+     "vegg_h": 1.85,
+     "reis": 0.55,
+     "dyp": 4.0,
+     "gavl": [
+      186,
+      184,
+      180
+     ],
+     "merknad": "frontispis med ett vindu over inngangen (v1, skråfoto W). Toppen i mønehøyde etter DOM (9,3 foran)",
+     "usikker": "bredde og veggens høyde skjønnet i v1 (skrått); dyp satt til halve husbredden"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto mai 2024 (W, sol) + Street View okt. 2019 / mai 2024",
+  "listverk": "Street View v1 mai 2024",
+  "tak": "skråfoto mai 2024",
+  "takfot": "Street View v1 mai 2024, målt",
+  "vinduer_dorer": "langsida mot Voldgata: Street View v1 mai 2024 og g1a okt. 2019 (hele fasaden fra NØ); øvrige vegger: modellens elementer",
+  "mone": "DOM − DTM",
+  "takform": "sal",
+  "takform_merknad": "SEFRAK vanlig saltak, DOM saltak, skråfoto 2024 viser saltak med frontispis mot gata",
+  "sokkel": "Street View okt. 2019 (g1a) + SEFRAK",
+  "baand": "Street View mai 2024 (v1) og okt. 2019"
+ },
+ "ukjent": [
+  "vindusbredde på de fjerne vinduene (satt lik det nærmeste)",
+  "frontispisens dybde"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "stående panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "vinduet i frontispisen",
+   "hvorfor": "ark-elementet har ikke egne vinduer"
+  },
+  {
+   "hva": "vindusomramminger med kappe og grønt vannbord",
+   "hvorfor": "kartet tegner ikke omramminger og bordkledning"
+  },
+  {
+   "hva": "ytterdørenes fyllinger og overlysets ruter",
+   "hvorfor": "døra tegnes som flate i dørfargen"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 10.1 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal14 (skygge side, IoU 0.70)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå) = kvartaltegningen Kvartal14 (IoU 0.70): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 11"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-193870236",
+   "p": [
+    [
+     45.42,
+     -137.13
+    ],
+    [
+     53.14,
+     -142.64
+    ],
+    [
+     42.24,
+     -153.64
+    ],
+    [
+     34.51,
+     -148.75
+    ]
+   ],
+   "h": 6.5,
+   "r": [
+    43.82,
+    -145.69,
+    17.2,
+    9.39,
+    46.8
+   ],
+   "rf": 0.89,
+   "tk": [
+    [
+     43.82,
+     -145.69,
+     17.2,
+     9.39,
+     46.8
+    ]
+   ],
+   "tak": [
+    66,
+    66,
+    65
+   ],
+   "vegg": [
+    198,
+    198,
+    197
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.5,
+   "tak2": [
+    [
+     [
+      48.95,
+      -139.65,
+      5.129
+     ],
+     [
+      38.89,
+      -151.52,
+      5.129
+     ],
+     [
+      42.24,
+      -153.64,
+      1.2
+     ],
+     [
+      53.14,
+      -142.64,
+      0.0
+     ]
+    ],
+    [
+     [
+      38.89,
+      -151.52,
+      5.129
+     ],
+     [
+      48.95,
+      -139.65,
+      5.129
+     ],
+     [
+      45.42,
+      -137.13,
+      0.807
+     ],
+     [
+      34.51,
+      -148.75,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      48.95,
+      -139.65,
+      5.13
+     ],
+     [
+      53.14,
+      -142.64,
+      0.0
+     ]
+    ],
+    [
+     [
+      45.42,
+      -137.13,
+      0.807
+     ],
+     [
+      48.95,
+      -139.65,
+      5.13
+     ]
+    ],
+    [
+     [
+      53.14,
+      -142.64,
+      0.0
+     ],
+     [
+      42.24,
+      -153.64,
+      1.2
+     ]
+    ],
+    [
+     [
+      42.24,
+      -153.64,
+      1.2
+     ],
+     [
+      38.89,
+      -151.52,
+      5.13
+     ]
+    ],
+    [
+     [
+      38.89,
+      -151.52,
+      5.13
+     ],
+     [
+      34.51,
+      -148.75,
+      0.0
+     ]
+    ],
+    [
+     [
+      34.51,
+      -148.75,
+      0.0
+     ],
+     [
+      45.42,
+      -137.13,
+      0.807
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [
+    [
+     43.31,
+     -152.56,
+     2.84,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     0.79,
+     1.93,
+     0,
+     0,
+     1
+    ],
+    [
+     44.63,
+     -151.23,
+     2.85,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.35,
+     2.22,
+     0,
+     0,
+     1
+    ],
+    [
+     46.19,
+     -149.65,
+     2.67,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.62,
+     2.4,
+     1,
+     0,
+     1
+    ],
+    [
+     47.93,
+     -147.89,
+     2.9,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.84,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     49.78,
+     -146.03,
+     2.76,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     2.26,
+     2.44,
+     0,
+     0,
+     1
+    ],
+    [
+     51.9,
+     -143.89,
+     2.06,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     2.81,
+     3.54,
+     1,
+     0,
+     1
+    ],
+    [
+     44.61,
+     -151.25,
+     5.4,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.28,
+     1.75,
+     0,
+     0,
+     1
+    ],
+    [
+     46.21,
+     -149.63,
+     5.43,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.52,
+     1.68,
+     0,
+     0,
+     1
+    ],
+    [
+     47.98,
+     -147.85,
+     5.49,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     1.8,
+     1.55,
+     0,
+     0,
+     1
+    ],
+    [
+     49.81,
+     -146.0,
+     5.57,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     2.08,
+     1.41,
+     0,
+     0,
+     1
+    ],
+    [
+     51.75,
+     -144.04,
+     5.65,
+     -0.7039,
+     -0.7103,
+     0.7103,
+     -0.7039,
+     2.25,
+     1.24,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    3
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870236,
+     "uuid": "4337043e-1d47-5db7-90b4-ad1c0d18e228",
+     "type": 122,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876038"
+     ],
+     "matrikkelenheter": [
+      "17390393"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.6,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "sistekvartal",
+     "rader": [
+      5,
+      5
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå) = kvartaltegningen Kvartal14 (IoU 0.70): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal14 (skygge side, IoU 0.70)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen Kvartal14 (skygge side, IoU 0.70); tak: ortofoto 2024 (brungrå) = kvartaltegningen Kvartal14 (IoU 0.70): tegningens farge",
+   "fasade_sv": {
+    "kilde": "Street View mai 2024, lest 07.11; standpunkt sv-bnr-193870236-0 (mai 2024)",
+    "vegg": [
+     47.69,
+     -148.14
+    ],
+    "n": [
+     0.7103,
+     -0.7039
+    ],
+    "rader": [],
+    "dorer": 2
+   },
+   "dor_farge": "#6f8a6a",
+   "karm_farge": "#7b9474"
+  }
+ }
+}

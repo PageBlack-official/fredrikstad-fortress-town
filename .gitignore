@@ -1,0 +1,96 @@
+node_modules
+rapport/bevisark/kilder/
+__pycache__/
+kilder/ortofoto-2024/*.jpg
+
+# utsnitt av kommunens ortofoto: lisens ikke avklart, bare lokalt (27.10)
+rapport/flater/*.jpg
+rapport/15_flater.jpg
+# vannmaske avledet av ortofotoet og kontrollark for vann: samme forbehold (27.10)
+kilder/ortofoto-2024/*.png
+rapport/vann/*.jpg
+rapport/16_vann.jpg
+# kontrollark for bryggene viser ortofotoet: samme forbehold (27.10)
+rapport/brygger/*.jpg
+
+# tegningene som vektor og 2019-trykket: åndsverk, bare lokalt (28.10)
+kilder/ai/
+rapport/farger-tegning/*.jpg
+
+# kommunekartet (PDF fra kommunens kartportal) ligger bare lokalt; kontrollarkene i rapport/grunnmur viser ortofoto (29.10)
+kilder/kommunekart/*.pdf
+rapport/grunnmur/*.png
+
+# kontrollarket for registeret viser kommunekartets omriss: bare lokalt (29.10)
+rapport/register/*.png
+
+# utsnitt med ortofoto (verktoy/se_her.py) og arbeidsfiler til fasadelesingen: bare lokalt (29.10)
+rapport/bygg/se/
+rapport/bygg/_arbeid/
+
+# kvartaltegningene (Dropbox, åndsverk) og arbeidsfilene til kvartal-QA: bare lokalt (28.10)
+kilder/kvartal-ai/
+rapport/kvartal-qa/_arbeid/
+# parkering og statue: ortofotoversjonen av kontrollarket bare lokalt (29.10)
+rapport/torvet/*.jpg
+# bakken mot ortofoto 2024 og kommunekartet (29.10): kontrollarkene og regel 31-beviset viser ortofotoet; kommunekartet rendret som bilde
+rapport/bakke/*.png
+rapport/31_overflater.jpg
+kilder/kommunekart/*.png
+
+# delingsarkene viser tegningen (åndsverk) ved siden av DOM: bare lokalt (30.10)
+rapport/tak/deling-*.png
+# fargeregelen (30.10): kontrollarkene for takene viser ortofotoet: bare lokalt
+rapport/farge/*.png
+# startkameraene fra forrige kjøring (verktoy/kontroll.py tar dem som ekstra start): bare lokalt
+rapport/kontroll/_arbeid/*-kamera-forrige.json
+
+# kommunens DOM/DTM 2015 (verktoy/manglende.py hent_2015) og kontaktarkene for manglende hus (tegning, ortofoto, kommunekart): bare lokalt (30.10)
+rapport/hoyder/kilder/*2015_25832.tif*
+rapport/manglende/*.jpg
+
+# Google-bilder er arbeidsreferanse, aldri i repoet (Vegar 29.10)
+kilder/flyfoto-google-*.jpg
+
+# ferdig-28 (PAG-1467): tunge mellomrendere og sveip holdes utenfor; leveransen er <id>.jpg + RAPPORT.md + kilder/ferdig.json
+rapport/ferdig/renders/
+rapport/ferdig/renders_sv/
+rapport/ferdig/kal/sweep/
+rapport/ferdig/kal/bnr-193867634-2.png
+rapport/ferdig/regler.log
+# hurtigsporet (PAG-1504): sist publiserte /rask-hash, bare lokalt
+rapport/rask-sist.txt
+rapport/hus/sv/
+rapport/hus/ark/
+rapport/hus2/sv/
+rapport/hus2/ark/
+
+# kontrollens bevis viser Street View-fotoet: bare lokalt (PAG-1738)
+rapport/husregister/kontroll/
+
+# PAG-1776: før/etter-arket for Søndre ravelin har ortofoto: bare lokalt
+rapport/oya/*.jpg
+
+# 03.12.2026 (Vegar: Street View-bilder aldri ut; repoet er offentlig): ingen bilder under rapport/, kilder/arkiv/ og gemini/ i git.
+# Filene ligger på disk og brukes lokalt. Bevis og kontrollark lages på nytt med verktøyene.
+rapport/**/*.jpg
+rapport/**/*.jpeg
+rapport/**/*.png
+rapport/**/*.webp
+rapport/**/*.gif
+kilder/arkiv/**/*.jpg
+kilder/arkiv/**/*.jpeg
+kilder/arkiv/**/*.png
+kilder/arkiv/**/*.webp
+gemini/**/*.jpg
+gemini/**/*.jpeg
+gemini/**/*.png
+gemini/**/*.log
+# prøvebygg og gamle versjoner: bare lokalt
+ut/lest*/
+*.forrige
+*.bak-*
+# foto i kilder/gate (egne og andres): bare lokalt (03.12)
+kilder/gate/*.jpg
+kilder/gate/*.jpeg
+kilder/gate/*.png

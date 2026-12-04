@@ -1,0 +1,452 @@
+{
+ "id": "bnr-193971342",
+ "navn": "uthus med pulttak i gården bak Raadhusgaten 20 (SEFRAK Uthus I, Raadhusgt. 20)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3k, v3k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "mot N-veggen fra Færgeportgaten 82, okt. 2019, 10°, 33 m: blikket går gjennom smuget mellom det gule huset og det hvite trappehuset og stopper på en høy grå betongmur med villvin bak postkassene. Uthuset står bak muren. Ikke lest",
+   "pano": "VSJCMWLIubPs49cXp_PNaA",
+   "dato": "okt. 2019",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (10° fra normalen, 33,4 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "samme, mai 2024 (kalkylens valg), 7°, 33 m: samme grå mur, postkassestativet og den hvite trappa foran. Huset ses ikke. Ikke lest",
+   "pano": "z2nuwpFJjRiU1saJktpg5A",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (7° fra normalen, 33,2 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme, nov. 2018 (løv av), 33 m: rutenettet faller på hjørnet av det gule huset og den grå muren. Huset ses ikke. Ikke lest",
+   "pano": "Qgha9NqU8fwFg1wd1hByuw",
+   "dato": "nov. 2018",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (7° fra normalen, 33,4 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt i Street View. Form og farge fra skråfoto 02.05.2024 (fire retninger), høyde fra DOM (rapport/hoyder/hoyder.json, 7 piksler, lav sikkerhet).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-204 UTHUS I, RAADHUSGT. 20",
+  "kvartaltegning kvartal5",
+  {
+   "kilde": "SEFRAK 0106-1105-204 (kilder/arkiv/bnr-193971342/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS I, RAADHUSGT. 20, 181 - Garasje, uthus, anneks til bolig, Pulttak, Bindingsverk, Vertikalt trepanel med bordene kant i kant (låvepanel), Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.49 m, p90 3.6 m, sikkerhet lav (bare 7 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom: kilder/arkiv/_dropbox-indeks.json (986 filer: 147 foto fra Gamlebyen 2010–2015, 388 andre foto, 451 grafikk) med stedsbeskrivelsene i ~/sot-maskin/hus27-verktoy/foto-indeks.json. Ingen foto fra Gamlebyen har GPS. 0 av 986 filer viser huset: ingen stedsbeskrivelse går inn i gården bak Raadhusgaten 20. Flyfoto fra kommunen 14.06.2012 (skrått fra Ø) ser takene i byen, men er ikke kalibrert eller koblet til hus; skråfoto 2024 dekker samme blikk.",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal5 (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/kvartal5.ai (raster kvartal5.tif), Vegar Bakken 2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet. identitet: Kvartal 5 registrert med blokkhomografi fra fire gatekryss og SIFT (H_BB, HUS 27). Omrisset faller mellom rekka 987397 og bakre takflate på det lange huset bnr-6251218 (Raadhusgaten 19); tegningen har ingen egen kropp der",
+   "utsnitt": "hus27-verktoy/syn/A/t-971342.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   224,
+   225,
+   217
+  ],
+  "vegg_merknad": "hvit: sørveggen i skråfoto 2024 (kamera mot N) 224/225/217 i sol. Vest- og nordveggen står i skygge i skråfotoene (56/57/66) og kan ikke leses; SEFRAK sier låvepanel",
+  "listverk": [
+   224,
+   225,
+   217
+  ],
+  "listverk_merknad": "ingen karmer eller hjørnebord kan skilles fra veggen i skråfotoet; satt lik veggen",
+  "tak": [
+   120,
+   115,
+   106
+  ],
+  "tak_merknad": "grå-brun teglstein: skråfoto 2024 mot S 125/118/107, mot Ø 110/108/103. Modellens falmede tegl 170/108/92 fra ortofotoet stemmer ikke",
+  "takfot": 2.46,
+  "takfot_merknad": "modellens, ikke lest (DOM har bare 7 piksler)",
+  "mone": 3.6,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     116.77,
+     110.98
+    ],
+    "b": [
+     123.21,
+     108.09
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (kamera mot N), sørveggen",
+  "listverk": "skråfoto 2024, satt lik veggen",
+  "tak": "skråfoto 2024 (mot S og Ø)",
+  "takfot": "modellens, ikke lest",
+  "mone": "DOM p90 (hoyder.json, 7 piksler, lav sikkerhet)",
+  "takform": "pult",
+  "takform_merknad": "SEFRAK og skråfoto 2024; tak_dom.json kan ikke måle (19 piksler). Fallretningen er lest av hvor bred takflaten er i skråfotoene mot S og mot N, ikke målt",
+  "vinduer_dorer": "usett: huset står i en lukket gård bak muren, Street View går ikke dit",
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): omriss_dom.py 28.11 (uten --skriv): SV k1 d −0,02, NV k2 d −0,16 og N k3 d −0,28 stemmer; Ø k4 kan ikke måles. Én kropp, pult, takfot 2,7, møne 3,5. Ingen geometri_kutt, ingen geometri å rette. SV k1 204° (7,1 m): dorer8.py (alle år, voll, gjerder/murer, husets omriss): 152 panoramaer ≤ 60 m, 0 frie (sperret av bnr-193868207, bnr-193972195, bnr-6251218 m.fl.). Skråfoto 2024 (Urbex 02.05/10.05.24, geometri8-verktoy/F5/skraa, ark F5/<id>-skraa4.jpg) åpnet i alle fire retninger. Mot N ses en hvit vegg i sol mot gården (samme som vegg-feltet «sørveggen i skråfoto 2024»), men ingen åpning kan leses sikkert i 2 m-oppløsningen; mot E, S og W ses bare taket og veggene i skygge. Ikke målt. NV k2 (3,3 m) og Ø k4 (3,5 m): 0 frie. N k3 (6,8 m): 6 frie fra gården ved Færgeportgt. 82 (33–36 m, 2010–2024), men v3/v3k viser den grå betongmuren med villvin foran (står i ikke_uttrykt). Gårdsrom: ingen panoramaer inne i gården. Ortofoto 2024 og DOM−DTM viser bare tak. Askeladden: askeladdenId null i SEFRAK-posten; ingen annen kulturminnekilde lokalt. Kvartaltegning kvartal5: huset er ikke tegnet som egen kropp. SEFRAK 0106-1105-204: uthus, pulttak, låvepanel, mål og datering mangler. Digitaltmuseum 021017997998 åpnet: viser gatehusene i Rådhusgata, ikke gården. Resultat SV k1: usett."
+ },
+ "ukjent": [
+  "alle fasader usett: N-veggen bak den grå betongmuren (Færgeportgaten 82, okt. 2019, mai 2024 og nov. 2018 prøvd), de andre i lukket gård. Ingen panorama nærmere enn 25 m (sv_tid), alle i gatene",
+  "farge på vest-, nord- og østveggen: i skygge i skråfotoene; SEFRAK sier låvepanel",
+  "takfot: ikke lest (modellens 2,46)",
+  "sørveggen i skråfoto mot N viser to lyse buede felt (dører eller nisjer), ikke målt",
+  "Dropbox-døra prøvd (PAG-1788): 0 foto viser huset; i Vegars kvartaltegning kvartal5 er det ikke tegnet som eget hus (omrisset faller på nabotaket)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "den høye grå betongmuren med villvin mellom Færgeportgaten 82 og gården",
+   "hvorfor": "mangler i modellen; den skjuler huset fra gata"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pult",
+   "kilde": "SEFRAK 0106-1105-204 (pulttak); skråfoto 02.05.2024 viser én takflate uten møne og gavl, bred sett fra N (kamera mot S) og smal sett fra S (kamera mot N): flaten faller mot N, høy side mot S"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971342/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "19 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SV",
+   "lengde": 7.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 3,
+   "vender": "N",
+   "lengde": 6.8,
+   "beste": {
+    "pano": "z2nuwpFJjRiU1saJktpg5A",
+    "dato": "05.2024",
+    "vinkel": 7,
+    "avstand": 33.2,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971342",
+   "p": [
+    [
+     123.95,
+     108.07
+    ],
+    [
+     123.21,
+     108.09
+    ],
+    [
+     116.77,
+     110.98
+    ],
+    [
+     118.81,
+     113.51
+    ],
+    [
+     125.27,
+     111.35
+    ]
+   ],
+   "h": 2.46,
+   "r": [
+    120.97,
+    111.04,
+    3.8,
+    7.74,
+    68.0
+   ],
+   "rf": 0.85,
+   "tk": [
+    [
+     120.97,
+     111.04,
+     3.8,
+     7.74,
+     68.0
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.5,
+   "tak2": [
+    [
+     [
+      124.56,
+      109.58,
+      1.904
+     ],
+     [
+      117.94,
+      112.43,
+      1.904
+     ],
+     [
+      116.77,
+      110.98,
+      0.109
+     ],
+     [
+      123.21,
+      108.09,
+      0.0
+     ],
+     [
+      123.95,
+      108.07,
+      0.274
+     ]
+    ],
+    [
+     [
+      117.94,
+      112.43,
+      1.904
+     ],
+     [
+      124.56,
+      109.58,
+      1.904
+     ],
+     [
+      125.27,
+      111.35,
+      0.0
+     ],
+     [
+      118.81,
+      113.51,
+      0.57
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      123.95,
+      108.07,
+      0.274
+     ],
+     [
+      123.21,
+      108.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      123.21,
+      108.09,
+      0.0
+     ],
+     [
+      116.77,
+      110.98,
+      0.109
+     ]
+    ],
+    [
+     [
+      116.77,
+      110.98,
+      0.109
+     ],
+     [
+      117.94,
+      112.43,
+      1.905
+     ]
+    ],
+    [
+     [
+      117.94,
+      112.43,
+      1.905
+     ],
+     [
+      118.81,
+      113.51,
+      0.57
+     ]
+    ],
+    [
+     [
+      118.81,
+      113.51,
+      0.57
+     ],
+     [
+      125.27,
+      111.35,
+      0.0
+     ]
+    ],
+    [
+     [
+      124.56,
+      109.58,
+      1.905
+     ],
+     [
+      123.95,
+      108.07,
+      0.274
+     ]
+    ],
+    [
+     [
+      125.27,
+      111.35,
+      0.0
+     ],
+     [
+      124.56,
+      109.58,
+      1.905
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     121.82,
+     110.57,
+     3.88,
+     -23.5
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971342,
+     "uuid": "1292ad13-195c-56e7-abb1-8fb179337c6b",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391056"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "register_ukjent": [
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

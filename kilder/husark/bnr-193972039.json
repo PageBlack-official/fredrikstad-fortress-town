@@ -1,0 +1,478 @@
+{
+ "id": "bnr-193972039",
+ "navn": "Uthus I bak Tøihusgata 42 (SEFRAK 0106-1105-021), toetasjes umalt teglhus med valmtak i bakgården innenfor plankegjerdet ved Kasernegata 49–51",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1768 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1763 (HUS 17): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1768 (Studio 22.11): godkjent. Takformen er avgjort etter kilderekkefølgen: skråfoto 02.05.2024 og Street View nov. 2020 viser valm (rett takfot over NV-enden, grater i begge ender), og DOM leser helvalm; SEFRAKs saltak er motsagt av foto og mål, som på Artillerigården. hus.takform er valm uten ender, så tak_dom-endene på feil akse brukes ikke. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "NØ-veggen fra Kasernegaten 49, mai 2024, 4°, 23 m: plankegjerdet dekker veggen opp til ca. 4 m; over det ses takfoten og tegltaket gjennom løvet",
+   "pano": "Tf_qz3W0UHsvhqG8OHfJyg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (4° fra normalen, 22,8 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme, nov. 2020 (løv av), 2°, 22,5 m: rød tegl med tannsnitt-gesims under takfoten, valmet tak (skrå kanter i begge ender, beslag på gratene)",
+   "pano": "K7dT6P5jPAVdVxclDc2QJA",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (2° fra normalen, 22,5 m)"
+  }
+ ],
+ "maalt_mot": "NØ-veggens plan (v0, L 8,25) projisert i 972047s panorama v3c (apr. 2010, Kasernegaten 49) med rut2.py: de tre rundbuede vinduene i 2. etasje står over gjerdet, venstre hjørne (u 0) treffer skillet mot Uthus IIs NØ-ende og høyre hjørne murens ende. Målt med boks3.py (kamera 972047-v3c, fasade 972039-v0). DTM: veggens fot ligger 0,67 m over kameraets bakke (dtm.py), trukket fra alle z. Kontroll: takfoten leses 8,52 − 0,67 = 7,85, DOM 7,9. Gjerdetoppen står i z 4,0 på veggens plan.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-021 UTHUS I, TØIHUSGT. 42",
+  "kvartaltegning Kvartal14",
+  {
+   "kilde": "SEFRAK 0106-1105-021 (kilder/arkiv/bnr-193972039/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS I, TØIHUSGT. 42, 999 - Ukjent bygningstype, Hus i 2 etasjer, Vanlig saltak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein med bindemiddel, fuget, 1875-1899, 8.0 × 12.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 9.61 m, p90 10.49 m, sikkerhet høy"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   150,
+   84,
+   70
+  ],
+  "vegg_merknad": "rød umalt tegl (SEFRAK: mur av teglstein, ingen kledning). Veggen står i skygge i alle bilder: Street View apr. 2010 82–89/69–72/65–72, nov. 2020 71/65/64; fargen er satt som vanlig rød tegl, ikke målt i sol",
+  "listverk": [
+   150,
+   84,
+   70
+  ],
+  "listverk_merknad": "gesimsen er tegl (tannsnitt), samme som veggen (v0b nov. 2020)",
+  "tak": [
+   150,
+   140,
+   125
+  ],
+  "tak_merknad": "værslitt grå/brun tegl: skråfoto 02.05.2024 sørflate i sol 157/151/134, nordflate i skygge 93–103; ortofoto 2024 206/194/173 (sol) og 122/117/111 (skygge); Street View apr. 2010 121/114/113",
+  "takfot": 7.9,
+  "takfot_merknad": "Street View v3c (apr. 2010) mot NØ-veggens plan: 7,85 over veggens fot; DOM (tak_dom.json) 7,9",
+  "mone": 10.0,
+  "mone_merknad": "DOM: mønet ligger flatt på ca. 10,0 m over bakken langs hele bygget (tak_dom.json «tvers» 9,7–10,1); p90 10,5",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "NØ-vegg mot gården og Kasernegata",
+   "vender": "NØ, mot Kasernegata (bak plankegjerdet)",
+   "venstre": [
+    48.56,
+    -71.05
+   ],
+   "hoyre": [
+    41.42,
+    -66.91
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.04,
+     "z": 5.07,
+     "b": 1.03,
+     "h": 1.13,
+     "merknad": "2. etasje, rundbuet, jerngitter/sprosser; målt i 972047-v3c"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.62,
+     "z": 5.09,
+     "b": 1.05,
+     "h": 1.16,
+     "merknad": "2. etasje, rundbuet, gitter"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.14,
+     "z": 4.99,
+     "b": 0.97,
+     "h": 1.14,
+     "merknad": "2. etasje, rundbuet, gitter"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "SEFRAK (umalt tegl) og Street View apr. 2010 / nov. 2020 (i skygge)",
+  "listverk": "Street View v0b nov. 2020 (teglgesims)",
+  "tak": "skråfoto 02.05.2024, ortofoto 2024 og Street View apr. 2010",
+  "takfot": "Street View v3c (apr. 2010) mot veggplanet, kontrollert mot DOM",
+  "mone": "DOM − DTM (tak_dom.json)",
+  "takform": "valm",
+  "takform_merknad": "Skråfotoet mot Ø og v0b viser valm. SEFRAK sier vanlig saltak; foto og DOM motsier det. tak_dom.json la aksen NNØ–SSV (ende_xy midt på NØ-veggen), men mønet ligger flatt parallelt med NØ-veggen («tvers» 10,0 tvers over den aksen); endene er altså NV og SØ. SØ-enden står inntil pulttaket på Uthus II (bnr-193972047)",
+  "vinduer_dorer": "NØ-veggen 2. etasje: Street View apr. 2010 (fra 972047-v3c), målt; 1. etasje bak gjerdet"
+ },
+ "ukjent": [
+  "1. etasje på NØ-veggen (under z 4,0): bak plankegjerdet i alle år (2010, 2020, 2024)",
+  "NV- og V-veggene mot pb-67 og bnr-193972012: usett (lukket gård; i skråfoto mot Ø bare en mørk teglvegg i skygge uten lesbare åpninger)",
+  "S-veggen mot pb-8: usett (lukket gård)",
+  "SØ-siden står inntil Uthus II (bnr-193972047)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "tannsnitt-gesims i tegl under takfoten på NØ-veggen",
+   "hvorfor": "kartet har ikke teglgesims"
+  },
+  {
+   "hva": "jerngitter i vinduene",
+   "hvorfor": "vindustypen «sprosser» er nærmeste"
+  },
+  {
+   "hva": "tak_dom.json har valmendene på feil akse (NØ og SV i stedet for NV og SØ)",
+   "hvorfor": "hus.takform er satt til valm uten ender; tak_til_ark kan skrive endene fra tak_dom.json på nytt"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "valm",
+   "kilde": "skråfoto 02.05.2024 (Urbex, kamera mot Ø): NV-enden har en rett takfot over teglveggen, ingen gavltrekant; Street View nov. 2020 (v0b): skrå grater med beslag i begge ender. DOM (tak_dom.json) leser helvalm",
+   "dato": "2024-05-02"
+  },
+  "takform_sefrak": {
+   "klasse": "dokument",
+   "verdi": "vanlig saltak",
+   "kilde": "SEFRAK 0106-1105-021"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972039/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "helvalm",
+   "ender": [
+    "valm",
+    "valm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 10.5,
+   "takfot": 7.9
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NØ",
+   "lengde": 8.3,
+   "beste": {
+    "pano": "K7dT6P5jPAVdVxclDc2QJA",
+    "dato": "11.2020",
+    "vinkel": 2,
+    "avstand": 22.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 5.6,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 10.1 m",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 10"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972039",
+   "p": [
+    [
+     41.42,
+     -66.91
+    ],
+    [
+     48.56,
+     -71.05
+    ],
+    [
+     42.99,
+     -80.85
+    ],
+    [
+     37.76,
+     -78.73
+    ],
+    [
+     37.33,
+     -72.08
+    ]
+   ],
+   "h": 7.7,
+   "r": [
+    41.59,
+    -73.96,
+    12.09,
+    9.25,
+    60.4
+   ],
+   "rf": 0.86,
+   "tk": [
+    [
+     41.59,
+     -73.96,
+     12.09,
+     9.25,
+     60.4
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.94,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.5,
+   "tak2": [
+    [
+     [
+      45.73,
+      -76.03,
+      6.086
+     ],
+     [
+      37.58,
+      -71.77,
+      6.086
+     ],
+     [
+      37.33,
+      -72.08,
+      5.696
+     ],
+     [
+      37.76,
+      -78.73,
+      0.0
+     ],
+     [
+      42.99,
+      -80.85,
+      0.541
+     ]
+    ],
+    [
+     [
+      37.58,
+      -71.77,
+      6.086
+     ],
+     [
+      45.73,
+      -76.03,
+      6.086
+     ],
+     [
+      48.56,
+      -71.05,
+      0.366
+     ],
+     [
+      41.42,
+      -66.91,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      41.42,
+      -66.91,
+      0.0
+     ],
+     [
+      48.56,
+      -71.05,
+      0.366
+     ]
+    ],
+    [
+     [
+      45.73,
+      -76.03,
+      6.086
+     ],
+     [
+      42.99,
+      -80.85,
+      0.541
+     ]
+    ],
+    [
+     [
+      48.56,
+      -71.05,
+      0.366
+     ],
+     [
+      45.73,
+      -76.03,
+      6.086
+     ]
+    ],
+    [
+     [
+      42.99,
+      -80.85,
+      0.541
+     ],
+     [
+      37.76,
+      -78.73,
+      0.0
+     ]
+    ],
+    [
+     [
+      37.76,
+      -78.73,
+      0.0
+     ],
+     [
+      37.33,
+      -72.08,
+      5.696
+     ]
+    ],
+    [
+     [
+      37.33,
+      -72.08,
+      5.696
+     ],
+     [
+      37.58,
+      -71.77,
+      6.086
+     ]
+    ],
+    [
+     [
+      37.58,
+      -71.77,
+      6.086
+     ],
+     [
+      41.42,
+      -66.91,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972039,
+     "uuid": "c1e4a232-8022-5447-96b7-82530d6a21b3",
+     "type": 999,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391088"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.5,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "register_ukjent": [
+    "vinduer (10 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

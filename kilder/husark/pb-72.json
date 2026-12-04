@@ -1,0 +1,535 @@
+{
+ "id": "pb-72",
+ "navn": "",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Registerark (PAG-1738). Ingen fasade er lest i arket ennå. Kartet tegner huset fra modellen med utfyllingen tatt ut; felt uten kilde står som ukjent i registeret."
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": null,
+ "dokumentasjon": [],
+ "arkiv": "kilder/arkiv/pb-72/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py"
+  }
+ },
+ "street_view": [],
+ "kilder": [],
+ "fasader": [],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: Voldportgaten 69 A (Fable 22.11, PAG-1749): omrisset tar med uthuset bak (SEFRAK 0106-1105-112, uthus, pulttak, vertikalt over- og un",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal4BITMP (lys side, IoU 0.59) (arvet ved husdeling etter tegningen: Voldportgaten)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har grå (kvartaltegningen Kvartal4BITMP (IoU 0.59)) (arvet ved husdeling etter tegningen: Voldportgaten)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Studio PAG-1749 22.11 (Fable: bakfløyen er eget hus): SEFRAK 0106-1105-111 og -112, Vegars lesing 22.11, ortofoto",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ukjent 7"
+   }
+  },
+  "elementer": [
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ],
+   [
+    "ukjent",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "ukjent opphav"
+  ],
+  "bygg": {
+   "id": "pb-72",
+   "p": [
+    [
+     12.57,
+     108.32
+    ],
+    [
+     6.73,
+     110.69
+    ],
+    [
+     1.26,
+     101.77
+    ],
+    [
+     -6.51,
+     105.19
+    ],
+    [
+     -7.31,
+     103.24
+    ],
+    [
+     6.39,
+     96.21
+    ],
+    [
+     12.0,
+     107.36
+    ]
+   ],
+   "h": 3.42,
+   "r": [
+    2.55,
+    105.81,
+    13.6,
+    15.57,
+    62.9
+   ],
+   "rf": 0.52,
+   "tk": [
+    [
+     2.55,
+     105.81,
+     13.6,
+     15.57,
+     62.9
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    244,
+    123,
+    106
+   ],
+   "type": "house",
+   "cov": 0.93,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 13.7,
+   "ph": [],
+   "fasade_kilde": "gatevandring-maalt",
+   "takform": "vinkel:pult+sal",
+   "th": 0.46,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har grå (kvartaltegningen Kvartal4BITMP (IoU 0.59))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal4BITMP (lys side, IoU 0.59)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen Kvartal4BITMP (lys side, IoU 0.59); tak: ortofoto 2024 (falmet tegl); tegningen har grå (kvartaltegningen Kvartal4BITMP (IoU 0.59))",
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010, lest 07.11; standpunkt sv-bnr-193868525-0 (aug. 2010)",
+    "vegg": [
+     6.43,
+     118.78
+    ],
+    "n": [
+     0.3994,
+     0.9168
+    ],
+    "rader": [],
+    "dorer": 1
+   },
+   "karm_farge": "#5d7090",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [
+    [
+     -5.73,
+     104.85,
+     1.6,
+     0.9153,
+     -0.4029,
+     0.4029,
+     0.9153,
+     1.04,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     -2.62,
+     103.48,
+     1.6,
+     0.9153,
+     -0.4029,
+     0.4029,
+     0.9153,
+     1.64,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     0.48,
+     102.11,
+     1.6,
+     0.9153,
+     -0.4029,
+     0.4029,
+     0.9153,
+     1.04,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     1.7,
+     102.49,
+     1.6,
+     0.5224,
+     0.8527,
+     -0.8527,
+     0.5224,
+     1.04,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     3.26,
+     105.03,
+     1.6,
+     0.5224,
+     0.8527,
+     -0.8527,
+     0.5224,
+     1.64,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     4.81,
+     107.57,
+     1.6,
+     0.5224,
+     0.8527,
+     -0.8527,
+     0.5224,
+     1.64,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     6.37,
+     110.11,
+     1.6,
+     0.5224,
+     0.8527,
+     -0.8527,
+     0.5224,
+     1.04,
+     1.81,
+     0,
+     0,
+     1
+    ]
+   ],
+   "piper": [],
+   "tak2": [
+    [
+     [
+      0.09,
+      99.44,
+      0.0
+     ],
+     [
+      0.09,
+      99.44,
+      0.0
+     ],
+     [
+      6.39,
+      96.21,
+      7.078
+     ],
+     [
+      12.0,
+      107.36,
+      7.085
+     ],
+     [
+      12.57,
+      108.32,
+      7.164
+     ],
+     [
+      6.73,
+      110.69,
+      0.881
+     ],
+     [
+      1.27,
+      101.79,
+      0.0
+     ],
+     [
+      1.27,
+      101.79,
+      0.0
+     ],
+     [
+      1.86,
+      100.03,
+      1.315
+     ],
+     [
+      1.86,
+      100.03,
+      1.315
+     ],
+     [
+      1.86,
+      100.03,
+      1.315
+     ]
+    ],
+    [
+     [
+      1.86,
+      100.03,
+      1.315
+     ],
+     [
+      -6.84,
+      104.39,
+      1.315
+     ],
+     [
+      -7.31,
+      103.24,
+      0.071
+     ],
+     [
+      0.09,
+      99.44,
+      0.0
+     ],
+     [
+      0.09,
+      99.44,
+      0.0
+     ],
+     [
+      1.86,
+      100.03,
+      1.315
+     ]
+    ],
+    [
+     [
+      1.27,
+      101.79,
+      0.0
+     ],
+     [
+      1.27,
+      101.79,
+      0.0
+     ],
+     [
+      1.26,
+      101.77,
+      0.025
+     ],
+     [
+      -6.51,
+      105.19,
+      0.457
+     ],
+     [
+      -6.84,
+      104.39,
+      1.315
+     ],
+     [
+      1.86,
+      100.03,
+      1.315
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      12.57,
+      108.32,
+      7.164
+     ],
+     [
+      12.0,
+      107.36,
+      7.085
+     ]
+    ],
+    [
+     [
+      12.0,
+      107.36,
+      7.085
+     ],
+     [
+      6.39,
+      96.21,
+      7.078
+     ]
+    ],
+    [
+     [
+      6.39,
+      96.21,
+      7.078
+     ],
+     [
+      0.09,
+      99.44,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.09,
+      99.44,
+      0.0
+     ],
+     [
+      -7.31,
+      103.24,
+      0.071
+     ]
+    ],
+    [
+     [
+      -7.31,
+      103.24,
+      0.071
+     ],
+     [
+      -6.84,
+      104.39,
+      1.315
+     ]
+    ],
+    [
+     [
+      -6.84,
+      104.39,
+      1.315
+     ],
+     [
+      -6.51,
+      105.19,
+      0.457
+     ]
+    ],
+    [
+     [
+      -6.51,
+      105.19,
+      0.457
+     ],
+     [
+      1.26,
+      101.77,
+      0.025
+     ]
+    ],
+    [
+     [
+      1.27,
+      101.79,
+      0.0
+     ],
+     [
+      6.73,
+      110.69,
+      0.881
+     ]
+    ],
+    [
+     [
+      6.73,
+      110.69,
+      0.881
+     ],
+     [
+      12.57,
+      108.32,
+      7.164
+     ]
+    ]
+   ],
+   "sk": null
+  }
+ }
+}

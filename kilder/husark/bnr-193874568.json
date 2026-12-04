@@ -1,0 +1,456 @@
+{
+ "id": "bnr-193874568",
+ "navn": "hvitt uthus/garasje bak boligene ved Torsnesveien, nord for parkeringsplassen ved Kongstenbadet (matrikkel 181 garasje/uthus)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "SØ-veggen, mai 2024, 23°, 42 m fra parkeringsplassen i Torsnesveien: rutenettet står over den større boligen bak; uthuset er skjult av varebiler og busker. Ikke brukt",
+   "pano": "FHAgqA-3MqxGD0AXgaVeow",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (23° fra normalen, 42,0 m)"
+  },
+  {
+   "del": "w1",
+   "pano": "dYLrmW8cxsH7T9Oru0cHmg",
+   "dato": "nov. 2020",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "villaen og hekken foran; huset ses ikke"
+  },
+  {
+   "del": "w2",
+   "pano": "6GZEZGKQVCKk_z_svSWbPQ",
+   "dato": "nov. 2020",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "villaen og hekken foran; huset ses ikke"
+  },
+  {
+   "del": "w3",
+   "pano": "9M5YYnXg3WJIPe5xNPrh1Q",
+   "dato": "nov. 2020",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "villaen og hekken foran; huset ses ikke"
+  },
+  {
+   "del": "w4",
+   "pano": "dDnCooMtb1pF8-h1nexNTA",
+   "dato": "apr. 2024",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "NV-veggen gjennom innkjørselen mellom villaene: lys vegg, mørk brun dobbel plankeport, lampe. Sett, ikke målt"
+  },
+  {
+   "del": "w5",
+   "pano": "CTS8qwYReE_tPQakib4lvQ",
+   "dato": "apr. 2010",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "villaen og hekken foran; huset ses ikke"
+  },
+  {
+   "del": "w6",
+   "pano": "zYtDZgVBQreBY8pZXt_ajA",
+   "dato": "apr. 2024",
+   "valgt_av": "vinterpanorama innen 45 m fra Heibergs gate, blikk mot husets midte (PAG-1788)",
+   "fasade": "NV-veggen gjennom innkjørselen mellom villaene: lys vegg, mørk brun dobbel plankeport, lampe. Sett, ikke målt"
+  }
+ ],
+ "maalt_mot": "ingen fasade målt. Identitet, farge og takform fra skråfoto 02.05 og 10.05.2024 (N, Ø, S, V): huset er det hvite uthuset med mørkt tak mellom den blå containeren (SØ) og den mindre mørke boden pb-24 (NØ), samme omriss som ortofotoet.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.28 m, p90 2.58 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.3 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; tegnet_h 3.8 gir 2.2 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom: kilder/arkiv/_dropbox-indeks.json (986 filer: 147 foto fra Gamlebyen 2010–2015, 388 andre foto, 451 grafikk) med stedsbeskrivelsene i ~/sot-maskin/hus27-verktoy/foto-indeks.json. Ingen foto fra Gamlebyen har GPS. 0 av 986 filer viser huset: ingen stedsbeskrivelse nevner Heibergs gate, Torsnesveien eller Kongstenbadet. Flyfoto fra kommunen 14.06.2012 (skrått fra Ø) ser takene i byen, men er ikke kalibrert eller koblet til hus; skråfoto 2024 dekker samme blikk.",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning (ingen) (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif (ISO-kartet, EXIF 2015-07-16))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet. identitet: Boligområdet sørøst for vollgraven (x 401, y -211) ligger utenfor Vegars kart: tegnut.py H_F5_core.npy iso gir «UTENFOR tegningen» (som pb-38 i HUS 27)",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   236,
+   230
+  ],
+  "vegg_merknad": "hvit (skråfoto 10.05.2024, V, SØ-veggen i sol 238/238/228). Modellen hadde kremhvit/grågrønn fra Street View 2024; den grågrønne delen er trolig boden pb-24 ved siden av",
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "listverk_merknad": "ukjent, satt lik veggen (ikke lest)",
+  "tak": [
+   92,
+   98,
+   104
+  ],
+  "tak_merknad": "mørk grå takpapp eller shingel (skråfoto V 101/112/118 i sol)",
+  "takfot": 2.3,
+  "takfot_merknad": "modellens, ikke lest. DOM: p50 2,28, p90 2,58, sikkerhet lav; tak_dom takfot 1,0 er ikke en vegghøyde",
+  "takform": {
+   "form": "sal"
+  },
+  "mone": 2.6
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 10.05.2024 (V)",
+  "listverk": "ukjent, satt lik veggen",
+  "tak": "skråfoto 2024",
+  "takfot": "modellens, ikke lest",
+  "mone": "DOM (tak_dom.json 2,6)",
+  "takform": "saltak",
+  "takform_merknad": "DOM leser halvvalm i den ene enden; skråfotoet viser et lavt saltak med gavl. Halvvalm-lesningen er trolig takfoten i lav oppløsning (36 piksler)",
+  "vinduer_dorer": "usett (ingen panorama ser veggene); skråfoto V viser et lite liggende vindu i SØ-veggen",
+  "vinduer_dorer_foto": "Street View apr. 2024 (w4, w6): dobbel plankeport i NV-veggen sett, ikke målt"
+ },
+ "ukjent": [
+  "alle fasader usett i Street View: SØ-veggen er skjult fra Torsnesveien (v1, 42 m), SV- og NV-veggen står mot boligtomta, NØ-veggen mot boden pb-24",
+  "takfot og vindusplassering: ikke målt",
+  "mønets retning: omrisset er kvadratisk (7,1 × 7,1), skråfotoet viser mønet langs NØ–SV; ikke kontrollert mot tegnet tak",
+  "Dropbox-døra prøvd (PAG-1788): 0 foto viser huset; stedet ligger utenfor Vegars kart",
+  "vinterpanoramaene fra Heibergs gate (PAG-1788): nov. 2020 (w1–w3, 35–37 m) og apr. 2010 (w5, 41 m) viser bare villaene og hekken foran. Apr. 2024 (w4 dDnCooMtb1pF8-h1nexNTA 40 m, w6 zYtDZgVBQreBY8pZXt_ajA 42 m) viser NV-veggen gjennom innkjørselen: lys vegg (139/133/124 i skygge; villaens hvite vegg 176/172/166 i samme bilde), mørk brun dobbel plankeport (52/34/26), lampe til venstre for porten. Ikke målt: 40 m, gjerde og villa dekker endene"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "glassveranda/vinterhage inntil SV-veggen (skråfoto N)",
+   "hvorfor": "ikke i omrisset"
+  },
+  {
+   "hva": "lite liggende vindu i SØ-veggen (skråfoto V)",
+   "hvorfor": "ikke målt, ingen fasade i arket"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 02.05.2024 (S) og 10.05.2024 (V): lavt saltak med mønet langs huset, to takflater; tak_dom.json leser gavl+halvvalm",
+   "dato": "10.05.2024"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193874568/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 2.6,
+   "takfot": 1.0
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 7.1,
+   "beste": {
+    "pano": "FHAgqA-3MqxGD0AXgaVeow",
+    "dato": "05.2024",
+    "vinkel": 23,
+    "avstand": 42.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SV",
+   "lengde": 6.1,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (todelt: kremhvit liggende panel (venstre del) og grågrønn panel (høyre del))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193874568",
+   "p": [
+    [
+     400.73,
+     -206.28
+    ],
+    [
+     405.88,
+     -211.1
+    ],
+    [
+     401.06,
+     -216.25
+    ],
+    [
+     396.63,
+     -212.06
+    ]
+   ],
+   "h": 2.3,
+   "r": [
+    400.89,
+    -211.27,
+    7.06,
+    7.06,
+    46.9
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     400.89,
+     -211.27,
+     7.06,
+     7.06,
+     46.9
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    227,
+    224,
+    206
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 3.8,
+   "tak2": [
+    [
+     [
+      403.55,
+      -213.59,
+      3.642
+     ],
+     [
+      398.61,
+      -209.27,
+      3.642
+     ],
+     [
+      396.63,
+      -212.06,
+      0.235
+     ],
+     [
+      401.06,
+      -216.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      398.61,
+      -209.27,
+      3.642
+     ],
+     [
+      403.55,
+      -213.59,
+      3.642
+     ],
+     [
+      405.88,
+      -211.1,
+      0.235
+     ],
+     [
+      400.73,
+      -206.28,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      400.73,
+      -206.28,
+      0.0
+     ],
+     [
+      405.88,
+      -211.1,
+      0.235
+     ]
+    ],
+    [
+     [
+      403.55,
+      -213.59,
+      3.643
+     ],
+     [
+      401.06,
+      -216.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      405.88,
+      -211.1,
+      0.235
+     ],
+     [
+      403.55,
+      -213.59,
+      3.643
+     ]
+    ],
+    [
+     [
+      401.06,
+      -216.25,
+      0.0
+     ],
+     [
+      396.63,
+      -212.06,
+      0.235
+     ]
+    ],
+    [
+     [
+      396.63,
+      -212.06,
+      0.235
+     ],
+     [
+      398.61,
+      -209.27,
+      3.643
+     ]
+    ],
+    [
+     [
+      398.61,
+      -209.27,
+      3.643
+     ],
+     [
+      400.73,
+      -206.28,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     400.78,
+     -211.5,
+     5.08,
+     -131.2
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193874568,
+     "uuid": "1ff2b401-810a-561d-b044-5574bbf2f577",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392807"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "vegg_kilde": "Street View 2024 (todelt: kremhvit liggende panel (venstre del) og grågrønn panel (høyre del))",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (todelt: kremhvit liggende panel (venstre del) og grågrønn panel (høyre del)); tak: ortofoto 2024 (mørk grå)",
+   "register_ukjent": [
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

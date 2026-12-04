@@ -1,0 +1,91 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.948806482458764,59.200874705836306,10.949850009945242,59.20139921852522",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "kilder/arkiv/_sefrak-kodeliste.json (SOSI produktspesifikasjon 20160503)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": null,
+    "askeladdenId": "116956-5",
+    "bredde": 1020,
+    "bygningsendring": null,
+    "bygningsnummer": 193870333,
+    "bygningstype": "669",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "269",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "12",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1020,
+    "lokaltNavn": null,
+    "objektnavn": "KRUTT-TÅRN, WILLEM COUCHERONSV. 103",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-269",
+    "takform": "21",
+    "taktekking": null,
+    "tidsangivelse": "172",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "21"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-269",
+    "objektnavn": "KRUTT-TÅRN, WILLEM COUCHERONSV. 103",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 10.2,
+    "bredde_m": 10.2,
+    "takform": {
+     "kode": "21",
+     "betyr": "Pyramidetak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "21",
+     "betyr": "Mur av naturstein fuget eller tørr"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "172",
+     "betyr": "Mellom årene 1725-1749"
+    },
+    "kjeller": {
+     "kode": "12",
+     "betyr": "Grunnen oppfylt og steinsatt eller brolagt"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": null,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "669"
+   }
+  }
+ ],
+ "naer_ikke_koblet": []
+}

@@ -1,0 +1,844 @@
+{
+ "id": "pb-9",
+ "navn": "Færgeporten (fredet, Askeladden 116956-52), porten gjennom Nordre redang ved enden av Færgeportgaten",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2, v2c, v0b, v0, v0k, v0k2, v1, v1b, v3, v3b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "portfasaden mot byen (SØ), mai 2024, 1°, 7,0 m, fra Færgeportgaten: hvitpusset portalfelt med rundbuet gjennomkjøring og sluttstein, gråsteinspilastre i hjørnene, rødbrun treglist under takfoten, valmet teglstak med spir. Lest og målt (rutenettet treffer hjørnene og bakken)",
+   "pano": "Y3BRmeIrcURK26S4CtZkXQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (1° fra normalen, 7,0 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme vegg, apr. 2010, 6°, 23,8 m, nedover Færgeportgaten: samme port, samme farger. Kontroll, ikke målt",
+   "pano": "rbObb8F1_Ml5SZPr4rEt3Q",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (6° fra normalen, 23,8 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "portfasaden mot kaia (NV), apr. 2010, 6°, 10,0 m, fra plassen ved Tamburen: hvitt portalfelt med rundbue, kartusj med kongemonogram over buen, gråsteinspilastre, rødbrun list, valm. Porten står i den frittstående gråsteinsmuren med torv på toppen. Lest og målt (bakken ved veggen 0,1 i rutenettet, trukket fra)",
+   "pano": "UooBSgyoLAWbBbj-j0HohQ",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 10,0 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "samme vegg, mai 2024, 23°, 14,5 m: uendret, portalfeltet i sol. Fargeprøve (hvit 202/190/174, list 121/73/55, tak 138/123/108)",
+   "pano": "h1IgT7RkfEij4GmS2vBs6g",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (23° fra normalen, 14,5 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "samme vegg, nov. 2020, 20°, 7,8 m (kalkylens valg): uendret, løv av. Kontroll, ikke målt",
+   "pano": "K_mhM3moPbAkJS41hLsCHQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (20° fra normalen, 7,8 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "samme vegg, aug. 2010, 5°, 16,7 m: uendret. Kontroll",
+   "pano": "3TK0cbdWbE4ayM5aQ5TTwA",
+   "dato": "aug. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (5° fra normalen, 16,7 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "langveggen mot NØ, mai 2024, 31°, 31,5 m fra Toldbodgata: bare taket ses over vollmuren. Veggen usett",
+   "pano": "T2xNHzZMcR3yAsj9AhArKw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (31° fra normalen, 31,5 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme, apr. 2010, 22°, 20,6 m: vollmuren med torv dekker veggen, valmtaket over. Veggen usett",
+   "pano": "_SHNS6XIQAu3fhoemyejWA",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (22° fra normalen, 20,6 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "langveggen mot SV, mai 2024, 4°, 39,5 m: bak lindetrærne, gråstein under taket. Ikke målt",
+   "pano": "sEjihiqffpPeQH9shtq3nQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (4° fra normalen, 39,5 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, apr. 2010, 7°, 31,1 m, løv av: langveggen er gråstein uten puss og uten åpninger, valmtaket over. For langt til å måle",
+   "pano": "vjxq7vmAtl1BS4caw-SkgA",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (7° fra normalen, 31,1 m)"
+  }
+ ],
+ "maalt_mot": "v2: bakken i gjennomkjøringen (z 0), hjørnepilastrene (veggen 6,48 m bred mot omrissets 7,2: omrisset følger takutstikket), underkant av lista (z 3,61) og takfoten (3,95). v0b: bakken ved porten (z 0,10, trukket fra), pilastrene (6,27 m) og lista.",
+ "dokumentasjon": [
+  "Askeladden 116956-52 Ferjeporten",
+  "lokalhistoriewiki Færgeporten i Fredrikstad",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.5 m, p90 5.28 m, sikkerhet høy"
+  },
+  {
+   "kilde": "Askeladden 116956-52 Ferjeporten (Riksantikvaren, fredet 2008, kompleks 116956)",
+   "klasse": "dokument",
+   "sier": "fredet militært objekt; selve vedtaksteksten er ikke lest i denne kjøringen"
+  },
+  {
+   "kilde": "lokalhistoriewiki.no «Færgeporten i Fredrikstad» (hentet 22.11.2026)",
+   "klasse": "dokument",
+   "sier": "oppført 1727 i gråsten og klinkermur av murmester Düring, sirat i blåstein fra Frederikshald med Frederik IVs siffer og krone; tak tekket med rød tegl 1728; samme tegning som Mellomporten; utsmykningen trolig etter bybrannen 1764"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: hele indeksen (147 foto fra Gamlebyen 2010–2015, ingen med GPS), og disse åpnet fordi gate eller sted kunne passe: Færgeporten/kaia: foto 0334/0866/0868 viser en strandport i bruddstein med hvit bue og elva bak; Færgeportens portalfelt er hvit kalkpuss i begge ender (arket), og filnavnet sier Torvgaten, så det er trolig Mellomporten (pb-11), ikke denne porten. 0359 (hvelvet teglgang) og 0358/0362/0492 ble åpnet og kan ikke stedfestes til Færgeporten. Flyfoto fra kommunen 14.06.2012 er ikke kalibrert og ikke koblet til hus",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning iso (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif (ISO-kartet, EXIF 2015-07-16))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "usikker identitet. identitet: global affin fra modellen til ISO-kartet (bommer 4–15 m) treffer et lite portbygg med rundbueåpning i vollen ved enden av Færgeportgata, delvis bak trær. sett: portbygget med rundbueåpning (siden mot tegneren). takform: ikke avgjørbar (liten målestokk og trær foran). portfasaden mot tegneren (byen)-veggen: port, rundbue u 0.5 1. etg",
+   "utsnitt": "hus27-verktoy/syn/B-iso-pb-9.jpg, syn/B-iso-pb-9z.jpg",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Askeladden 116956-52 «Ferjeporten / Fergeporten / Færgeporten» (kilder/dok/askeladden.json)",
+   "klasse": "dokument",
+   "sier": "Port-portal, forskriftsfredet 11.12.2008, 1700-tallet andre kvartal, utsmykningen trolig 1760–70. «Murt, hvelvet port gjennom Nordre redang for enden av Fergeportgaten. Porten har pilasterbårne arkitraver som rammer inn de rundbuede portåpningene. Vederlag og arkitrav av huggen stein, mens resten av portbuens murverk er i teglmur.» Inventar nr. 1078, en av festningens tre strandporter",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "SEFRAK (kilder/arkiv/sefrak-gamlebyen-22112026.json)",
+   "klasse": "dokument",
+   "sier": "ingen SEFRAK-post innen 15 m (militært fredet anlegg, ikke registrert i SEFRAK)",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   232,
+   228,
+   220
+  ],
+  "vegg_merknad": "hvit kalkpuss på portalfeltene i begge ender: i sol mai 2024 (v0) 202/190/174, i skygge v2 151/150/153; hvitbalansert til hvit. Hjørnepilastrene og langveggene er gråstein (v2 101/91/84, v3b), se ikke_uttrykt",
+  "listverk": [
+   140,
+   88,
+   72
+  ],
+  "listverk_merknad": "rødbrun treglist/frise under takfoten (v0 121/73/55 i sol, hvitbalansert; v2 97/64/57 i skygge)",
+  "tak": [
+   140,
+   105,
+   90
+  ],
+  "tak_merknad": "falmet rødbrun teglstein (v0 mai 2024 138/123/108, v0b 2010 75/53/47 i blå skygge; skråfoto mai 2024 rødbrun på solsida). Lokalhistoriewiki: «tak tekket med rød tegl» fra 1728",
+  "takfot": 3.95,
+  "takfot_merknad": "v2: underkant lista 3,61, takfoten 3,95 over bakken på bysida. Mot kaia (NV) står bakken lavere: v0b leser lista ca. 0,7 m høyere, DTM 1,3 m lavere ved NV-foten (2,95) enn ved SØ-foten (4,25). DOM leser takfoten 2,9 (kantpikselen, voll rundt)",
+  "takform": {
+   "form": "valm"
+  },
+  "mone": 5.3
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "portfasaden mot byen",
+   "vender": "SØ, mot Færgeportgaten",
+   "venstre": [
+    28.62,
+    189.63
+   ],
+   "hoyre": [
+    32.22,
+    195.84
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "u": 3.72,
+     "z": 0.0,
+     "b": 2.81,
+     "h": 2.96,
+     "merknad": "rundbuet gjennomkjøring med sluttstein, åpen (ingen portfløyer), hvit puss i lysningen"
+    }
+   ]
+  },
+  {
+   "navn": "portfasaden mot kaia",
+   "vender": "NV, mot plassen ved Tamburen",
+   "venstre": [
+    22.88,
+    201.25
+   ],
+   "hoyre": [
+    19.28,
+    195.04
+   ],
+   "bilde": "v0b",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "u": 3.25,
+     "z": 0.0,
+     "b": 2.5,
+     "h": 3.58,
+     "merknad": "rundbuet gjennomkjøring, åpen. Bakken ligger lavere på denne sida, derfor høyere bue i bildet"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 og v2 mai 2024",
+  "listverk": "Street View v0 og v2",
+  "tak": "Street View v0, v0b og skråfoto 2024",
+  "takfot": "Street View v2, målt",
+  "mone": "Street View v2 (5,55 med spiret) og DOM 5,2",
+  "takform": "valm",
+  "takform_merknad": "skråfoto 2024 viser hel valm i begge ender; tak_dom.json leser gavl+halvvalm (pb-9), forkastet: portene står i vollen, og DOM leser vollen som gavl",
+  "vinduer_dorer": "Street View v2 (SØ) og v0b (NV), målt; kontroll v0, v0k, v2c",
+  "vinduer_dorer_tegning": "Vegars kvartaltegning iso (2015), lest ikke målt"
+ },
+ "ukjent": [
+  "langveggen mot NØ: usett, dekket av vollmuren i v1 og v1b",
+  "langveggen mot SV: sett som gråstein uten åpninger fra 31–40 m (v3, v3b), ikke målt",
+  "spiret på mønet (ca. 0,2 m): ikke målt",
+  "portfasaden mot kaia og takformen: Dropbox: ikke lesbar i ISO-kartet (liten målestokk, trær) (PAG-1788)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser dette huset; Vegars kvartaltegning: iso, usikker identitet: portbygget med rundbueåpning (siden mot tegneren)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "hjørnepilastrene og langveggene er gråstein, bare portalfeltene er hvitpusset",
+   "hvorfor": "arket har én veggfarge; hvit er valgt etter portfasadene, som er det som ses fra gatene"
+  },
+  {
+   "hva": "kartusj med kongemonogram (Frederik IV) over buen mot kaia (u 3,2, z 3,7, 0,4 × 0,85 m) og sluttsteinen over buen mot byen",
+   "hvorfor": "ingen elementform for relieff/kartusj"
+  },
+  {
+   "hva": "veggene er 6,3–6,5 m brede, omrisset 7,2 × 10,8 m følger takutstikket",
+   "hvorfor": "omrisset er ikke rettet; ikke avgjort om det skal"
+  },
+  {
+   "hva": "bakken faller ca. 0,7–1,3 m fra bysida (SØ) til kaia (NV); begge portfasadenes elementer er målt over egen fot",
+   "hvorfor": "arket har én takfot (målt på bysida)"
+  },
+  {
+   "hva": "porten står i den frittstående gråsteinsmuren med torv (vollen) på begge sider",
+   "hvorfor": "muren er ikke en del av dette omrisset"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "valm",
+   "kilde": "skråfoto 02.05.2024 (Ø og V): hel valm i begge ender over portalene; Street View v2 og v0b viser valmflaten over begge portfasadene",
+   "dato": "02.05.2024"
+  },
+  "vinduer_dorer_tegning": {
+   "klasse": "tegning",
+   "kilde": "Vegars kvartaltegning iso, 2015 (Dropbox)",
+   "dato": "2015",
+   "verdi": [
+    "portfasaden mot tegneren (byen): port, rundbue u 0.5 1. etg (liten målestokk; skjematisk)"
+   ],
+   "merknad": "andel u av veggen fra venstre ende sett utenfra; lest av tegningen, ikke målt. Ikke lagt inn som fasade"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-9/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 5.2,
+   "takfot": 2.9
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 7.2,
+   "beste": {
+    "pano": "K_mhM3moPbAkJS41hLsCHQ",
+    "dato": "11.2020",
+    "vinkel": 20,
+    "avstand": 7.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 10.8,
+   "beste": null,
+   "stopper": "voll"
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 7.2,
+   "beste": {
+    "pano": "Y3BRmeIrcURK26S4CtZkXQ",
+    "dato": "05.2024",
+    "vinkel": 1,
+    "avstand": 7.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 10.8,
+   "beste": null,
+   "stopper": "voll"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 4.1 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 15"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fra den publiserte /prove/-versjonen 26.10 18.43, "
+  ],
+  "bygg": {
+   "id": "pb-9",
+   "p": [
+    [
+     19.28,
+     195.04
+    ],
+    [
+     22.88,
+     201.25
+    ],
+    [
+     32.22,
+     195.84
+    ],
+    [
+     28.62,
+     189.63
+    ]
+   ],
+   "h": 2.6,
+   "r": [
+    25.75,
+    195.44,
+    10.79,
+    7.18,
+    -30.1
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     26.48,
+     195.49,
+     12.0,
+     8.0,
+     -30.1
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    244,
+    148,
+    128
+   ],
+   "navn": "Færgeporten",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 7.0,
+   "tak2": [
+    [
+     [
+      28.62,
+      189.63,
+      0.0
+     ],
+     [
+      19.28,
+      195.04,
+      0.0
+     ],
+     [
+      21.08,
+      198.15,
+      3.589
+     ],
+     [
+      30.42,
+      192.73,
+      3.589
+     ]
+    ],
+    [
+     [
+      22.88,
+      201.25,
+      0.0
+     ],
+     [
+      32.22,
+      195.84,
+      0.0
+     ],
+     [
+      30.42,
+      192.73,
+      3.589
+     ],
+     [
+      21.08,
+      198.15,
+      3.589
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      19.28,
+      195.04,
+      0.0
+     ],
+     [
+      21.08,
+      198.15,
+      3.589
+     ]
+    ],
+    [
+     [
+      21.08,
+      198.15,
+      3.589
+     ],
+     [
+      22.88,
+      201.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      32.22,
+      195.84,
+      0.0
+     ],
+     [
+      30.42,
+      192.73,
+      3.589
+     ]
+    ],
+    [
+     [
+      30.42,
+      192.73,
+      3.589
+     ],
+     [
+      28.62,
+      189.63,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     23.11,
+     196.94,
+     5.45,
+     -30.1
+    ],
+    [
+     27.44,
+     194.43,
+     5.45,
+     -30.1
+    ]
+   ],
+   "vind": [
+    [
+     19.71,
+     195.78,
+     1.6,
+     0.5015,
+     0.8651,
+     -0.8651,
+     0.5015,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     22.45,
+     200.51,
+     1.6,
+     0.5015,
+     0.8651,
+     -0.8651,
+     0.5015,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     21.08,
+     198.14,
+     1.1,
+     0.5015,
+     0.8651,
+     -0.8651,
+     0.5015,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     23.62,
+     200.82,
+     1.6,
+     0.8653,
+     -0.5012,
+     0.5012,
+     0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     26.24,
+     199.3,
+     1.6,
+     0.8653,
+     -0.5012,
+     0.5012,
+     0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     28.86,
+     197.79,
+     1.6,
+     0.8653,
+     -0.5012,
+     0.5012,
+     0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     31.48,
+     196.27,
+     1.6,
+     0.8653,
+     -0.5012,
+     0.5012,
+     0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     31.79,
+     195.1,
+     1.6,
+     -0.5015,
+     -0.8651,
+     0.8651,
+     -0.5015,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     29.05,
+     190.37,
+     1.6,
+     -0.5015,
+     -0.8651,
+     0.8651,
+     -0.5015,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     30.42,
+     192.74,
+     1.1,
+     -0.5015,
+     -0.8651,
+     0.8651,
+     -0.5015,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     27.88,
+     190.06,
+     1.6,
+     -0.8653,
+     0.5012,
+     -0.5012,
+     -0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     25.26,
+     191.58,
+     1.6,
+     -0.8653,
+     0.5012,
+     -0.5012,
+     -0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     22.64,
+     193.09,
+     1.6,
+     -0.8653,
+     0.5012,
+     -0.5012,
+     -0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     20.02,
+     194.61,
+     1.6,
+     -0.8653,
+     0.5012,
+     -0.5012,
+     -0.8653,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     24.65,
+     193.55,
+     4.36,
+     0.8653,
+     -0.5012,
+     -0.5012,
+     -0.8653,
+     0.69,
+     0.81,
+     0,
+     0,
+     0
+    ]
+   ],
+   "arker": [
+    [
+     24.65,
+     193.55,
+     3.72,
+     -0.5012,
+     -0.8653,
+     1.25,
+     1.35
+    ]
+   ],
+   "osm_navn": "Ferjeporten",
+   "nr": 34,
+   "tekst": "Bygget i 1727 . Over porten monogrammet til Fredrik IV.",
+   "fasade_kilde": "antatt",
+   "th": 0.8,
+   "tak_kilde": "ortofoto 2024 (brungrå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (brungrå)",
+   "takform_lest": "valm"
+  }
+ }
+}

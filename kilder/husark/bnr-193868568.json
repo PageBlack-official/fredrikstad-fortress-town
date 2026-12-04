@@ -1,0 +1,870 @@
+{
+ "id": "bnr-193868568",
+ "navn": "Brannstasjon – uthus til Infanterikasernen (Kasernegata 47)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1743 (HUS 7): lest av Studio 22.11, bare data. Ikke mottakskontrollert; godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1743): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (lesebildene fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193868568/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen",
+   "resultat": "1 SEFRAK-post(er); kvartaltegningen Kvartal11 (Vegars kontroll 30.10: langveggen blank med én dør)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193868568/ra-sefrak.json",
+    "kilder/arkiv/bnr-193868568/kulturminneplan.json",
+    "kilder/arkiv/bnr-193868568/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, Vegars Dropbox)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193868568/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "fasade": "SØ-veggen mot Rådhusgata (13,3 m), 12° fra normalen, 4,9 m",
+   "pano": "Y5uNr5Ym0mvwR89x_d900A",
+   "dato": "mai 2024",
+   "adresse": "13 Raadhusgaten",
+   "valgt_av": "verktoy/husark_bilde.py (12° fra normalen, 4,9 m, ikke hele bredden)",
+   "del": "v3"
+  },
+  {
+   "rang": 4,
+   "fasade": "langsida mot Kasernegata (21,8 m), 61° fra normalen; u 0–12 lesbar",
+   "pano": "eTkVjQ-_ebsIUgea7W7Cbw",
+   "dato": "mai 2024",
+   "adresse": "47 Kasernegaten",
+   "valgt_av": "verktoy/husark_bilde.py (61° fra normalen, 10,2 m, ikke hele bredden)",
+   "del": "v4"
+  },
+  {
+   "rang": 4,
+   "fasade": "ikke lest: skjult bak en teglmur langs Rådhusgata (35 m unna); muren er ikke i modellen",
+   "pano": "XiU325y5aaNSaKNRRP31mg",
+   "dato": "mai 2024",
+   "adresse": null,
+   "valgt_av": "verktoy/husark_bilde.py (12° fra normalen, 34,7 m, hele bredden)",
+   "del": "v2"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-16 Brannstasjon - Uthus til Infanterikasernen (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "klasse": "dokument",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-16",
+   "datering": "1787",
+   "sier": "Inventar nr 0018. Opprinnelig Privét (36 seter), i dag lager og delvis utleid til antikvariat. Oppført samtidig med Infanterikasernen, med samme stilpreg. Må betraktes som en oppsluttende del av Infanterikasernen. 1 etasje.",
+   "arkiv": "kilder/arkiv/bnr-193868568/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-284 UTHUS, KASERNEGT. 47",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 22.0 × 13.0 m, Helvalmtak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), Mellom årene 1775-1799",
+   "feltregistrert": "SARPSBORG 20-12-1995 E.S. MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193868568/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "v3 (mai 2024, 12°, 4,9 m): bakken z 0,16 og takfoten z 2,98 (u 3,9) / 2,91 (u 9,1). v4 (61°): bakken z 0,22, takfoten 3,31 (u 4,4) og 3,27 (u 9,4); døra 4–9 m fra kameraet.",
+ "hus": {
+  "vegg": [
+   228,
+   173,
+   147
+  ],
+  "vegg_merknad": "rød blank tegl (v4 i sol 228/173/147; v3 i skygge 107/86/85 og 122/80/73). Modellen hadde 246/150/130",
+  "listverk": [
+   245,
+   245,
+   243
+  ],
+  "listverk_merknad": "hvit dør og karm (v4)",
+  "tak": [
+   188,
+   165,
+   142
+  ],
+  "tak_merknad": "rød tegl med mose mot Kasernegata (v4 i sol); over SØ-veggen ser taket mørkt grått ut i skygge (v3 69/72/87). Modellen hadde 246/122/106",
+  "takfot": 3.1,
+  "takfot_merknad": "takfoten 2,9–3,3 over bakken (v3 og v4, fire punkter). Modellen hadde 7,4 (DOM-høyden er trolig mønet)",
+  "mone": 5.1
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl_so",
+   "vender": "SØ, mot Rådhusgata",
+   "venstre": [
+    40.29,
+    -37.73
+   ],
+   "hoyre": [
+    47.86,
+    -26.75
+   ],
+   "bilde": "v3",
+   "elementer": []
+  },
+  {
+   "navn": "langside_s",
+   "vender": "S, mot Kasernegata",
+   "venstre": [
+    19.98,
+    -29.88
+   ],
+   "hoyre": [
+    40.29,
+    -37.73
+   ],
+   "bilde": "v4",
+   "elementer": [
+    {
+     "form": "dor",
+     "u": 6.99,
+     "z": 0.43,
+     "b": 1.22,
+     "h": 2.38,
+     "farge": [
+      245,
+      245,
+      243
+     ],
+     "merknad": "hvitmalt plankedør med beslag, rett overkant"
+    }
+   ]
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-284: 22.0 × 13.0 m; modellen 23.3 × 11.5 m"
+  },
+  "hoyde": {
+   "klasse": "foto",
+   "verdi": "1 etasje, takfot 2,9–3,3",
+   "kilde": "RA 116956-16: «1 etasje»; Street View v3/v4 mai 2024, målt",
+   "dato": "2024",
+   "registeret_hadde": "registeret: Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "helvalm",
+   "kilde": "SEFRAK 0106-1105-284: «Helvalmtak»; v3 viser takflaten over SØ-veggen",
+   "dato": "1995",
+   "registeret_hadde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)"
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "tegl, ingen kledning (rød blank tegl)",
+   "kilde": "SEFRAK 0106-1105-284: mur av teglstein, ingen kledning; RA 116956-16: samme stilpreg som Infanterikasernen; Street View v3/v4 mai 2024: rød blank tegl",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: 2019-trykket (dømt)"
+  },
+  "tak": {
+   "klasse": "tegning",
+   "kilde": "registeret: ortofoto 2024 (mørk brun; mellombånd: Street View 2010 (mørk brun tegl, mosegrodd)); tegningen har rød (2019-trykket (dømt))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-284",
+   "dato": "1995",
+   "registeret_hadde": "registeret: sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": 0,
+   "kilde": "SEFRAK 0106-1105-284: ingen skorsteiner oppgitt; ingen pipe i v3/v4",
+   "dato": "1995",
+   "registeret_hadde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "SØ-veggen (blank) og S-sida u 0–12 fra Street View mai 2024; resten: modellens elementer (behold_ulest)",
+   "dato": "2024",
+   "registeret_hadde": "registeret: dom 1"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View v4 mai 2024 (sol)",
+  "listverk": "Street View v4 mai 2024",
+  "tak": "Street View v4 mai 2024",
+  "takfot": "Street View v3 og v4 mai 2024, målt",
+  "vinduer_dorer": "SØ-veggen (blank) og S-sida u 0–12 fra Street View mai 2024; resten: modellens elementer (behold_ulest)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 5.1 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 2.1 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl). Dokumentet: valm (SEFRAK 0106-1105-284: «Helvalmtak»; v3 viser takflaten over SØ-veggen)"
+ },
+ "ukjent": [
+  "mønehøyde (derfor ingen hus.takform)",
+  "S-sida u > 12 (for skrått)"
+ ],
+ "usett": [
+  "NØ-veggen: skjult bak teglmuren langs Rådhusgata (v2)",
+  "N- og NV-veggene: ingen panorama ser hele høyden"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gjenmurt åpning i SØ-veggen (u 7,1–8,7, z 1,0–1,7, v3)",
+   "hvorfor": "kartet tegner ikke gjenmurte åpninger"
+  },
+  {
+   "hva": "takformen: kildene sier helvalm, kartet tegner gavler (opptil 1,9 m)",
+   "hvorfor": "mønehøyden er ikke målt; hus.takform ikke satt"
+  },
+  {
+   "hva": "teglmuren langs Rådhusgata foran NØ-veggen",
+   "hvorfor": "muren mangler i modellen (samme feil som Kirkegt. 28–29 i GAMLEBYEN.md)"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "modell": {
+  "takform_ord": "saltak (gavler i modellen)",
+  "tegnet_takform": [
+   "gavler",
+   1.87
+  ],
+  "fotavtrykk_m": [
+   23.3,
+   11.5
+  ],
+  "h": 7.4,
+  "vegg": [
+   246,
+   150,
+   130
+  ],
+  "tak": [
+   246,
+   122,
+   106
+  ],
+  "vinduer_dorer": 1,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b; tegnet takform med husregister/datalag.tegnet_takform"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "fløyer: saltak / helvalm",
+  "ender": [
+   "gavl",
+   "gavl",
+   "valm",
+   "valm"
+  ],
+  "mone": 5.1,
+  "takfot": 2.1,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 7.4 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (mørk brun; mellombånd: Street View 2010 (mørk brun tegl, mosegrodd)); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "dom",
+    "kilde": "dom 1"
+   }
+  },
+  "elementer": [
+   [
+    "dom",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "merknad på huset (kilder/bygg-merknader.json): tegningen Kvartal11 (flate 8 med døra 58), nærbilde 30.10: langveggen mot SV er blank med én dør (flate 58, tegne"
+  ],
+  "bygg": {
+   "id": "bnr-193868568",
+   "p": [
+    [
+     25.36,
+     -26.72
+    ],
+    [
+     38.5,
+     -31.77
+    ],
+    [
+     44.01,
+     -23.94
+    ],
+    [
+     47.86,
+     -26.75
+    ],
+    [
+     40.29,
+     -37.73
+    ],
+    [
+     19.98,
+     -29.88
+    ],
+    [
+     22.08,
+     -25.27
+    ]
+   ],
+   "h": 2.9,
+   "r": [
+    34.14,
+    -27.74,
+    24.89,
+    14.2,
+    -21.1
+   ],
+   "rf": 0.43,
+   "tk": [
+    [
+     34.14,
+     -27.74,
+     24.89,
+     14.2,
+     -21.1
+    ]
+   ],
+   "tak": [
+    110,
+    88,
+    78
+   ],
+   "vegg": [
+    246,
+    150,
+    130
+   ],
+   "navn": "Brannstasjon - uthus til Infanterikasernen",
+   "type": "yes",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 12.7,
+   "tak2": [
+    [
+     [
+      34.83,
+      -35.62,
+      1.547
+     ],
+     [
+      34.04,
+      -33.24,
+      3.318
+     ],
+     [
+      24.26,
+      -28.32,
+      3.318
+     ],
+     [
+      20.06,
+      -29.71,
+      0.189
+     ],
+     [
+      19.98,
+      -29.88,
+      0.0
+     ]
+    ],
+    [
+     [
+      34.04,
+      -33.24,
+      3.318
+     ],
+     [
+      38.5,
+      -31.77,
+      0.0
+     ],
+     [
+      38.5,
+      -31.77,
+      0.0
+     ],
+     [
+      25.36,
+      -26.72,
+      1.394
+     ],
+     [
+      23.45,
+      -25.88,
+      1.498
+     ],
+     [
+      24.26,
+      -28.32,
+      3.318
+     ]
+    ],
+    [
+     [
+      34.04,
+      -33.24,
+      3.318
+     ],
+     [
+      34.83,
+      -35.62,
+      1.547
+     ],
+     [
+      36.28,
+      -36.18,
+      0.0
+     ],
+     [
+      38.5,
+      -31.77,
+      0.0
+     ]
+    ],
+    [
+     [
+      20.06,
+      -29.71,
+      0.189
+     ],
+     [
+      24.26,
+      -28.32,
+      3.318
+     ],
+     [
+      23.45,
+      -25.88,
+      1.498
+     ],
+     [
+      22.08,
+      -25.27,
+      0.0
+     ]
+    ],
+    [
+     [
+      40.38,
+      -34.82,
+      3.053
+     ],
+     [
+      41.0,
+      -36.7,
+      1.656
+     ],
+     [
+      47.86,
+      -26.75,
+      0.0
+     ],
+     [
+      47.31,
+      -26.35,
+      0.669
+     ],
+     [
+      44.11,
+      -27.41,
+      3.053
+     ]
+    ],
+    [
+     [
+      36.28,
+      -36.18,
+      0.0
+     ],
+     [
+      40.38,
+      -34.82,
+      3.053
+     ],
+     [
+      44.11,
+      -27.41,
+      3.053
+     ],
+     [
+      43.3,
+      -24.95,
+      1.223
+     ],
+     [
+      38.5,
+      -31.77,
+      0.001
+     ],
+     [
+      38.5,
+      -31.77,
+      0.0
+     ],
+     [
+      36.28,
+      -36.18,
+      0.0
+     ]
+    ],
+    [
+     [
+      40.38,
+      -34.82,
+      3.053
+     ],
+     [
+      36.28,
+      -36.18,
+      0.0
+     ],
+     [
+      40.29,
+      -37.73,
+      0.418
+     ],
+     [
+      41.0,
+      -36.7,
+      1.656
+     ]
+    ],
+    [
+     [
+      44.11,
+      -27.41,
+      3.053
+     ],
+     [
+      47.31,
+      -26.35,
+      0.669
+     ],
+     [
+      44.01,
+      -23.94,
+      0.0
+     ],
+     [
+      43.3,
+      -24.95,
+      1.223
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      25.36,
+      -26.72,
+      1.394
+     ],
+     [
+      38.5,
+      -31.77,
+      0.0
+     ]
+    ],
+    [
+     [
+      38.5,
+      -31.77,
+      0.001
+     ],
+     [
+      43.3,
+      -24.95,
+      1.223
+     ]
+    ],
+    [
+     [
+      43.3,
+      -24.95,
+      1.223
+     ],
+     [
+      44.01,
+      -23.94,
+      0.0
+     ]
+    ],
+    [
+     [
+      47.31,
+      -26.35,
+      0.669
+     ],
+     [
+      47.86,
+      -26.75,
+      0.0
+     ]
+    ],
+    [
+     [
+      44.01,
+      -23.94,
+      0.0
+     ],
+     [
+      47.31,
+      -26.35,
+      0.669
+     ]
+    ],
+    [
+     [
+      47.86,
+      -26.75,
+      0.0
+     ],
+     [
+      41.0,
+      -36.7,
+      1.656
+     ]
+    ],
+    [
+     [
+      41.0,
+      -36.7,
+      1.656
+     ],
+     [
+      40.29,
+      -37.73,
+      0.418
+     ]
+    ],
+    [
+     [
+      34.83,
+      -35.62,
+      1.547
+     ],
+     [
+      19.98,
+      -29.88,
+      0.0
+     ]
+    ],
+    [
+     [
+      36.28,
+      -36.18,
+      0.0
+     ],
+     [
+      34.83,
+      -35.62,
+      1.547
+     ]
+    ],
+    [
+     [
+      40.29,
+      -37.73,
+      0.418
+     ],
+     [
+      36.28,
+      -36.18,
+      0.0
+     ]
+    ],
+    [
+     [
+      19.98,
+      -29.88,
+      0.0
+     ],
+     [
+      20.06,
+      -29.71,
+      0.189
+     ]
+    ],
+    [
+     [
+      20.06,
+      -29.71,
+      0.189
+     ],
+     [
+      22.08,
+      -25.27,
+      0.0
+     ]
+    ],
+    [
+     [
+      23.45,
+      -25.88,
+      1.498
+     ],
+     [
+      25.36,
+      -26.72,
+      1.394
+     ]
+    ],
+    [
+     [
+      22.08,
+      -25.27,
+      0.0
+     ],
+     [
+      23.45,
+      -25.88,
+      1.498
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     40.18,
+     -32.89,
+     6.16,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     30.13,
+     -33.8,
+     1.05,
+     -0.9328,
+     0.3605,
+     -0.3605,
+     -0.9328,
+     1.0,
+     2.1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868568,
+     "uuid": "2489a9f3-55dc-5d49-96a9-c51b054d8bfa",
+     "type": 519,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391087"
+     ]
+    }
+   ],
+   "takform": "valm",
+   "th": 1.02,
+   "fasade_tegning": {
+    "4": {
+     "tegning": "Kvartal11",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (mørk brun; mellombånd: Street View 2010 (mørk brun tegl, mosegrodd)); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk brun; mellombånd: Street View 2010 (mørk brun tegl, mosegrodd)); tegningen har rød (2019-trykket (dømt))",
+   "sokkel": {
+    "h": 0.4,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "dor_farge": "#f0eeea",
+   "karm_farge": "#f0eeea",
+   "takform_kilde": "SEFRAK 0106-1105-284: «Helvalmtak»; v3 viser takflaten over SØ-veggen | DOM − DTM: fløyer: saltak / helvalm, ingen fri gavl"
+  }
+ }
+}

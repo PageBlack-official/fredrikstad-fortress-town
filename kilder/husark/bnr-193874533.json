@@ -1,0 +1,373 @@
+{
+ "id": "bnr-193874533",
+ "navn": "Garasje bak Heibergs gate 41/43, hvit garasje med svart saltak ved gjerdet mot Kongstenbadet",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1766 (HUS 20): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3k, v3k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3k",
+   "fasade": "NV-gavlen fra Heibergs gate, nov. 2020, 14°, 37 m: skjult bak boligen og hekken",
+   "pano": "5Z7SRTqi075c8Y8PqH5_3A",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (14° fra normalen, 37,5 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme, apr. 2010: skjult bak boligen og hekken",
+   "pano": "PFUm2LKuda8uS6_T_iQ58w",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (14° fra normalen, 37,0 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyder fra DOM − DTM i 1 m-ruter: møne 3,0–3,1 m over bakken langs midten (NV–SØ), 2,3–2,5 en rute inn fra langveggene.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.86 m, p90 3.11 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.4 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; tegnet_h 3.2 gir 1.9 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (~/Library/CloudStorage/Dropbox-PageBlack/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom indeksen (986 filer, 147 foto fra Gamlebyen 2010–2015, ingen med GPS) og åpnet de som kunne vise huset ut fra sted: 0 bilder viser huset. Indeksen har ingen foto fra Heibergs gate eller Kongstenbadet; flyfotoene 0311/0553/0958 åpnet (for små, ikke kalibrert)",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  },
+  {
+   "kilde": "Vegars kvartaltegninger (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/, 2015), lesing i kilder/arkiv/bnr-193874533/dropbox-tegning.json",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ingen tegning: ikke i tegningen. Heibergs gate ligger utenfor kvartaltegningene og utenfor ISO-kartet (utsnittet er tomt)",
+   "utsnitt": "hus27-verktoy/syn/C-iso-bnr-193874533.jpg",
+   "lest_av": "Studio PAG-1788 (fork C)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   244,
+   246,
+   242
+  ],
+  "vegg_merknad": "hvit: SØ-gavlen i sol, skråfoto N 2024 244/246/242. Modellen hadde 252/188/144 uten kilde",
+  "tak": [
+   65,
+   79,
+   89
+  ],
+  "tak_merknad": "svart/mørk grå tekking, skråfoto N 2024 65/79/89 (blåstikk fra dis). Modellen hadde rød tegl uten kilde",
+  "listverk": [
+   244,
+   246,
+   242
+  ],
+  "listverk_merknad": "hvite hjørner og vindskier (skråfoto N)",
+  "takfot": 2.3,
+  "takfot_merknad": "DOM: 2,3–2,5 en rute inn fra langveggene, takflaten forlenget til veggen; ±0,3",
+  "mone": 3.2,
+  "mone_merknad": "DOM − DTM 3,0–3,1 langs mønet, + ca. 0,1 for kantutjevning"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto N 2024",
+  "tak": "skråfoto N 2024",
+  "listverk": "skråfoto N 2024",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "saltak",
+  "vinduer_dorer": "usett: Heibergs gate 2010 og 2020 skjult, portsiden ses ikke fra noe panorama; ikke i kvartaltegningene; skråfoto N 2024 viser ikke åpningene"
+ },
+ "ukjent": [
+  "alle fasadeelementer (port, dør, vinduer): ingen panorama ser huset (Heibergs gate 2010 og 2020 skjult), og portsiden ses ikke tydelig i skråfotoet",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser dette huset; Vegars kvartaltegninger: huset ligger utenfor alle tegningene og ISO-kartet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "lyst grått lavt tak (carport/pergola) inntil NØ-langveggen",
+   "hvorfor": "ikke i omrisset, ikke eget bygg i modellen"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex) 2024, retning N/Ø/S/V (hus20-verktoy/skraa, ikke committet): saltak med møne NV–SØ, gavl mot gjerdet i SØ",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193874533/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "29 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NØ",
+   "lengde": 7.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 5.2,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 2,
+   "vender": "SV",
+   "lengde": 7.1,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 5.2,
+   "beste": {
+    "pano": "5Z7SRTqi075c8Y8PqH5_3A",
+    "dato": "11.2020",
+    "vinkel": 14,
+    "avstand": 37.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "tegnet_h/1,72"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 10"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193874533",
+   "p": [
+    [
+     372.89,
+     -234.89
+    ],
+    [
+     378.2,
+     -239.63
+    ],
+    [
+     374.74,
+     -243.51
+    ],
+    [
+     369.43,
+     -238.76
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    373.81,
+    -239.2,
+    7.12,
+    5.19,
+    -41.8
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     374.41,
+     -239.19,
+     8.0,
+     6.0,
+     -41.8
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    216,
+    164,
+    124
+   ],
+   "tegnet_h": 3.2,
+   "tak2": [
+    [
+     [
+      372.89,
+      -234.89,
+      0.0
+     ],
+     [
+      378.2,
+      -239.63,
+      0.0
+     ],
+     [
+      376.47,
+      -241.57,
+      2.598
+     ],
+     [
+      371.16,
+      -236.82,
+      2.598
+     ]
+    ],
+    [
+     [
+      374.74,
+      -243.51,
+      0.0
+     ],
+     [
+      369.43,
+      -238.76,
+      0.0
+     ],
+     [
+      371.16,
+      -236.82,
+      2.598
+     ],
+     [
+      376.47,
+      -241.57,
+      2.598
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      369.43,
+      -238.76,
+      0.0
+     ],
+     [
+      371.16,
+      -236.82,
+      2.598
+     ]
+    ],
+    [
+     [
+      371.16,
+      -236.82,
+      2.598
+     ],
+     [
+      372.89,
+      -234.89,
+      0.0
+     ]
+    ],
+    [
+     [
+      378.2,
+      -239.63,
+      0.0
+     ],
+     [
+      376.47,
+      -241.57,
+      2.598
+     ]
+    ],
+    [
+     [
+      376.47,
+      -241.57,
+      2.598
+     ],
+     [
+      374.74,
+      -243.51,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193874533,
+     "uuid": "0f079034-e471-5c8d-922a-68ca43cc275e",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392803"
+     ]
+    }
+   ],
+   "register_ukjent": [
+    "vinduer (10 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

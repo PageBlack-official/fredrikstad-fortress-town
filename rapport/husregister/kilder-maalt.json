@@ -1,0 +1,448 @@
+{
+ "om": "Hvilke kilder gir faktisk fasadedata? (PAG-1738, første døgn fra PAG-1737, CEO 22.11: «velg 5 hus fra gruppen og skriv opp\nhvilke kilder som faktisk ga fasadedata»).\n\nFem hus fra «dokumentert og kontrollert» i rapport/hus2/kalkyle.json, trukket med fast frø (2211): to festningsbygg (Askeladden\n116956) og tre sivile. Husene som alt har godkjent husark, er ikke med. For hver kilde huset har, telles hva kilden gir om\nfasaden. Teksten i kilden leses, den telles ikke bare som treff.\n  Askeladden   enkeltminnets egne felt (hovedmateriale, datering) + teksten i «informasjon» (kilder/dok/askeladden.json)\n  SEFRAK       postens felt (kilder/dok/sefrak.json)\n  kvartaltegning  vinduene/dørene registeret sporer til en tegning (husregister.vind_opphav)\n  lokalhistoriewiki  bare tittelen er hentet; artikkelteksten ligger ikke i kilder/dok, så den kan ikke telle\n  kulturminneplan  punktets felt (kilder/kulturminner.json)\n  Street View  fasadene kalkylen fant i et bilde fra 2019+, ganget med lesbarhetsandelen fra stikkprøven (15/30 + 7/30 delvis)\n\nFasadedata er delt i: konstruksjon (mål, etasjer, takform, materiale, kledning), elementer (vinduer, dører, porter med plass) og farge.\n\n    python3 verktoy/kilder_maal.py   -> rapport/husregister/kilder-maalt.md og .json",
+ "hus": [
+  {
+   "id": "bnr-193870309",
+   "navn": "Offisersvakten",
+   "kilder": [
+    "Askeladden 116956-4 Offiservakten - Corps de garde",
+    "SEFRAK 0106-1105-268 OFFISERSVAKTEN",
+    "lokalhistoriewiki Offisersvakten i Fredrikstad"
+   ],
+   "per_kilde": {
+    "Askeladden 116956-4 Offiservakten - Corps de garde": {
+     "felt": {
+      "hovedmateriale": "Teglstein",
+      "datering": "1800 tallet, andre kvartal "
+     },
+     "tekst_tegn": 123,
+     "elementer": [],
+     "farge": [],
+     "konstruksjon": [
+      "mur"
+     ],
+     "utdrag": "Inventar nr 0004\rLiten klassisistisk murbygning med høy grad av opprinnelighet. I dag brukes bygning som Vitsetegnermuseum."
+    },
+    "SEFRAK 0106-1105-268 OFFISERSVAKTEN": {
+     "felt": {
+      "takform": "Helvalmtak",
+      "etasjetall": "Hus i 1 etasje",
+      "yttervegg": "Mur av teglstein",
+      "fasade": "Alle typer sement-/kalkpuss",
+      "lengde": 640,
+      "bredde": 380,
+      "antallSkorsteiner": 1,
+      "underbyggingsKonstr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+     },
+     "konstruksjon": [
+      "antallSkorsteiner",
+      "bredde",
+      "etasjetall",
+      "fasade",
+      "lengde",
+      "takform",
+      "underbyggingsKonstr",
+      "yttervegg"
+     ],
+     "elementer": [],
+     "farge": []
+    },
+    "lokalhistoriewiki Offisersvakten i Fredrikstad": {
+     "elementer": [],
+     "konstruksjon": [],
+     "farge": [],
+     "merknad": "bare tittelen er hentet, teksten er ikke i arkivet"
+    }
+   },
+   "register": {
+    "omriss": [
+     "maalt",
+     "kommunekart FKB 29.10"
+    ],
+    "hoyde": [
+     "maalt",
+     "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)"
+    ],
+    "takform": [
+     "foto",
+     "Gatevandring (gatekamera + Street View med dato)"
+    ],
+    "vegg": [
+     "tegning",
+     "2019-trykket (dømt)"
+    ],
+    "tak": [
+     "tegning",
+     "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge"
+    ],
+    "piper": [
+     "tegning",
+     "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket "
+    ],
+    "vinduer": [
+     "tegning",
+     "tegning 6, foto 3"
+    ]
+   },
+   "tilstand": "roedt",
+   "street_view": {
+    "fasader": 4,
+    "sett_i_dag": 3,
+    "lesbar_anslag": 1.5,
+    "med_delvis": 2.2
+   }
+  },
+  {
+   "id": "bnr-193870325",
+   "navn": "Hovedvakten – det gamle slaveri",
+   "kilder": [
+    "Askeladden 116956-1 Det gamle slaveri",
+    "SEFRAK 0106-1105-265 DET GAMLE SLAVERI, W. COUCHERONSV. 104"
+   ],
+   "per_kilde": {
+    "Askeladden 116956-1 Det gamle slaveri": {
+     "felt": {
+      "hovedmateriale": "Stein",
+      "datering": "1700 tallet, andre kvartal "
+     },
+     "tekst_tegn": 408,
+     "elementer": [],
+     "farge": [],
+     "konstruksjon": [
+      "tak",
+      "valm"
+     ],
+     "utdrag": "Inventar nr 0001.\rBygningen var i sin opprinnelige skikkelse en typisk representant for 1700-tallets enkle festnings-vaktstuer med valmtak som er utkraget over hovedfasaden, slik vi bl.a. finner den på Fredriksvern verft 20 år senere. Ombygningen til slaveri i 1823 endret bygningens proporsjoner og "
+    },
+    "SEFRAK 0106-1105-265 DET GAMLE SLAVERI, W. COUCHERONSV. 104": {
+     "felt": {
+      "takform": "Vanlig saltak",
+      "etasjetall": "Hus i 1 etasje",
+      "yttervegg": "Mur av naturstein fuget eller tørr",
+      "fasade": "Ingen kledning utenpå konstruksjonen",
+      "lengde": 3340,
+      "bredde": 1150,
+      "antallSkorsteiner": 2,
+      "underbyggingsKonstr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+     },
+     "konstruksjon": [
+      "antallSkorsteiner",
+      "bredde",
+      "etasjetall",
+      "fasade",
+      "lengde",
+      "takform",
+      "underbyggingsKonstr",
+      "yttervegg"
+     ],
+     "elementer": [],
+     "farge": []
+    }
+   },
+   "register": {
+    "omriss": [
+     "maalt",
+     "kommunekart FKB 29.10"
+    ],
+    "hoyde": [
+     "maalt",
+     "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet h"
+    ],
+    "takform": [
+     "foto",
+     "Gatevandring (gatekamera + Street View med dato)"
+    ],
+    "vegg": [
+     "tegning",
+     "2019-trykket (dømt)"
+    ],
+    "tak": [
+     "tegning",
+     "ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge"
+    ],
+    "sokkel": [
+     "foto",
+     "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)"
+    ],
+    "piper": [
+     "tegning",
+     "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket "
+    ],
+    "vinduer": [
+     "tegning",
+     "tegning 28"
+    ]
+   },
+   "tilstand": "ukontrollert",
+   "street_view": {
+    "fasader": 4,
+    "sett_i_dag": 3,
+    "lesbar_anslag": 1.5,
+    "med_delvis": 2.2
+   }
+  },
+  {
+   "id": "bnr-193867804",
+   "navn": "",
+   "kilder": [
+    "SEFRAK 0106-1105-092 HOVEDBYGNING, KASERNEGT. 50",
+    "kvartaltegning Kvartal12, Kvartal14"
+   ],
+   "per_kilde": {
+    "SEFRAK 0106-1105-092 HOVEDBYGNING, KASERNEGT. 50": {
+     "felt": {
+      "takform": "Vanlig saltak",
+      "etasjetall": "Hus i 2 etasjer",
+      "yttervegg": "Lafteverk",
+      "fasade": "Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil",
+      "lengde": 1100,
+      "bredde": 800,
+      "antallSkorsteiner": 1,
+      "underbyggingsKonstr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+     },
+     "konstruksjon": [
+      "antallSkorsteiner",
+      "bredde",
+      "etasjetall",
+      "fasade",
+      "lengde",
+      "takform",
+      "underbyggingsKonstr",
+      "yttervegg"
+     ],
+     "elementer": [],
+     "farge": []
+    },
+    "kvartaltegning Kvartal12, Kvartal14": {
+     "elementer": [],
+     "konstruksjon": [],
+     "farge": [],
+     "opphav": {
+      "utfylling": 18,
+      "foto": 5
+     }
+    }
+   },
+   "register": {
+    "omriss": [
+     "dom",
+     "husdeling etter tegningen: Vegars dom 10.11.2026: 51 Kasernegaten — den smale beige delen "
+    ],
+    "hoyde": [
+     "maalt",
+     "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)"
+    ],
+    "takform": [
+     "foto",
+     "Gatevandring (gatekamera + Street View med dato)"
+    ],
+    "vegg": [
+     "tegning",
+     "Street View 2024 (laks); tegningen har grå (2019-trykket (dømt))"
+    ],
+    "tak": [
+     "foto",
+     "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal14 (IoU 0.59): tegningens farge"
+    ],
+    "sokkel": [
+     "foto",
+     "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)"
+    ],
+    "piper": [
+     "tegning",
+     "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket "
+    ],
+    "vinduer": [
+     "utfylling",
+     "utfylling 18, foto 5"
+    ]
+   },
+   "tilstand": "ukjent",
+   "street_view": {
+    "fasader": 2,
+    "sett_i_dag": 1,
+    "lesbar_anslag": 0.5,
+    "med_delvis": 0.7
+   }
+  },
+  {
+   "id": "bnr-193971334",
+   "navn": "",
+   "kilder": [
+    "SEFRAK 0106-1105-206 UTHUS I, RAADHUSGT. 18",
+    "kvartaltegning kvartal6"
+   ],
+   "per_kilde": {
+    "SEFRAK 0106-1105-206 UTHUS I, RAADHUSGT. 18": {
+     "felt": {
+      "takform": "Mansardtak",
+      "etasjetall": "Hus i 1 etasje",
+      "fasade": "Vertikalt over-og underliggerpanel, med eller uten kantskjæring",
+      "lengde": 1200,
+      "bredde": 680,
+      "underbyggingsKonstr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+     },
+     "konstruksjon": [
+      "bredde",
+      "etasjetall",
+      "fasade",
+      "lengde",
+      "takform",
+      "underbyggingsKonstr"
+     ],
+     "elementer": [],
+     "farge": []
+    },
+    "kvartaltegning kvartal6": {
+     "elementer": [
+      "3 vinduer/dører fra tegningen"
+     ],
+     "konstruksjon": [],
+     "farge": [],
+     "opphav": {
+      "tegning": 3,
+      "utfylling": 5
+     }
+    }
+   },
+   "register": {
+    "omriss": [
+     "maalt",
+     "kommunekart FKB 29.10"
+    ],
+    "hoyde": [
+     "maalt",
+     "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet m"
+    ],
+    "takform": [
+     "foto",
+     "Gatevandring (gatekamera + Street View med dato)"
+    ],
+    "vegg": [
+     "tegning",
+     "2019-trykket (dømt)"
+    ],
+    "tak": [
+     "tegning",
+     "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))"
+    ],
+    "piper": [
+     "tegning",
+     "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket "
+    ],
+    "vinduer": [
+     "utfylling",
+     "utfylling 5, tegning 3"
+    ]
+   },
+   "tilstand": "ukjent",
+   "street_view": {
+    "fasader": 2,
+    "sett_i_dag": 1,
+    "lesbar_anslag": 0.5,
+    "med_delvis": 0.7
+   }
+  },
+  {
+   "id": "bnr-193971903",
+   "navn": "",
+   "kilder": [
+    "SEFRAK 0106-1105-053 UTHUS II, TOLDBODGT. 36B",
+    "kvartaltegning Kvartal10"
+   ],
+   "per_kilde": {
+    "SEFRAK 0106-1105-053 UTHUS II, TOLDBODGT. 36B": {
+     "felt": {
+      "takform": "Pulttak",
+      "etasjetall": "Hus i 1 etasje",
+      "yttervegg": "Bindingsverk",
+      "fasade": "Vertikalt over-og underliggerpanel, med eller uten kantskjæring",
+      "lengde": 600,
+      "bredde": 200,
+      "underbyggingsKonstr": "Punktvis bæring. Naturstein uten bindemiddel (tørrmur)"
+     },
+     "konstruksjon": [
+      "bredde",
+      "etasjetall",
+      "fasade",
+      "lengde",
+      "takform",
+      "underbyggingsKonstr",
+      "yttervegg"
+     ],
+     "elementer": [],
+     "farge": []
+    },
+    "kvartaltegning Kvartal10": {
+     "elementer": [],
+     "konstruksjon": [],
+     "farge": [],
+     "opphav": {}
+    }
+   },
+   "register": {
+    "omriss": [
+     "maalt",
+     "kommunekart FKB 29.10"
+    ],
+    "hoyde": [
+     "maalt",
+     "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet m"
+    ],
+    "takform": [
+     "tegning",
+     "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)"
+    ],
+    "vegg": [
+     "tegning",
+     "2019-trykket (dømt)"
+    ],
+    "tak": [
+     "tegning",
+     "ortofoto 2024 (brungrå) = 2019-trykket (dømt): tegningens farge"
+    ],
+    "piper": [
+     "tegning",
+     "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket "
+    ],
+    "vinduer": [
+     "ukjent",
+     "ingen vinduer i modellen"
+    ]
+   },
+   "tilstand": "ukjent",
+   "street_view": {
+    "fasader": 1,
+    "sett_i_dag": 1,
+    "lesbar_anslag": 0.5,
+    "med_delvis": 0.7
+   }
+  }
+ ],
+ "sammendrag": {
+  "Askeladden": {
+   "hus": 2,
+   "konstruksjon": 2,
+   "elementer": 0,
+   "farge": 0
+  },
+  "SEFRAK": {
+   "hus": 5,
+   "konstruksjon": 5,
+   "elementer": 0,
+   "farge": 0
+  },
+  "lokalhistoriewiki": {
+   "hus": 1,
+   "konstruksjon": 0,
+   "elementer": 0,
+   "farge": 0
+  },
+  "kvartaltegning": {
+   "hus": 3,
+   "konstruksjon": 0,
+   "elementer": 1,
+   "farge": 0
+  }
+ }
+}

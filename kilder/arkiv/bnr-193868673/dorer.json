@@ -1,0 +1,49 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-257 SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET): 1 etasje, vanlig saltak, vertikalt høvlet pløyd panel, tørrmur, 1775–1799, 11,0 × 7,0 m"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "Kvartal2BITMP (modellens fasade_tegning: veggen mot SØ rad 3)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "kommunens Urbex 2024, fire retninger: lang rød enetasjes bygning med saltak (hus13-verktoy/skraa, ikke committet)"
+  },
+  {
+   "dor": "PAG-1883 (25.11)",
+   "hva": "alle panoramaer innen 45 m over alle år (pano.py): langsida mot SØ fra Smedjegaten 88 (mai 2024 6 m/10°, nov. 2020 6 m/18°, mai 2024 20 m/69°), gavlen mot NØ (mai 2024 HePFlWzf 62°, nov. 2020 rzDAmTeT 69°, mai 2024 ZxHPjCYe 1–4 m); skråfoto Urbex 2024 N/E/S/W (02.05.2024): saltak, gavl mot NØ, rød panel, mørkt tak, ingen pipe; DOM − DTM (domkart.py) for møne og takfot. CIABIhCRKg9_ (jul. 2025) er svart og ikke brukt."
+  }
+ ]
+}

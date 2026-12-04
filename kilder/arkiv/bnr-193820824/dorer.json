@@ -1,0 +1,69 @@
+{
+ "hentet": "2026-11-25",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-0301-067 UTHUS, BINGSGT. 15: 1 etasje, pulttak, bindingsverk, vertikalt høvlet pløyd panel, punktvis bæring på tørrmur, 1900–1924, 6,7 × 3,8 m"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "utenfor kvartaltegningene (Bings gate)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "kommunens Urbex 2024: rødbrunt uthus med brun tegl, én takflate, inntil et gult nabouthus med grått tak (hus13-verktoy/skraa, ikke committet)"
+  },
+  {
+   "dor": "Street View, alle år (godkj8, 25.11)",
+   "hva": "kilder/gate/sv_tid.json + sv_lager uten sv_borte, alle panoramaer innen 40–60 m (godkj8-verktoy/pano.py), kontrollbilder per omrisskant 2019+ (kk8.py, 5–50 m ut fra veggen, ≤ 55°), lesebildene fra HUS-sakene på nytt vannrett"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "kommunens Urbex-skråfoto 02.05/10.05.2024, kamera mot N, Ø, S og V (godkj8-verktoy/skraa, ikke committet)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, utsnitt med omriss og kameraer (godkj8-verktoy/kart.py)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 i 1 m-ruter over omrisset (godkj8-verktoy/domkart.py) og rapport/hoyder/hoyder.json"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "kilder/fasade-tegning (Kvartal2–14, sistekvartal, Glasshytta, Tøihuset): ingen av dem nevner bygget (grep på bnr)"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox og gamle foto",
+   "hva": "ikke prøvd på nytt: Dropbox-bildene er online only uten GPS, digitaltmuseum avviser automatiske oppslag (GAMLEBYEN, HUS 8–27)"
+  }
+ ]
+}

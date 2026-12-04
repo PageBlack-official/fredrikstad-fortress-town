@@ -1,0 +1,69 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–sep. 2026, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json, idag og noen). Bildene ligger i rapport/hus/sv/ (gitignorert)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "kommunens Urbex/Blom, mai 2024, fire retninger (N, Ø, S, V) per hus med ~/sot-maskin/hus8b-verktoy/urbex.mjs; bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json) og takprofilet i kilder/husregister/tak_dom.json"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "SEFRAK (api.ra.no, 760 poster, kilder/arkiv/<bnr>/sefrak.json der bygningsnummeret har post), matrikkelens flagg, Askeladden (kilder/dok/askeladden.json), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json), kvartaltegningene (kilder/fasade-tegning)"
+  },
+  {
+   "dor": "adresse",
+   "hva": "Kartverket ws.geonorge.no/adresser/v1/punktsok fra omrissets midtpunkt (60 m), og kilder/adresser.json; huset er i tillegg kontrollert mot naboskapet i ortofoto og skråfoto"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no gir postkort av gatene, sjelden ett bestemt hus (HUS 8–10: ingen treff på enkelthus); DigitaltMuseum avviser automatiske oppslag (api.dimu.org 302, søkesiden blokkerer). Ingen gamle foto er brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "Visit Fredrikstad & Hvaler, Fredrikstad kommune, GamlebyenFolkefest: filene er «online only» (0 byte) og har ingen GPS i de lokale (sjekket i HUS 9–10, PAG-1745/1746); ingen fotografier av husene i kundemappene"
+  },
+  {
+   "dor": "adresse",
+   "hva": "Tøihusgaten 45 (13 m), Voldgaten 3 (10 m); SEFRAK -011 «anneks, Tøyhusgt. 45», 5,6 × 3,2 m, 1 etasje, pulttak, bindingsverk, 1850–74; omrisset 4,7 × 4,3"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "mai 2024 S: lite hus med lyse vegger og lys grå takflate mellom det grå hovedhuset og det røde uthuset"
+  },
+  {
+   "dor": "gården",
+   "hva": "Street View går ikke inn i gården til Tøihusgata 45 / Voldgaten 3 i noe år"
+  },
+  {
+   "dor": "PAG-1816 (23.11)",
+   "hva": "Street View alle år fra parkeringen ved Voldgata og Tøihusgata (mai 2024, nov. 2020 løv av, okt. 2019, juli 2017, apr. 2010 i HUS 14): det brune plankegjerdet rundt hagen og det røde uthuset bnr-193870244 står foran; annekset ses ikke"
+  },
+  {
+   "dor": "PAG-1816 (23.11)",
+   "hva": "skråfoto Urbex 2024 N/Ø/S/V (hus14-verktoy/skraa): lite hus med mørkt, nesten flatt tak i N/Ø/V; S viser en lys takflate (trolig solrefleks), ikke avgjort"
+  },
+  {
+   "dor": "PAG-1816 (23.11)",
+   "hva": "DOM − DTM: 4 piksler, kan ikke måles"
+  },
+  {
+   "dor": "PAG-1816 (23.11)",
+   "hva": "kvartaltegning: ikke tegnet"
+  },
+  {
+   "dor": "PAG-1816 (23.11)",
+   "hva": "Dropbox-indeksen: ingen treff som viser gården bak Tøihusgata 45"
+  }
+ ]
+}

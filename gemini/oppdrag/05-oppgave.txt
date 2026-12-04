@@ -1,0 +1,23 @@
+Du er utvikler i kartprosjektet (3D-kart over Gamlebyen i Fredrikstad). Regien er endret, og den er enkel: les et hus, tegn det slik det ble lest, ferdig.
+
+Vedlagt: skjema-til-merknad.py (omformeren i dag), verktoy/bygg_merknader.py (leser merknadene og lager elementene), verktoy/streetview_fasader.py, datalag.py, gemini-les.py (oppgaveteksten OPPGAVE som bildene ble lest med), 03-skjema.json (din lesing av bildene av ett hus), 03-skudd.json (kamerapunktene: id, vegg, a, b, lengde), 03-merknad.json (merknaden dagens omformer lager for det huset).
+
+Skriv skjema-til-merknad.py på nytt, enklere. Den skal tegne rett fra lesingen:
+
+1. Hvert vindu som er lest, tegnes der det ble lest (u langs veggen), med bredden som ble lest (b ganger vegglengden, innenfor rimelige grenser for et vindu), i den etasjen det ble lest, og med typen som ble lest (vanlig, stort, lite, butikk, bue, rundt). Høyden følger typen og etasjehøyden, slik at et vanlig vindu er høyere enn det er bredt.
+2. Hver dør tegnes der den ble lest, og den står på bakken.
+3. Arker, takvinduer og piper tegnes der de ble lest.
+4. Farger: vegg, tak, listverk rundt vinduene og sokkel, slik de ble lest.
+5. Ingen utfylling, ingen rytmeregler og ingen gjetting av det som ikke er lest. Det som ikke ble lest, tegnes ikke.
+6. Har samme vegg flere bilder, brukes det ene bildet der mest av veggen er synlig. Vinduer fra flere bilder av samme vegg slås ikke sammen.
+7. Ingenting stopper på et enkelt hus. Mangler noe, tegnes resten.
+
+Endre verktoy/bygg_merknader.py bare hvis det trengs for at lest plass, bredde, høyde, bue, listverkfarge og arker faktisk blir tegnet. Ikke endre datalag.py.
+
+Svar slik: først maks fem korte linjer om hva du gjorde. Deretter koden.
+
+Koden MÅ stå i kodeblokk. For hver fil: en linje med tre backticks og ordet python, deretter linja
+# FIL: <filnavn>
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Filnavnet skal være skjema-til-merknad.py eller verktoy/bygg_merknader.py. Lever hele fila, ikke bare endringene: den tas i bruk direkte. skjema-til-merknad.py kjøres med /usr/bin/python3 uten ekstra pakker (python3 skjema-til-merknad.py skudd-alle.json > merknader-gemini.json) og skal gi merknader i formatet bygg_merknader.py leser.

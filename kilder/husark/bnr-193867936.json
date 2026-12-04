@@ -1,0 +1,721 @@
+{
+ "id": "bnr-193867936",
+ "navn": "Rådhusgata 16, det gule murhuset på hjørnet mot Torvgata (SEFRAK: hovedbygning); omrisset tar også med teglhuset nordøst for det",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio, PAG-1980 (F3)",
+  "dato": "2026-11-28",
+  "gjelder": "PAG-1746: lest og målt av Studio 22.11, ikke mottakskontrollert (bare data).",
+  "forslag": true,
+  "grunn": "GEOMETRI 6 (PAG-1980, F3): karmfargen er målt og ført (hus.listverk 137/118/82, v5h mai 2024 i sol); ark 1-v5h viser brune karmer som fotoet, mansardgavlen, sokkelen og vindusrekkene stemmer. SØ 125° usett etter alle dører (voll-hinder ga ingenting nytt). Hjørnekjedene (relieff i veggfargen) står i ikke_uttrykt. Taket er satt til nabotakets farge (120/88/72) etter skråfoto 2024 mot N, der begge takene har samme råverdi. Godkjent. | GEOMETRI 5 (PAG-1978, F3): SØ 125° usett etter alle dører (felt_kilder.vegger_ikke_sett). 44/48 grønne med arket godkjent i kopi. Ikke foreslått: i ark 1-v5h (geometri5) tegnes vinduskarmene lyse, mens fotoet har mørke karmer (de mørkeste pikslene i gavlvinduet 132/118/85); hus.listverk mangler i arket (felt_kilder.listverk sier «mørke grågrønne»). Karmfargen må måles og føres i hus.listverk før godkjenning. Før: GEOMETRI 4 (PAG-1977): den grå 1. etasjen er nå hus.sokkel/tillegg.sokkel (h 2,7, v5h), og veggen er blek gul: modellbildet vegg 251/240/194 og sokkel 242/230/204 mot fotoets 254/249/190 og 247/236/205 (v5h mai 2024, sol). Kartet tegner sokkelen fra tillegget også uten godkjenning. Ikke godkjent: SØ-veggen 125° er usett."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v5, v5b, v5k, v5k2, v6k, v6k2, v6, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v5",
+   "fasade": "gavlen mot SV (Torvgata): hele gavlen, lys gul puss over grå pusset 1. etasje, hjørnekjeder i puss, 2 + 2 vinduer og ett i gavlfeltet, saltak i rød tegl, pipe ved mønet",
+   "pano": "k6oKczODq-V_Lkjf-3kSPw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (48° fra normalen, 13,4 m)"
+  },
+  {
+   "del": "v5b",
+   "fasade": "samme gavl i overskyet vær: okergul (152/121/79), samme vinduer",
+   "pano": "qRnaQinPxvJm2aDx2yE_bg",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (45° fra normalen, 11,3 m)"
+  },
+  {
+   "del": "v5k",
+   "fasade": "samme gavl, 4,9 m unna: bare nedre del, for nær",
+   "pano": "HKwqrxCaPCovhkDXeCe-HA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (34° fra normalen, 4,9 m)"
+  },
+  {
+   "del": "v5k2",
+   "fasade": "samme gavl rett forfra, 3,3 m: nedre og midtre vinduer, natursteinssokkel/grå puss nede",
+   "pano": "4X0uZ5D4WZledNOMVJSq4g",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (7° fra normalen, 3,3 m)"
+  },
+  {
+   "del": "v6k",
+   "fasade": "langsida mot NV (Rådhusgata) fra 5 m, 47°: u 0–14 er et rødt teglhus i 2 etasjer med butikk og grønn markise (eget hus i samme omriss), u 15–20 det gule huset",
+   "pano": "p-3a4yXTUfSIdtWsauPXpQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (47° fra normalen, 5,0 m)"
+  },
+  {
+   "del": "v6k2",
+   "fasade": "samme, apr. 2010: teglhuset med 5 vinduer oppe og butikk nede; det gule huset fra u 14,8 med 2 vinduer oppe nærmest teglhuset",
+   "pano": "PO7fuYHB7nYRoztmW0a4rw",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (30° fra normalen, 4,5 m)"
+  },
+  {
+   "del": "v6",
+   "fasade": "samme panorama som v6k (kopi for målingen)",
+   "pano": "p-3a4yXTUfSIdtWsauPXpQ",
+   "dato": "nov 2020",
+   "valgt_av": "(kopi for husark_maal: v6k) (47° fra normalen, 5,0 m)"
+  }
+ ],
+ "maalt_mot": "v5: venstre hjørne med hjørnekjeder (u 0,1 ved bakken og u 0,2 ved takfoten 6,4), mønet 9,3 over midten (u 3,3). Gavlen 9,4 m mellom hjørnene treffer modellens. v6k2: skjøten mellom teglhuset og det gule huset (u 14,75 ved takfoten 6,1).",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-162 (kilder/arkiv/bnr-193867936/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, RAADHUSGT. 16, 199 - Annen boligbygning (sekundærbolig reindrift), Hus i 2 etasjer, Vanlig saltak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1825-1849, 12.4 × 8.4 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 9.38 m, p90 10.11 m, sikkerhet høy (kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   248,
+   240,
+   205
+  ],
+  "vegg_merknad": "lys okergul puss: i sol mai 2024 254/245/180 (overstyrt), overskyet nov. 2020 152–159/121–128/79–85; satt mellom. 1. etasje på gavlen er grå/beige puss (245/230/197 i sol, 109/101/93 overskyet). Modellen hadde 184/98/78, som er teglhuset ved siden av. PAG-1977 runde 1: 236/214/150 (fotoet blek gul 253/246/185–254/251/191 i sol, v5h), før 214/180/112 som tegnes mettet oker. Runde 1 236/214/150 tegnet 240/213/132 mot fotoets 254/249/190; runde 2: 248/240/205",
+  "tak": [
+   120,
+   88,
+   72
+  ],
+  "tak_merknad": "GEOMETRI 6 (PAG-1980): før 171/114/58 («rød tegl i sol», v5), tegnet oransjebrunt i før|etter-arket. Skråfoto 2024 mot N (Blom 02.05.2024): eget tak rå 148/128/113 (nedre) og 136/127/113 (øvre), nabotaket på bnr-193867863 Torvgata 64 i samme bilde 144/129/115, altså samme takstein. Naboen er godkjent med 120/88/72 fra samme bilde (hvitbalansert, disen trukket fra), og den fargen er tatt her. Før: rød tegl i sol (v5)",
+  "takfot": 6.3,
+  "takfot_merknad": "gavlhjørnet 6,4 (v5), langsida ved teglhuset 6,1 (v6k2). Modellen hadde 7,2",
+  "mone": 10.8,
+  "mone_merknad": "v5, over midten av gavlen; DOM p90 10,1 i omrisset (med pipa og teglhuset)",
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      96.3,
+      17.42
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      104.87,
+      29.39
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 8.4
+  },
+  "sokkel": {
+   "h": 2.7,
+   "farge": [
+    238,
+    229,
+    212
+   ],
+   "kilde": "v5h mai 2024 (k6oKczODq-V_Lkjf-3kSPw): grå/beige puss i 1. etasje på gavlen og langsida, overkant 2,7 m over foten (pikselskala fra gavlvinduene: 1. etasje z 1,06–2,40, 2. etasje underkant 3,43 = 0,0206 m/px; fargeskillet ved y 312 i utsnittet); i sol 242–248/225–235/194–202, langsida 232/213/177; overskyet nov. 2020 109/101/93 | runde 1 206/194/170 tegnet 209/193/157 mot fotoets 247/236/205; runde 2: 238/229/212"
+  },
+  "listverk": [
+   137,
+   118,
+   82
+  ],
+  "listverk_merknad": "GEOMETRI 6 (PAG-1980): mørk olivenbrun karm, median av de mørkeste kvartilene i gavlvinduets venstre karm og losholt i v5h mai 2024 (k6oKczODq-V_Lkjf-3kSPw) i sol: 137/118/82 og 135/118/90; veggen ved siden av 254/248/192. Uten hus.listverk tegnet et godkjent ark hvite karmer (datalag: [242, 243, 240])."
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl",
+   "vender": "SV, mot Torvgata",
+   "venstre": [
+    92.27,
+    20.31
+   ],
+   "hoyre": [
+    100.76,
+    16.13
+   ],
+   "bilde": "v5",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.5,
+     "z": 3.45,
+     "b": 1.05,
+     "h": 2.1,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.44,
+     "z": 3.43,
+     "b": 1.1,
+     "h": 2.05,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.43,
+     "z": 1.06,
+     "b": 1.12,
+     "h": 1.33,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.37,
+     "z": 1.06,
+     "b": 1.13,
+     "h": 1.34,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.46,
+     "z": 7.11,
+     "b": 1.0,
+     "h": 1.2,
+     "merknad": "gavlfeltet",
+     "usikker": "høyden målt 1,43 med karm og takskygge"
+    }
+   ]
+  },
+  {
+   "navn": "langside det gule huset (u 14,8–29,5 av den gamle langsida)",
+   "vender": "NV, mot Rådhusgata",
+   "venstre": [
+    100.82,
+    32.26
+   ],
+   "hoyre": [
+    92.27,
+    20.31
+   ],
+   "bilde": "v6k2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.34,
+     "z": 2.74,
+     "b": 1.1,
+     "h": 2.0,
+     "usikker": "4 m fra kameraet og 50° skrått: bredden målt 1,43, satt som gavlvinduene"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.3,
+     "z": 2.78,
+     "b": 1.1,
+     "h": 2.0,
+     "usikker": "3 m fra kameraet: bredden målt 1,88, satt som gavlvinduene"
+    },
+    {
+     "form": "dor",
+     "type": "dor",
+     "u": 5.9,
+     "z": 0.0,
+     "b": 1.05,
+     "h": 2.2,
+     "merknad": "modellens element, ikke lest: u > 20 av langsida er bare sett svært skrått fra hjørnet (v5)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.9,
+     "z": 3.9,
+     "b": 0.85,
+     "h": 1.4,
+     "merknad": "modellens element, ikke lest: u > 20 av langsida er bare sett svært skrått fra hjørnet (v5)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.87,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "merknad": "modellens element, ikke lest: u > 20 av langsida er bare sett svært skrått fra hjørnet (v5)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 13.85,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "merknad": "modellens element, ikke lest: u > 20 av langsida er bare sett svært skrått fra hjørnet (v5)"
+    }
+   ],
+   "lengde": 14.69,
+   "delt": "PAG-1976 flytt_fasade.py: u 14.80–29.49 av «langside (teglhuset u 0–14,75 og det gule huset u 14,75–29,5)» i bnr-193867936, på omrisset til bnr-193867936; u regnet fra den nye venstre"
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v5 mai 2024 og v5b nov. 2020 (farge); SEFRAK -162: mur av tegl uten kledning (pusset)",
+  "listverk": "foto: v5h mai 2024 (GEOMETRI 6, PAG-1980), karmene i gavlvinduet målt i sol; før: «modellens mørke grågrønne karmer, stemmer med v6k2 apr. 2010» (ikke ført i hus.listverk)",
+  "tak": "skråfoto 2024-05-02 (Urbex, mot N): samme takstein som nabotaket på bnr-193867863 i samme bilde (GEOMETRI 6, PAG-1980); før: Street View v5 mai 2024 171/114/58",
+  "takfot": "Street View v5 og v6k2, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 10.8 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 6.7 m; arket hadde 9.3 m",
+  "takform": "halvvalm",
+  "vinduer_dorer": "gavlen: Street View v5 mai 2024 (kvartaltegningen Kvartal9 hadde 2/2/1, stemmer); langsida: v6k2 apr. 2010 for teglhuset og de to vinduene i det gule huset nærmest det; u > 20 modellens elementer, merket",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.35, 0.05]; under 0,20 = gavl). Motsier dokumentet (saltak: husarket: SEFRAK -162: vanlig saltak; v5 viser gavl mot Torvgata (stemmer))",
+  "vegger_ikke_sett": "GEOMETRI 6 (PAG-1980): SØ-veggen 125° (5,7 m) fortsatt ikke sett. Street View med voll-hinder (dorer7.py: DTM langs siktlinja + husets eget omriss): 46 panoramaer ≤ 60 m / ≤ 80°, per år {2010: 16, 2017: 7, 2018: 3, 2019: 6, 2020: 6, 2022: 1, 2024: 7}; 0 med fritt punkt (0 uten voll-hinder); sperret av bnr-193867863 41, bnr-193972489 13, bnr-193868622 5, pb-23 5. Ellers som GEOMETRI 5 (de dørene ble åpnet da, ikke på nytt nå): skråfoto 2024 alle fire retninger, ortofoto 2024, DOM − DTM, kvartaltegning, SEFRAK, Askeladden-API, Commons/RA. Digitaltmuseum ikke prøvd (Cloudflare, krever et menneske i nettleser på iMac). Ingen ny dør ga noe. | GEOMETRI 5 (PAG-1978): SØ-veggen 125° (5,7 m) fortsatt ikke sett etter alle dører: Street View 2010–2024 (46 panoramaer, rettet fri_n: 0 frie; sperret av bnr-193867863 Torvgata 64 28, bnr-193972489 13, bnr-193868622 5; nærmeste 12,8 m); gårdsrommet bak Torvgata 64 har ingen panorama; skråfoto 2024 mot W (veggen i slagskygge under nabotakene), mot N (for skrått, bak nabotaket), mot E og S (vender bort); ortofoto 2024 (taket); DOM: veggen stemmer (d −0,09); kvartaltegning Kvartal9; SEFRAK 0106-1105-162 (mur av tegl, 2 etg., 12,4 × 8,4); Askeladden 0; Commons/RA geosearch 80 m: 7 treff, åpnet 4 (panelt hus, Torvet, den røde tegl-gatefasaden «Papir og kortevareutsalg», gateliv 1963): ingen viser bakveggen; digitaltmuseum: Cloudflare-avkrysning, lukket for automatikk (ikke prøvd i nettleser). Omrisset er alt delt (pb-70 = teglhuset, kilder/husdeling.json) og står ikke i veien | DØRER 6 (PAG-1975): ikke sett: 125° (5,7 m) mot gården bak Torvgata 64 (bnr-193867863): fra Torvgata står Torvgata 64/65 foran i alle år (q0a/q0c mai 2024 og nov. 2020, e0a–e0c mai 2024/nov. 2020 på 19–28 m, 2010–2019 i dorer6.json: alle sperret av bnr-193867863), og i skråfoto 2024 mot W ligger veggen i skygge under nabotakene",
+  "fasader_deling": "PAG-1976 geometri3-verktoy/D/flytt_fasade.py: fasadene lagt på omrisset de ligger langs (bnr-193867936 / pb-70, husdeling.json)",
+  "takform_merknad": "PAG-1976 (løp D): halvvalm på SV-gavlen mot Torvgata, gavl mot teglhuset pb-70 i NØ. Kilder: Street View v5h mai 2024 (gavlen rett på), skråfoto 2024 mot N og E, tak_dom.json (gavl+halvvalm, ende_xy). SEFRAK -162 sier saltak (motsagt). gavl_til 8,4 m: v5h, gavlens øverste punkt (y 148) over bakken (y 420) mot takfoten 6,3 (y 216) ved gavlens midte, 32 px/m → 8,4 ± 0,4; DOM langs mønet (geometri3-verktoy/D/mone_prof.py) gir valmen ca. 1,7 m vannrett fra veggen opp til mønet 10,3–10,5, og 7,9 m 0,7 m innenfor veggen (1 m-rutene sletter kanten)"
+ },
+ "ukjent": [
+  "langsida mot Rådhusgata fra u 20 til hjørnet (ca. 10 m): bare sett svært skrått fra hjørnet i v5; ikke målt",
+  "1. etasje på langsida (butikkvindu ved u 18 er kuttet av bildekanten)",
+  "døra (modellen har 2 dører på v6 fra Street View aug. 2010)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset er delt (22.11, kilder/husdeling.json): pb-70 er det andre huset",
+   "hvorfor": "fasaden «langside» u 0–14,75 (teglhuset) og ikke_uttrykt om teglhuset hører til pb-70. Flytt det til kilder/husark/pb-70.json før godkjenning"
+  },
+  {
+   "hva": "veggfargen: fotoet er blek gul (v5h sol 253/249/192, langsida 245/223/170), modellen tegner oker 221/177/90",
+   "hvorfor": "ikke rettet i denne runden; arket er ikke godkjent, så kartet bruker registerfargen"
+  },
+  {
+   "hva": "omrisset er delt (kilder/husdeling.json), fasadene flyttet",
+   "hvorfor": "PAG-1976: langsida u 0–14,8 (teglhuset) er flyttet til pb-70-arket med flytt_fasade.py; det gule huset beholder u 14,8–29,5 som egen fasade"
+  },
+  {
+   "hva": "hjørnekjeder i puss",
+   "hvorfor": "kartet tegner ikke hjørnekjeder; den grå 1. etasjen er nå hus.sokkel/tillegg.sokkel (PAG-1977)"
+  }
+ ],
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.35,
+   0.05
+  ],
+  "mone": 10.8,
+  "takfot": 6.7,
+  "ende_xy": [
+   [
+    96.3,
+    17.42
+   ],
+   [
+    104.87,
+    29.39
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-27",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: PAG-1738 22.11 (HUS 10, PAG-1746): omrisset slår sammen to hus, det gule murhuset på hjørnet (Rådhusgt. 16) og det røde teglhuset ved",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 8.4 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Street View (hovedagenten 29.10) + ortofoto 2024: Raadhusgaten 16, det gule murhuset (PAG-1738 22.11: omrisset er",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 17"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193867936",
+   "p": [
+    [
+     108.85,
+     26.53
+    ],
+    [
+     100.84,
+     32.28
+    ],
+    [
+     92.27,
+     20.31
+    ],
+    [
+     100.76,
+     16.13
+    ],
+    [
+     101.39,
+     16.72
+    ],
+    [
+     99.52,
+     20.1
+    ],
+    [
+     105.6,
+     21.89
+    ]
+   ],
+   "h": 6.3,
+   "r": [
+    100.59,
+    23.41,
+    14.72,
+    9.92,
+    54.4
+   ],
+   "rf": 0.85,
+   "tk": [
+    [
+     100.59,
+     23.41,
+     14.72,
+     9.92,
+     54.4
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "residential",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.5,
+   "tak2": [
+    [
+     [
+      104.86,
+      29.4,
+      4.967
+     ],
+     [
+      96.78,
+      18.09,
+      4.967
+     ],
+     [
+      100.76,
+      16.13,
+      0.592
+     ],
+     [
+      101.39,
+      16.72,
+      0.422
+     ],
+     [
+      99.52,
+      20.1,
+      3.908
+     ],
+     [
+      105.6,
+      21.89,
+      0.0
+     ],
+     [
+      108.85,
+      26.53,
+      0.049
+     ]
+    ],
+    [
+     [
+      96.78,
+      18.09,
+      4.967
+     ],
+     [
+      104.86,
+      29.4,
+      4.967
+     ],
+     [
+      100.84,
+      32.28,
+      0.024
+     ],
+     [
+      92.27,
+      20.31,
+      0.001
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      108.85,
+      26.53,
+      0.049
+     ],
+     [
+      105.6,
+      21.89,
+      0.0
+     ]
+    ],
+    [
+     [
+      105.6,
+      21.89,
+      0.0
+     ],
+     [
+      99.52,
+      20.1,
+      3.908
+     ]
+    ],
+    [
+     [
+      99.52,
+      20.1,
+      3.908
+     ],
+     [
+      101.39,
+      16.72,
+      0.422
+     ]
+    ],
+    [
+     [
+      101.39,
+      16.72,
+      0.422
+     ],
+     [
+      100.76,
+      16.13,
+      0.592
+     ]
+    ],
+    [
+     [
+      100.76,
+      16.13,
+      0.592
+     ],
+     [
+      96.78,
+      18.09,
+      4.967
+     ]
+    ],
+    [
+     [
+      96.78,
+      18.09,
+      4.967
+     ],
+     [
+      92.27,
+      20.31,
+      0.001
+     ]
+    ],
+    [
+     [
+      92.27,
+      20.31,
+      0.001
+     ],
+     [
+      100.84,
+      32.28,
+      0.024
+     ]
+    ],
+    [
+     [
+      104.86,
+      29.4,
+      4.967
+     ],
+     [
+      108.85,
+      26.53,
+      0.049
+     ]
+    ],
+    [
+     [
+      100.84,
+      32.28,
+      0.024
+     ],
+     [
+      104.86,
+      29.4,
+      4.967
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867936,
+     "uuid": "c2b4dd48-642e-54a3-8d60-34c320bac0e9",
+     "type": 199,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17869635"
+     ],
+     "matrikkelenheter": [
+      "17391052"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.904,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "Kvartal9",
+     "rader": [
+      2,
+      2,
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "6": {
+     "tegning": "Kvartal9",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "Street View",
+     "rader": [
+      6,
+      3
+     ],
+     "dorer": 2,
+     "notat": [
+      "Street View aug. 2010"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59))",
+   "tak_aar": 2024,
+   "vegg_kilde": "merknad: Street View (hovedagenten 29.10) + ortofoto 2024",
+   "vegg_aar": 2024,
+   "farge_kilde": "vegg: merknad: Street View (hovedagenten 29.10) + ortofoto 2024; tak: ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal9 (IoU 0.59))",
+   "sokkel": {
+    "h": 1.2,
+    "farge": [
+     188,
+     184,
+     176
+    ],
+    "skygge": [
+     128,
+     126,
+     120
+    ],
+    "type": "puss"
+   },
+   "dor_farge": "#3a5a4a",
+   "karm_farge": "#2e5a54",
+   "register_ukjent": [
+    "vinduer (17 fylt inn av regel, ikke tegnet)"
+   ],
+   "takakse": 0.71
+  }
+ },
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "halvvalm",
+   "kilde": "Street View v5h mai 2024 + skråfoto 2024 mot N og E",
+   "dato": "2024-05"
+  }
+ },
+ "tillegg": {
+  "sokkel": {
+   "h": 2.7,
+   "farge": [
+    238,
+    229,
+    212
+   ],
+   "kilde": "v5h mai 2024 (k6oKczODq-V_Lkjf-3kSPw): grå/beige puss i 1. etasje på gavlen og langsida, overkant 2,7 m over foten (pikselskala fra gavlvinduene: 1. etasje z 1,06–2,40, 2. etasje underkant 3,43 = 0,0206 m/px; fargeskillet ved y 312 i utsnittet); i sol 242–248/225–235/194–202, langsida 232/213/177; overskyet nov. 2020 109/101/93 | runde 1 206/194/170 tegnet 209/193/157 mot fotoets 247/236/205; runde 2: 238/229/212"
+  }
+ }
+}

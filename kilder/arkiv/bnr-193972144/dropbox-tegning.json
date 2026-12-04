@@ -1,0 +1,58 @@
+{
+ "id": "bnr-193972144",
+ "blokk": "BD",
+ "tegning": "Kvartal8BITMAP",
+ "tegning_fil": "00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal8BITMAP.ai (raster Kvartal8BITMAP.tif), Vegar Bakken 2015",
+ "i_tegning": "ja",
+ "identitet": "Høyt toetasjes hus inne i gården i kvartal 8, rett bak forhuset 868266/868258. Omrisset faller på det tegnede huset, og den lave kassen (972152) står i SV foran det",
+ "sett_i_tegning": [
+  "SSV-vegg (gavl)",
+  "tak"
+ ],
+ "takform": {
+  "verdi": "sal (gavl mot SSV)",
+  "retning": "toppen av SSV-veggen er tegnet som gavl med topp midt på; mønet går NNØ–SSV",
+  "sikkerhet": "middels"
+ },
+ "etasjer": 2,
+ "vegger": [
+  {
+   "k": 3,
+   "a": [
+    96.1,
+    60.5
+   ],
+   "b": [
+    91.5,
+    63.4
+   ],
+   "side": "SSV",
+   "L": 11.0,
+   "elementer": [
+    {
+     "type": "vindu",
+     "u0": 0.45,
+     "u1": 0.6,
+     "etasje": 2,
+     "merknad": "ett vindu med buet overstykke/hette"
+    },
+    {
+     "type": "dor",
+     "u0": 0.35,
+     "u1": 0.5,
+     "etasje": 1,
+     "merknad": "dør med lite tak eller trapp foran"
+    }
+   ],
+   "merknad": "SSV-veggen er k2+k3 (a=[101.4,58.4] -> [96.1,60.5] -> b=[91.5,63.4], 11 m). u er andel fra venstre ende sett utenfra (VNV-enden [91.5,63.4]). Plasseringen er lest av tegningen, ikke målt"
+  }
+ ],
+ "kart2016_farge": null,
+ "avvik_mot_ark": "Arket har pult med høy side på SSV-veggen (skråfoto 2024/DOM). Tegningen viser gavl på SSV-veggen. Det er en motsigelse om formen, og tegningen vinner form etter regelen. Avgjøres av PAG-1738 eller Vegar.",
+ "usett_grunn": {
+  "ØNØ-vegg": "delvis dekket; Dropbox: 0 bilder viser dette huset (foto-indeksen kontrolleres av hovedløpet)",
+  "NNØ/VNV": "vender bort fra tegneren"
+ },
+ "utsnitt": "syn/f2-BD.jpg",
+ "merknad": ""
+}

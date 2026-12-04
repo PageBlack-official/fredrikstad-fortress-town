@@ -1,0 +1,135 @@
+{
+ "id": "bnr-193867456",
+ "navn": "Lysthuset",
+ "format": "husark",
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Studio, GODKJENN 10 (PAG-1898), bestilt av Fable (døgnvakta 26.11)",
+  "dato": "2026-11-26",
+  "gjelder": "GODKJENN 10 (PAG-1898): nytt ark for Lysthuset, som lå utenfor registeret og sto rødt i regel 44 med fire blanke vegger.",
+  "grunn": "GODKJENN 10 (PAG-1898): Lysthuset er lest i skråfoto 2024 (ingen Street View innen 36 m; 2010-panoramaene står 36–47 m unna bak trær). Kvadratisk paviljong med pyramidetak, lys oker puss. S-veggen har en lys dør (sett mot N), N-veggen ett tofløyet vindu med tre ruter per fløy (sett mot S). Ø- og V-veggen ligger i slagskygge og står som ikke sett. Mål ± 0,3 m (ca. 30 px/m i skråfotoet); takfoten er modellens. Fable kan sette ja: false hvis skråfoto ikke holder for et godkjent ark."
+ },
+ "lest_av": "Studio, PAG-1898, 26.11.2026",
+ "kilder": [
+  {
+   "kilde": "skråfoto 2024 (Urbex, fire retninger, zoom 19)",
+   "dato": "2024-05-02"
+  },
+  {
+   "kilde": "DOM − DTM (Kartverket NHM 1 m)",
+   "dato": "2015"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   204,
+   185,
+   153
+  ],
+  "vegg_merknad": "lys oker puss: S-veggen i sol i skråfoto mot N, rå median 194/176/146 (650–700 × 490–525), grusen ved siden av i samme sol 118/118/110 (nøytral), ført ca. ×1,05",
+  "tak": [
+   146,
+   136,
+   124
+  ],
+  "tak_merknad": "brungrå tekking: takflaten mot S i sol i skråfoto mot N 150/141/128 (700–740 × 440–465); i skygge mot S 72/77/79",
+  "listverk": [
+   236,
+   232,
+   222
+  ],
+  "listverk_merknad": "lyse hjørner og vindusrammer (skråfoto mot S, sett ikke målt)",
+  "takfot": 3.0,
+  "takfot_merknad": "modellens, ikke lest (DOM leser ikke takfoten på et 4 m-hus; skråfotoet gir bare forholdet vegg/tak)",
+  "mone": 4.9,
+  "mone_merknad": "DOM − DTM 4,7 i ruta over midtpunktet (-339,116) + 0,2 for 1 m-piksel over en spiss",
+  "takform": {
+   "form": "pyramide"
+  },
+  "takform_merknad": "skråfoto 2024 i alle fire retninger: fire takflater mot én spiss (omrisset 4,0 × 4,4 m)",
+  "piper": []
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "sor",
+   "vender": "S, mot grusgangen",
+   "venstre": [
+    -339.53,
+    113.06
+   ],
+   "hoyre": [
+    -335.88,
+    114.8
+   ],
+   "lengde": 4.0,
+   "bilde": "skråfoto 2024 kamera mot N",
+   "merknad": "hele veggen i sol, ca. 30 px/m vannrett, 25 px/m loddrett",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 3.15,
+     "z": 0.2,
+     "b": 0.9,
+     "h": 2.3,
+     "farge": [
+      200,
+      204,
+      190
+     ],
+     "merknad": "lys dør med glass øverst (rå 155/157/142 i sol, lysere enn veggen), mot østre hjørne: x 318–345 av veggen 240–360 i montasjen (u 2,6–3,75 fra V)",
+     "usikker": "± 0,3 m; terskelen ses ikke"
+    }
+   ]
+  },
+  {
+   "navn": "nord",
+   "vender": "N",
+   "venstre": [
+    -337.76,
+    118.73
+   ],
+   "hoyre": [
+    -341.4,
+    117.0
+   ],
+   "lengde": 4.0,
+   "bilde": "skråfoto 2024 kamera mot S",
+   "merknad": "veggen i skygge, hjørnene ses",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.65,
+     "z": 0.95,
+     "b": 0.9,
+     "h": 1.25,
+     "merknad": "tofløyet vindu med tre ruter per fløy i lys ramme; u 2,2–3,1 fra Ø-hjørnet, z 0,31–0,73 av veggen",
+     "usikker": "± 0,3 m"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (Urbex, 02.05.2024, fire retninger, zoom 19; rapport/godkj10/ark/bnr-193867456-1-skraa.jpg), S-veggen i sol",
+  "tak": "skråfoto 2024 (Urbex, 02.05.2024, fire retninger, zoom 19; rapport/godkj10/ark/bnr-193867456-1-skraa.jpg)",
+  "listverk": "skråfoto 2024 (Urbex, 02.05.2024, fire retninger, zoom 19; rapport/godkj10/ark/bnr-193867456-1-skraa.jpg) (sett, ikke målt)",
+  "takfot": "modellens, ikke lest",
+  "mone": "DOM − DTM",
+  "takform": "pyramide",
+  "vinduer_dorer": "skråfoto 2024 mot N (S-veggen) og mot S (N-veggen), ± 0,3 m",
+  "vegger_ikke_sett": "GODKJENN 10 (PAG-1898): ikke sett: Ø-veggen 64° (4,4 m) og V-veggen 245° (4,4 m) ligger i slagskygge under trærne i skråfoto mot W og E (også med autokontrast); ingen Street View nærmere enn 36 m"
+ },
+ "ikke_uttrykt": [
+  {
+   "hva": "Ø-veggen kan ha en dør eller åpning nær SØ-hjørnet",
+   "hvorfor": "skråfoto mot W viser en mørk flekk i slagskygge; kan ikke leses"
+  },
+  {
+   "hva": "takfoten",
+   "hvorfor": "modellens 3,0; ikke målt"
+  }
+ ]
+}

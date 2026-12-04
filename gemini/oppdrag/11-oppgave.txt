@@ -1,0 +1,23 @@
+Du la nettopp to regler inn i verktoy/bygg_maalt.py (vedlagt slik den er nå): DØR BEHOLDES og VINDU-NORM. Begge virker, men begge må justeres etter at vi så resultatet. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), datalag.py, og maal.py (se funksjonen godkjente(): den viser hvordan godkjente husark hentes med datalag.husark_ark() og hvordan elementene i et husark ser ut: fasader -> elementer med form, u, z, b, h).
+
+Endring 1, DØR BEHOLDES (regel 1a):
+Regelen med 1,5 m ga dobbeltdører: den målte døra og kartets gamle dør ble begge stående når de lå mer enn 1,5 m fra hverandre. Ny regel:
+- Har veggen minst én målt dør, tas alle kartets gamle dører på veggen bort (den målte gjelder).
+- Har veggen ingen målt dør, settes kartets gamle dører på veggen tilbake, uendret.
+- Samme for porter, hver for seg: minst én målt port -> kartets gamle porter bort. Ingen målt port -> kartets gamle porter tilbake.
+Resten av regel 1 (b, c, d, e) står som den er.
+
+Endring 2, VINDU-NORM (regel 2a):
+Normen fra kvartaltegning ble b=0,85 h=1,40, og det ga for små vinduer. Måling mot godkjente husark (107 vinduspar) viser at vanlige vinduer er 1,20 brede og 1,61 høye i median. Ny kilde for normen:
+- Hent godkjente husark slik maal.py gjør i godkjente() (datalag.husark_ark(), samme filter for godkjent som der). Ta alle elementer med form 'vindu' som har tall i b og h, og der type mangler eller er 'vanlig'. Normen er medianen av b og medianen av h.
+- Finner du færre enn 30 slike vinduer, er normen b=1,20 og h=1,60.
+- Reglene i 2b (mer enn 20 % over normbredden -> normbredden, høyde som avviker mer enn 25 % -> normhøyden, midtpunktet bevares), 2c og 2d står som de er. I oppsummeringslinja byttes «fra kvartaltegning» med «fra husark».
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

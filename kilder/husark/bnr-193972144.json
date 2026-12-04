@@ -1,0 +1,569 @@
+{
+ "id": "bnr-193972144",
+ "navn": "Uthus III i bakgården til Voldportgaten 71 (kvartal 8), toetasjes murhus i rå tegl med pulttak",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio etter Fables bestilling (PAG-1903, GODKJENN 11)",
+  "dato": "2026-11-26",
+  "gjelder": "PAG-1781 (HUS 22): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": true,
+  "grunn": "GODKJENN 11 (PAG-1903): regel 52 var rød fordi behold_ulest holdt to utfylling-v39-vinduer på den usette S-veggen 212° (0,85 m fra den leste V-gavlen). Arket leser ikke den veggen, så de er tatt ut (behold_ulest false) og står i ikke_uttrykt. Foten: DTM er flat langs N-veggen (1,4–1,6), og DOM − DTM innenfor veggen er 6,3 som takfoten, så høydene står på DTM-bakken (± 0,3). Med arket godkjent i kopi: 44, 48 og 52 OK. | GODKJENN 10 (PAG-1898): veggfargen er rettet til mørk tegl 96/85/82 fra skråfoto mot S (modellbildet 93/95/90 mot fotoets 79/80/83 på samme flate, ark 1-skraa). Forslaget er fortsatt false: med arket godkjent i kopi blir regel 52 FEIL («tegner 2 elementer utfylling-v39») på de uleste veggene, høydene er regnet fra radavstanden (± 0,3), og foten av 1. etasje og døra er skjult. | MÅL USETT 1 (PAG-1897): N-veggen (4 + 2 vinduer og dør) og den blanke V-gavlen er lest i skråfoto 2024 (ca. 42 px/m). Høydene er regnet fra radavstanden, ikke målt mot en kjent høyde i bildet, og første etasje under aksen 1 og foten av døra er skjult. Ingen Street View. | USETT 1 (PAG-1896): brukbart bilde funnet (skråfoto 2024 mot S (Urbex), 05.2024, ca. 45° ovenfra, ca. 40 px/m). Fasaden er ikke målt i arket ennå, så forslaget er false til en husark-runde har lest den. | "
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3l, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3l",
+   "fasade": "prøvd: Voldportgaten aug. 2010, 2°, 46 m: bildet viser porten «Nº 62» og det hvite panelhuset ved siden av; huset står bak dem og ses ikke",
+   "pano": "6xgo4425pY0ogaWj8g-Q9Q",
+   "dato": "aug. 2010",
+   "valgt_av": "løs sikt: delvis fri sikt (los.py, ett eller flere av fem punkter langs veggen) (2° fra normalen, 46,3 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyder fra DOM − DTM i 1 m-ruter over omrisset (B_domkart.py): taket stiger jevnt fra 6,2–6,5 ved N-veggen (v0) til 7,7–8,2 ved SV- og S-veggen (v2/v3), ca. 0,3 m per m.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-125 UTHUS III, VOLDPORTGT. 71",
+  "kvartaltegning Kvartal8BITMAP",
+  {
+   "kilde": "SEFRAK 0106-1105-125 (kilder/arkiv/bnr-193972144/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS III, VOLDPORTGT. 71, 181 - Garasje, uthus, anneks til bolig, Hus i 2 etasjer, Pulttak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1875-1899, 6.6 × 4.4 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 7.1 m, p90 7.81 m, sikkerhet middels (22 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal8BITMAP (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal8BITMAP.ai (raster Kvartal8BITMAP.tif), Vegar Bakken 2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet i tegningen (middels). identitet: Høyt toetasjes hus inne i gården i kvartal 8, rett bak forhuset 868266/868258. Omrisset faller på det tegnede huset, og den lave kassen (972152) står i SV foran det. takform: sal (gavl mot SSV) (toppen av SSV-veggen er tegnet som gavl med topp midt på; mønet går NNØ–SSV). 2 etasjer. SSV-veggen (kant 3): vindu u 0.45–0.6 2. etg (ett vindu med buet overstykke/hette); dor u 0.35–0.5 1. etg (dør med lite tak eller trapp foran)",
+   "utsnitt": "hus27-verktoy/syn/f2-BD.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   96,
+   85,
+   82
+  ],
+  "vegg_merknad": "GODKJENN 10 (PAG-1898): mørk, upusset tegl (SEFRAK -125: teglmur uten kledning). Skråfoto 2024 mot S (N-veggen med vinduene, i skygge): muren rå 76–90/80–88/82–90 (fire felt mellom og under vinduene), de hvite vindusrammene i samme skygge 137/131/124 (lyseste 3 %), disen målt i de mørkeste 1 % av bildet 47/57/64. Med disen trukket fra og rammene satt til 235: muren 96/85/82. Den lyse fargen 185/170/153 fra PAG-1897 er tatt bort: Fable 26.11 (PAG-1898) leste fotoet som mørk tegl, og den sto på en flate i sol i skråfoto mot N som ikke er N-veggen. Før: [185, 170, 153]",
+  "tak": [
+   107,
+   109,
+   105
+  ],
+  "tak_merknad": "grå tekking med grå beslag langs vindskiene: skråfoto 2024 mot N 107–110/109–112/105–108, mot S 105/106/99. Ortofoto 2024 mørk grå",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "listverk_merknad": "hvite vinduskarmer sett i skråfoto mot S (N-veggen); verdien er standard hvit, ikke målt",
+  "takfot": 6.3,
+  "takfot_merknad": "lav side (N, mot gården): DOM − DTM 6,2–6,5 i rutene langs veggen; tak_dom.json p20 i kantbåndet 6,4",
+  "mone": 8.1,
+  "mone_merknad": "høy side (SV/S, mot hagen og naboen): DOM − DTM 7,7–8,2 langs veggen; tak_dom.json p90 7,8",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     101.36,
+     58.42
+    ],
+    "b": [
+     91.54,
+     63.37
+    ]
+   }
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "nord",
+   "vender": "NNØ, mot gården",
+   "venstre": [
+    100.18,
+    64.48
+   ],
+   "hoyre": [
+    93.62,
+    67.25
+   ],
+   "lengde": 7.12,
+   "lest_u": [
+    0,
+    7.12
+   ],
+   "bilde": "skråfoto 2024 mot S (Urbex, 05.2024)",
+   "merknad": "MÅL USETT 1 (PAG-1897): skråfoto 2024 mot S (Urbex, 05.2024): N-veggen sett rett forfra, 301 px for 7,12 m (42 px/m vannrett). u fra Ø-hjørnet (venstre i bildet), vindusaksene korrigert for loddlinjenes helling (nedre rad ligger ca. 17 px til venstre for aksen over). Høyder: loddrett skala 29 px/m fra radavstanden (overkant 2. etg → overkant 1. etg 87 px = 3,0 m; 0,69 av vannrett, som en 45°-skråvinkel), takfotlinja i bildet satt til 5,9 (DOM-takfot 6,3 minus ca. 0,4 skjult av takutstikket). ± 0,3 m i høyden",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 0.9,
+     "z": 4.05,
+     "b": 1.0,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 2. etasje, hvit karm, to fløyer (skråfoto S) ; i skygge, bredden 0,8–1,0"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.63,
+     "z": 4.05,
+     "b": 1.1,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 2. etasje, hvit karm, to fløyer (skråfoto S)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.42,
+     "z": 4.05,
+     "b": 1.1,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 2. etasje, hvit karm, to fløyer (skråfoto S)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.22,
+     "z": 4.05,
+     "b": 1.1,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 2. etasje, hvit karm, to fløyer (skråfoto S)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.63,
+     "z": 1.15,
+     "b": 1.1,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 1. etasje under aksen 2 (skråfoto S)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.42,
+     "z": 1.15,
+     "b": 1.1,
+     "h": 1.6,
+     "merknad": "MÅL USETT 1 (PAG-1897): 1. etasje under aksen 3 (skråfoto S)"
+    },
+    {
+     "form": "dor",
+     "u": 6.22,
+     "z": 0.0,
+     "b": 1.2,
+     "h": 2.5,
+     "merknad": "MÅL USETT 1 (PAG-1897): dør nede til høyre under aksen 4: overkanten 2,5 målt, bunnen skjult (grå kasse foran); satt til bakken"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_v",
+   "vender": "VNV",
+   "venstre": [
+    93.62,
+    67.25
+   ],
+   "hoyre": [
+    91.54,
+    63.37
+   ],
+   "lengde": 4.4,
+   "lest_u": [
+    0,
+    4.4
+   ],
+   "bilde": "skråfoto 2024 mot E (Urbex, 05.2024)",
+   "merknad": "MÅL USETT 1 (PAG-1897): blank teglgavl i skygge, ingen åpninger i den øvre ca. 2/3 som ses; den nedre delen er skjult av taket foran",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 mot S (N-veggen, hvitbalansert mot vindusrammene og disen trukket fra) + SEFRAK -125 (GODKJENN 10, PAG-1898)",
+  "tak": "skråfoto 2024",
+  "listverk": "skråfoto 2024 (sett, ikke målt)",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "pult",
+  "vinduer_dorer_tegning": "Vegars kvartaltegning Kvartal8BITMAP (2015), lest ikke målt",
+  "vinduer_dorer": "MÅL USETT 1 (PAG-1897): N-veggen og V-gavlen fra skråfoto 2024 mot S og E (lest, høydene ± 0,3)",
+  "vegger_ikke_sett": "MÅL USETT 1 (PAG-1897): ikke sett: Ø-veggen 79° (6,2 m) i slagskygge i skråfoto mot W; S-veggene 202° (5,6 m) og 212° (5,4 m) ses bare skrått bak gatehusets tak i skråfoto mot E og N (en hvit loddrett detalj, ikke lest)",
+  "fot": "GODKJENN 11 (PAG-1903): DTM langs N-veggen 1,4–1,6 (0,5–4 m ut, tre punkter), flat gårdsplass; DOM − DTM 1 m innenfor N-veggen 6,3–6,4 = takfoten. Den skjulte foten ligger altså på DTM-bakken, og høydene i N-veggen er regnet ned fra DOM-takfoten med loddrett skala fra skråvinkelen (± 0,3)"
+ },
+ "ukjent": [
+  "alle fasadeelementer: ingen fasade kan måles fra noe panorama (huset står inne i kvartalet)",
+  "listverkets kulør (hvit sett, ikke målt)",
+  "ØNØ-vegg: delvis dekket; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "NNØ/VNV: vender bort fra tegneren; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning Kvartal8BITMAP: viser SSV-vegg (gavl), tak"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "N-veggen mot gården: to etasjer med tre hvite vinduer i hver (krysspost/sprosser) og en dør nede til høyre (skråfoto mot S)",
+   "hvorfor": "bare sett ovenfra, ikke målt"
+  },
+  {
+   "hva": "pipe på taket nær Ø-enden (skråfoto mot S)",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "SEFRAK -125 oppgir 6,6 × 4,4 m; omrisset er ca. 7 × 6 m med en knekk i S-veggen (v2/v3)",
+   "hvorfor": "bnr og matrikkelpunkt følger omrisset; skråfotoet viser ett hus i omrisset, ikke noe nabohus"
+  },
+  {
+   "hva": "tegningen (Kvartal8BITMAP) viser gavl på SSV-veggen (sal, møne NNØ–SSV); arket har pult høy mot SSV (skråfoto 2024, DOM)",
+   "hvorfor": "Avgjort i PAG-1787 (CEO-regel): arkets form står fordi kilden er skråfoto 2024 (mot S) og DOM − DTM (jevnt fall 6,2 → 8,1), samme som SEFRAK -125. Tegningen står i felt.takform_tegning som avvikende kilde."
+  },
+  {
+   "hva": "1. etasje under aksen 1 (u ca. 0,9) på N-veggen",
+   "hvorfor": "MÅL USETT 1 (PAG-1897): skjult av taket på bygget foran i skråfoto S; ikke tegnet"
+  },
+  {
+   "hva": "nedre tredjedel av V-gavlen",
+   "hvorfor": "MÅL USETT 1 (PAG-1897): skjult av taket foran i skråfoto E; gavlen er ført blank etter den delen som ses"
+  },
+  {
+   "hva": "to vinduer på S-veggen 212° (u ca. 0,85 fra V-hjørnet, z 1,6 og 4,6)",
+   "hvorfor": "GODKJENN 11 (PAG-1903): de var utfylling-v39 i modellen, ikke lest. S-veggen 212° er ikke sett (vegger_ikke_sett), og behold_ulest holdt dem fordi de står 0,85 m fra V-gavlen (grensen er 0,6). Det var de to elementene regel 52 meldte. behold_ulest er satt til false; ingen andre modellelementer sto på de uleste veggene"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "skråfoto 2024 ser mot S (takflaten stiger fra N-veggen bort fra kameraet, vindski med beslag på V-siden) og DOM − DTM (6,2 → 8,1 jevnt fra N mot S); SEFRAK -125 sier også pulttak",
+   "dato": "2026-11-22"
+  },
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "sal (gavl mot SSV)",
+   "kilde": "Vegars kvartaltegning Kvartal8BITMAP, 2015 (Dropbox)",
+   "dato": "2015",
+   "sikkerhet": "middels",
+   "merknad": "toppen av SSV-veggen er tegnet som gavl med topp midt på; mønet går NNØ–SSV",
+   "avgjort": "PAG-1787 (CEO-regel): arkets form står, fordi kilden er skråfoto 2024 (mot S) og DOM − DTM (jevnt fall 6,2 → 8,1), samme som SEFRAK -125. Tegningen (2015, skjematisk) står her som avvikende kilde."
+  },
+  "vinduer_dorer_tegning": {
+   "klasse": "tegning",
+   "kilde": "Vegars kvartaltegning Kvartal8BITMAP, 2015 (Dropbox)",
+   "dato": "2015",
+   "verdi": [
+    "SSV-veggen: vindu u 0.45–0.6 2. etg (ett vindu med buet overstykke/hette); dor u 0.35–0.5 1. etg (dør med lite tak eller trapp foran)"
+   ],
+   "merknad": "andel u av veggen fra venstre ende sett utenfra; lest av tegningen, ikke målt. Ikke lagt inn som fasade"
+  }
+ },
+ "usett": true,
+ "takform_merknad": "Pult med høy side mot SV/S (veggene v2 og v3 mot hagen og naboen) og lav side mot N (gården). SEFRAK -125, DOM og skråfoto er enige. Modellen tegnet saltak.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193972144/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (79%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 5.4,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 8.7 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.45): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 8"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972144",
+   "p": [
+    [
+     93.62,
+     67.25
+    ],
+    [
+     100.18,
+     64.48
+    ],
+    [
+     101.36,
+     58.42
+    ],
+    [
+     96.13,
+     60.54
+    ],
+    [
+     91.54,
+     63.37
+    ]
+   ],
+   "h": 5.9,
+   "r": [
+    97.29,
+    62.88,
+    10.97,
+    5.21,
+    -22.9
+   ],
+   "rf": 0.79,
+   "tk": [
+    [
+     97.29,
+     62.88,
+     10.97,
+     5.21,
+     -22.9
+    ]
+   ],
+   "tak": [
+    152,
+    154,
+    157
+   ],
+   "vegg": [
+    244,
+    148,
+    80
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 15.0,
+   "tak2": [
+    [
+     [
+      100.78,
+      61.4,
+      2.603
+     ],
+     [
+      92.39,
+      64.95,
+      2.603
+     ],
+     [
+      91.54,
+      63.37,
+      0.818
+     ],
+     [
+      96.13,
+      60.54,
+      0.0
+     ],
+     [
+      101.36,
+      58.42,
+      0.085
+     ]
+    ],
+    [
+     [
+      92.39,
+      64.95,
+      2.603
+     ],
+     [
+      100.78,
+      61.4,
+      2.603
+     ],
+     [
+      100.18,
+      64.48,
+      0.0
+     ],
+     [
+      93.62,
+      67.25,
+      0.005
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      100.78,
+      61.4,
+      2.603
+     ],
+     [
+      101.36,
+      58.42,
+      0.085
+     ]
+    ],
+    [
+     [
+      100.18,
+      64.48,
+      0.0
+     ],
+     [
+      100.78,
+      61.4,
+      2.603
+     ]
+    ],
+    [
+     [
+      101.36,
+      58.42,
+      0.085
+     ],
+     [
+      96.13,
+      60.54,
+      0.0
+     ]
+    ],
+    [
+     [
+      96.13,
+      60.54,
+      0.0
+     ],
+     [
+      91.54,
+      63.37,
+      0.818
+     ]
+    ],
+    [
+     [
+      91.54,
+      63.37,
+      0.818
+     ],
+     [
+      92.39,
+      64.95,
+      2.603
+     ]
+    ],
+    [
+     [
+      92.39,
+      64.95,
+      2.603
+     ],
+     [
+      93.62,
+      67.25,
+      0.005
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     96.07,
+     63.12,
+     7.1,
+     -25.3
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972144,
+     "uuid": "58a87941-afee-502b-863d-dab76332fb3d",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391116"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (mørk grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.45): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk grå) = kvartaltegningen Kvartal8BITMAP (IoU 0.45): tegningens farge",
+   "register_ukjent": [
+    "vinduer (8 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "usett1": {
+  "dor": "skråfoto 2024 mot S (Urbex); 05.2024; ca. 45° ovenfra, ca. 40 px/m",
+  "funn": "teglvegg med to vindusrader ses hel; mot E den blanke teglgavlen. Street View: én fri siktlinje (aug. 2010, 46 m, bare porten)",
+  "merknad": "USETT 1 (PAG-1896): bilde funnet, fasaden er ikke målt ennå"
+ }
+}

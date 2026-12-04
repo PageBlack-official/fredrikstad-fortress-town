@@ -1,0 +1,650 @@
+{
+ "id": "bnr-6246753",
+ "navn": "lav L-formet tilbygning med pulttak langs gårdsrommet bak Kasernegata 52 (Bethania), inntil bnr-193867804 og bnr-193972462",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1k",
+   "fasade": "N-siden mot gårdsrommet, mai 2024 (kalkylens valg), 64°, 46 m, fra parkeringsplassen ved Raadhusgata 15: bare tegltaket ses over plankegjerdet, bak og under en rødbrun murvegg (nabohuset). Veggen er skjult av gjerdet, ikke målt",
+   "pano": "Cdr8HK6QzCto0YD-D15rdw",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (64° fra normalen, 46,4 m)"
+  },
+  {
+   "del": "w1",
+   "fasade": "mot N- og V-veggen fra parkeringsplassen bak Raadhusgaten 13, apr. 2010 (løv av), 50 m: grågrønt panelbygg i gavl og plankegjerde foran gården, lave teglroder bak til venstre. Veggene til dette huset ses ikke; om teglrodene er dette taket, kan ikke avgjøres. Ikke lest",
+   "pano": "PhruSurA7NGdnDQiR2P7Qw",
+   "dato": "apr. 2010",
+   "valgt_av": "sikt.py (PAG-1788): eneste vinterpanorama med sikt mot v1/v4, 74°/1° fra normalen"
+  },
+  {
+   "del": "w2",
+   "fasade": "samme fra porten i Raadhusgaten 15, nov. 2020 (løv av), 51 m: biler, det grågrønne panelbygget og det rosa huset; gården bak Bethania ses ikke. Ikke lest",
+   "pano": "yYq8Dp0q9okCbRoDoN8iiQ",
+   "dato": "nov. 2020",
+   "valgt_av": "sikt.py (PAG-1788): vinterpanorama med sikt mot v0, 0° fra normalen"
+  }
+ ],
+ "maalt_mot": "ingen fasade målt. Takform og høyder fra skråfoto 02.05.2024 og DOM − DTM (tak_dom.json, fløyen 14,8 × 3,5 m: tverrprofilet faller jevnt 4,3 → 3,1 fra nabomuren mot gårdsrommet).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-099 HOVEDBYGNING, KASERNEGT. 52 (BETHANIA)",
+  "kvartaltegning Kvartal12",
+  {
+   "kilde": "SEFRAK 0106-1105-099 (kilder/arkiv/bnr-6246753/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, KASERNEGT. 52 (BETHANIA), 672 - Bedehus, menighetshus, Hus i 1 etasje, Vanlig saltak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1850-1874, 22.0 × 11.5 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.59 m, p90 3.78 m, sikkerhet middels (20 piksler)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: hele indeksen (147 foto fra Gamlebyen 2010–2015, ingen med GPS), og disse åpnet fordi gate eller sted kunne passe: Kvartal12-gatene: ingen foto i indeksen er stedfestet dit. Flyfoto fra kommunen 14.06.2012 er ikke kalibrert og ikke koblet til hus",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal12 (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal12.tif (EXIF 2015-06-24))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet. identitet: lokal affin fra 7 tegningsvegger (f4_ut.py): den lave, smale lenga bak gatehuset mot Kasernegata, inntil 972462 og 867804; naboskapet stemmer. sett: taket (smal lav flate bak gatehusets tak). takform: lavt tak, forenlig med pult (bare en smal takflate ses bak gatehusets tak; formen kan ikke avgjøres).",
+   "utsnitt": "hus27-verktoy/syn/B-f4-bnr-6246753.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   248,
+   224,
+   204
+  ],
+  "vegg_merknad": "modellens, ikke lest. Veggen mot gårdsrommet står i skygge under takskjegget i alle skråfotoene (75/73/77 og 54/65/73), og fargen kan ikke leses",
+  "listverk": [
+   110,
+   74,
+   58
+  ],
+  "listverk_merknad": "modellens karmfarge (#6e4a3a), ikke lest",
+  "tak": [
+   176,
+   128,
+   106
+  ],
+  "tak_merknad": "rød teglstein, skråfoto mot S 02.05.2024 (158/134/115 i dis); Street View v1k mai 2024 104/85/87 i motlys over gjerdet",
+  "takfot": 3.2,
+  "takfot_merknad": "lav side mot gårdsrommet, DOM (tak_dom: takfot 3,3 p20, tverrprofilet 3,1 ved kanten)",
+  "mone": 4.3,
+  "mone_merknad": "høy side mot nabomuren, DOM tverrprofil 4,3 (tak_dom mone 4,4 over hele omrisset)",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     104.75,
+     -50.16
+    ],
+    "b": [
+     89.05,
+     -44.42
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "modellens, ikke lest",
+  "listverk": "modellens, ikke lest",
+  "tak": "skråfoto 2024",
+  "takfot": "DOM (tak_dom.json)",
+  "mone": "DOM (tak_dom.json, tverrprofil)",
+  "takform": "pult",
+  "takform_merknad": "skråfoto 2024 og DOM-profilet. SEFRAK sier saltak, men posten gjelder trolig hovedbygningen (se ikke_uttrykt); modellen sa vinkel sal+sal",
+  "vinduer_dorer": "usett: veggen mot gården står i skygge i skråfotoet og bak plankegjerdet i Street View"
+ },
+ "ukjent": [
+  "veggen mot gårdsrommet (N og V, ca. 12 + 13 m): usett. Ingen panorama i gården; fra Raadhusgata 15 skjuler plankegjerdet den, og i skråfotoet står den i skygge",
+  "veggfarge og åpninger: usett",
+  "S- og Ø-siden: står inntil bnr-193867804 og bnr-193972462, ikke fasader",
+  "veggene mot gårdsrommet (N og V): Dropbox: vender bort fra tegneren (tegningen ser kvartalet fra SSØ); skjult bak gatehuset (PAG-1788)",
+  "veggfarge og åpninger: Dropbox: ikke i tegningen (PAG-1788)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser dette huset; Vegars kvartaltegning: Kvartal12, tegnet: taket (smal lav flate bak gatehusets tak)",
+  "vinterpanorama prøvd (PAG-1788): apr. 2010 (PhruSurA7NGdnDQiR2P7Qw) og nov. 2020 (yYq8Dp0q9okCbRoDoN8iiQ), 50 m fra parkeringsplassen bak Raadhusgaten 13/15: veggene ses ikke (panelbygg og gjerde foran)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "identitet: SEFRAK 0106-1105-099 (Bethania hovedbygning, 22,0 × 11,5 m, 1 etasje, saltak, pusset tegl) og matrikkelpunktet ligger på denne stripa, men omrisset er en 3,5 m bred L-formet tilbygning på 80 m² med pulttak (skråfoto og DOM)",
+   "hvorfor": "hovedbygningen er trolig bnr-193867804 eller bnr-193972462 (begge sefrak, samme matrikkelenhet 17391092 for 972462); bnr-koblingen må avgjøres før godkjenning, SEFRAK-målene er ikke brukt"
+  },
+  {
+   "hva": "L-formen: pulttaket går rundt hjørnet (to fløyer)",
+   "hvorfor": "arket gir ett pulttak over én kropp med høy side mot muren i S; fløya langs bnr-193972462 får ikke eget fall"
+  },
+  {
+   "hva": "liten oppbygg med tre vinduer i hjørnet (skråfoto mot S)",
+   "hvorfor": "ikke målt"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "skråfoto 02.05.2024 mot S og Ø: én takflate i rød tegl som faller fra muren til bnr-193867804 og bnr-193972462 ned mot gårdsrommet, rundt to sider av gården (L-form), med en liten oppbygg med tre vinduer i hjørnet. DOM-profilet faller jevnt 4,3 → 3,1",
+   "dato": "02.05.2024"
+  },
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "lavt tak, forenlig med pult",
+   "kilde": "Vegars kvartaltegning Kvartal12, 2015 (Dropbox)",
+   "dato": "2015",
+   "sikkerhet": null,
+   "merknad": "bare en smal takflate ses bak gatehusets tak; formen kan ikke avgjøres"
+  }
+ },
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-6246753/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (25%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 12.0,
+   "beste": {
+    "pano": "Cdr8HK6QzCto0YD-D15rdw",
+    "dato": "05.2024",
+    "vinkel": 64,
+    "avstand": 46.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NV",
+   "lengde": 13.3,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 5.5 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (rød tegl); tegningen har grå (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 11"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-6246753",
+   "p": [
+    [
+     89.05,
+     -44.42
+    ],
+    [
+     92.44,
+     -41.93
+    ],
+    [
+     103.64,
+     -46.19
+    ],
+    [
+     103.6,
+     -47.54
+    ],
+    [
+     105.6,
+     -46.25
+    ],
+    [
+     111.84,
+     -34.5
+    ],
+    [
+     113.18,
+     -35.15
+    ],
+    [
+     106.12,
+     -49.59
+    ],
+    [
+     104.75,
+     -50.16
+    ]
+   ],
+   "h": 2.7,
+   "r": [
+    102.88,
+    -44.4,
+    25.85,
+    12.09,
+    21.0
+   ],
+   "rf": 0.25,
+   "tk": [
+    [
+     102.88,
+     -44.4,
+     25.85,
+     12.09,
+     21.0
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    248,
+    224,
+    204
+   ],
+   "navn": null,
+   "type": "religious",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 9.4,
+   "tak2": [
+    [
+     [
+      103.17,
+      -48.47,
+      2.266
+     ],
+     [
+      91.13,
+      -42.89,
+      2.266
+     ],
+     [
+      89.05,
+      -44.42,
+      0.0
+     ],
+     [
+      102.73,
+      -49.42,
+      1.217
+     ]
+    ],
+    [
+     [
+      103.17,
+      -48.47,
+      2.266
+     ],
+     [
+      103.61,
+      -47.54,
+      1.235
+     ],
+     [
+      103.6,
+      -47.54,
+      1.242
+     ],
+     [
+      103.64,
+      -46.19,
+      0.0
+     ],
+     [
+      92.44,
+      -41.93,
+      0.846
+     ],
+     [
+      91.13,
+      -42.89,
+      2.266
+     ]
+    ],
+    [
+     [
+      109.68,
+      -38.57,
+      1.738
+     ],
+     [
+      104.37,
+      -50.02,
+      1.738
+     ],
+     [
+      104.75,
+      -50.16,
+      1.334
+     ],
+     [
+      106.12,
+      -49.59,
+      0.331
+     ],
+     [
+      113.18,
+      -35.15,
+      0.0
+     ],
+     [
+      111.84,
+      -34.5,
+      1.489
+     ]
+    ],
+    [
+     [
+      103.61,
+      -47.54,
+      0.0
+     ],
+     [
+      102.73,
+      -49.42,
+      0.0
+     ],
+     [
+      104.37,
+      -50.02,
+      1.738
+     ],
+     [
+      109.68,
+      -38.57,
+      1.738
+     ],
+     [
+      105.6,
+      -46.25,
+      1.268
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      89.05,
+      -44.42,
+      0.0
+     ],
+     [
+      91.13,
+      -42.89,
+      2.266
+     ]
+    ],
+    [
+     [
+      91.13,
+      -42.89,
+      2.266
+     ],
+     [
+      92.44,
+      -41.93,
+      0.846
+     ]
+    ],
+    [
+     [
+      92.44,
+      -41.93,
+      0.846
+     ],
+     [
+      103.64,
+      -46.19,
+      0.0
+     ]
+    ],
+    [
+     [
+      103.64,
+      -46.19,
+      0.0
+     ],
+     [
+      103.6,
+      -47.54,
+      1.242
+     ]
+    ],
+    [
+     [
+      103.61,
+      -47.54,
+      0.0
+     ],
+     [
+      105.6,
+      -46.25,
+      1.268
+     ]
+    ],
+    [
+     [
+      109.68,
+      -38.57,
+      1.738
+     ],
+     [
+      111.84,
+      -34.5,
+      1.489
+     ]
+    ],
+    [
+     [
+      105.6,
+      -46.25,
+      1.268
+     ],
+     [
+      109.68,
+      -38.57,
+      1.738
+     ]
+    ],
+    [
+     [
+      111.84,
+      -34.5,
+      1.489
+     ],
+     [
+      113.18,
+      -35.15,
+      0.0
+     ]
+    ],
+    [
+     [
+      113.18,
+      -35.15,
+      0.0
+     ],
+     [
+      106.12,
+      -49.59,
+      0.331
+     ]
+    ],
+    [
+     [
+      106.12,
+      -49.59,
+      0.331
+     ],
+     [
+      104.75,
+      -50.16,
+      1.334
+     ]
+    ],
+    [
+     [
+      102.73,
+      -49.42,
+      1.217
+     ],
+     [
+      89.05,
+      -44.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      104.75,
+      -50.16,
+      1.334
+     ],
+     [
+      104.37,
+      -50.02,
+      1.738
+     ]
+    ],
+    [
+     [
+      104.37,
+      -50.02,
+      1.738
+     ],
+     [
+      102.73,
+      -49.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      103.17,
+      -48.47,
+      2.266
+     ],
+     [
+      102.73,
+      -49.42,
+      1.217
+     ]
+    ],
+    [
+     [
+      103.61,
+      -47.54,
+      1.235
+     ],
+     [
+      103.17,
+      -48.47,
+      2.266
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     97.47,
+     -45.55,
+     3.73,
+     158.2
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 6246753,
+     "uuid": "364fb1f4-36e9-51e5-b206-e1b2cdfebd74",
+     "type": 672,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862514"
+     ],
+     "matrikkelenheter": [
+      "17391092"
+     ]
+    }
+   ],
+   "takform": "vinkel:sal+sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (rød tegl); tegningen har grå (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (rød tegl); tegningen har grå (2019-trykket (dømt))",
+   "karm_farge": "#6e4a3a",
+   "register_ukjent": [
+    "vinduer (11 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "Street View",
+   "hva": "Raadhusgaten v1 mai 2024, v1b aug. 2010, v1c nov. 2018 (alle ser fronten; kalkylens «0 sett i dag» kom av en bil i modellen). Ingen panorama i gården"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger: rød tegl, stillas med gult nett på fronten (N, V), takvinduer mot gården (S, E)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "B_domkart: tverrprofil med knekk 2 m inn fra begge langveggene"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "kvartal5 vegg 1 SØ, 10 elementer (rader 4 og 4, 2 dører)"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-201 Hovedbygning, Raadhusgt. 20: 2 etasjer, mansardtak, bindingsverk, liggende panel, 13,2 × 10,4 m, 2 piper"
+  },
+  {
+   "dor": "rettinger 07.11",
+   "hva": "ingen linje for bnr-6251323 i kilder/gate/rett-*.json eller farger-rett.json"
+  },
+  {
+   "dor": "Street View alle år og alle standpunkter innen 60 m (sv_tid + sv_lager, uten sv_borte; fri siktlinje mot hver vegg ≥ 2 m, ≤ 80°; USETT 1 velg.py)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "skråfoto 2024 alle fire retninger (Urbex, zoom 19)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "Vegars bilder i hus-2011/rapport/vegar-foto/ (20 filer: Proviant, Isegran, Krutthuset, Tøihuset, Bullgården, øya): ingen av husene",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  }
+ ],
+ "usett1": {
+  "brukbar": "ja",
+  "dor": "Street View pano u0 (kamera «21 Raadhusgaten»); mai 2024; vegg k1, 6,6 m ut, 27°",
+  "grunn": "hele gatefasaden: rødbrunt panel, 2 etasjer, dør med trapp og garasjeport (også okt. 2019, 6,5 m, 15°)"
+ }
+}

@@ -1,0 +1,2069 @@
+{
+ "om": "Merknader på enkelthus, med kilde og grunn. Legges inn av verktoy/bygg_merknader.py sist i kjeden. Sider er kompassretningen veggen vender mot (som Street View-avlesningen); u = andel fra venstre sett utenfra. Kvartaltegningene er tegnet fra sør-sørøst: venstre flate i tegningen vender mot SV, høyre mot SØ.",
+ "hus": [
+  {
+   "id": "bnr-193867324",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10",
+   "grunn": "hovedhuset mangler port med buet topp (tegningen og Street View: stor rundbuet tofløyet port midt); tre takvinduer på tegningen; tegningen viser ingen arker på huset, bare tre takvinduer",
+   "vegg": [
+    {
+     "side": "SV",
+     "rader": [
+      8
+     ],
+     "dorer": [
+      {
+       "u": 0.5,
+       "typ": 2,
+       "b": 2.4,
+       "h": 2.6
+      }
+     ]
+    }
+   ],
+   "takvinduer": [
+    {
+     "side": "SV",
+     "andeler": [
+      0.35,
+      0.55,
+      0.74
+     ],
+     "b": 0.6,
+     "h": 0.8
+    }
+   ],
+   "arker": "ingen"
+  },
+  {
+   "id": "bnr-193867308",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10",
+   "grunn": "huset til høyre for Artillerismien skal være rødt og lavere; fargen fra tegningen (Street View ser ikke huset), høyden fra Kartverket (tilpasset per hus 3,5 m, lav sikkerhet under trærne)",
+   "sett": {
+    "vegg": [
+     217,
+     110,
+     94
+    ],
+    "veggs": null,
+    "tak": [
+     245,
+     122,
+     105
+    ],
+    "taks": null,
+    "h": 3.5,
+    "farge_kilde": "kvartaltegning (Street View ser ikke huset)"
+   }
+  },
+  {
+   "id": "bnr-193868037",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10",
+   "grunn": "mangler vinduet i taket (arken mot SØ), skal ikke ha pipe; to vinduer på hver side i 1. etg og inngangsdør i midten; arken som sto på gavlen mot SV (finnes ikke i tegningen) er tatt bort",
+   "vegg": [
+    {
+     "side": "SØ",
+     "rader": [
+      4
+     ],
+     "dorer": [
+      {
+       "u": 0.5,
+       "typ": 1,
+       "b": 1.4
+      }
+     ]
+    }
+   ],
+   "arker_legg": [
+    {
+     "side": "SØ",
+     "andeler": [
+      0.5
+     ]
+    }
+   ],
+   "piper": "ingen",
+   "arker_erstatt": true
+  },
+  {
+   "id": "bnr-193868053",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10",
+   "grunn": "mangler to inngangsdører i front (tegningen: to dører i langveggen mot SØ, fem vinduer); fjern største pipe (beholder én)",
+   "vegg": [
+    {
+     "side": "SØ",
+     "rader": [
+      5
+     ],
+     "dorer": [
+      {
+       "u": 0.42,
+       "typ": 1
+      },
+      {
+       "u": 0.81,
+       "typ": 1
+      }
+     ]
+    }
+   ],
+   "piper": [
+    0
+   ]
+  },
+  {
+   "id": "bnr-193868061",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10 + Street View",
+   "grunn": "mangler steinstrukturen (mørkere brun natursteinsetasje i tegningen, grå/rosa naturstein i Street View) og takvinduene (13 i tegningen over hele Artillerigården, 6 på denne delen) Steinen (02.11, Vegar med Street View): grove grå/rosa natursteiner (kvader/bruddstein) i hele første etasje, fra bakken til underkant av vinduene i andre etasje (sokkel.etasje, datalag.sokkel_etasje), tegnes som stein (sokkel.type naturstein, src/05), ikke brun flate.",
+   "sett": {
+    "sokkel": {
+     "farge": [
+      180,
+      166,
+      160
+     ],
+     "skygge": [
+      122,
+      112,
+      110
+     ],
+     "type": "naturstein",
+     "etasje": true
+    }
+   },
+   "takvinduer": [
+    {
+     "side": "SV",
+     "andeler": [
+      0.1,
+      0.26,
+      0.42,
+      0.58,
+      0.74,
+      0.9
+     ],
+     "b": 0.55,
+     "h": 0.75
+    }
+   ]
+  },
+  {
+   "id": "bnr-193869572",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10 + Street View",
+   "grunn": "samme bygning som Artillerigården i tegningen: natursteinsetasjen og 7 av de 13 takvinduene Steinen (02.11, Vegar med Street View): grove grå/rosa natursteiner (kvader/bruddstein) i hele første etasje, fra bakken til underkant av vinduene i andre etasje (sokkel.etasje, datalag.sokkel_etasje), tegnes som stein (sokkel.type naturstein, src/05), ikke brun flate.",
+   "sett": {
+    "sokkel": {
+     "farge": [
+      180,
+      166,
+      160
+     ],
+     "skygge": [
+      122,
+      112,
+      110
+     ],
+     "type": "naturstein",
+     "etasje": true
+    }
+   },
+   "takvinduer": [
+    {
+     "side": "SV",
+     "andeler": [
+      0.08,
+      0.22,
+      0.36,
+      0.5,
+      0.64,
+      0.78,
+      0.92
+     ],
+     "b": 0.55,
+     "h": 0.75
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868363",
+   "kilde": "Vegar, kvartalskontroll Kvartal4BITMP 29.10",
+   "grunn": "skal ikke ha vindu i taket; veggen mot veien (SV) 9 vinduer med sprosser over to etasjer; veggen mot SØ: dør til venstre med vindu over, og vinduer i 1. og 2. etg til høyre",
+   "arker": "ingen",
+   "vegg": [
+    {
+     "side": "SSV",
+     "rader": [
+      5,
+      4
+     ]
+    },
+    {
+     "side": "SØ",
+     "rader": [
+      1,
+      2
+     ],
+     "dorer": [
+      {
+       "u": 0.25,
+       "typ": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-194006187",
+   "kilde": "Vegar, kvartalskontroll Kvartal4BITMP 29.10 (merknaden sier 09187/06187)",
+   "grunn": "lite hus som vender mot veien: to vinduer mot veien oppe og to vinduer i 1. etg",
+   "vegg": [
+    {
+     "side": "S",
+     "rader": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pb-22",
+   "kilde": "ortofoto 2024 + Kartverket DOM−DTM (29.10)",
+   "grunn": "Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress over hele omrisset og DOM−DTM er 0 m (100 % av pikslene under 2 m): magasinet er overdekket i vollen. Vises som en lav gressdekt flate med navnet sitt, ikke som et hus",
+   "sett": {
+    "h": 0.5,
+    "flatt": true,
+    "tak2": null,
+    "gavl2": null,
+    "sk": null,
+    "tak": [
+     128,
+     166,
+     112
+    ],
+    "taks": null,
+    "vegg": [
+     150,
+     146,
+     138
+    ],
+    "veggs": null,
+    "vind": [],
+    "piper": [],
+    "arker": [],
+    "farge_kilde": "ortofoto 2024 (gress på vollen)"
+   }
+  },
+  {
+   "id": "bnr-193868452",
+   "kilde": "Street View (hovedagenten 29.10)",
+   "grunn": "Toldbodgaten 39B har knekktak (mansard) med arker, sett fra NØ-gavlen",
+   "sett": {
+    "takform": "knekk"
+   }
+  },
+  {
+   "id": "bnr-193867936",
+   "kilde": "Street View (hovedagenten 29.10) + ortofoto 2024",
+   "grunn": "Raadhusgaten 16, det gule murhuset (PAG-1738 22.11: omrisset er delt, kilder/husdeling.json). Fargen er den gule pussgårdens fra samme lesning (veggfeltet 0,63–1 og SV-veggen, 29.10)",
+   "sett": {
+    "vegg": [
+     232,
+     184,
+     92
+    ],
+    "veggs": null
+   }
+  },
+  {
+   "id": "pb-70",
+   "kilde": "Street View (hovedagenten 29.10) + ortofoto 2024",
+   "grunn": "den røde teglgården ved siden av Raadhusgaten 16 (PAG-1738 22.11: delt fra bnr-193867936). Fargen er teglgårdens fra samme lesning (0–0,63, 29.10)",
+   "sett": {
+    "vegg": [
+     184,
+     98,
+     78
+    ],
+    "veggs": null
+   }
+  },
+  {
+   "id": "bnr-193868134",
+   "kilde": "Street View (hovedagenten 29.10) + ortofoto 2024",
+   "grunn": "Kirkegaten 32A: ett omriss og ett bygningsnummer, men to fasader mot Kirkegaten: grå gård med fronton (venstre) og lys rosa panelgård med port (høyre); ortofotoet viser ett sammenhengende tak: ett hus, to fasadefarger. Skillet ved knekken i omrisset (ca. 0,62, anslått)",
+   "sett": {
+    "vegg": [
+     196,
+     198,
+     196
+    ],
+    "veggs": null
+   },
+   "veggfelt": [
+    {
+     "side": "NV",
+     "fra": 0.62,
+     "til": 1.0,
+     "farge": [
+      226,
+      170,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-13394024",
+   "kilde": "Street View (hovedagenten 29.10)",
+   "grunn": "Torvgaten 58: bare et brukerpanorama med upålitelig retning; den røde teglgården i bildet er bnr-193868711 (gateskilt Toldbodgaten 36, sett i egen avlesning med Torvgaten-siden i rød tegl). Fargen fra Street View gjelder ikke dette huset: 2015-fargen (trykkfila) står til huset er sett",
+   "sett": {
+    "vegg": [
+     254,
+     230,
+     158
+    ],
+    "veggs": null,
+    "farge_kilde": "trykkfila 2015 (Street View-bildet viste nabohuset)"
+   }
+  },
+  {
+   "id": "bnr-193867324",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10 (tilbygg på høyre ende); ortofoto 2024 (rapport/bygg/se/artillerismien-se.jpg)",
+   "grunn": "høyre ende (SØ) er valmet i tegningen 2015 og i ortofotoet 2024: takflaten går ned mot enden, ingen gavl; DOM−DTM viser ingen lavere bygning utenfor enden (0 m), så valmen er tilbygget Vegar ser",
+   "sett": {
+    "tak2": [
+     [
+      [
+       138.94,
+       261.26,
+       0.004
+      ],
+      [
+       135.49,
+       257.05,
+       5.44
+      ],
+      [
+       152.02,
+       243.04,
+       5.25
+      ],
+      [
+       159.58,
+       243.45,
+       0.006
+      ]
+     ],
+     [
+      [
+       152.71,
+       235.65,
+       0.008
+      ],
+      [
+       152.02,
+       243.04,
+       5.25
+      ],
+      [
+       135.49,
+       257.05,
+       5.44
+      ],
+      [
+       132.05,
+       252.85,
+       0.009
+      ]
+     ],
+     [
+      [
+       159.58,
+       243.45,
+       0.006
+      ],
+      [
+       152.02,
+       243.04,
+       5.25
+      ],
+      [
+       152.71,
+       235.65,
+       0.008
+      ]
+     ]
+    ],
+    "gavl2": [
+     [
+      [
+       138.94,
+       261.26,
+       0.004
+      ],
+      [
+       135.49,
+       257.05,
+       5.44
+      ]
+     ],
+     [
+      [
+       135.49,
+       257.05,
+       5.44
+      ],
+      [
+       132.05,
+       252.85,
+       0.009
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bnr-193971989",
+   "kilde": "Vegar, kvartalskontroll Kvartal4BITMP 29.10; Kartverket DOM−DTM; ortofoto 2024 (rapport/bygg/se/71989-68363.jpg)",
+   "grunn": "boks som 06187: DOM−DTM i omrisset p50 5,8 m og p90 8,0 m (06187: 6,9 og 7,8), modellen stod med gesims 8,7 m; samme høyde og lave tak som 06187. Tunet mellom 71989 og 68363/06187 er åpent i dag (DOM 0 m, bil i ortofotoet), så husene står hver for seg som i kommunekartet",
+   "sett": {
+    "h": 6.0,
+    "th": 0.32
+   }
+  },
+  {
+   "id": "bnr-193867308",
+   "kilde": "Vegar, kvartalskontroll Kvartal3 29.10; tegningen Kvartal3 flate 168",
+   "grunn": "døra på langveggen mot SV: flate 168 i tegningen, 16 % fra venstre ende, tegnet utenpå veggflaten (ikke et hull), så vektorlesingen fanget den ikke; veggen har ingen vinduer i tegningen",
+   "vegg": [
+    {
+     "side": "SV",
+     "rader": [
+      0
+     ],
+     "dorer": [
+      {
+       "u": 0.16,
+       "typ": 1,
+       "b": 1.0,
+       "h": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-13416559",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193867316",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193867480",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-6276008",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-6275990",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-13384401",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-23730278",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-6276016",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193874398",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-6246729",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193874401",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193874428",
+   "kilde": "registeret (kilder/register/gamlebyen.json): kommunehus i Gamlebyen",
+   "grunn": "stod med gml 0 (utenfor Gamlebyen i grunndataene) og ble tegnet bleket nesten hvitt uten vinduer; kommunekartet og registeret har huset i Gamlebyen",
+   "sett": {
+    "gml": 1
+   }
+  },
+  {
+   "id": "bnr-193868061",
+   "kilde": "tegningen Kvartal3, talt for hånd i nærbildet 30.10 (flate 9 over sokkelflatene 12 og 16)",
+   "grunn": "vektorlesingen slo vinduene sammen (vinduene er tegnet som svarte felt oppå veggen, ikke som hull): langveggen mot SV har 7 vinduer i natursteinsetasjen med én dør, og 8 vinduer i etasjen over, på denne halvdelen av bygningen",
+   "vegg": [
+    {
+     "side": "SV",
+     "rader": [
+      7,
+      8
+     ],
+     "dorer": [
+      {
+       "u": 0.18,
+       "typ": 1,
+       "b": 1.2,
+       "h": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193869572",
+   "kilde": "tegningen Kvartal3, talt for hånd i nærbildet 30.10 (flate 9 over sokkelflatene 12 og 16)",
+   "grunn": "som 68061: 6 vinduer og én dør i natursteinsetasjen, 8 vinduer i etasjen over, på denne halvdelen av langveggen mot SV",
+   "vegg": [
+    {
+     "side": "SV",
+     "rader": [
+      6,
+      8
+     ],
+     "dorer": [
+      {
+       "u": 0.46,
+       "typ": 1,
+       "b": 1.2,
+       "h": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193869556",
+   "kilde": "tegningen Kvartal3 (kuben nederst til høyre), nærbilde 30.10",
+   "grunn": "Krutthuset er kvadratisk (11 × 11 m i kommunekartet) med pyramidetak i tegningen; modellen hadde saltak med gavler",
+   "sett": {
+    "tak2": [
+     [
+      [
+       259.64,
+       134.67,
+       0.0
+      ],
+      [
+       258.72,
+       124.11,
+       0.0
+      ],
+      [
+       254.07,
+       130.12,
+       5.324
+      ]
+     ],
+     [
+      [
+       258.72,
+       124.11,
+       0.0
+      ],
+      [
+       248.18,
+       125.65,
+       0.0
+      ],
+      [
+       254.07,
+       130.12,
+       5.324
+      ]
+     ],
+     [
+      [
+       248.18,
+       125.65,
+       0.0
+      ],
+      [
+       249.84,
+       136.3,
+       0.0
+      ],
+      [
+       254.07,
+       130.12,
+       5.324
+      ]
+     ],
+     [
+      [
+       249.84,
+       136.3,
+       0.0
+      ],
+      [
+       259.64,
+       134.67,
+       0.0
+      ],
+      [
+       254.07,
+       130.12,
+       5.324
+      ]
+     ]
+    ],
+    "gavl2": []
+   }
+  },
+  {
+   "id": "bnr-193868320",
+   "kilde": "tegningen kvartal7 (flate 9), talt for hånd i nærbildet 30.10",
+   "grunn": "vektorlesingen fant bare 4 av 7 vinduer i øverste etasje (flere vinduer ligger i samme hull som streken rundt): gårdsveggen mot SØ har 2 vinduer, dør og rundbuet port nede og 7 vinduer oppe",
+   "vegg": [
+    {
+     "side": "SØ",
+     "rader": [
+      2,
+      7
+     ],
+     "dorer": [
+      {
+       "u": 0.41,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      },
+      {
+       "u": 0.89,
+       "typ": 2,
+       "b": 2.4,
+       "h": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868568",
+   "kilde": "tegningen Kvartal11 (flate 8 med døra 58), nærbilde 30.10",
+   "grunn": "langveggen mot SV er blank med én dør (flate 58, tegnet utenpå veggflaten, så vektorlesingen fanget den ikke)",
+   "vegg": [
+    {
+     "side": "SV",
+     "rader": [
+      0
+     ],
+     "dorer": [
+      {
+       "u": 0.62,
+       "typ": 1,
+       "b": 1.0,
+       "h": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193867634",
+   "kilde": "Claude, landemerker 30.10 (tell.ai mot DOM−DTM og ortofoto 2024)",
+   "grunn": "tegningen tell.ai har et lite gavlhus her; det er ikke en egen del av huset. Kartverkets DOM−DTM har mønet på 6,9 ± 0,2 m hele veien fra 4 til 22 m langs huset (1 m ruter, profil langs mønet), takfoten like jevn, ingen sprang i høyde eller bredde og ingen vegg på tvers; kommunekartet har ett omriss, Matrikkelen ett bygningsnummer og ortofoto 2024 ett sammenhengende tak. Gavlhuset er Vollmesterboligen tegnet kortere (frihånd), så huset står som ett langt hus. Ingen endring."
+  },
+  {
+   "id": "pb-67",
+   "kilde": "ortofoto 2019/2024 + DOM−DTM 2015 og i dag (30.10, natt/manglende)",
+   "grunn": "rådhusets lave nordfløy har flatt tak med takoppbygg (lysåpning) i ortofotoet og 1–4 m i DOM; ikke saltak",
+   "sett": {
+    "h": 3.0,
+    "th": 0.0,
+    "flatt": true,
+    "tak2": null,
+    "gavl2": null,
+    "sk": null,
+    "takform": "flatt"
+   }
+  },
+  {
+   "id": "bnr-193867529",
+   "kilde": "tegningen kirke.ai, talt for hånd i utsnittet 31.10",
+   "grunn": "kirkas skipsvegger som tegningen viser hele (tegnes i src/06 fra bygg.kirke.vinduer, lagt inn av verktoy/fasade_former.py): sørenden har to buevinduer og den store rundbuede døra i rundbuet omramming mellom dem; østenden to buevinduer og en mindre rundbuet dør mellom og under dem; korsarmenes sidevegger mot Ø og S ved krysset to høye buevinduer hver. Hulltellingen leser buevinduene med sprosser som flere hull",
+   "vegg": [
+    {
+     "side": "S",
+     "ved": [
+      -12.0,
+      -75.3
+     ],
+     "rader": [
+      2
+     ],
+     "dorer": [
+      {
+       "u": 0.43,
+       "typ": 2,
+       "stor": true
+      }
+     ],
+     "rader_u": [
+      [
+       0.2,
+       0.75
+      ]
+     ]
+    },
+    {
+     "side": "Ø",
+     "ved": [
+      6.4,
+      -61.2
+     ],
+     "rader": [
+      2
+     ],
+     "dorer": [
+      {
+       "u": 0.58,
+       "typ": 2
+      }
+     ],
+     "rader_u": [
+      [
+       0.31,
+       0.73
+      ]
+     ]
+    },
+    {
+     "side": "Ø",
+     "ved": [
+      -4.5,
+      -71.7
+     ],
+     "rader": [
+      2
+     ]
+    },
+    {
+     "side": "S",
+     "ved": [
+      0.4,
+      -67.9
+     ],
+     "rader": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868258",
+   "kilde": "tegningen Kvartal8BITMAP, sett i utsnittet 31.10 (flatene 80, 100, 106)",
+   "grunn": "den grå veggen mot SSV (inne i gården) er blank i tegningen; det mørke foran den er en pumpe/stolpe med kar på bakken, ikke dør eller vinduer (kontrollkoblingen leste den som dør og to vinduer)",
+   "vegg": [
+    {
+     "side": "SSV",
+     "ved": [
+      100.4,
+      70.7
+     ],
+     "rader": [],
+     "dorer": []
+    }
+   ]
+  },
+  {
+   "id": "bnr-193867766",
+   "kilde": "tegningen Kvartal12, sett i utsnittet 31.10 (flate 29)",
+   "grunn": "den korte veggen mot SSV viser to vinduer høyt oppe; den nedre halvdelen står bak taket på det lavere huset foran, så vinduene er i 2. etasje (de stod i 1. etasje, bak nabotaket)",
+   "vegg": [
+    {
+     "side": "SSV",
+     "ved": [
+      121.2,
+      -10.2
+     ],
+     "rader": [
+      0,
+      2
+     ],
+     "rader_u": [
+      [],
+      [
+       0.53,
+       0.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193867588",
+   "kilde": "tegningen Kvartal10, sett i utsnittet 31.10 (flate 14)",
+   "grunn": "langveggen mot SSV har vinduer bare på den vestre halvdelen: nede to vinduer og inngangsdøra mellom dem, oppe to vinduer og et karnapp i vestenden; resten av veggen er blank (fasadeavlesningen fant bare to av vinduene)",
+   "vegg": [
+    {
+     "side": "SSV",
+     "ved": [
+      -22.0,
+      38.2
+     ],
+     "plass": [
+      0,
+      0.52
+     ],
+     "rader": [
+      2,
+      3
+     ],
+     "rader_u": [
+      [
+       0.42,
+       0.88
+      ],
+      [
+       0.13,
+       0.52,
+       0.87
+      ]
+     ],
+     "dorer": [
+      {
+       "u": 0.64,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pb-59",
+   "kilde": "tegningen kvartal6, talt for hånd i utsnittet 31.10 (flatene 15, 251–263)",
+   "grunn": "langveggen mot SSV har sju vinduer i hver av de to etasjene og ingen dør; vinduene i 1. etasje står nær bunnkanten, så hulltellingen leste tre av dem som dører",
+   "vegg": [
+    {
+     "side": "SSV",
+     "ved": [
+      174.2,
+      60.0
+     ],
+     "rader": [
+      7,
+      7
+     ],
+     "dorer": [],
+     "bare_telling": true
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868673",
+   "kilde": "tegningen Kvartal2BITMP, sett i utsnittet 31.10 (flate 35)",
+   "grunn": "det lave røde huset: veggen mot SØ har inngangsdøra helt til venstre og tre vinduer i én rad; døra står i et hakk utenfor veggflaten, så fasadeavlesningen fant bare vinduene (kontrollkoblingen hadde lagt vinduene til det hvite nabohuset på veggen)",
+   "vegg": [
+    {
+     "side": "SØ",
+     "ved": [
+      178.7,
+      158.5
+     ],
+     "rader": [
+      3
+     ],
+     "rader_u": [
+      [
+       0.38,
+       0.62,
+       0.84
+      ]
+     ],
+     "dorer": [
+      {
+       "u": 0.15,
+       "typ": 1,
+       "b": 1.0,
+       "h": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868061",
+   "kilde": "tegningen Kvartal3, talt for hånd i utsnittet 31.10 (flatene 10, 14, 16)",
+   "grunn": "gavlen mot SØ har to vinduer i etasjen over og to små vinduer i natursteinsetasjen, ingen dør; hulltellingen leste de små vinduene nede også som dører",
+   "vegg": [
+    {
+     "side": "SØ",
+     "ved": [
+      216.8,
+      151.8
+     ],
+     "rader": [
+      2,
+      2
+     ],
+     "dorer": [],
+     "bare_telling": true
+    }
+   ]
+  },
+  {
+   "id": "pb-61",
+   "kilde": "tegningen kvartal5, sett i utsnittet 31.10 (flatene 28, 268, 270, 272)",
+   "grunn": "det hvite huset: veggen mot SØ har fire vinduer oppe og nede ett vindu, en bred tofløyet port og to vinduer; reglene hadde fire vinduer og en dør midt på nede",
+   "vegg": [
+    {
+     "side": "SØ",
+     "ved": [
+      153.2,
+      124.1
+     ],
+     "rader": [
+      3,
+      4
+     ],
+     "rader_u": [
+      [
+       0.16,
+       0.64,
+       0.86
+      ],
+      [
+       0.16,
+       0.375,
+       0.62,
+       0.84
+      ]
+     ],
+     "dorer": [
+      {
+       "u": 0.375,
+       "typ": 1,
+       "b": 1.4,
+       "h": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pb-64",
+   "kilde": "tegningen Kvartal13, sett i utsnittet 31.10 (flate 16)",
+   "grunn": "det grå gavlhuset: gavlen mot SSV har to små vinduer oppe og to større vinduer nede, ingen port; fasadeavlesningen leste det store vinduet nede til venstre som port fordi de små vinduene trakk vindushøyden ned",
+   "vegg": [
+    {
+     "side": "SSV",
+     "ved": [
+      -92.98,
+      -23.0
+     ],
+     "rader": [
+      2,
+      2
+     ],
+     "rader_u": [
+      [
+       0.23,
+       0.67
+      ],
+      [
+       0.34,
+       0.63
+      ]
+     ],
+     "dorer": []
+    }
+   ]
+  },
+  {
+   "id": "pb-62",
+   "kilde": "tegningen Kvartal2BITMP, sett i utsnittet 31.10 (flatene 23, 26)",
+   "grunn": "hjørnehuset: veggen mot SØ har to vinduer i hver etasje over hverandre; fasadeavlesningen fant bare det ene vinduet nede",
+   "vegg": [
+    {
+     "side": "SØ",
+     "ved": [
+      165.9,
+      140.6
+     ],
+     "rader": [
+      2,
+      2
+     ],
+     "rader_u": [
+      [
+       0.3,
+       0.73
+      ],
+      [
+       0.3,
+       0.73
+      ]
+     ],
+     "dorer": []
+    }
+   ]
+  },
+  {
+   "id": "bnr-193867987",
+   "kilde": "Vegar 02.11 18:29, med Street View-skjermbilde (2026; bare referanse, ikke i repoet)",
+   "grunn": "Mormors Café (Raadhusgaten 18A, hjørnet mot Voldportgaten): okergul/gul liggende panel med hvite hjørner og vindusomramminger, grå markiser. Kartet hadde burgunder fra kvartaltegningen kvartal6; Street View-observasjonene i avlesningen pekte på nabohusene (avvik A11/A12).",
+   "sett": {
+    "vegg": [
+     232,
+     184,
+     92
+    ],
+    "veggs": null,
+    "vegg_kilde": "Vegar 02.11 (Street View 2026): okergul",
+    "vegg_aar": 2026,
+    "farge_kilde": "vegg: Vegar 02.11 (Street View 2026): okergul"
+   }
+  },
+  {
+   "id": "bnr-193867928",
+   "kilde": "Vegar 14.11.2026 (Street View mai 2024, hans 9 bilder; Fable koordinerte)",
+   "grunn": "Voldportgaten 75: ett tak/én bygning (husdelingen trukket tilbake). Valmtak rødbrun tegl, 2 etg, stående trepanel lys gråbeige/gråfiolett. Mot Voldportgaten: butikkvinduer + skråinngang på hjørnet, flere butikkinnganger og en brun dobbeltport til bakgården. Mot Voldgaten: 8 vinduer i 2. etg (T-sprosser), store butikkvinduer og to inngangsdører i 1. etg. RUNDE2 14.11: 1.etg store butikkvinduer (butikk), 2.etg T-sprosser, dempet vegg/tak, rett (ikke rundbuet) dobbeltport, mørkebrune bånd + hjørnekasse/skråinngang som veggfelt. RUNDE3C: vegg middels kjølig grå [150,152,158], tak brunere [116,74,60] (målt SV). RUNDE3E 14.11: veggfarge satt til varm graa [164,155,156] fra 3d-maalingen (vegg4 sol); motoren rettet.",
+   "sett": {
+    "tak": [
+     116,
+     74,
+     60
+    ],
+    "vegg": [
+     164,
+     155,
+     156
+    ]
+   },
+   "vegg": [
+    {
+     "side": "NØ",
+     "ved": [
+      168,
+      42
+     ],
+     "rader": [
+      9,
+      9
+     ],
+     "dorer": [
+      {
+       "u": 0.02,
+       "typ": 1,
+       "b": 1.2,
+       "h": 2.2
+      },
+      {
+       "u": 0.3,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      },
+      {
+       "u": 0.48,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      },
+      {
+       "u": 0.7,
+       "typ": 1,
+       "b": 2.4,
+       "h": 2.8
+      },
+      {
+       "u": 0.9,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      }
+     ],
+     "butikk": {
+      "b": 1.7,
+      "h": 2.4,
+      "sill": 0.4
+     },
+     "spross": "T"
+    },
+    {
+     "side": "SØ",
+     "ved": [
+      172,
+      40
+     ],
+     "rader": [
+      6,
+      8
+     ],
+     "dorer": [
+      {
+       "u": 0.3,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      },
+      {
+       "u": 0.68,
+       "typ": 1,
+       "b": 1.1,
+       "h": 2.2
+      }
+     ],
+     "butikk": {
+      "b": 1.7,
+      "h": 2.4,
+      "sill": 0.4
+     },
+     "spross": "T"
+    }
+   ],
+   "arker": "ingen",
+   "veggfelt": [
+    {
+     "side": "NØ",
+     "fra": 0.0,
+     "til": 1.0,
+     "farge": [
+      74,
+      52,
+      44
+     ],
+     "z": [
+      2.85,
+      3.3
+     ]
+    },
+    {
+     "side": "SØ",
+     "fra": 0.0,
+     "til": 1.0,
+     "farge": [
+      74,
+      52,
+      44
+     ],
+     "z": [
+      2.85,
+      3.3
+     ]
+    },
+    {
+     "side": "NØ",
+     "fra": 0.0,
+     "til": 0.06,
+     "farge": [
+      70,
+      50,
+      42
+     ]
+    },
+    {
+     "side": "SØ",
+     "fra": 0.94,
+     "til": 1.0,
+     "farge": [
+      70,
+      50,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868622",
+   "kilde": "Vegar 14.11.2026 (Street View mai 2024, hans 9 bilder; Fable koordinerte)",
+   "grunn": "Majorens Kro & Stue (Voldportgaten 73): eget saltak takstein, litt lavere enn 75, hvitaktig murfasade. 5 vinduer i 2. etg; i 1. etg inngang i midten med steintrapp, store doble vinduer på begge sider, og egen port til bakgården til høyre.",
+   "sett": {
+    "tak": [
+     150,
+     120,
+     108
+    ],
+    "vegg": [
+     233,
+     230,
+     222
+    ],
+    "navn": "Majorens Kro & Stue"
+   },
+   "vegg": [
+    {
+     "side": "NØ",
+     "ved": [
+      143,
+      62
+     ],
+     "stor": true,
+     "rader": [
+      4,
+      5
+     ],
+     "dorer": [
+      {
+       "u": 0.5,
+       "typ": 1,
+       "b": 1.2,
+       "h": 2.3
+      },
+      {
+       "u": 0.88,
+       "typ": 2,
+       "b": 2.4,
+       "h": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bnr-193868258",
+   "kilde": "Street View (hovedagenten 29.10)",
+   "grunn": "Voldportgaten 71: siden mot Voldportgaten er beige i bildet fra mai 2024, siden mot Raadhusgaten hvit i bildet fra aug. 2010; huset er trolig malt om, og det nyeste bildet gjelder for hele huset",
+   "sett": {
+    "vegg": [
+     214,
+     206,
+     190
+    ],
+    "veggs": null,
+    "farge_kilde": "Street View (mai 2024; Raadhusgaten-siden hvit i 2010, malt om)"
+   }
+  },
+  {
+   "id": "bnr-193867944",
+   "kilde": "Fable PAG-1591 (identitet) + Street View mai 2024 (bnr-193867944-7, rektifisert vegg7)",
+   "grunn": "Therese M ligger paa bnr-193867944 (ikke 258): OSM-noden ligger inne i 944; Vegars Majoren-bilde viser Therese M-bygget (hvit mur, rundbuede vinduer) vegg i vegg til hoyre for Majoren (622). Hjornebutikk mot Voldportgaten med rundbuede butikkvinduer (arkadevegg = vegg7). Vinduene paa vegg7 er lest i meter fra rektifisert SV (kilder/gate/rett-944-therese.json), ikke jevn rytme. Bygg-bred veggfarge/tak ikke satt (944 er et stort omriss, bare SE-hjornet er den hvite Therese M-butikken). RUNDE3C: tak rødbrun tegl [150,84,60]; bygg-bred varm hvit kalkpuss [230,226,218] (944 er den hvite Therese M-bygningen).",
+   "sett": {
+    "navn": "Therese M",
+    "tak": [
+     150,
+     84,
+     60
+    ],
+    "vegg": [
+     230,
+     226,
+     218
+    ]
+   }
+  },
+  {
+   "id": "pb-57",
+   "kilde": "Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»)",
+   "grunn": "takfargen fra husdelingen (tegningen) beholdes: ortofoto 2024 leser lys grå der tegningen har rødt, trolig falmet tegl",
+   "sett": {
+    "tak": [
+     237,
+     119,
+     102
+    ]
+   }
+  },
+  {
+   "id": "pb-58",
+   "kilde": "Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»)",
+   "grunn": "takfargen fra husdelingen (tegningen) beholdes: ortofoto 2024 leser lys grå der tegningen har rødt, trolig falmet tegl",
+   "sett": {
+    "tak": [
+     180,
+     102,
+     84
+    ]
+   }
+  },
+  {
+   "id": "pb-62",
+   "kilde": "Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»)",
+   "grunn": "takfargen fra husdelingen (tegningen) beholdes: ortofoto 2024 leser lys grå der tegningen har rødt, trolig falmet tegl",
+   "sett": {
+    "tak": [
+     170,
+     108,
+     92
+    ]
+   }
+  },
+  {
+   "id": "pb-63",
+   "kilde": "Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»)",
+   "grunn": "takfargen fra husdelingen (tegningen) beholdes: ortofoto 2024 leser lys grå der tegningen har rødt, trolig falmet tegl",
+   "sett": {
+    "tak": [
+     66,
+     66,
+     65
+    ]
+   }
+  },
+  {
+   "id": "pb-67",
+   "kilde": "Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»)",
+   "grunn": "takfargen fra husdelingen (tegningen) beholdes: ortofoto 2024 leser lys grå der tegningen har rødt, trolig falmet tegl",
+   "sett": {
+    "tak": [
+     132,
+     122,
+     112
+    ]
+   }
+  },
+  {
+   "id": "bnr-193868525",
+   "kilde": "Studio PAG-1749 22.11 (Fable: bakfløyen er eget hus): SEFRAK 0106-1105-111 og -112, Vegars lesing 22.11, ortofoto 2024",
+   "grunn": "sidebygningen mot Voldportgaten har to piper (SEFRAK -111: 2 skorsteiner; Vegar 22.11: to piper). Ortofoto 2024 viser skyggene av to piper på takflaten mot gata, ca. 9 og 13 m fra venstre hjørne; satt på mønet. Modellens piper stod i bakfløyen",
+   "sett": {
+    "piper": [
+     [
+      6.5,
+      114.86,
+      7.4,
+      -119.0
+     ],
+     [
+      2.74,
+      116.5,
+      7.4,
+      -119.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pb-72",
+   "kilde": "Studio PAG-1749 22.11 (Fable: bakfløyen er eget hus): SEFRAK 0106-1105-111 og -112, Vegars lesing 22.11, ortofoto 2024",
+   "grunn": "uthuset bak (SEFRAK -112) har ingen skorstein registrert; pipene modellen hadde her, hører til sidebygningen",
+   "piper": "ingen"
+  }
+ ],
+ "om_tegnet_uten_modell": "Dom per flategruppe kontrollen fant i en 2015-tegning uten modellhus under (verktoy/manglende.py, kontaktark rapport/manglende/). Slås opp på tegning + senter_pt (innen radius_pt, standard 12). utfall: «avvik med grunn» (finnes ikke i dag eller er tegnet fritt) eller «lagt inn» (huset er lagt inn eller koblet; gruppen skal forsvinne). Leses av verktoy/kontroll.py avvik.",
+ "tegnet_uten_modell": [
+  {
+   "tegning": "Kvartal2BITMP",
+   "senter_pt": [
+    386.0,
+    30.2
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "nabobit",
+   "grunn": "bit av nabokvartalet i arkets øvre høyre hjørne (avskåret hus, tegnet i sin egen kvartaltegning); Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag (bare trær)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal2BITMP",
+   "senter_pt": [
+    201.6,
+    124.5
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; gårdsromshusene i Kvartal2 er tegnet forskjøvet og større; modellhusene 972306/972373/971350 står der kommunekartet og DOM har dem",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal2BITMP",
+   "senter_pt": [
+    356.9,
+    203.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur/frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; murene rundt gården og det lave røde huset i høyre ende er tegnet utenfor 868673; ortofotoet viser gate og hage",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal3",
+   "senter_pt": [
+    239.1,
+    211.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "takdel",
+   "grunn": "ark/gavl på taket til langhuset (taket er modellert; arkene er en egen kategori i kontrollen)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal3",
+   "senter_pt": [
+    120.4,
+    254.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "smal mur/gangsti fra huset ned mot brakka (under 1 m bred); Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal4BITMP",
+   "senter_pt": [
+    233.4,
+    82.5
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; bakre takflate tegnet dypere enn huset i kommunekartet; under ligger hage",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal4BITMP",
+   "senter_pt": [
+    161.3,
+    125.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; Kvartal4 er tegnet fritt (blokkene flyttet opptil 25 pt); under gruppen ligger hagen i gårdsrommet",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal4BITMP",
+   "senter_pt": [
+    168.8,
+    240.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; tak over det lille gårdsrommet; ortofotoet 2019/2024 viser åpent gårdsrom med uteservering, DOM 0 m",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal5",
+   "senter_pt": [
+    141.2,
+    212.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; takstripe mellom to hus (frihånd); under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal5",
+   "senter_pt": [
+    188.1,
+    277.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "port/gjerde",
+   "grunn": "portvegg/plank mellom to hus (smal), ikke hus; Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal6",
+   "senter_pt": [
+    94.3,
+    113.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; takbit foran det grønne huset; under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal6",
+   "senter_pt": [
+    44.6,
+    125.2
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "takdel",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; valmende tegnet som egen flate; under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal6",
+   "senter_pt": [
+    32.6,
+    175.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "vindusramme på veggen (tegningen har huset høyere), ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal6",
+   "senter_pt": [
+    169.8,
+    58.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; bakre takstripe på husrekka mot nordvest: tegningen er presset sammen bakover (kamera_fast/biter for kvartal6); under ligger gata. Høydene på rekka stemmer med DOM",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal6",
+   "senter_pt": [
+    125.7,
+    92.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "vinduer på det grønne huset 971334 (tegnet høyere), ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal7",
+   "senter_pt": [
+    154.3,
+    158.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; bakre takflate tegnet dypere; under ligger gårdsrommet",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kvartal7",
+   "senter_pt": [
+    297.5,
+    249.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; fasaden til 867626 er tegnet lenger ut mot Torvet; ortofotoet viser åpen plass",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal8BITMAP",
+   "senter_pt": [
+    34.1,
+    131.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; nederste etasje på det gule huset tegnet lavere/høyere; under ligger Torvet",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal8BITMAP",
+   "senter_pt": [
+    104.7,
+    205.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "gjerde/frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; stakittet langs gata og gavlen på det blå huset er tegnet forskjøvet; gjerdene hører til bakken (bakke.py gjerder). Kommunekartets eneste flate her er et skur på 5 m² (under grensen på 6 m²)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal8BITMAP",
+   "senter_pt": [
+    160.7,
+    89.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "lite inngangsparti/lysgrav i gårdsrommet (under 6 m², ingen høyde i DOM)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal8BITMAP",
+   "senter_pt": [
+    381.9,
+    147.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "takdel",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; gavltrekant (tegnet gavl der modellen har valm/kortere tak); under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal9",
+   "senter_pt": [
+    177.8,
+    25.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "takdel",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; mønestripe på et høyere tegnet tak; under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal9",
+   "senter_pt": [
+    5.6,
+    232.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "takluke/lysåpning på taket, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal9",
+   "senter_pt": [
+    268.7,
+    238.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; takbit i det lille gårdsrommet; DOM 0 m",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    38.9,
+    123.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; valmenden på 867596 (tegnet lenger vest, se biter i kvartal-kobling); høyden i DOM under gruppen er trekronene (ortofotoet)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    100.4,
+    213.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "lav mur/portvegg ved innkjørselen, ikke hus; Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    477.9,
+    208.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; gavlen på det gule hjørnehuset 867588 tegnet ut på plassen; høyden i DOM er trær",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    321.3,
+    233.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; bakre takflate på 987370 tegnet dypere inn i bakgården; DOM 0 m i 2015 og i dag",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal11",
+   "senter_pt": [
+    106.4,
+    45.1
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; piper og takkant på 867537 (tegnet høyere enn modellen); under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal11",
+   "senter_pt": [
+    260.6,
+    239.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur/frihånd",
+   "grunn": "murene rundt plassen foran Infanterikasernen (ortofoto: smal mur langs gata, DOM 1–3 m) og 868568 tegnet lengre; ingen bygning i FKB eller DOM 2015. Matrikkelpunktet 301569312 har status RA (rammetillatelse), ikke bygd: ortofoto 2024 viser parkeringsplass. Murene hører til bakken (gjerder)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal11",
+   "senter_pt": [
+    441.5,
+    111.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "pipe på 867537 (tegnet høyere), ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal12",
+   "senter_pt": [
+    71.8,
+    80.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; bakre takflate på 867820 tegnet dypere; under ligger gata/gårdsplassen",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal12",
+   "senter_pt": [
+    105.0,
+    110.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; den rosa gavlen bak den grå rekka er 867820 tegnet større: kommunekartet og DOM har huset på 109 m² med møne ~8,5 m (modellen 6,1 m + tak), og gårdsplassen bak er åpen med parkerte biler i 2019 og 2024 og 0–1 m i DOM 2015",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal12",
+   "senter_pt": [
+    170.7,
+    117.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "oransje murstykker i gårdsrommet ved 867782 (smale), ikke hus; DOM 0–1 m",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    142.6,
+    86.2
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "takdel",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; gavltrekant; under ligger gata",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    210.2,
+    288.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "gjerde",
+   "grunn": "plankegjerde langs gata, ikke hus; høyden i DOM er trær",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    248.8,
+    85.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten (frihånd), ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    381.2,
+    123.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "lave murer rundt gården, ikke hus; høyden i DOM er trær",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    337.9,
+    180.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "lave murer rundt gården, ikke hus; høyden i DOM 2015/i dag er trekronene (ortofotoet)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    428.4,
+    303.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal13",
+   "senter_pt": [
+    297.6,
+    344.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe/gjerde ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal14",
+   "senter_pt": [
+    80.0,
+    38.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "landemerke",
+   "grunn": "toppen av rådhustårnet (brystning med tinder) tegnet større; tårnet står i modellen (landemerker.py)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal14",
+   "senter_pt": [
+    31.0,
+    274.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "nabobit",
+   "grunn": "bit av nabokvartalet (glasspyramiden 16308102) i arkets nedre venstre hjørne; Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag (bare et skur på 4,5 m²)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Kvartal14",
+   "senter_pt": [
+    341.1,
+    320.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "sistekvartal",
+   "senter_pt": [
+    83.2,
+    369.5
+   ],
+   "utfall": "lagt inn",
+   "kategori": "lagt inn",
+   "grunn": "Laboratoriet (bnr-193870198) er tegnet som egen bit nede til venstre på arket; koblet med «biter» i kilder/kvartal-kobling.json (huset står i modellen)",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "sistekvartal",
+   "senter_pt": [
+    133.1,
+    194.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; nederste etasje på 870201 tegnet lavere; høyden i DOM er trær",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "sistekvartal",
+   "senter_pt": [
+    287.9,
+    57.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; husene bak rekka er 870244/972381 tegnet større, og den gule U-en er hagemuren; Matrikkelpunktet 301628349 har status IG (igangsettingstillatelse) på parkeringsplassen, ikke bygd (ortofoto 2024). Skurene på 4–5 m² er under grensen",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Glasshytta",
+   "senter_pt": [
+    49.8,
+    72.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "pilar/vange under Glasshytta, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kirke",
+   "senter_pt": [
+    69.3,
+    123.6
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "landemerke",
+   "grunn": "øvre del av kirketårnet tegnet større (kirka røres ikke av husverktøyene); høyden i DOM er trær",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kirke",
+   "senter_pt": [
+    256.5,
+    368.5
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "portal ved kirkedøra, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "kirke",
+   "senter_pt": [
+    199.5,
+    383.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Toihuset",
+   "senter_pt": [
+    202.7,
+    206.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus; skuret på 5,6 m² er under grensen",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Toihuset",
+   "senter_pt": [
+    322.1,
+    394.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015 (laserskanningen fra tegningsåret) og i dag; den indre takflaten på Tøihuset tegnet dypere inn i gården; gården er åpen parkering i 2019 og 2024, DOM 0 m",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Toihuset",
+   "senter_pt": [
+    352.8,
+    293.9
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Toihuset",
+   "senter_pt": [
+    442.4,
+    347.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "Toihuset",
+   "senter_pt": [
+    570.3,
+    399.3
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "sokkelstripe ved husfoten, ikke hus",
+   "kilde": "Claude 30.10, kontaktark mot kommunekart, Matrikkelen, ortofoto 2019/2024, DOM 2015/i dag"
+  },
+  {
+   "tegning": "sistekvartal",
+   "senter_pt": [
+    11.3,
+    372.7
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "gavlenden på Laboratoriet (bnr-193870198, koblet som egen bit 30.10) er tegnet lenger ut enn kommunekartets omriss; resten av huset treffer (IoU 0,74). Ingen bygning ved gavlen i FKB, ortofoto eller DOM 2015/i dag",
+   "kilde": "Claude 30.10, kontrollarket for sistekvartal etter koblingen"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    68.4,
+    116.4
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "frihånd",
+   "grunn": "tegnet fritt: taket på 867596 er tegnet høyere og større enn huset; Ingen bygning der gruppen står på bakken i kommunekartet (FKB), Matrikkelen, ortofoto 2019/2024 eller DOM−DTM 2015/i dag (rapport/manglende, sett 30.10 kveld)"
+  },
+  {
+   "tegning": "Kvartal10",
+   "senter_pt": [
+    129.0,
+    145.5
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "detalj",
+   "grunn": "liten gul portåpning mellom 867596 og 972411 (135 pt²), ikke hus; står på kanten av 971903 i FKB"
+  },
+  {
+   "tegning": "Kvartal8BITMAP",
+   "senter_pt": [
+    90.6,
+    58.8
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "lav mur/portvegg langs gata mellom 868290 og 868282 (innkjørselen), ikke hus; DOM−DTM 0 m, ingen bygning i FKB"
+  },
+  {
+   "tegning": "Kvartal11",
+   "senter_pt": [
+    133.1,
+    193.0
+   ],
+   "utfall": "avvik med grunn",
+   "kategori": "mur",
+   "grunn": "vestenden av muren rundt plassen foran Infanterikasernen, med den svarte porten (sett i utsnittet 31.10); samme mur som gruppen ved [260.6, 239.6], som kontrollen delte i to 31.10 (flate 56 er ikke lenger med i gruppen). Murene hører til bakken (gjerder), ingen bygning i FKB eller DOM 2015",
+   "kilde": "Claude 31.10, utsnitt av Kvartal11 (flatene 4, 12, 23, 24, 25, 56) og domen for gruppen ved [260.6, 239.6]"
+  }
+ ]
+}

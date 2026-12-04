@@ -1,0 +1,78 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "Street View alle år",
+   "hva": "skudd_alle: ingen fasade. n1–n5 (nov. 2020 ×2, mai 2024, apr. 2010, nov. 2020) fra Torvgaten og Toldbodgaten: uthuset skjult bak gatehusene"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger: tak (tegl + grå flat del), hvit vestvegg med vinduer og dører i skygge, takvinduer"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "oransje teglstripe og grå stripe i omrisset"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "B_domkart: 3,1 → 4,5 fra vest, flatt 4,5–4,7 mot øst"
+  },
+  {
+   "dor": "SEFRAK",
+   "hva": "0106-1105-106 UTHUS I, Torvgt. 57: garasje/uthus, 1 etg, pulttak, slaggstein/betongstein, puss, betonggrunnmur, 1875–1899, 12,5 × 6,5 m"
+  },
+  {
+   "dor": "kvartaltegning",
+   "hva": "kvartal7: ingen fasadeelementer for huset"
+  },
+  {
+   "dor": "Vegars Dropbox",
+   "hva": "online only (0 byte), uten GPS (GAMLEBYEN.md, PAG-1746)"
+  },
+  {
+   "dor": "Street View alle år og alle standpunkter innen 60 m (sv_tid + sv_lager, uten sv_borte; fri siktlinje mot hver vegg ≥ 2 m, ≤ 80°; USETT 1 velg.py)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "skråfoto 2024 alle fire retninger (Urbex, zoom 19)",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  },
+  {
+   "dor": "Vegars bilder i hus-2011/rapport/vegar-foto/ (20 filer: Proviant, Isegran, Krutthuset, Tøihuset, Bullgården, øya): ingen av husene",
+   "hva": "USETT 1 (PAG-1896, 26.11)"
+  }
+ ],
+ "usett1": {
+  "brukbar": "ja",
+  "dor": "skråfoto 2024 mot E (Urbex); 05.2024; ca. 45° ovenfra, ca. 40 px/m",
+  "grunn": "hvit vegg med vinduer og dører under oransje tegl med takvinduer ses hel; Street View 0 frie siktlinjer av 223 panoramaer innen 60 m"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.955615777667775,59.203388588377294,10.956713344394766,59.20393833390244",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": null,
+    "bredde": 840,
+    "bygningsendring": null,
+    "bygningsnummer": 6247822,
+    "bygningstype": "136",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "214",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "21",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1400,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, VOLDGT. 12",
+    "opprinneligSosialtMiljø": "31",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-214",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "182",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-214",
+    "objektnavn": "HOVEDBYGNING, VOLDGT. 12",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "etasjetall": "2",
+    "lengde_m": 14.0,
+    "bredde_m": 8.4,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "182",
+     "betyr": "Mellom årene 1825-1849"
+    },
+    "kjeller": {
+     "kode": "21",
+     "betyr": "Ganghøyde. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "136"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 1.1,
+   "sefrakId": "0106-1105-215",
+   "objektnavn": "UTHUS, VOLDGT. 12",
+   "bygningsnummer": 193971296
+  },
+  {
+   "avstand_m": 3.5,
+   "sefrakId": "0106-1105-222",
+   "objektnavn": "HOVEDBYGNING, FÆRGEPORTGT. 85",
+   "bygningsnummer": 193868029
+  },
+  {
+   "avstand_m": 6.1,
+   "sefrakId": "0106-1105-213",
+   "objektnavn": "EL-HUS, VOLDGT. 11",
+   "bygningsnummer": 193868649
+  },
+  {
+   "avstand_m": 7.2,
+   "sefrakId": "0106-1105-219",
+   "objektnavn": "UTHUS II, FÆRGEPORTGT. 84",
+   "bygningsnummer": 193971326
+  },
+  {
+   "avstand_m": 7.5,
+   "sefrakId": "0106-1105-223",
+   "objektnavn": "UTHUS, FÆRGEPORTGT. 85",
+   "bygningsnummer": 193868665
+  }
+ ]
+}

@@ -1,0 +1,1098 @@
+{
+ "id": "bnr-193867677",
+ "navn": "Ingeniørgården",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1742). Ingen fasade er lest fra bilde med mål. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1742): dokumentene i rekkefølge fredningsdokument → SEFRAK/kulturminneplan → gamle foto → Street View",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193867677/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren) og kulturminneplanen",
+   "resultat": "1 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193867677/ra-sefrak.json",
+    "kilder/arkiv/bnr-193867677/kulturminneplan.json",
+    "kilder/arkiv/bnr-193867677/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons)",
+   "resultat": "1 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193867677/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View",
+   "resultat": "ingen brukbar gatefasade (kalkylen)",
+   "arkiv": "kilder/arkiv/bnr-193867677/street-view.json"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-13 Ingeniørgården / Befalsmessa / Materialgården (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-13",
+   "datering": "1868",
+   "sier": "Inventar nr 0013 Enkel, slettpusset senempire murgård med mange opprinnelige detaljer. Bygningen er relativt ny i Gamleby-sammenheng, og representerer bygningsgenerasjonen som ble oppført etter den siste bybrannen (1868). Bygningen har som 0015 Vollmesterboligen tydelige merker i yttermurene etter tidligere bygninger fra Materialgården.",
+   "arkiv": "kilder/arkiv/bnr-193867677/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-280 HOVEDBYGNING, VOLDGATEN 97",
+   "sier": "Hus i 2 etasjer, Helvalmtak, Mur av teglstein, Grunnmur. Naturstein uten bindemiddel (tørrmur), 4 skorsteiner, Mellom årene 1850-1874",
+   "feltregistrert": "SARPSBORG 20-12-1995 EDTIH SAND MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193867677/ra-sefrak.json"
+  }
+ ],
+ "foto": [
+  {
+   "fil": "foto-commons-Fredrikstad_fortress_25_skilt_Ingeniorgarden_2013.jpg",
+   "kilde": "Wikimedia Commons",
+   "tittel": "File:Fredrikstad fortress 25.jpg",
+   "lenke": "https://commons.wikimedia.org/wiki/File:Fredrikstad_fortress_25.jpg",
+   "datert": "14.07.2013",
+   "fotograf": "Szilas",
+   "lisens": "CC BY 4.0",
+   "sett": "Skiltet på huset: «Ingeniørgården, Voldgaten 97. I Prins Fredriks bastion, bygget 1868 på restene etter den tidligere Materialgården. Benyttet som bolig for offiserer, senere offisersmesse til 1986, deretter som kontorer.» Bare tekst, ingen fasade."
+  }
+ ],
+ "maalt_mot": "Ingenting målt i bilde. Feltverdiene er dokumentenes ord; mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   236,
+   240,
+   240
+  ],
+  "tak": [
+   246,
+   122,
+   106
+  ],
+  "takfot": 3.5,
+  "merknad": "modellens verdier, uendret; se felt for hva kildene sier"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.5 m",
+   "dato": "2026-10-30"
+  },
+  "takform": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": "helvalm",
+   "kilde": "SEFRAK 0106-1105-280: «Helvalmtak», 2 etasjer",
+   "dato": "SEFRAK",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "rang": 1,
+   "verdi": "teglmur, slettpusset",
+   "kilde": "RA 116956-13: «Enkel, slettpusset senempire murgård»; SEFRAK: «Mur av teglstein». Farge: registerets (Street View 2024, hvit)",
+   "dato": "RA 2026",
+   "registeret_hadde": "registeret: Street View 2024 (hvit) = kvartaltegningen tell (lys side, IoU 0.84): tegningens farge"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.84))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-280",
+   "dato": "SEFRAK"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": 4,
+   "kilde": "SEFRAK 0106-1105-280: antallSkorsteiner 4",
+   "dato": "SEFRAK",
+   "registeret_hadde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)"
+  },
+  "vinduer": {
+   "klasse": "tegning",
+   "kilde": "registeret: tegning 19",
+   "dato": null
+  }
+ },
+ "ukjent": [],
+ "ikke_lest": [
+  "vinduer: ingen fasade lest",
+  "gamle foto: ingen funnet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takform: SEFRAK helvalm, modellen saltak",
+   "hvorfor": "PAG-1738 avgjør"
+  },
+  {
+   "hva": "h 3,5 m i modellen mot 2 etasjer i SEFRAK",
+   "hvorfor": "målt DOM; huset står i bastionen og terrenget kan skjule første etasje på én side. Kontrolleres"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   24.7,
+   22.6
+  ],
+  "h": 3.5,
+  "vinduer_dorer": 43,
+  "kilde": "data/bygg.json (fotavtrykk, h) og ut/server/data/by.json (vinduer/dører) i hus-2011 2b47869"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.5 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit) = kvartaltegningen tell (lys side, IoU 0.84): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.84))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 19"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193867677",
+   "p": [
+    [
+     161.98,
+     -61.77
+    ],
+    [
+     165.45,
+     -56.58
+    ],
+    [
+     184.26,
+     -69.67
+    ],
+    [
+     175.26,
+     -83.31
+    ],
+    [
+     174.04,
+     -82.66
+    ],
+    [
+     169.8,
+     -89.06
+    ],
+    [
+     164.59,
+     -86.32
+    ],
+    [
+     175.0,
+     -70.76
+    ]
+   ],
+   "h": 6.8,
+   "r": [
+    168.01,
+    -73.45,
+    25.2,
+    23.01,
+    56.2
+   ],
+   "rf": 0.45,
+   "tk": [
+    [
+     168.01,
+     -73.45,
+     25.2,
+     23.01,
+     56.2
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    199,
+    200,
+    202
+   ],
+   "navn": "Ingeniørgården",
+   "type": "office",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.1,
+   "tak2": [
+    [
+     [
+      166.35,
+      -61.09,
+      3.259
+     ],
+     [
+      162.2,
+      -61.92,
+      0.27
+     ],
+     [
+      175.0,
+      -70.76,
+      0.004
+     ],
+     [
+      175.0,
+      -70.76,
+      0.0
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ],
+     [
+      180.02,
+      -70.2,
+      3.259
+     ]
+    ],
+    [
+     [
+      166.35,
+      -61.09,
+      3.259
+     ],
+     [
+      180.02,
+      -70.2,
+      3.259
+     ],
+     [
+      183.9,
+      -69.42,
+      0.466
+     ],
+     [
+      165.45,
+      -56.58,
+      0.0
+     ],
+     [
+      165.44,
+      -56.59,
+      0.013
+     ]
+    ],
+    [
+     [
+      180.02,
+      -70.2,
+      3.259
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ],
+     [
+      184.26,
+      -69.67,
+      0.024
+     ],
+     [
+      183.9,
+      -69.42,
+      0.466
+     ]
+    ],
+    [
+     [
+      166.35,
+      -61.09,
+      3.259
+     ],
+     [
+      165.44,
+      -56.59,
+      0.013
+     ],
+     [
+      161.98,
+      -61.77,
+      0.0
+     ],
+     [
+      162.2,
+      -61.92,
+      0.27
+     ]
+    ],
+    [
+     [
+      175.96,
+      -75.74,
+      3.607
+     ],
+     [
+      169.59,
+      -85.32,
+      3.607
+     ],
+     [
+      170.22,
+      -88.43,
+      1.361
+     ],
+     [
+      174.04,
+      -82.66,
+      1.376
+     ],
+     [
+      175.26,
+      -83.31,
+      0.0
+     ],
+     [
+      180.91,
+      -74.75,
+      0.041
+     ]
+    ],
+    [
+     [
+      164.59,
+      -86.32,
+      0.0
+     ],
+     [
+      169.59,
+      -85.32,
+      3.607
+     ],
+     [
+      175.96,
+      -75.74,
+      3.607
+     ],
+     [
+      174.97,
+      -70.8,
+      0.045
+     ]
+    ],
+    [
+     [
+      169.59,
+      -85.32,
+      3.607
+     ],
+     [
+      164.59,
+      -86.32,
+      0.0
+     ],
+     [
+      164.59,
+      -86.32,
+      0.0
+     ],
+     [
+      169.8,
+      -89.06,
+      0.606
+     ],
+     [
+      170.22,
+      -88.43,
+      1.361
+     ]
+    ],
+    [
+     [
+      174.97,
+      -70.8,
+      0.045
+     ],
+     [
+      175.96,
+      -75.74,
+      3.607
+     ],
+     [
+      180.91,
+      -74.75,
+      0.041
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ],
+     [
+      175.0,
+      -70.76,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      165.45,
+      -56.58,
+      0.0
+     ],
+     [
+      183.9,
+      -69.42,
+      0.466
+     ]
+    ],
+    [
+     [
+      183.9,
+      -69.42,
+      0.466
+     ],
+     [
+      184.26,
+      -69.67,
+      0.024
+     ]
+    ],
+    [
+     [
+      184.26,
+      -69.67,
+      0.024
+     ],
+     [
+      180.93,
+      -74.71,
+      0.0
+     ]
+    ],
+    [
+     [
+      180.91,
+      -74.75,
+      0.041
+     ],
+     [
+      175.26,
+      -83.31,
+      0.0
+     ]
+    ],
+    [
+     [
+      175.26,
+      -83.31,
+      0.0
+     ],
+     [
+      174.04,
+      -82.66,
+      1.376
+     ]
+    ],
+    [
+     [
+      174.04,
+      -82.66,
+      1.376
+     ],
+     [
+      170.22,
+      -88.43,
+      1.361
+     ]
+    ],
+    [
+     [
+      170.22,
+      -88.43,
+      1.361
+     ],
+     [
+      169.8,
+      -89.06,
+      0.606
+     ]
+    ],
+    [
+     [
+      169.8,
+      -89.06,
+      0.606
+     ],
+     [
+      164.59,
+      -86.32,
+      0.0
+     ]
+    ],
+    [
+     [
+      164.59,
+      -86.32,
+      0.0
+     ],
+     [
+      174.97,
+      -70.8,
+      0.045
+     ]
+    ],
+    [
+     [
+      175.0,
+      -70.76,
+      0.004
+     ],
+     [
+      162.2,
+      -61.92,
+      0.27
+     ]
+    ],
+    [
+     [
+      162.2,
+      -61.92,
+      0.27
+     ],
+     [
+      161.98,
+      -61.77,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     169.31,
+     -85.29,
+     7.87,
+     56.6
+    ],
+    [
+     171.94,
+     -81.34,
+     7.88,
+     56.6
+    ],
+    [
+     176.63,
+     -75.19,
+     7.87,
+     56.6
+    ],
+    [
+     175.6,
+     -67.55,
+     7.76,
+     146.6
+    ],
+    [
+     167.59,
+     -62.22,
+     7.76,
+     146.6
+    ]
+   ],
+   "vind": [
+    [
+     171.37,
+     -76.18,
+     1.1,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     165.06,
+     -85.61,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     166.64,
+     -83.26,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     168.22,
+     -80.9,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     169.8,
+     -78.54,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     172.95,
+     -73.82,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     174.53,
+     -71.47,
+     1.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     165.06,
+     -85.61,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     166.64,
+     -83.26,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     168.22,
+     -80.9,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     171.37,
+     -76.18,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     172.95,
+     -73.82,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     174.53,
+     -71.47,
+     4.6,
+     0.5561,
+     0.8311,
+     -0.8311,
+     0.5561,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     163.92,
+     -63.11,
+     1.6,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     166.51,
+     -64.9,
+     1.6,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     164.26,
+     -63.35,
+     4.6,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     166.78,
+     -65.08,
+     4.6,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     171.24,
+     -68.16,
+     1.3,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.8,
+     2.6,
+     2,
+     0,
+     0
+    ],
+    [
+     169.06,
+     -66.66,
+     1.3,
+     -0.8229,
+     0.5682,
+     -0.5682,
+     -0.8229,
+     1.8,
+     2.6,
+     2,
+     0,
+     0
+    ]
+   ],
+   "nr": 23,
+   "tekst": "Oppført i 1868. Har vært brukt til befalsmesse, men er nå omgjort til kontorer. En rekke design- og mediebedrifter holder nå hus her.",
+   "tegnet_vegger": [
+    0
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867677,
+     "uuid": "529a20c7-ffdb-58bb-be50-09497e3dc4e1",
+     "type": 311,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17876048"
+     ],
+     "matrikkelenheter": [
+      "17391146"
+     ]
+    }
+   ],
+   "takform": "valm",
+   "th": 0.32,
+   "vegg_kilde": "Street View 2024 (hvit) = kvartaltegningen tell (lys side, IoU 0.84): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "7": {
+     "tegning": "tell",
+     "rader": [
+      3,
+      2
+     ],
+     "dorer": 2,
+     "notat": []
+    },
+    "5": {
+     "tegning": "tell",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "4": {
+     "tegning": "tell",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "tell",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "6": {
+     "tegning": "Street View",
+     "rader": [
+      6,
+      6
+     ],
+     "dorer": 1,
+     "notat": [
+      "Street View mai 2024"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.84))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvit) = kvartaltegningen tell (lys side, IoU 0.84): tegningens farge; tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.84))",
+   "karm_farge": "#7a7466",
+   "takform_lest": "valm",
+   "takform_kilde": "SEFRAK 0106-1105-280: «Helvalmtak», 2 etasjer | DOM − DTM: fløyer: helvalm / gavl+valm, ingen fri gavl"
+  }
+ }
+}

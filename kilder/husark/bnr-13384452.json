@@ -1,0 +1,712 @@
+{
+ "id": "bnr-13384452",
+ "navn": "Bolighus, Heibergs gate 33",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "OMRISS 2 (PAG-1893): deler[] 1 = glassverandaen som egen lav kropp utenfor omrisset (4,8 m langs SV-gavlen fra V-hjørnet, 1,8 m ut, valm, takfot 3,2, møne 4,3; skråfoto 2024 N/W/S og k3a). Ny fasade «veranda_sv» med dør, tretrapp (5 trinn) og tre vinduer, og «gavl_sv» med 1. etasjes vindu i den frie delen. Ark 2 k3a viser verandaen på riktig sted med trapp og vinduer. Forslag false: målene på verandaen er anslått i et skrått bilde (19°) og DOM viser den ikke; veggene er tegnet som panel med vinduer, ikke glass; SV-enden har i k3a en gavl med vindskie og loftsvindu, mens modellen har helvalm; skråfoto S viser en bakfløy/tverrfløy mot NV som modellen ikke har; og modellbildet fra k2a står fortsatt ca. 25 % nærmere enn fotoet. | PAG-1889 (revisjon 6, 25.11): Rettet: pipa er grå pusset med lys hette midt på mønet (k2a sep. 2026, u 5,0), ikke rød tegl. felt_kilde (entall) er slått sammen med felt_kilder. SØ-langsida stemmer (k2a sep. 2026, k2b apr. 2024): helvalm, takark med trefags vindu, to vinduer og kjellervinduer. Mangler: SV-gavlen mot Carsten Ankers gate (k3a apr. 2024, 11 m, 19°) har vinduer i 1. etasje og på loftet, en glassveranda og en tretrapp. Modellen tegner gavlen blank, og verandaen krever eget omriss (PAG-1738). Modellbildet står ca. 25 % nærmere enn fotoet (Googles posisjon eller omrisset).",
+  "forrige": "PAG-1791: SØ-langsida (v2nh sep. 2026) stemmer nå med fotoet: helvalmet skifertak, takark med trefags vindu, to vinduer, kjellervinduer, sandgul liggende panel, grå grunnmur. Mangler: glassverandaen med eget tak og trappa på SV-gavlen (v3nh) er ikke en form i arket; SV- og NV-veggens elementer er ikke lest (veranda/trær), så modellens står; huset står ca. 25 % nærmere i modellbildet enn fotoet tilsier (posisjon/omriss)."
+ },
+ "lest_av": "Studio 22.11 (fork, verktoy/husark_maal.py på v2; v0 sett) | PAG-1791 (Studio løp A 23.11): SØ-fasaden lest i v2nh, takform, takfot og møne fra DOM og foto",
+ "dokumentasjon": {
+  "sefrak": "ingen SEFRAK-post med dette bygningsnummeret og ingen SEFRAK-bygninger i søkeboksen (kilder/arkiv/bnr-13384452/ra-sefrak.json)",
+  "fredet": "nei (RA Freda bygninger)",
+  "kulturminneplan": "ingen oppføring innen 30 m",
+  "matrikkel": "bygningstype 111 (enebolig), ikke kulturminne, ikke SEFRAK (data/bygg.json matrikkel)",
+  "gamle_foto": "ingen funnet (foto-sok.json)"
+ },
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "langsida mot SØ (Heibergs gate), med vestgavlen i samme bilde",
+   "pano": "oeQSmoJdECSwsSck-a0F1A",
+   "dato": "mai 2024",
+   "adresse": "33 Heibergs gt.",
+   "valgt_av": "verktoy/husark_bilde.py (46° fra normalen, 25,9 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "NV mot plassen (Carsten Ankers gate)",
+   "pano": "97xra_12Lq9L3usenU8ohg",
+   "dato": "apr. 2024",
+   "adresse": "1 Carsten Ankers gate",
+   "valgt_av": "verktoy/husark_bilde.py (17°, 33,2 m); huset står bak nakne trær og nabohuset, overskyet: ikke målt"
+  },
+  {
+   "del_": "v2nh",
+   "fasade": "langsida mot SØ (Heibergs gate), rett på",
+   "pano": "h4fi-mX6bPjePgRsgD8UIQ",
+   "dato": "sep. 2026",
+   "adresse": "33 Heibergs gt.",
+   "valgt_av": "PAG-1791: nærmeste rette panorama i sv_tid (3°, 23 m), sett gjennom grinda; nyeste år"
+  },
+  {
+   "del_": "v3nh",
+   "fasade": "SV-gavlen mot Carsten Ankers gate, 19° skrått",
+   "pano": "TLVjEsiEQkNT7_RNzk0z2w",
+   "dato": "apr. 2024",
+   "adresse": "1 Carsten Ankers gate",
+   "valgt_av": "PAG-1791: nærmeste panorama på SV-veggen (11,8 m), løv av"
+  }
+ ],
+ "maalt_mot": "PAG-1791: SØ-langsida i v2nh: hjørne til hjørne 337 px = 9,9 m (fotavtrykket), 34,0 px/m. Fot til takfot 158 px = 4,66 m; DOM−DTM (tvers.py k2: takflaten d 1–3 m forlenget til veggen, −0,4) gir 4,66. Mønet 12,94 moh over foten 5,21 = 7,7 (DOM, d 4 m). Bakken ved veggen leses ved sokkelens underkant (busker foran).",
+ "hus": {
+  "vegg": [
+   234,
+   200,
+   150
+  ],
+  "vegg_merknad": "sandgult liggende trepanel, v2nh sep. 2026 overskyet: rå median 183/158/114, hvitbalansert mot de hvite karmene (188/189/181 → 240) ×1,28",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "listverk_merknad": "hvite karmer og vindskier (øyet)",
+  "tak": [
+   144,
+   150,
+   146
+  ],
+  "tak_merknad": "grå skifer (fjellskifer i fiskeskjell-legging), rå median v2nh (500,170–560,200 og 740,180–800,210); ikke hvitbalansert (taket er grått)",
+  "takfot": 4.7,
+  "mone": 7.7,
+  "takform": {
+   "form": "valm"
+  },
+  "sokkel": {
+   "h": 0.74,
+   "type": "puss",
+   "farge": [
+    160,
+    156,
+    140
+   ],
+   "merknad": "grå pusset/støpt grunnmur med kjellervinduer, v2nh (rå 124/121/100, hvitbalansert)"
+  },
+  "takarker": [],
+  "piper": [
+   {
+    "fasade": "langside",
+    "u": 5.0,
+    "inn": 4.0,
+    "farge": [
+     141,
+     148,
+     141
+    ],
+    "merknad": "grå pusset pipe med lys hette midt på mønet (k2a sep. 2026, x 632–669; u fra siktlinja mot mønet, inn = halve dybden 7,97)"
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    270.16,
+    -266.25
+   ],
+   "hoyre": [
+    276.78,
+    -258.9
+   ],
+   "lengde": 9.9,
+   "bilde": "v2nh",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.39,
+     "z": 1.91,
+     "b": 1.42,
+     "h": 1.35,
+     "merknad": "tofags vindu, hvite karmer (venstre del delvis bak treet)"
+    },
+    {
+     "form": "vindu",
+     "type": "tredelt",
+     "u": 7.82,
+     "z": 1.88,
+     "b": 2.08,
+     "h": 1.38,
+     "merknad": "trefags vindu uten småruter øverst, hvite karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 1.76,
+     "z": 0.41,
+     "b": 1.03,
+     "h": 0.3,
+     "merknad": "kjellervindu i grunnmuren"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.94,
+     "z": 0.41,
+     "b": 1.13,
+     "h": 0.3,
+     "merknad": "kjellervindu i grunnmuren"
+    },
+    {
+     "form": "ark",
+     "u": 4.94,
+     "b": 3.7,
+     "vegg_h": 1.2,
+     "reis": 0.4,
+     "dyp": 2.0,
+     "gavl": [
+      144,
+      150,
+      146
+     ],
+     "merknad": "takark midt på langsida (v2nh): panelt front 1,2 m over takfoten, lavt valmet tak; tegnes som frontispis med lav gavl (reis 0,4) i takfargen",
+     "usikker": "dyp ikke sett; fronten står litt inn fra takfoten i fotoet"
+    },
+    {
+     "form": "vindu",
+     "type": "tredelt",
+     "u": 4.9,
+     "z": 5.15,
+     "b": 1.6,
+     "h": 0.59,
+     "merknad": "trefags vindu i takarken"
+    }
+   ]
+  },
+  {
+   "navn": "veranda_sv",
+   "vender": "SV, mot Carsten Ankers gate",
+   "venstre": [
+    263.04,
+    -262.26
+   ],
+   "hoyre": [
+    266.6,
+    -265.47
+   ],
+   "lengde": 4.8,
+   "bilde": "k3a",
+   "merknad": "OMRISS 2 (PAG-1893): glassverandaens front (deler[] 1), 1,8 m ut fra SV-gavlen. Lest skrått i k3a apr. 2024 (19°); målene er anslått",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 1.2,
+     "z": 0.9,
+     "b": 0.9,
+     "h": 2.0,
+     "farge": [
+      240,
+      240,
+      234
+     ],
+     "merknad": "inngangsdør i glassverandaen, hvit (k3a)",
+     "usikker": "plassering og høyde anslått i et skrått bilde"
+    },
+    {
+     "form": "trapp",
+     "u": 1.2,
+     "z": 0.9,
+     "b": 1.1,
+     "dyp": 1.4,
+     "trinn": 5,
+     "farge": [
+      150,
+      120,
+      84
+     ],
+     "merknad": "tretrapp med fem trinn og tettpanelte vanger (k3a apr. 2024)",
+     "usikker": "trinn talt i k3a, dybden anslått"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.5,
+     "z": 1.4,
+     "b": 0.8,
+     "h": 1.4,
+     "merknad": "glassverandaens vindu, hvit karm med småruter øverst (k3a)",
+     "usikker": "anslått"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.4,
+     "z": 1.4,
+     "b": 0.8,
+     "h": 1.4,
+     "merknad": "glassverandaens vindu (k3a)",
+     "usikker": "anslått"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.25,
+     "z": 1.4,
+     "b": 0.8,
+     "h": 1.4,
+     "merknad": "glassverandaens vindu (k3a)",
+     "usikker": "anslått"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_sv",
+   "vender": "SV, mot Carsten Ankers gate",
+   "venstre": [
+    264.24,
+    -260.92
+   ],
+   "hoyre": [
+    270.16,
+    -266.25
+   ],
+   "lengde": 7.97,
+   "bilde": "k3a",
+   "merknad": "OMRISS 2 (PAG-1893): SV-gavlen; 0–4,8 m bak glassverandaen. Bare 1. etasjes vindu i den frie delen er lest",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.2,
+     "z": 1.9,
+     "b": 1.15,
+     "h": 1.35,
+     "merknad": "tofags vindu i 1. etasje på SV-gavlen, hvite karmer (k3a apr. 2024)",
+     "usikker": "u og høyde anslått i k3a (19° på veggen)"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takarkens valmede tak",
+   "hvorfor": "frontispisen tegnes med gavl (reis 0,4) og står i veggflukt; arken står litt inn fra takfoten (src/07 arker gir 2 m høy saltaksgavl for b 3,7, derfor ikke brukt)"
+  },
+  {
+   "hva": "nedløpsrør på hjørnene og fiskeskjell-skiferen",
+   "hvorfor": "ikke målt / ikke tekstur i modellen"
+  },
+  {
+   "hva": "huset står ca. 25 % nærmere i modellbildet enn i fotoet fra h4fi (sep. 2026)",
+   "hvorfor": "9,9 m langsida dekker 296 px i fotoet (fov 45) = ca. 29 m unna, mens Googles posisjon gir 23 m til veggen. Googles posisjon eller omrisset ligger feil; ikke rettet i arket"
+  },
+  {
+   "hva": "glassverandaens glassvegger",
+   "hvorfor": "deler[] tegner vegger i panel; glass kan bare antydes med vinduer i fasaden veranda_sv (OMRISS 2, PAG-1893). Trenger et felt for glassvegg på en del"
+  },
+  {
+   "hva": "SV-enden er en gavl med vindskie og loftsvindu (k3a apr. 2024), ikke helvalm",
+   "hvorfor": "hus.takform valm gjelder hele taket; endeformen og loftsvinduet er ikke målt (OMRISS 2, PAG-1893)"
+  },
+  {
+   "hva": "fløy mot NV med eget valmtak og flatt toppfelt på hovedtaket (skråfoto 2024 S og W)",
+   "hvorfor": "ikke i omrisset; ikke målt (OMRISS 2, PAG-1893)"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "etasjer",
+   "hvorfor": "ingen dokumentasjon; ser ut som 1½ etasje, ikke ført"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana/NB 0 treff"
+  },
+  {
+   "felt": "NV-veggen og SV-gavlen (elementene)",
+   "hvorfor": "NV: bak trær fra Carsten Ankers gate (v0nh, 33 m). SV: verandaen og trappa dekker det meste (v3nh); ikke lest, modellens elementer står"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (lys gul/sandgul)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 3"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-13384452",
+   "p": [
+    [
+     264.24,
+     -260.92
+    ],
+    [
+     270.86,
+     -253.57
+    ],
+    [
+     276.78,
+     -258.9
+    ],
+    [
+     270.16,
+     -266.25
+    ]
+   ],
+   "h": 4.8,
+   "r": [
+    270.29,
+    -259.71,
+    8.56,
+    9.89,
+    -42.0
+   ],
+   "rf": 0.96,
+   "tk": [
+    [
+     271.2,
+     -259.78,
+     9.0,
+     11.0,
+     -42.0
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    246,
+    222,
+    160
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "tegnet_h": 2.2,
+   "tak2": [
+    [
+     [
+      264.24,
+      -260.92,
+      0.0
+     ],
+     [
+      270.86,
+      -253.57,
+      0.0
+     ],
+     [
+      273.82,
+      -256.23,
+      3.983
+     ],
+     [
+      267.2,
+      -263.58,
+      3.983
+     ]
+    ],
+    [
+     [
+      276.78,
+      -258.9,
+      0.0
+     ],
+     [
+      270.16,
+      -266.25,
+      0.0
+     ],
+     [
+      267.2,
+      -263.58,
+      3.983
+     ],
+     [
+      273.82,
+      -256.23,
+      3.983
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      270.16,
+      -266.25,
+      0.0
+     ],
+     [
+      267.2,
+      -263.58,
+      3.983
+     ]
+    ],
+    [
+     [
+      267.2,
+      -263.58,
+      3.983
+     ],
+     [
+      264.24,
+      -260.92,
+      0.0
+     ]
+    ],
+    [
+     [
+      270.86,
+      -253.57,
+      0.0
+     ],
+     [
+      273.82,
+      -256.23,
+      3.983
+     ]
+    ],
+    [
+     [
+      273.82,
+      -256.23,
+      3.983
+     ],
+     [
+      276.78,
+      -258.9,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     270.46,
+     -259.86,
+     7.62,
+     -132.0
+    ]
+   ],
+   "vind": [
+    [
+     273.47,
+     -262.57,
+     1.1,
+     -0.6692,
+     -0.743,
+     0.743,
+     -0.6692,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     276.21,
+     -259.53,
+     1.6,
+     -0.6692,
+     -0.743,
+     0.743,
+     -0.6692,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     270.73,
+     -265.62,
+     1.6,
+     -0.6692,
+     -0.743,
+     0.743,
+     -0.6692,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 13384452,
+     "uuid": "4118cf2f-16d7-5f6d-958d-d0ac63a3bd3b",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17860332"
+     ],
+     "matrikkelenheter": [
+      "17392811"
+     ]
+    }
+   ],
+   "th": 0.72,
+   "fasade_sv": {
+    "kilde": "Street View nov. 2024",
+    "sikkerhet": "høy",
+    "side": "SØ (gatefasade, ~20 m)",
+    "vegg": [
+     273.47,
+     -262.57
+    ],
+    "n": [
+     0.743,
+     -0.6692
+    ],
+    "kamera": [
+     291.0,
+     -271.5
+    ],
+    "heading": 312.0,
+    "rader": [
+     2
+    ],
+    "dorer": 1
+   },
+   "arker": [
+    [
+     275.77,
+     -259.13,
+     5.23,
+     0.743,
+     -0.6692,
+     2.4,
+     0.88
+    ]
+   ],
+   "vegg_kilde": "Street View 2024 (lys gul/sandgul)",
+   "vegg_aar": 2024,
+   "karm_farge": "#f2f2f0",
+   "takform_lest": "vinkel"
+  }
+ },
+ "takform_merknad": "Helvalm i begge ender: v2nh viser valmflatene i begge ender av SØ-langsida, og DOM (tvers.py k3) stiger bratt 0–1 m inn fra SV-enden og ligger flatt ~12,3 moh langs mønet. tak_dom/kalkylen leste «gavl+halvvalm»; fotoet går foran.",
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "valm",
+   "kilde": "Street View sep. 2026 v2nh (pano h4fi-mX6bPjePgRsgD8UIQ, fra Heibergs gate, 3° på veggen, ca. 23 m)",
+   "dato": "2026-09"
+  }
+ },
+ "takarker": "lest",
+ "felt_kilder": {
+  "vegg": "Street View sep. 2026 v2nh (pano h4fi-mX6bPjePgRsgD8UIQ, fra Heibergs gate, 3° på veggen, ca. 23 m), median (600,250–700,280), hvitbalansert",
+  "listverk": "v2nh: hvite karmer og vindskier",
+  "tak": "Street View sep. 2026 v2nh (pano h4fi-mX6bPjePgRsgD8UIQ, fra Heibergs gate, 3° på veggen, ca. 23 m), median",
+  "takfot": "v2nh 4,66 (fot→takfot mot 9,9 m) = DOM−DTM 4,66 (takflaten forlenget −0,4)",
+  "mone": "DOM−DTM 1 m, tvers.py k0/k2: 12,94 − 5,21 = 7,7",
+  "takform": "helvalm",
+  "sokkel": "Street View sep. 2026 v2nh (pano h4fi-mX6bPjePgRsgD8UIQ, fra Heibergs gate, 3° på veggen, ca. 23 m)",
+  "piper": "Street View k2a sep. 2026 (PAG-1889): én grå pusset pipe på mønet; modellens pipe var rød tegl"
+ },
+ "deler": [
+  {
+   "navn": "glassveranda på SV-gavlen",
+   "type": "hus",
+   "omriss": [
+    [
+     264.24,
+     -260.92
+    ],
+    [
+     267.81,
+     -264.13
+    ],
+    [
+     266.6,
+     -265.47
+    ],
+    [
+     263.04,
+     -262.26
+    ]
+   ],
+   "takfot": 3.2,
+   "mone": 4.3,
+   "takform": {
+    "form": "valm"
+   },
+   "felt_kilder": {
+    "omriss": "utenfor matrikkel/FKB-omrisset: 4,8 m langs SV-gavlen fra V-hjørnet (264,24/−260,92), 1,8 m ut. Bredde og dybde anslått fra skråfoto 2024 N (02.05.24) og W (10.05.24): verandaen dekker den nordvestre halvdelen av gavlen og har eget lavt valmtak; k3a apr. 2024 (11 m, 19°): glassfronten og sida, gavlens synlige del 2,6 m til høyre. DOM − DTM viser den ikke tydelig (0,8–0,9 rett utenfor gavlen; 2,5–3,1 lenger ut er treet). Runde 2: bredden økt fra 4,0 til 4,8 m (k3a: verandaen er ca. dobbelt så bred i bildet som gavlens frie del)",
+    "takfot": "k3a apr. 2024: verandaens takfot ca. 3,2 over bakken (gulvet ligger ca. 0,9 opp, fem trinn), anslått",
+    "mone": "skråfoto N/W 2024: valmtaket møter hovedtakets takfot (4,7), toppen satt 4,3, anslått",
+    "takform": "skråfoto 2024 N og S: lavt valmtak i skifer",
+    "vegg": "hovedkroppens gule panel (k3a)",
+    "tak": "hovedkroppens grå skifer (skråfoto)",
+    "vegger": "ikke sett: NV-sida 1,8 m. Ingen kilde viser veggen; den står blank i kartet og er ukjent, ikke feil."
+   }
+  }
+ ]
+}

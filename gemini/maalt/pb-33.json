@@ -1,0 +1,161 @@
+{
+ "id": "pb-33",
+ "fasader": [
+  {
+   "vegg": 0,
+   "a": [
+    -17.22,
+    57.9
+   ],
+   "b": [
+    -15.72,
+    63.14
+   ],
+   "L": 5.45,
+   "bilde": "n2",
+   "fyll": [
+    [
+     "n3",
+     1
+    ]
+   ],
+   "trygg": true,
+   "elementer": [
+    {
+     "form": "trapp",
+     "type": "stein",
+     "etasje": 0,
+     "u": 0.64,
+     "z": 0.34,
+     "b": 2.22,
+     "h": 0.34,
+     "trinn": 2,
+     "materiale": "stein",
+     "til": "dor",
+     "x": -15.9,
+     "y": 62.52,
+     "vinkel": 33
+    },
+    {
+     "vinkel": 63,
+     "form": "vindu",
+     "type": "butikk",
+     "etasje": 1,
+     "u": 1.34,
+     "z": 0,
+     "b": 4.01,
+     "h": 3.43,
+     "x": -16.09,
+     "y": 61.85
+    }
+   ]
+  },
+  {
+   "vegg": 2,
+   "a": [
+    -12.42,
+    62.43
+   ],
+   "b": [
+    -14.53,
+    57.21
+   ],
+   "L": 5.63,
+   "bilde": "n4",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "vinkel": 37,
+     "form": "vindu",
+     "type": "vanlig",
+     "etasje": 1,
+     "u": 3.88,
+     "z": 0,
+     "b": 2.25,
+     "h": 3.6,
+     "x": -13.08,
+     "y": 60.8
+    },
+    {
+     "vinkel": 38,
+     "form": "vindu",
+     "type": "vanlig",
+     "etasje": 2,
+     "u": 4.08,
+     "z": 3.98,
+     "b": 2.38,
+     "h": 3.71,
+     "x": -13.0,
+     "y": 60.99
+    }
+   ]
+  },
+  {
+   "vegg": 3,
+   "a": [
+    -14.53,
+    57.21
+   ],
+   "b": [
+    -17.22,
+    57.9
+   ],
+   "L": 2.78,
+   "bilde": "n2",
+   "fyll": [],
+   "trygg": true,
+   "elementer": [
+    {
+     "vinkel": 61,
+     "form": "port",
+     "type": "vanlig",
+     "etasje": 1,
+     "u": 2.01,
+     "z": 0,
+     "b": 5.4,
+     "h": 3.73,
+     "x": -15.27,
+     "y": 57.4
+    }
+   ]
+  }
+ ],
+ "bilder": {
+  "n1": {
+   "bokser": 4,
+   "traff": 1,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  },
+  "n2": {
+   "bokser": 4,
+   "traff": 2,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "n3": {
+   "bokser": 2,
+   "traff": 1,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "n4": {
+   "bokser": 4,
+   "traff": 2,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": true
+  },
+  "n5": {
+   "bokser": 8,
+   "traff": 0,
+   "skraa": 0,
+   "bakke": 0.8,
+   "trygg": false
+  }
+ }
+}

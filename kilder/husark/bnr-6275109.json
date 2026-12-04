@@ -1,0 +1,493 @@
+{
+ "id": "bnr-6275109",
+ "navn": "Bakbygningen i kvartal 7 mellom Kirkegaten 28 B og gårdsplassen mot Torvgaten (lagerbygning), saltak av grå/brun tegl med to arker mot NØ",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1781 (HUS 22): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3l, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3l",
+   "fasade": "prøvd: Torvgaten mai 2024, 5°, 36 m: mellom det laksefargede panelhuset og det kremhvite huset ses bare en port med rundbue og et lavt rødt tegltak inne i gården; S-veggen (v3) skjules av husene foran, ikke lesbar",
+   "pano": "yNISg6zR1siWXvtUhzEXYg",
+   "dato": "mai 2024",
+   "valgt_av": "løs sikt: delvis fri sikt (los.py, ett eller flere av fem punkter langs veggen) (5° fra normalen, 36,4 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyder fra DOM − DTM: tak_dom.json (verktoy/tak_dom.py) gir saltak med gavl i begge ender, møne 6,6 og takfot 4,8, langs den lange aksen (18,6 m); B_domkart.py viser mønet 6,6–6,8 langs midten.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-116 NYBYGG/UTHUS I, KIRKEGT. 28 B",
+  "kvartaltegning kvartal7",
+  {
+   "kilde": "SEFRAK 0106-1105-116 (kilder/arkiv/bnr-6275109/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "NYBYGG/UTHUS I, KIRKEGT. 28 B, 239 - Annen lagerbygning, Hus i 1 1/2 etasje, Pulttak, Bindingsverk, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1975-1999, 9.0 × 8.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.13 m, p90 6.74 m, sikkerhet middels (rest 0.9 m)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: 00 Kunder/Visit Fredrikstad & Hvaler (PB Gamlebyen 28, Jul i Gamlebyen, Gamlebyen kart tegning, Behance), 06 Visuell profil/PB Bilder/Flytte til gamlebyen, 00 Kunder/Visit, Galleri Gamlebyen, Cruise Port Fredrikstad m.fl.; 147 foto fra Gamlebyen (2010–2015), alle fra gater, plasser og porter, ingen inn i denne gården; ingen har GPS. Flyfoto fra Fredrikstad kommune 14.06.2012 (skrått fra Ø) ser takene i kvartalene, men er ikke kalibrert og knyttet til hus (skråfoto 2024 dekker samme blikk)",
+   "lest_av": "Studio PAG-1786"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal7 (Dropbox Page Black Dropbox/Page Black Business/00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/kvartal7.ai (tif 11928 px, 2015))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet i tegningen (lav). identitet: del av den samme midtre bygningskroppen i kvartal 7 (fra forhusene mot Kirkegaten innover). Grensa mot 971202 og 868517 kan ikke leses. takform: valmet ende mot V/SV på den midtre kroppen; om det er dette huset, er usikkert",
+   "utsnitt": "hus27-verktoy/syn/f4-k7-blokk.jpg, syn/f4-k7-midt.jpg, syn/f4-k7-venstre.jpg",
+   "lest_av": "Studio PAG-1786"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   252,
+   228,
+   156
+  ],
+  "vegg_merknad": "modellens (2019-trykket, dømt), ikke lest: ingen vegg ses i skråfotoene (gården er smal og i skygge) eller i Street View. SEFRAK -116 sier puss på bindingsverk",
+  "tak": [
+   124,
+   121,
+   112
+  ],
+  "tak_merknad": "grå/brun tegl: skråfoto 2024 ser mot N (S-flaten) 121–128/120–125/112–114, ser mot V (NØ-flaten) 111/111/108; arkenes tak er lysere, oransjebrun tegl 150–156/136–143/122–128. Ortofoto 2024 «falmet tegl». Modellen hadde 170/108/92",
+  "listverk": [
+   242,
+   243,
+   240
+  ],
+  "listverk_merknad": "modellens standard, ikke lest",
+  "takfot": 4.8,
+  "takfot_merknad": "DOM − DTM (tak_dom.json, kantbåndet); ikke kontrollert mot bilde",
+  "mone": 6.6,
+  "mone_merknad": "DOM − DTM (tak_dom.json); B_domkart 6,6–6,8 langs midten"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "modellens, ikke lest",
+  "tak": "skråfoto 2024 (ser mot N og V)",
+  "listverk": "modellens, ikke lest",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "saltak"
+ },
+ "ukjent": [
+  "veggfarge og alle fasadeelementer: ingen vegg ses fra noe panorama eller i skråfotoene",
+  "listverk",
+  "takfoten er ikke kontrollert mot bilde",
+  "alt: kvartal7: identiteten er ikke sikker, ingen åpninger tegnet; Dropbox: 0 bilder viser dette huset (PAG-1786)",
+  "Dropbox-døra prøvd (PAG-1786): 0 bilder viser dette huset; Vegars kvartaltegning kvartal7: viser tak"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "to arker med gavlfront og oransjebrunt tegltak på NØ-flaten (skråfoto 2024 ser mot S og V; også i ortofotoet)",
+   "hvorfor": "modellen har 0 takarker, og arkene er ikke målt"
+  },
+  {
+   "hva": "SEFRAK -116 (nybygg/uthus I, 1½ etasje, pulttak, bindingsverk med puss, 9 × 8 m, 1975–99) passer ikke med omrisset (18,6 × 11,8 m, saltak); matrikkeltypen er 239 (annen lagerbygning)",
+   "hvorfor": "identiteten er ikke avgjort: posten kan gjelde en del av omrisset eller et annet bygg; DOM viser ett sammenhengende saltak, så omrisset er ikke delt"
+  },
+  {
+   "hva": "DOM leser 7,2–7,6 ved NV-hjørnet, over mønet",
+   "hvorfor": "trolig nabotaket (bnr-193971202 / pb-72) som henger inn i ruta; ikke brukt"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "maalt",
+   "verdi": "saltak",
+   "kilde": "DOM − DTM (tak_dom.json: gavl i begge ender, symmetrisk tverrprofil) og skråfoto 2024 (to takflater med møne langs huset)",
+   "dato": "2026-11-22"
+  },
+  "takform_sefrak": {
+   "klasse": "dokument",
+   "verdi": "pult",
+   "kilde": "SEFRAK 0106-1105-116 (nybygg/uthus I, Kirkegt. 28 B, 9 × 8 m, 1975–99)"
+  },
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "valmet ende mot V/SV på den midtre kroppen; om det er dette huset, er usikkert",
+   "kilde": "Vegars kvartaltegning kvartal7, 2015 (Dropbox)",
+   "dato": "2015",
+   "sikkerhet": "lav",
+   "merknad": null
+  }
+ },
+ "usett": true,
+ "takform_merknad": "DOM gir saltak med gavl i begge ender og møne langs den lange aksen; skråfotoet viser to takflater og to arker med gavlfront på NØ-flaten. SEFRAK -116 sier pulttak, men posten beskriver et bygg på 9 × 8 m fra 1975–99, ikke huset på 18,6 × 11,8 m. Modellen tegner allerede saltak; hus.takform er ikke satt.",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-6275109/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 6.6,
+   "takfot": 4.8
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 11.8,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 18.4,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 5.7 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.54))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 13"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-6275109",
+   "p": [
+    [
+     0.8,
+     85.79
+    ],
+    [
+     6.39,
+     96.21
+    ],
+    [
+     14.27,
+     92.04
+    ],
+    [
+     22.75,
+     87.86
+    ],
+    [
+     20.67,
+     83.99
+    ],
+    [
+     17.82,
+     78.78
+    ],
+    [
+     5.42,
+     83.69
+    ]
+   ],
+   "h": 5.2,
+   "r": [
+    11.78,
+    86.83,
+    18.62,
+    11.82,
+    -27.0
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     11.78,
+     86.83,
+     18.62,
+     11.82,
+     -27.0
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    252,
+    228,
+    156
+   ],
+   "navn": null,
+   "type": "warehouse",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 9.8,
+   "tak2": [
+    [
+     [
+      20.09,
+      82.92,
+      5.908
+     ],
+     [
+      3.59,
+      91.0,
+      5.908
+     ],
+     [
+      0.8,
+      85.79,
+      0.0
+     ],
+     [
+      5.42,
+      83.69,
+      0.146
+     ],
+     [
+      17.82,
+      78.78,
+      1.189
+     ]
+    ],
+    [
+     [
+      3.59,
+      91.0,
+      5.908
+     ],
+     [
+      20.09,
+      82.92,
+      5.908
+     ],
+     [
+      20.67,
+      83.99,
+      4.695
+     ],
+     [
+      22.75,
+      87.86,
+      0.305
+     ],
+     [
+      14.27,
+      92.04,
+      0.28
+     ],
+     [
+      6.39,
+      96.21,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      0.8,
+      85.79,
+      0.0
+     ],
+     [
+      3.6,
+      91.0,
+      5.908
+     ]
+    ],
+    [
+     [
+      3.59,
+      91.0,
+      5.908
+     ],
+     [
+      6.39,
+      96.21,
+      0.0
+     ]
+    ],
+    [
+     [
+      6.39,
+      96.21,
+      0.0
+     ],
+     [
+      14.27,
+      92.04,
+      0.28
+     ]
+    ],
+    [
+     [
+      14.27,
+      92.04,
+      0.28
+     ],
+     [
+      22.75,
+      87.86,
+      0.305
+     ]
+    ],
+    [
+     [
+      22.75,
+      87.86,
+      0.305
+     ],
+     [
+      20.67,
+      83.99,
+      4.695
+     ]
+    ],
+    [
+     [
+      20.09,
+      82.92,
+      5.908
+     ],
+     [
+      17.82,
+      78.78,
+      1.189
+     ]
+    ],
+    [
+     [
+      20.67,
+      83.99,
+      4.695
+     ],
+     [
+      20.09,
+      82.92,
+      5.908
+     ]
+    ],
+    [
+     [
+      17.82,
+      78.78,
+      1.189
+     ],
+     [
+      5.42,
+      83.69,
+      0.146
+     ]
+    ],
+    [
+     [
+      5.42,
+      83.69,
+      0.146
+     ],
+     [
+      0.8,
+      85.79,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     8.97,
+     88.49,
+     6.65,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 6275109,
+     "uuid": "c93925bb-4e44-5a7e-8138-21d5b0574a60",
+     "type": 239,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862540"
+     ],
+     "matrikkelenheter": [
+      "17391064"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.25,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.54))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.54))",
+   "register_ukjent": [
+    "vinduer (13 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

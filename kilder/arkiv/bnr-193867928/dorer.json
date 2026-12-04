@@ -1,0 +1,24 @@
+{
+ "PAG-1795 (Studio 23.11, løp D)": {
+  "panoramaer": [
+   "g5a okt. 2019 (P2R90rUyi035S_eb3kcyzw, 7,6 m, 10°)",
+   "g5b okt. 2022 (xgduMw-GU22JsyuKisumfA, 18,4 m, 23°)",
+   "g4b nov. 2020 (VZTL1dxy-DBAirw-jJAFKw, 6,4 m, 29°, varebil foran)"
+  ],
+  "dom": "tvers2.py (hus17-verktoy) fra SØ-veggen: møne 11,6 m (6,5 m inn), takflaten forlenget til veggen ca. 8,1; hoyder.json p50 9,54, p90 10,73",
+  "sefrak": "-149 og -150 (arkivert)",
+  "skraafoto": "Urbex 2024 N, E, S og W åpnet, pluss to nye S-bilder midt på NØ-veggen (skraaD/, 02.05.2024): NØ-veggen er målt der (12 vinduer oppe, 12 åpninger nede), hjørnene er lyse og båndet er tynne lister",
+  "kvartaltegning": "Kvartal9 åpnet (tegnut.py H_BE.npy, syn/D-teg-928.jpg): SØ-fasaden med 8 vinduer oppe og butikker nede (stemmer med arket), tre takvinduer og en pipe mot gården; NØ-fasaden ikke tegnet. kilder/fasade-tegning/Kvartal9.json har vegg 3 (SØ, 8 elementer). Ingen dropbox-tegning.json.",
+  "dropbox": "_dropbox-indeks.json søkt på «libris», adresse og gatenavn: ingen treff",
+  "ikke_lest": "NØ-veggen (33,5 m): g4a, g4c, g4d ikke målt i denne kjøringen"
+ },
+ "PAG-1798 (Studio 23.11, rev5 fork A)": {
+  "panoramaer": "pano.py (alle år, sv_lager + sv_tid uten sv_borte, 45 m): langsida mot Voldportgata har ingen standpunkt over 5 m fra veggen (gata ca. 5 m); hentet ti nesten vinkelrette bilder langs hele veggen (p0–p5 mai 2024, p6–p9 okt. 2022, pitch 100, synsvinkel 100) og to langs gata (l1 26,5 m, l2 32,8 m, mai 2024) + p1h vannrett. Eldre bilder g4a–d (okt. 2022, nov. 2020, okt. 2019) og g5a–d åpnet på nytt.",
+  "maaling": "høyder mot Voldportgata med kameramodell (rev5-verktoy/A/plan.py, plan2.py) i p1 og p3: avstand fra kjente avstander langs veggen (skråfoto 2024), kamerahøyde fra veggfoten; p5 ga avvikende skala (3,3 m) og er brukt bare til rekkefølgen",
+  "dom_dtm": "DTM ved veggfoten mot Voldportgata 7,37–7,54 og mot Torsnesveien 7,41 moh; DOM-profil 1–6 m inn fra begge veggene: takfot ca. 8,2, møne ca. 3 m inn på sidebygningen (9,8–9,9 moh over bakken) og ca. 6 m inn på hovedbygningen (11,2)",
+  "skraafoto": "skråfotoet fra PAG-1795 (skraaD, mot S) står; modellen tegnet fra fire skråretninger (skraa_mod.py) for å se takformen",
+  "takform_prøvd": "hus.takform sal og valm prøvebygd i kopi: sal legger mønet på tvers av Torsnesveien, valm gir samme tak som modellen; ingen av dem gir to møner. Arket står uten takform.",
+  "dropbox": "_dropbox-indeks.json søkt på Voldport, Torsnes, Elektriske: ett treff (port i nr. 69), ikke dette huset",
+  "ikke_prøvd": "kulturminnesøk og kvartaltegning ikke åpnet på nytt i rev5 (dørene fra PAG-1795 står)"
+ }
+}

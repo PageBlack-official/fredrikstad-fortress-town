@@ -1,0 +1,38 @@
+Oppdrag: gatefronten på Dunkejongården (bnr-193867588, Torvgaten 60) skal inn i husarket. Vegar, som eier kartet og bor i byen, sier fronten er feil tegnet. Årsaken er funnet: husarket har bare gavlen. Fronten mot Torvgaten er aldri lest, den er fylt inn med en regel.
+
+Vedlagt:
+- bnr-193867588.json: husarket slik det er (bare fasaden «gavl»).
+- datalag.py: formatet og kontrollene (husark_element_vektor, legg_paa_husark, er_fasadefelt, felt, trapp, sokkel). Det datalag krever, skal være med. Ikke gjett på feltnavn: bruk dem datalag leser.
+- bnr-193918239.json: eksempel på trapp og dør med overlys (tofloyet_overlys). bnr-193867820.json: eksempel på fyllingsport. bnr-193867405.json: eksempel på felt (flate i egen farge på veggen).
+- To foto av fronten (Street View mai 2024): v0c viser venstre del (to vindusfag, kjellervinduer, døra med overlys og steintrapp), v0b viser høyre del (to vindusfag og den blågrå porten). Bruk dem til å kontrollere farger og form.
+
+Vegars krav (hans ord, gjelder foran alt annet):
+- Én dør med glass over, med høy steintrapp.
+- Grunnmur av stein som ender omtrent midt i døra, vannrett.
+- Hvite loddrette lister (lisener) på veggen.
+- Stor blågrå port til høyre.
+
+Veggen: 21,8 m. Venstre hjørne sett fra gata er [-7.65, 44.34] (hjørnet mot gavlen), høyre hjørne er [-27.96, 52.3]. u er meter fra venstre hjørne. Husets sokkel i arket er 1,4 m naturstein, takfot 7,0.
+
+Målt med kartets måleverktøy fra Geminis bokser i tre bilder (u = midten av elementet), og rettet mot gavlen på samme hus (samme etasjer: 1. etasje z 2,08 og h 1,8; 2. etasje z 4,96 og h 1,6; bredde 1,2):
+- Kjellervinduer i grunnmuren: u 3,14 og u 5,99 (b 0,8, h 0,6, z 0,25).
+- 1. etasje, vinduer med sprosser: u 2,00, 4,82, 13,48, 16,58.
+- 2. etasje, vinduer med sprosser: u 2,00, 4,82, 9,25, 13,48, 16,58, 19,79.
+- Dør: u 9,2. Tofløyet fyllingsdør, mørk grå ramme med lyse fyllinger, overlys med sprosser over, hvit omramming. Bredde ca. 1,3, høyde med overlys ca. 2,8. Terskelen ligger ca. 0,6 over foten.
+- Steintrapp under døra: u 9,2, fire trinn opp til terskelen (0,6), bredde ca. 1,9, naturstein som sokkelen.
+- Port: midten ca. u 19,95, bredde ca. 2,5, høyde ca. 3,1, står på bakken (z 0). Tofløyet blågrå port med fyllinger. Portfaget har ikke grunnmur: panelet går ned til bakken ved porten.
+- Hvite lisener (ca. 0,22 brede, fra sokkelens overkant til takfoten): ved u ca. 0,1 (venstre hjørne), 6,5, 11,15, 18,3 og 21,7 (høyre hjørne). De to ved portfaget (18,3 og 21,7) går helt ned til bakken.
+
+Lever et Python-skript som legger fasaden inn i husarket:
+- Skriptet leser ../gemini-ligner/kilder/husark/bnr-193867588.json (relativt til mappa gemini-test, der skriptet kjøres fra, eller finn stien fra skriptets egen plassering: skriptet ligger i gemini-test/oppdrag/).
+- Det legger til en fasade med navn «front» (mot Torvgaten) med venstre, hoyre, bilde «v0c» og elementene over. Finnes en fasade med navnet «front» fra før, byttes den ut (skriptet skal kunne kjøres flere ganger).
+- Gavlen og resten av arket røres ikke. Godkjenningen står, men legg til et felt på fasaden: "rettet": {"av": "Vegar", "dato": "2026-12-01", "grunn": "Vegar 01.12.2026: fronten var feil tegnet (aldri lest). Lest av Gemini fra Street View mai 2024, målt med husark_maal."}.
+- Bruk bare former, typer og felt som datalag.py faktisk leser, slik at bygget ikke stopper (SystemExit). Lisenene skal tegnes med den felt-formen datalag støtter for en flate i egen farge mellom u0 og u1 og z0 og z1; fargen er husets listverk [240, 238, 230]. Er det noe av dette datalag ikke kan tegne, skriv det i de tre linjene øverst i svaret, ikke finn på et felt.
+- Skriptet skriver ut én linje: FRONT LAGT INN: <n> elementer (<n> vinduer, <n> dører, <n> porter, <n> trapper, <n> felt).
+
+Svar slik: først maks tre korte linjer om hva du gjorde og hva som eventuelt ikke lar seg tegne. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/17-legg-inn.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

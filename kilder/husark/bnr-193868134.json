@@ -1,0 +1,803 @@
+{
+ "id": "bnr-193868134",
+ "navn": "Kirkegata 32A",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1745). Fasadene er lest og talt i Street View, ikke målt i meter. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1745): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (alle år og nabogater i kalkylen)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/bnr-193868134/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen (registeret)",
+   "resultat": "1 SEFRAK-post(er) på bygningsnummeret",
+   "arkiv": [
+    "kilder/arkiv/bnr-193868134/ra-sefrak.json",
+    "kilder/arkiv/bnr-193868134/kulturminneplan.json",
+    "kilder/arkiv/bnr-193868134/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, lokalhistoriewiki, Vegars Dropbox)",
+   "resultat": "0 bilder sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193868134/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View, alle år og nabogater",
+   "resultat": "ingen fasade sett",
+   "arkiv": "kilder/arkiv/bnr-193868134/street-view.json",
+   "hentet": "2026-11-22"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-245 HOVEDBYGNING, KIRKEGT. 32A",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 16.8 × 9.6 m, Vanlig saltak, Bindingsverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 skorsteiner, Mellom årene 1950-1974",
+   "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193868134/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "sett": [],
+ "usett": [
+  "v1 (SØ, mot plassen ved Smedjegata): bak høyt lyst plankegjerde med port og trær i k1 mai 2024 og k1n okt. 2018 (23 m, 52–59°). Ingen del av huset ses",
+  "v2 og v3: skjult av hus i alle panoramaer"
+ ],
+ "maalt_mot": "Ingenting målt i meter i bilde. Farger er median RGB i en rute i Street View-bildet; antall vinduer er talt. Mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   238,
+   242,
+   242
+  ],
+  "tak": [
+   246,
+   122,
+   106
+  ],
+  "takfot": 8.8,
+  "merknad": "modellens verdier, uendret der kildene ikke gir farge"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-245: 16.8 × 9.6 m; modellen 34.8 × 10.8 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 8.8 m",
+   "dato": "2026-10-30",
+   "etasjer": "1 etasje",
+   "etasjer_kilde": "SEFRAK 0106-1105-245"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-245: «Vanlig saltak», 1 etasje, 16,8 × 9,6 m, bindingsverk med liggende panel, 1950–1974",
+   "registeret_hadde": "registeret: rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)"
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "verdi": "liggende panel med kantprofil (farge ukjent)",
+   "kilde": "SEFRAK 0106-1105-245",
+   "registeret_hadde": "registeret: merknad på huset (kilder/bygg-merknader.json): Street View (hovedagenten 29.10) + ortofoto 2024: Kirkegaten 32A: ett omriss og ett bygningsnummer, men to fasade",
+   "usett": "ingen fasade sett i noe panorama (alle år og nabogater i kalkylen prøvd); tegnes nøkternt etter nabohus og tegning"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.80))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "registeret: sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+   "dato": "2026-11-02"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "verdi": "2 skorsteiner",
+   "kilde": "SEFRAK 0106-1105-245",
+   "registeret_hadde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)"
+  },
+  "vinduer": {
+   "klasse": "tegning",
+   "kilde": "registeret: tegning 2",
+   "dato": null,
+   "usett": "ingen fasade sett i noe panorama (alle år og nabogater i kalkylen prøvd); tegnes nøkternt etter nabohus og tegning"
+  }
+ },
+ "ukjent": [],
+ "usett_felt": [
+  "vegg",
+  "vinduer"
+ ],
+ "ikke_lest": [
+  "vindusplassering i meter: ingen fasade målt",
+  "fasadene: ingen sett i noe panorama"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "fotavtrykk: modellen 34,8 × 10,8 m, SEFRAK 16,8 × 9,6 m",
+   "hvorfor": "FKB-omrisset kan dekke flere bygg; kontrolleres mot ortofoto"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   34.8,
+   10.8
+  ],
+  "h": 8.8,
+  "vinduer_dorer": 15,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 8.8 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Street View (hovedagenten 29.10) + ortofoto 2024: Kirkegaten 32A: ett omriss og ett bygningsnummer, men to fasade",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.80))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 2"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868134",
+   "p": [
+    [
+     130.6,
+     202.59
+    ],
+    [
+     136.39,
+     198.36
+    ],
+    [
+     139.03,
+     196.32
+    ],
+    [
+     129.4,
+     182.08
+    ],
+    [
+     126.73,
+     183.51
+    ],
+    [
+     120.53,
+     173.11
+    ],
+    [
+     117.75,
+     170.49
+    ],
+    [
+     110.59,
+     174.01
+    ],
+    [
+     120.23,
+     188.25
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    124.85,
+    185.22,
+    34.88,
+    11.04,
+    54.1
+   ],
+   "rf": 0.85,
+   "tk": [
+    [
+     124.85,
+     185.22,
+     34.88,
+     11.04,
+     54.1
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    196,
+    198,
+    196
+   ],
+   "navn": null,
+   "type": "apartments",
+   "adr": null,
+   "cov": 0.8,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 15.1,
+   "tak2": [
+    [
+     [
+      131.6,
+      195.23,
+      5.553
+     ],
+     [
+      121.57,
+      180.29,
+      5.553
+     ],
+     [
+      123.88,
+      178.73,
+      2.766
+     ],
+     [
+      126.73,
+      183.51,
+      3.066
+     ],
+     [
+      129.4,
+      182.08,
+      0.052
+     ],
+     [
+      139.03,
+      196.32,
+      0.0
+     ],
+     [
+      138.66,
+      196.61,
+      0.472
+     ]
+    ],
+    [
+     [
+      120.57,
+      180.96,
+      4.347
+     ],
+     [
+      121.57,
+      180.29,
+      5.553
+     ],
+     [
+      131.6,
+      195.23,
+      5.553
+     ],
+     [
+      130.25,
+      202.11,
+      0.591
+     ],
+     [
+      122.62,
+      191.55,
+      0.142
+     ],
+     [
+      126.08,
+      189.22,
+      4.317
+     ],
+     [
+      126.11,
+      189.2,
+      4.347
+     ]
+    ],
+    [
+     [
+      131.6,
+      195.23,
+      5.553
+     ],
+     [
+      138.66,
+      196.61,
+      0.472
+     ],
+     [
+      136.39,
+      198.36,
+      0.282
+     ],
+     [
+      130.6,
+      202.59,
+      0.0
+     ],
+     [
+      130.25,
+      202.11,
+      0.591
+     ]
+    ],
+    [
+     [
+      126.08,
+      189.22,
+      4.376
+     ],
+     [
+      116.66,
+      175.2,
+      4.376
+     ],
+     [
+      117.57,
+      170.58,
+      1.044
+     ],
+     [
+      117.75,
+      170.49,
+      0.846
+     ],
+     [
+      120.53,
+      173.11,
+      0.0
+     ],
+     [
+      123.88,
+      178.73,
+      0.353
+     ],
+     [
+      121.57,
+      180.29,
+      3.14
+     ],
+     [
+      120.57,
+      180.96,
+      4.347
+     ],
+     [
+      126.11,
+      189.2,
+      4.347
+     ]
+    ],
+    [
+     [
+      116.66,
+      175.2,
+      4.376
+     ],
+     [
+      126.08,
+      189.22,
+      4.376
+     ],
+     [
+      122.62,
+      191.55,
+      0.201
+     ],
+     [
+      120.23,
+      188.25,
+      0.061
+     ],
+     [
+      110.59,
+      174.01,
+      0.0
+     ]
+    ],
+    [
+     [
+      116.66,
+      175.2,
+      4.376
+     ],
+     [
+      110.59,
+      174.01,
+      0.0
+     ],
+     [
+      117.57,
+      170.58,
+      1.044
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      130.6,
+      202.59,
+      0.0
+     ],
+     [
+      136.39,
+      198.36,
+      0.282
+     ]
+    ],
+    [
+     [
+      138.66,
+      196.61,
+      0.472
+     ],
+     [
+      139.03,
+      196.32,
+      0.0
+     ]
+    ],
+    [
+     [
+      136.39,
+      198.36,
+      0.282
+     ],
+     [
+      138.66,
+      196.61,
+      0.472
+     ]
+    ],
+    [
+     [
+      139.03,
+      196.32,
+      0.0
+     ],
+     [
+      129.4,
+      182.08,
+      0.052
+     ]
+    ],
+    [
+     [
+      129.4,
+      182.08,
+      0.052
+     ],
+     [
+      126.73,
+      183.51,
+      3.066
+     ]
+    ],
+    [
+     [
+      126.73,
+      183.51,
+      3.066
+     ],
+     [
+      123.88,
+      178.73,
+      2.766
+     ]
+    ],
+    [
+     [
+      123.88,
+      178.73,
+      0.353
+     ],
+     [
+      120.53,
+      173.11,
+      0.0
+     ]
+    ],
+    [
+     [
+      120.53,
+      173.11,
+      0.0
+     ],
+     [
+      117.75,
+      170.49,
+      0.846
+     ]
+    ],
+    [
+     [
+      117.75,
+      170.49,
+      0.846
+     ],
+     [
+      117.57,
+      170.58,
+      1.044
+     ]
+    ],
+    [
+     [
+      117.57,
+      170.58,
+      1.044
+     ],
+     [
+      110.59,
+      174.01,
+      0.0
+     ]
+    ],
+    [
+     [
+      110.59,
+      174.01,
+      0.0
+     ],
+     [
+      120.23,
+      188.25,
+      0.061
+     ]
+    ],
+    [
+     [
+      122.62,
+      191.55,
+      0.142
+     ],
+     [
+      130.25,
+      202.11,
+      0.591
+     ]
+    ],
+    [
+     [
+      130.25,
+      202.11,
+      0.592
+     ],
+     [
+      130.6,
+      202.59,
+      0.0
+     ]
+    ],
+    [
+     [
+      120.23,
+      188.25,
+      0.061
+     ],
+     [
+      122.62,
+      191.55,
+      0.201
+     ]
+    ],
+    [
+     [
+      123.88,
+      178.73,
+      2.766
+     ],
+     [
+      121.57,
+      180.29,
+      5.553
+     ]
+    ],
+    [
+     [
+      121.57,
+      180.29,
+      5.553
+     ],
+     [
+      120.57,
+      180.96,
+      4.347
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     132.64,
+     195.61,
+     7.39,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     123.02,
+     177.28,
+     1.6,
+     -0.5121,
+     -0.8589,
+     0.8589,
+     -0.5121,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     124.24,
+     179.34,
+     1.6,
+     -0.5121,
+     -0.8589,
+     0.8589,
+     -0.5121,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "arker": [
+    [
+     136.7,
+     195.42,
+     5.39,
+     0.8183,
+     -0.5747,
+     1.25,
+     1.35
+    ],
+    [
+     129.11,
+     184.62,
+     5.56,
+     0.8183,
+     -0.5747,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    2
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868134,
+     "uuid": "4b58fa98-3092-5fab-8039-b1790f69227d",
+     "type": 136,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862547"
+     ],
+     "matrikkelenheter": [
+      "17391139"
+     ]
+    }
+   ],
+   "takform": "vinkel:valm+valm",
+   "th": 0.62,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    },
+    "4": {
+     "tegning": "Kvartal2BITMP",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.80))",
+   "tak_aar": 2024,
+   "vegg_kilde": "merknad: Street View (hovedagenten 29.10) + ortofoto 2024",
+   "vegg_aar": 2024,
+   "farge_kilde": "vegg: merknad: Street View (hovedagenten 29.10) + ortofoto 2024; tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (kvartaltegningen Kvartal2BITMP (IoU 0.80))",
+   "sokkel": {
+    "h": 0.4,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "veggfelt": []
+  }
+ }
+}

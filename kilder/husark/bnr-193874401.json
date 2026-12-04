@@ -1,0 +1,634 @@
+{
+ "id": "bnr-193874401",
+ "navn": "dobbelgarasje til Huitfeldts gate 30 (ved Heibergs gate 41 / General Ohmes vei)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1960 (DØRER 3), 27.11",
+  "dato": "2026-11-27",
+  "grunn": "DØRER 3 (PAG-1960, 27.11): den uleste gatefasaden mot SØ (7,9 m) er lest i apr. 2010 (r1, 15,3 m, 45°): hvit stående panel, en panelt dør og to små tofags vinduer. Dørene prøvd: alle panoramaår 2010–2026 fra Heibergs gate (hekken dekker alt under takfoten), Huitfeldts gate mai 2024 og apr. 2010 (fri sikt), skråfoto 2024, DOM. Ikke godkjent: omrisset er 8,4 m langs fronten mot 6,8 m i fotoet (omrissretting), og døra og vinduene på sørøstveggen står bak treet i 2024. | PAG-1791 kontrollark v1h og v2h (mai 2024): portene stemmer nå i antall, høyde og bredde (u/b rettet i v1h), farge vegg/listverk hvit, tak antrasitt og helvalm stemmer. Mangler: omrisset er 8,4 m langs fronten mot 6,8 i fotoet, så modellen tegner 1,5 m vegg til venstre for garasjen (omrissretting, utenfor arket).",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: garasjefronten måler 6,8 m i to panoramaer mot omrissets 8,5 m; arket selv sier at omrisset må sjekkes mot FKB før godkjenning."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v1c, v2, v2b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "garasjefronten mot NØ (innkjørselen), mai 2024, 29°, 8,2 m: hvit stående panel, to hvite garasjeporter med diagonalmønster, svart teglvalm; hekk foran høyre hjørne; målt",
+   "pano": "afFSmnOOrjtUMs9b5prISQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (29° fra normalen, 8,2 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme front, apr. 2010, 33°, 7,8 m: samme porter og tak; målt (kontroll)",
+   "pano": "iGzv5iWu-_KeYGCrt32auw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (33° fra normalen, 7,8 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "veggen mot SØ (Heibergs gate), mai 2024, 45°, 16 m: bak hekk og hvitt stakittgjerde, bare taket ses",
+   "pano": "ysVj55qKKQPnA19pDtNwUg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (45° fra normalen, 15,9 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "samme vegg, nov. 2020, 32°, 34 m: bak hekken; bare taket ses",
+   "pano": "Pkq6ZAOby24-FoYP39UtDw",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (32° fra normalen, 33,7 m)"
+  }
+ ],
+ "maalt_mot": "v1 og v1c: venstre hjørne av garasjen leses u 1,50 (2024) og 1,73 (2010), høyre u 8,32/8,37; fronten er altså 6,8 m av omrissets 8,4 i begge år (u 0–1,5 er hvit vegg/trapp ved huset, ikke garasjen). Bakken ved veggen = kameraets (DTM −0,14). Takfoten 3,04 (2024) og 2,68 (2010)",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.22 m, p90 5.0 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.8 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   242,
+   240,
+   232
+  ],
+  "vegg_merknad": "hvit stående panel; modellens farge (Street View 2024) står (v1 i skygge 161/178/190 = hvit med blått himmellys)",
+  "listverk": [
+   242,
+   240,
+   232
+  ],
+  "listverk_merknad": "hvite vindskier og hjørnebord (v1)",
+  "tak": [
+   70,
+   70,
+   72
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, antrasitt); v1 og skråfoto viser svart tegl",
+  "takfot": 3.0,
+  "takfot_merknad": "v1 mai 2024 3,04, v1c apr. 2010 2,68 over bakken; satt 3,0 (±0,3). DOM 1,7 (sikkerhet lav)",
+  "mone": 5.0,
+  "mone_merknad": "DOM (tak_dom.json) 5,0",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "garasjefront",
+   "vender": "NØ, mot innkjørselen",
+   "venstre": [
+    325.06,
+    -190.2
+   ],
+   "hoyre": [
+    318.7,
+    -184.73
+   ],
+   "bilde": "v1",
+   "elementer": [
+    {
+     "form": "port",
+     "type": "vippeport",
+     "u": 3.6,
+     "z": 0.0,
+     "b": 2.35,
+     "h": 2.0,
+     "farge": [
+      242,
+      240,
+      232
+     ],
+     "merknad": "hvit garasjeport med diagonalt panelmønster",
+     "usikker": "PAG-1791 (Studio 23.11): u og b målt på nytt i kontrollbildet v1h (mai 2024, samme panorama som v1) med 1D-projeksjon langs fotlinja (forsvinningspunkt fra takfot- og fotlinja, garasjens hjørner = 6,8 m fra u 1,5): portene 0,97–3,24 og 3,94–6,44 m fra venstre hjørne; begge satt 2,35 bred. Høyre hjørne står bak hekken (±0,3 m)",
+     "u_foer": 3.35,
+     "b_foer": 2.05
+    },
+    {
+     "form": "port",
+     "type": "vippeport",
+     "u": 6.65,
+     "z": 0.0,
+     "b": 2.35,
+     "h": 2.0,
+     "farge": [
+      242,
+      240,
+      232
+     ],
+     "merknad": "hvit garasjeport med diagonalt panelmønster",
+     "usikker": "PAG-1791 (Studio 23.11): u og b målt på nytt i kontrollbildet v1h (mai 2024, samme panorama som v1) med 1D-projeksjon langs fotlinja (forsvinningspunkt fra takfot- og fotlinja, garasjens hjørner = 6,8 m fra u 1,5): portene 0,97–3,24 og 3,94–6,44 m fra venstre hjørne; begge satt 2,35 bred. Høyre hjørne står bak hekken (±0,3 m)",
+     "u_foer": 6.0,
+     "b_foer": 2.05
+    }
+   ],
+   "lest_u": [
+    1.5,
+    8.4
+   ]
+  },
+  {
+   "navn": "sørøstvegg",
+   "vender": "SØ, mot hagen til Huitfeldts gate 30 (bak hekken)",
+   "venstre": [
+    319.6,
+    -195.95
+   ],
+   "hoyre": [
+    325.06,
+    -190.2
+   ],
+   "bilde": "r1",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 0.8,
+     "z": 0.0,
+     "b": 1.6,
+     "h": 2.6,
+     "farge": [
+      242,
+      240,
+      232
+     ],
+     "merknad": "hvit panelt dør (to felt, håndtak i høyre), sett i r1 apr. 2010",
+     "usikker": "homografi fra veggens fire hjørner (L 7,9 fra omrisset, takfot 3,0): u 0,80–2,40, topp 2,75; satt h 2,6 (±0,3)"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 3.2,
+     "z": 1.8,
+     "b": 1.04,
+     "h": 0.69,
+     "merknad": "lite tofags vindu med hvit karm (r1 apr. 2010)",
+     "usikker": "±0,2"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 6.05,
+     "z": 1.76,
+     "b": 1.02,
+     "h": 0.69,
+     "merknad": "lite tofags vindu med hvit karm (r1 apr. 2010)",
+     "usikker": "±0,2"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 mai 2024 (modellens farge stemmer)",
+  "listverk": "Street View v1",
+  "tak": "ortofoto 2024 (modellens), v1 og skråfoto 2024",
+  "takfot": "Street View v1 og v1c",
+  "mone": "DOM − DTM (tak_dom.json)",
+  "takform": "valm (skråfoto mai 2024, fire retninger, og Street View v1/v1c: helvalm)",
+  "vinduer_dorer": "Street View v1 og v1c: to porter, ingen vinduer i fronten",
+  "takform_merknad": "skråfoto mai 2024 (alle fire retninger): helvalm med kort møne; v1 og v1c viser valmen. DOM leste gavl i én ende (tak_dom.json); skråfotoet avgjør",
+  "vinduer_dorer_sorost": "Street View r1 apr. 2010 (pano znsmbVghRzqxCfpmNsRLSw, 15,3 m, 45°), homografi fra hjørnene; mai 2024 (r2/qc, samme standpunkt) viser samme hvite panelvegg, men døra og vinduene står bak det røde lønnetreet og buskene"
+ },
+ "ukjent": [
+  "veggen mot SØ (Heibergs gate): bak hekk i 2020 og 2024 (bare taket ses), skråfoto viser hvit vegg uten detaljer som kan måles",
+  "veggene mot NV og SV (mot huset og hagen): ingen panorama; skråfoto viser hvite vegger og et drivhus inntil SV-veggen",
+  "u 0–1,5 av fronten: hvit vegg/trapp ved huset, ikke garasjens; omrisset (8,4 m) er 1,5 m lengre enn garasjefronten (6,8 m) i begge årene"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset er 8,5 × 8,4 m, men garasjefronten måler 6,8 m i to panoramaer (2010 og 2024)",
+   "hvorfor": "omrisset er ikke endret; må sjekkes mot FKB før godkjenning"
+  },
+  {
+   "hva": "kontrollarket v1h (mai 2024): modellens garasjefront er ca. 1,4 × fotoets bredde i samme kamera (8,4 mot 6,8 m); modellen tegner 1,5 m vegg til venstre for den virkelige garasjen",
+   "hvorfor": "omrisset (FKB 29.10) er ikke endret; omrissretting ligger utenfor husarket (PAG-1791 bare data)"
+  },
+  {
+   "hva": "portene er leddporter med diagonale fyllinger uten gangdør (v1h mai 2024); `port`/`vippeport` tegnes som plankeport med gangdør i beige-grå planker",
+   "hvorfor": "husarket har ingen form for leddport; ny form krever kode i src/07"
+  },
+  {
+   "hva": "sørøstveggen er lest fra apr. 2010 (r1): dør og to små vinduer; i 2024 står den bak et rødt lønnetre",
+   "hvorfor": "lengden og u er regnet mot omrisskanten 7,9 m; omrisset er 1,5 m for langt mot SØ (fronten), så veggen kan stå forskjøvet i modellen (DØRER 3, PAG-1960)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "verdi": "valm",
+   "klasse": "foto",
+   "kilde": "skråfoto mai 2024, fire retninger, og Street View v1/v1c: helvalm"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193874401/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "gavl",
+    "halvvalm"
+   ],
+   "gavl": [
+    true,
+    false
+   ],
+   "mone": 5.0,
+   "takfot": 1.7
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 8.4,
+   "beste": {
+    "pano": "afFSmnOOrjtUMs9b5prISQ",
+    "dato": "05.2024",
+    "vinkel": 29,
+    "avstand": 8.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 7.9,
+   "beste": {
+    "pano": "Pkq6ZAOby24-FoYP39UtDw",
+    "dato": "11.2020",
+    "vinkel": 32,
+    "avstand": 33.7,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (svart/antrasitt)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 2"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193874401",
+   "p": [
+    [
+     313.22,
+     -191.21
+    ],
+    [
+     318.7,
+     -184.73
+    ],
+    [
+     325.06,
+     -190.2
+    ],
+    [
+     319.6,
+     -195.95
+    ]
+   ],
+   "h": 2.34,
+   "r": [
+    319.16,
+    -190.68,
+    8.49,
+    8.39,
+    49.8
+   ],
+   "rf": 0.94,
+   "tk": [
+    [
+     319.16,
+     -190.68,
+     8.49,
+     8.39,
+     49.8
+    ]
+   ],
+   "tak": [
+    70,
+    70,
+    72
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      319.13,
+      -190.72,
+      4.194
+     ],
+     [
+      319.56,
+      -195.92,
+      0.504
+     ],
+     [
+      319.6,
+      -195.95,
+      0.45
+     ],
+     [
+      325.06,
+      -190.2,
+      0.0
+     ],
+     [
+      325.01,
+      -190.16,
+      0.062
+     ],
+     [
+      319.19,
+      -190.64,
+      4.194
+     ]
+    ],
+    [
+     [
+      313.22,
+      -191.2,
+      0.007
+     ],
+     [
+      319.13,
+      -190.72,
+      4.194
+     ],
+     [
+      319.19,
+      -190.64,
+      4.194
+     ],
+     [
+      318.7,
+      -184.73,
+      0.0
+     ]
+    ],
+    [
+     [
+      319.56,
+      -195.92,
+      0.504
+     ],
+     [
+      319.13,
+      -190.72,
+      4.194
+     ],
+     [
+      313.22,
+      -191.2,
+      0.007
+     ],
+     [
+      313.22,
+      -191.21,
+      0.0
+     ]
+    ],
+    [
+     [
+      318.7,
+      -184.73,
+      0.0
+     ],
+     [
+      319.19,
+      -190.64,
+      4.194
+     ],
+     [
+      325.01,
+      -190.16,
+      0.062
+     ],
+     [
+      318.7,
+      -184.73,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      325.01,
+      -190.16,
+      0.063
+     ],
+     [
+      325.06,
+      -190.2,
+      0.0
+     ]
+    ],
+    [
+     [
+      318.7,
+      -184.73,
+      0.0
+     ],
+     [
+      325.01,
+      -190.16,
+      0.062
+     ]
+    ],
+    [
+     [
+      325.06,
+      -190.2,
+      0.0
+     ],
+     [
+      319.6,
+      -195.95,
+      0.45
+     ]
+    ],
+    [
+     [
+      319.6,
+      -195.95,
+      0.45
+     ],
+     [
+      319.56,
+      -195.92,
+      0.504
+     ]
+    ],
+    [
+     [
+      319.56,
+      -195.92,
+      0.504
+     ],
+     [
+      313.22,
+      -191.21,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "matrikkel": [
+    {
+     "bygningsnummer": 193874401,
+     "uuid": "2e05a78d-94e1-546a-843b-6ff7f29eb305",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392815"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "valm",
+   "th": 0.59,
+   "vind": [
+    [
+     323.2,
+     -188.6,
+     0.79,
+     0.7582,
+     -0.6521,
+     0.6521,
+     0.7582,
+     3.0,
+     1.57,
+     1,
+     0,
+     1
+    ],
+    [
+     320.28,
+     -186.09,
+     0.78,
+     0.7582,
+     -0.6521,
+     0.6521,
+     0.7582,
+     3.18,
+     1.55,
+     1,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "høy",
+    "side": "NØ (garasjeporter mot Huitfeldts gate)",
+    "vegg": [
+     321.88,
+     -187.46
+    ],
+    "n": [
+     0.6521,
+     0.7582
+    ],
+    "kamera": [
+     323.5,
+     -179.4
+    ],
+    "heading": 223.0,
+    "rader": [],
+    "dorer": 2
+   },
+   "arker": [],
+   "piper": [],
+   "veggs": null,
+   "vegg_kilde": "Street View 2024 (hvit)",
+   "vegg_aar": 2024,
+   "taks": null,
+   "tak_kilde": "ortofoto 2024 (svart/antrasitt)",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvit); tak: ortofoto 2024 (svart/antrasitt)",
+   "fasade_rett": [
+    1
+   ],
+   "takform_kilde": "skråfoto mai 2024, fire retninger, og Street View v1/v1c: helvalm | DOM − DTM: gavl+halvvalm, ingen fri gavl"
+  }
+ }
+}

@@ -1,0 +1,500 @@
+{
+ "id": "bnr-193992765",
+ "navn": "gult trehus med saltak på ferjekaia, Toldbodbrygga (OSM: transportation, trolig ventehus for ferja)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3b, v3c, v0, v0b, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "gavlveggen mot SV, mai 2024, 4°, 24 m, fra Toldbodbrygga: okergult stående panel, hvite vindskier, lavt saltak i grå/brun takstein, ingen dør eller vindu i gavlen, oppslagstavle og skilt på veggen. Rutenettet treffer hjørnene. Lest og målt",
+   "pano": "baEIWWjlmiyZbfIEZG4Jdw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (15° fra normalen, 20,9 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme gavl, okt. 2019, 4°: samme hus og samme farge, ikke målt",
+   "pano": "r1E6CPEc4Q3TaKxzf5tgjQ",
+   "dato": "okt. 2019",
+   "valgt_av": "mest vinkelrett, alle år (4° fra normalen, 23,9 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, nov. 2020: dekket av en buss, ikke brukt",
+   "pano": "ff5anwHJCL4Ud5nBHL8bCQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (6° fra normalen, 32,3 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "langveggen mot NV, mai 2024, 42°, 42 m, fra Ferjestedsveien ovenfra: gul vegg med to hvite dører og en lav mørk kasse; rutenettet ligger ca. 2,5 m for høyt (gata ligger høyere enn kaia), målt med homografi fra veggens fire hjørner (L 12,58, takfot 2,4 fra gavlen)",
+   "pano": "TwVKwSh_I4AclD4hpgTRYg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (13° fra normalen, 34,8 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme vegg, nov. 2020, 37°: samme dører, ikke målt",
+   "pano": "8n_-Yxj-K_WUxpukLswlwA",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (7° fra normalen, 43,5 m)"
+  }
+ ],
+ "maalt_mot": "v3: bakken ved gavlen (z 0, DTM 0,3 under kameraet, men foten i bildet står på rutenettets 0), takfoten (z 2,33 venstre, 2,42 høyre) og mønet (z 3,83; DOM p90 3,95). v0: homografi fra hjørnene (554,474 / 554,440 / 759,441 / 759,475) med L 12,58 og takfot 2,4.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.68 m, p90 3.95 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.8 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning)"
+  },
+  {
+   "kilde": "skråfoto Blom/Terratec 02.05.2024, N/Ø/S/V (kommunekart Urbex, ikke committet)",
+   "klasse": "foto",
+   "sier": "gult trehus med saltak i grå takstein, gavl mot SV og NØ"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: hele indeksen (147 foto fra Gamlebyen 2010–2015, ingen med GPS), og disse åpnet fordi gate eller sted kunne passe: ferjekaia/Toldbodbrygga: ingen foto i indeksen er stedfestet dit (0962/0963 er vindebrua og brygga ved Isegran). Flyfoto fra kommunen 14.06.2012 er ikke kalibrert og ikke koblet til hus",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegninger og ISO-kartet (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif (ISO-kartet, EXIF 2015-07-16))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet: global affin legger huset på ferjekaia utenfor det tegnede området i ISO-kartet (hvitt). Kaia er heller ikke med i kvartaltegningene",
+   "utsnitt": "hus27-verktoy/syn/B-iso-992765.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   230,
+   184,
+   100
+  ],
+  "vegg_merknad": "okergult stående panel: v3 i sol 132/106/70, v0 i skygge 129/102/92 mot hvit dør 136/136/151 (hvitbalansert ca. 242/191/155); modellens okergul (232,184,92 fra Street View 2024) stemmer, lett justert",
+  "listverk": [
+   236,
+   236,
+   232
+  ],
+  "listverk_merknad": "hvite vindskier og dører (v3, v0)",
+  "tak": [
+   112,
+   106,
+   100
+  ],
+  "tak_merknad": "grå/brun takstein: v3 101/101/94, v0 150/141/139 i lys, skråfoto 02.05.2024 gråbrunt. Modellens rød (244,120,104) er feil",
+  "takfot": 2.35,
+  "takfot_merknad": "målt i v3: 2,33 og 2,42",
+  "mone": 3.9,
+  "takform": {
+   "form": "saltak"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavlvegg mot SV",
+   "vender": "SV, mot Toldbodbrygga",
+   "venstre": [
+    -58.44,
+    383.51
+   ],
+   "hoyre": [
+    -53.7,
+    378.54
+   ],
+   "bilde": "v3",
+   "elementer": []
+  },
+  {
+   "navn": "langvegg mot NV",
+   "vender": "NV, mot parkeringsplassen og Ferjestedsveien",
+   "venstre": [
+    -49.33,
+    392.18
+   ],
+   "hoyre": [
+    -58.44,
+    383.51
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 6.1,
+     "z": 0.18,
+     "b": 0.87,
+     "h": 2.05,
+     "farge": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "hvit glatt dør (homografi, 42° og 42 m)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 7.89,
+     "z": 0.19,
+     "b": 0.83,
+     "h": 2.05,
+     "farge": [
+      236,
+      236,
+      232
+     ],
+     "merknad": "hvit glatt dør (homografi)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024 og v0 mai 2024",
+  "listverk": "Street View v3 og v0",
+  "tak": "Street View v3, v0 og skråfoto 2024",
+  "takfot": "Street View v3, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 3.9 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 2.8 m; arket hadde 3.85 m",
+  "takform": "saltak",
+  "vinduer_dorer": "Street View v3 (gavlen har ingen åpninger) og v0 (to dører, homografi)",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (møne − takfot 1.1 m (flatt tak eller støy)). Dokumentet: sal (skråfoto 02.05.2024 (fire retninger) og Street View v3 mai 2024: saltak med gavl mot SV og NØ, møne langs huset)"
+ },
+ "ukjent": [
+  "langveggen mot SØ (kaia): usett i Street View (ingen panorama), skråfoto 2024 viser åpninger og en benk, ikke målt",
+  "gavlen mot NØ: usett (ingen panorama), skråfoto viser gul vegg",
+  "lav mørk kasse på NV-veggen (v0, u ca. 9, b 1,2, h 1,1): tekniskap eller luke, ikke tegnet",
+  "oppslagstavle og skilt på SV-gavlen (u ca. 3,5, z 0,9, 0,7 × 1,0): ikke en åpning, ikke tegnet",
+  "alle felt fra tegningen: Dropbox: huset ligger utenfor ISO-kartet og kvartaltegningene (PAG-1788)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser dette huset; Vegars kvartaltegning: ikke tegnet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pipe/lufterør på taket",
+   "hvorfor": "skråfoto viser et lite mørkt rør på NV-takflaten; modellen har 2 piper, ikke kontrollert mot arket"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (møne − takfot 1.1 m (flatt tak eller støy)); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto 02.05.2024 (fire retninger) og Street View v3 mai 2024: saltak med gavl mot SV og NØ, møne langs huset"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193992765/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 3.9,
+   "takfot": 2.8,
+   "grunn": "møne − takfot 1.1 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 12.6,
+   "beste": {
+    "pano": "8n_-Yxj-K_WUxpukLswlwA",
+    "dato": "11.2020",
+    "vinkel": 7,
+    "avstand": 43.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 6.9,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 12.6,
+   "beste": null,
+   "stopper": "ingen pano"
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 6.9,
+   "beste": {
+    "pano": "r1E6CPEc4Q3TaKxzf5tgjQ",
+    "dato": "10.2019",
+    "vinkel": 4,
+    "avstand": 23.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "standardhøyde 6,0 (grunndata)"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (okergul/gyllen stående panel)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 32"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193992765",
+   "p": [
+    [
+     -58.44,
+     383.51
+    ],
+    [
+     -49.33,
+     392.18
+    ],
+    [
+     -44.6,
+     387.21
+    ],
+    [
+     -53.7,
+     378.54
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -51.52,
+    385.36,
+    6.87,
+    12.58,
+    -46.4
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     -50.79,
+     385.27,
+     8.0,
+     13.5,
+     -46.4
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "transportation",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "tak2": [
+    [
+     [
+      -58.44,
+      383.51,
+      0.0
+     ],
+     [
+      -49.33,
+      392.18,
+      0.0
+     ],
+     [
+      -46.96,
+      389.69,
+      3.432
+     ],
+     [
+      -56.07,
+      381.03,
+      3.432
+     ]
+    ],
+    [
+     [
+      -44.6,
+      387.21,
+      0.0
+     ],
+     [
+      -53.7,
+      378.54,
+      0.0
+     ],
+     [
+      -56.07,
+      381.03,
+      3.432
+     ],
+     [
+      -46.96,
+      389.69,
+      3.432
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -53.7,
+      378.54,
+      0.0
+     ],
+     [
+      -56.07,
+      381.03,
+      3.432
+     ]
+    ],
+    [
+     [
+      -56.07,
+      381.03,
+      3.432
+     ],
+     [
+      -58.44,
+      383.51,
+      0.0
+     ]
+    ],
+    [
+     [
+      -49.33,
+      392.18,
+      0.0
+     ],
+     [
+      -46.96,
+      389.69,
+      3.432
+     ]
+    ],
+    [
+     [
+      -46.96,
+      389.69,
+      3.432
+     ],
+     [
+      -44.6,
+      387.21,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -48.93,
+     388.16,
+     8.61,
+     -136.5
+    ],
+    [
+     -54.17,
+     382.49,
+     8.61,
+     -136.5
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193992765,
+     "uuid": "6e951ef9-b1f1-503d-b0a3-46c4aee9a21d",
+     "type": 419,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17510455"
+     ]
+    }
+   ],
+   "vegg_kilde": "Street View 2024 (okergul/gyllen stående panel)",
+   "vegg_aar": 2024,
+   "register_ukjent": [
+    "vinduer (32 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "møne − takfot 1.1 m (flatt tak eller støy)",
+  "mone": 3.9,
+  "takfot": 2.8,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

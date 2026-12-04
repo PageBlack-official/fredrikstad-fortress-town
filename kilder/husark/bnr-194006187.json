@@ -1,0 +1,251 @@
+{
+ "id": "bnr-194006187",
+ "navn": "Kirkegata 31B, lavt hus mot Voldportgata inntil Binggården",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-23",
+  "grunn": "Huset er i Vegars dom (Del A, del_a_frys.json) og tegnes fra fryset også når arket godkjennes, så kontrollarket viser dommen, ikke arket. Dommen avviker fra fotoet (v1bh nov. 2020, v1h mai 2024): de to arkene mangler, takfoten står 5,4 mot 4,6 og natursteinssokkelen 1,2 mot 1,5. Arket selv stemmer med fotoet felt for felt (to vinduer, to arker, hvit panel, brune karmer, saltak etter skråfoto). Omrisset er 8,3 m mot 7,5 m målt. Vegar avgjør om dommen skal vike for arket",
+  "gjelder": "PAG-1754 (HUS 14): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: fronten måler 7,5 m i to panoramaer mot omrissets 8,3 m; arket selv sier at omrisset må sjekkes mot FKB før godkjenning. | PAG-1796 (GODKJENN 5, Studio 23.11): lest på nytt mot foto | modell (arket godkjent i kopi), forslag false."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1b, v1, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1b",
+   "fasade": "fasaden mot Voldportgata (S), nov. 2020, 3°, 6,5 m, rett forfra: hvit liggende panel, brune karmer, 2 vinduer, 2 arker med brune sider, pipe, rød tegl, høy natursteinsmur under; lest og målt",
+   "pano": "a-yiOvGzYOWFrcGzqWHigw",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (3° fra normalen, 6,5 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "samme fasade, mai 2024, 21°, 6,6 m, i sol: samme; målt (kontroll)",
+   "pano": "b7Easjk4NsHEv_ifML7jIQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (21° fra normalen, 6,6 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "veggen mot N (gården), nov. 2020, 51°, 49 m (kalkylen): bak drivhus, gjerde og trær; ikke lest",
+   "pano": "uZhNQv3gMH9pClMw3B9KEw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (51° fra normalen, 49,3 m)"
+  }
+ ],
+ "maalt_mot": "v1b og v1: husets venstre hjørne u 1,10 / 0,89, høyre u 8,41 / 8,62 (fasaden 7,5 m; omrisset 8,3); takfoten 4,60 (DOM 4,2 + 0,4 = 4,6); sokkelen opp til 1,53. Bakken = kameraets (DTM +0,06/+0,09)",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal4BITMP",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.94 m, p90 7.77 m, sikkerhet middels (rest 0.9 m; kalibreringshus)"
+  },
+  {
+   "kilde": "Kartverket DOM − DTM, kilder/husregister/tak_dom.json",
+   "sier": "møne 7,9, takfot 4,2, valm (hel eller halv)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   236,
+   240,
+   240
+  ],
+  "vegg_merknad": "hvit liggende panel: i v1b (overskyet) har veggen 187/179/181 og den hvite porten ved siden av 171/163/163, samme kulør, altså hvit (ser lys rosa ut i bildet). Modellens hvit står",
+  "listverk": [
+   166,
+   138,
+   120
+  ],
+  "listverk_merknad": "brune karmer og arkesider (v1b 130/108/94 × 1,28, hvitbalansert mot veggen)",
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, falmet tegl); v1b viser rød tegl",
+  "takfot": 4.6,
+  "takfot_merknad": "v1b 4,60 over bakken; DOM 4,2 (+0,4 = 4,6)",
+  "sokkel": {
+   "h": 1.5,
+   "type": "naturstein",
+   "farge": [
+    106,
+    90,
+    74
+   ]
+  },
+  "sokkel_merknad": "høy natursteinsmur (granitt) opp til 1,53 (v1b), 83/70/58 × 1,28",
+  "takform": {
+   "form": "sal"
+  },
+  "mone": 7.2
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade mot Voldportgata",
+   "vender": "S, mot Voldportgata",
+   "venstre": [
+    30.3,
+    119.38
+   ],
+   "hoyre": [
+    38.09,
+    116.57
+   ],
+   "bilde": "v1b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.95,
+     "z": 2.45,
+     "b": 1.25,
+     "h": 1.75,
+     "merknad": "to rammer med sprosser, brun karm og omramming",
+     "usikker": "v1b nov. 2020 (3°, 6,5 m) og v1 mai 2024 (21°, 6,6 m): u og z snitt av de to (avvik ≤ 0,2 for vinduene, 0,5 for arkene)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.5,
+     "z": 2.4,
+     "b": 1.35,
+     "h": 1.75,
+     "merknad": "to rammer med sprosser, brun karm og omramming",
+     "usikker": "v1b nov. 2020 (3°, 6,5 m) og v1 mai 2024 (21°, 6,6 m): u og z snitt av de to (avvik ≤ 0,2 for vinduene, 0,5 for arkene)"
+    },
+    {
+     "form": "ark",
+     "u": 3.2,
+     "b": 1.15,
+     "vegg_h": 1.5,
+     "reis": 0.25,
+     "dyp": 1.5,
+     "gavl": [
+      110,
+      88,
+      74
+     ],
+     "merknad": "ark med lite saltak, brune sider, hvitt vindu (0,75 × 0,9, underkant 5,2)",
+     "usikker": "v1b nov. 2020 (3°, 6,5 m) og v1 mai 2024 (21°, 6,6 m): u og z snitt av de to (avvik ≤ 0,2 for vinduene, 0,5 for arkene); dybden fra ortofotoet, ±0,5"
+    },
+    {
+     "form": "ark",
+     "u": 5.4,
+     "b": 1.15,
+     "vegg_h": 1.5,
+     "reis": 0.25,
+     "dyp": 1.5,
+     "gavl": [
+      110,
+      88,
+      74
+     ],
+     "merknad": "ark med lite saltak, brune sider, hvitt vindu",
+     "usikker": "v1b nov. 2020 (3°, 6,5 m) og v1 mai 2024 (21°, 6,6 m): u og z snitt av de to (avvik ≤ 0,2 for vinduene, 0,5 for arkene); dybden fra ortofotoet, ±0,5"
+    }
+   ],
+   "lest_u": [
+    0.9,
+    8.6
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1b nov. 2020, hvitbalansert mot porten (modellens hvit stemmer)",
+  "listverk": "Street View v1b",
+  "tak": "ortofoto 2024 (modellens), v1b",
+  "takfot": "Street View v1b og v1, lik DOM 4,2 (+0,4)",
+  "sokkel": "Street View v1b",
+  "takform": "sal",
+  "vinduer_dorer": "Street View v1b og v1: 2 vinduer og 2 arker mot gata, ingen dør",
+  "takform_merknad": "skråfoto 2024 (mot N): saltak med mønet langs gata, takflaten mot Voldportgata med to arker og pipe på mønet; endene står inntil naboene. tak_dom.json «valm (hel eller halv)» er feil lest: endene ligger under nabotakene (GAMLEBYEN PAG-1753: DOMs halvvalm kan være nabotaket)",
+  "mone": "DOM − DTM tvers over omrisset (tak_dom.json «tvers»): platå 7,2–7,5; p90 7,9 tar med nabotaket. Satt 7,2"
+ },
+ "ukjent": [
+  "veggen mot N (gården): bare fra 49 m bak drivhus og trær (v3k nov. 2020); ingen panorama i gården",
+  "takformen i endene (DOM leser valm, ingen gavl; endene står inntil nabohusene)",
+  "døra: ingen dør mot gata; inngangen er fra gården"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset er 8,3 m mot gata, men huset måler 7,5 m i to panoramaer (2020 og 2024); u 0–1 er porten og naboveggen",
+   "hvorfor": "omrisset er ikke endret; sjekkes mot FKB før godkjenning"
+  },
+  {
+   "hva": "brune omramminger rundt vinduene og takrenne",
+   "hvorfor": "kartet tegner én karmfarge"
+  },
+  {
+   "hva": "huset er i Vegars dom (Del A, verktoy/rett/del_a_frys.json) og tegnes fra fryset uansett hva arket sier",
+   "hvorfor": "legg_paa_dom kjører etter husarket; kontrollarket viser dommen: kartet har ingen arker, takfot 5,4 (arket 4,6) og sokkel 1,2 (arket 1,5). Bare Vegar kan endre dommen"
+  },
+  {
+   "hva": "arkene står ca. 0,5 m inn fra takfoten og har svarte tak (skråfoto 2024)",
+   "hvorfor": "formen ark tegner fronten i veggflukt med tak i takfargen"
+  }
+ ],
+ "takarker": "lest",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-194006187/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "valm (hel eller halv)",
+   "ender": [
+    "valm",
+    "halvvalm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 7.9,
+   "takfot": 4.2
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "S",
+   "lengde": 8.3,
+   "beste": {
+    "pano": "a-yiOvGzYOWFrcGzqWHigw",
+    "dato": "11.2020",
+    "vinkel": 3,
+    "avstand": 6.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "N",
+   "lengde": 7.7,
+   "beste": {
+    "pano": "uZhNQv3gMH9pClMw3B9KEw",
+    "dato": "11.2020",
+    "vinkel": 51,
+    "avstand": 49.3,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "sal",
+   "kilde": "skråfoto 2024 (N), Street View v1b nov. 2020 og v1 mai 2024",
+   "dato": "2026-11-23"
+  }
+ }
+}

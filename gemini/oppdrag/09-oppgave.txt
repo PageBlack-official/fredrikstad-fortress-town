@@ -1,0 +1,20 @@
+Du skrev verktoy/bygg_maalt.py (vedlagt slik den er nå). Nå skal den også tegne trapper. Alt som ikke nevnes under skal være som før.
+
+Vedlagt: verktoy/bygg_maalt.py (gjeldende), datalag.py (se legg_paa_husark: der lages x['trapper'] for hus med husark, rundt linja «elif e['form'] == 'trapp'»), src/07_vinduer-dører-og-porter.js (tegneren, viser hvilke felt en trapp i x.trapper bruker) og maal.py (lager målefilene).
+
+Nytt i målefilene (../gemini-test/maalt-inn/<id>.json): en fasade kan ha elementer med form «trapp»: {"form": "trapp", "u": meter langs veggen fra venstre hjørne sett utenfra (midten av trappa), "b": bredde i meter, "z": høyden på øverste trinn over bakken i meter (dørterskelen), "trinn": antall trinn eller null, "materiale": "stein" | "betong" | "tre" | "metall" | "ukjent", "til": "dor" | "port" | "kjeller", "x": ..., "y": ...}. En fasade kan også ha bare trapper og ingen vinduer eller dører.
+
+Endringer:
+1. Hver målt trapp legges i x['trapper'] i nøyaktig samme format som legg_paa_husark lager for hus med husark, slik at tegneren i src/07 tegner den uten endringer. Trappa står på bakken, går ut fra veggen (normalen utover), og øverste trinn ligger i høyden z. Mangler trinn, regnes antallet fra z med 0,17 m per trinn (minst ett). Dybden følger antall trinn slik datalag og tegneren forventer. Har formatet et felt for farge eller materiale, brukes steingrått når materiale er stein eller ukjent.
+2. Trapper legges til uavhengig av vinduer og dører: en fasade som bare har trapper skal ikke ta bort eller endre noe av det veggen har fra før.
+3. Fornuft: hopp over en trapp som er smalere enn 0,4 m eller bredere enn 6 m, eller der z er over 2,5 m. Er z under 0,1 m, er det ingen trapp: hopp over. Har huset allerede en trapp innenfor 1 m fra samme sted, legges det ikke en til.
+4. Står det en målt dør på samme vegg innenfor 1 m fra trappas midte, flyttes trappa sideveis så den står midt under døra, og døra løftes så terskelen ligger på z. Ellers står døra som før.
+5. Oppsummeringen får en linje til, rett før MAALT-linja: TRAPPER: <n> lagt inn, <n> hoppet over.
+
+Svar slik: først maks tre korte linjer om hva du endret. Deretter koden.
+
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: verktoy/bygg_maalt.py
+så hele fila, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks. Lever hele fila. Den tas i bruk direkte.

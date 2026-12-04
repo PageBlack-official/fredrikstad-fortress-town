@@ -1,0 +1,49 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json); i HUS 22 også alle frie vegger mot gård og hage (alle_vegger.py: hele veggen fri, 4–45 m, ≤ 65°) og løs sikt (los.py: ett av fem punkter langs veggen fritt, 3–60 m, ≤ 80°), bare hus som hinder"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene; 22.11 (HUS 22) filnavnsøk i begge Dropbox-mappene på Mellomporten, Voldportgaten, Kirkegaten, Raadhusgaten/Rådhusgaten, Voldgaten, Tøihusgaten og Færgeportgaten: ingen treff"
+  },
+  {
+   "dor": "Askeladden",
+   "hva": "kilder/dok/askeladden.json: fredningsteksten per enkeltminne (kompleks 116956) der huset er fredet"
+  },
+  {
+   "dor": "Street View",
+   "hva": "ingen panorama med sikt mot noen vegg (alle_vegger.py: ingen; los.py: ingen innen 60 m, heller ikke delvis); bakgården er lukket på alle kanter"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger; taket lest i E og S, veggene i skygge"
+  },
+  {
+   "dor": "SEFRAK/kvartaltegning/matrikkel",
+   "hva": "ingen post, ingen tegning (kalkylen: ingen dokumentasjon)"
+  }
+ ]
+}

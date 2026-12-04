@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.944516328208554,59.20654514256634,10.945597402440065,59.207007927557456",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": null,
+    "bredde": 400,
+    "bygningsendring": null,
+    "bygningsnummer": 193820883,
+    "bygningstype": "181",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "38",
+    "feltregistrert": "FR.STAD 27-1-1994 GUNN AAGAARD\nVSARPSBORG 20-7-1994 HANS A. JAKSJØ",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "12",
+    "husløpenr": "076",
+    "registreringkretsnr": "0301",
+    "SEFRAKkommune": "0106",
+    "kjeller": "14",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1600,
+    "lokaltNavn": null,
+    "objektnavn": "UTHUS, BINGSGT. 24",
+    "opprinneligSosialtMiljø": null,
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-0301-076",
+    "takform": "31",
+    "taktekking": null,
+    "tidsangivelse": "184",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "17"
+   },
+   "lest": {
+    "sefrakId": "0106-0301-076",
+    "objektnavn": "UTHUS, BINGSGT. 24",
+    "lokalt_navn": null,
+    "feltregistrert": "FR.STAD 27-1-1994 GUNN AAGAARD\nVSARPSBORG 20-7-1994 HANS A. JAKSJØ",
+    "etasjetall": "1",
+    "lengde_m": 16.0,
+    "bredde_m": 4.0,
+    "takform": {
+     "kode": "31",
+     "betyr": "Pulttak"
+    },
+    "yttervegg": {
+     "kode": "17",
+     "betyr": "Bindingsverk"
+    },
+    "fasade": {
+     "kode": "38",
+     "betyr": "Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil"
+    },
+    "tidsangivelse": {
+     "kode": "184",
+     "betyr": "Mellom årene 1875-1899"
+    },
+    "kjeller": {
+     "kode": "14",
+     "betyr": "Tregolv mindre enn ca. 50 cm over grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "181"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 3.2,
+   "sefrakId": "0106-0301-080",
+   "objektnavn": "UTHUS, BINGSGT. 22",
+   "bygningsnummer": 193971539
+  },
+  {
+   "avstand_m": 10.3,
+   "sefrakId": "0106-0301-075",
+   "objektnavn": "BOLIGHUS, BINGSG. 24",
+   "bygningsnummer": 13416427
+  },
+  {
+   "avstand_m": 12.9,
+   "sefrakId": "0106-0301-079",
+   "objektnavn": "BOLIGHUS, BINGSGT. 22",
+   "bygningsnummer": 13416419
+  },
+  {
+   "avstand_m": 14.3,
+   "sefrakId": "0106-0301-004",
+   "objektnavn": "BAKERI, RIDE HUS GATA 14.",
+   "bygningsnummer": 13414750
+  },
+  {
+   "avstand_m": 14.4,
+   "sefrakId": "0106-0301-043",
+   "objektnavn": "FORRETNINGER/LEILIGHETER, FERJESTEDSVN. 15",
+   "bygningsnummer": 13416095
+  }
+ ]
+}

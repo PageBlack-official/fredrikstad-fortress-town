@@ -1,0 +1,32 @@
+Oppdrag: tre rettelser fra Vegar (eier av kartet, bor i byen) ved Torvgaten 59B i Gamlebyen-kartet. De skal inn som linjer i data/rettelser.json, slik LESMEG beskriver: én linje per rettelse, lagt oppå ved hvert bygg, aldri slettet.
+
+Vedlagt:
+- 18-diag.txt: ekte data fra kartet: bnr-193991718 (59B) med alle elementene i vind, pb-33, polygonet til 59A, et eksempel på trapp i x['trapper'], eksempler på plankegjerde og plankeport i gjerdene, og eksempler på linjer i data/rettelser.json. Bruk dette som fasit på formatene. Ikke gjett.
+- datalag.py: legg_paa_rettelser (hvilke emner og operasjoner som finnes: sett, skjul, ny), formatet på vind-vektoren (husark_element_vektor) og på trapper (legg_paa_husark).
+- 09_murer-plankegjerder-og-voller.js: tegneren for gjerder (hvilke felt et plankegjerde og en plankeport bruker: p, h, farge, b og så videre).
+- Et foto (Street View mai 2024, tatt i Torvgaten mot torvet): til venstre i bildet, fra nær til fjern: murhuset med grønn dør, så 59B (lysegul gavl med glass i første etasje og mørk dør i midten), så et høyt lyst plankegjerde med en dør i, så det røde huset (59A).
+
+Vegars ord:
+1. «Torvgaten 59b skal ha sort dør og lav steintrapp.»
+2. «Til høyre for denne adressen er det et høyt gjerde med samme farge som huset, ikke buet gjerde som i dag.»
+3. «Helt til høyre i dette høye gjerdet er det en liten dør skåret inn i gjerdet.»
+
+Det betyr i kartet:
+1. Døra på 59B er elementet i vind med typ 1 på gavlen mot gata (vegg 4, midt mellom de to høye vinduene, ved [-20.14, 58.34]). Den skal bli svart (#1c1c1e). Under den skal det stå en lav steintrapp: 2 trinn, øverste trinn 0,3 m over bakken, bredde = dørbredden + 0,4 m, naturstein/grå, i samme format som eksemplet på trapp i 18-diag.txt, og døra løftes så terskelen står på 0,3 (z_midt og eventuelt h justeres slik at overkanten av døra står der den sto). Resten av vind skal stå uendret: rettelsen setter hele vind-lista (felt vind) med bare dette ene elementet endret, og feltet trapper.
+2. pb-33 skjules (op skjul, emne bygg). I stedet settes et høyt plankegjerde langs gatelinja fra hjørnet på 59B [-17.85, 57.3] til hjørnet på 59A [-13.2, 56.4] (4,7 m), høyde 2,3 m, i samme farge som 59B sin vegg (se vegg i 18-diag.txt). Nytt gjerde med egen id (gj-vegar-59b-1), typ gjerde, art plankegjerde, med grunn og kilde.
+3. Den lille døra: helt til høyre i gjerdet sett fra gata, det vil si i enden mot 59A ([-13.2, 56.4]). En dør på ca. 0,9 m bredde og 1,9 m høyde, skåret inn i gjerdet og i samme farge. Bruk det tegneren faktisk kan vise: er plankeport riktig art for en dør i et plankegjerde (se tegneren), legg den som eget kort stykke (gj-vegar-59b-2) de siste 0,9 m av linja, og la plankegjerdet (gj-vegar-59b-1) slutte der døra begynner. Kan tegneren ikke vise en dør i et gjerde slik at den synes, si det i de tre linjene øverst, og legg den likevel inn på den måten som kommer nærmest.
+
+Lever et Python-skript som legger rettelsene inn:
+- Skriptet ligger i gemini-test/oppdrag/ og finner ../../gemini-ligner/data/rettelser.json fra sin egen plassering.
+- Det leser dagens verdier fra fila og fra datalag (sys.path til gemini-ligner, import datalag, datalag.alle()) der det trenger dem (vind-lista til 59B, veggfargen), slik at ingenting skrives av for hånd.
+- Linjene får "hvem": "Vegar", "dato": "2026-12-01" og en grunn som begynner med «Vegar 01.12.2026 (Torvgaten 59B):» og siterer ordene hans.
+- Skriptet skal kunne kjøres flere ganger uten å legge inn dubletter: finnes det allerede linjer med grunn som begynner slik for samme id og felt, byttes de ut med de nye.
+- Formatet i fila skal være som i dag (se hvordan fila er skrevet: én JSON-liste; behold skrivemåten datalag og de andre verktøyene forventer).
+- Skriptet skriver ut én linje: RETTELSER 59B: <n> linjer lagt inn (dør, trapp, skjul pb-33, gjerde, dør i gjerdet).
+
+Svar slik: først maks tre korte linjer om hva du gjorde og hva som eventuelt ikke lar seg tegne. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/18-rettelser.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

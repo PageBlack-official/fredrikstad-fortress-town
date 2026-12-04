@@ -1,0 +1,31 @@
+Oppdrag: Gamlebyen-kartet (three.js, tegnet stil, ikke foto) skal få tekstur i veggene: liggende trepanel, pusset mur og murstein. Vegar (eier av kartet) har sagt «tekstur». Dette er en PRØVE bak en bryter: uten ?tekstur=1 i adressen skal kartet tegnes NØYAKTIG som i dag, piksel for piksel.
+
+Vedlagt:
+- 05_bygg.js: husmaterialet. mat(rgb, dim, sk, opt) lager ett ShaderMaterial per nøkkel, matA(m) er fellesmaterialet der farge og skyggetone er attributter (aFarge/aSkygge). Fragmentskyggeren har i dag: penselstrøk på vegg, naturstein (uStein), murstein (uTegl, eller flagget aSkygge.r + 2), takstein på tak, forvitret tak (flagget aSkygge.g + 2). Se nøye på hvordan mursteinen er gjort: mål i meter i verdenskoordinater (wq), fwidth-basert «vis» som tar mønsteret bort på avstand så ingenting flimrer.
+- 07_vinduer-dører-og-porter.js: der husene bygges. samleMesh legger flaggene i aSkygge for husark-hus (fr/fg). Veggene lages med mat(wall, dim, b.veggs, {tegl: !!b.vegg_tegl}) (søk på vegg_tegl: to steder).
+- 00_oppsett.js: Q0 = URLSearchParams (slik brytere leses).
+- datalag.py: alle() gir dataene til siden. x['vegg_tegl'] = 1 settes i legg_paa_husark for husark med vegg_monster tegl.
+- vegg-materiale.json: NY kildefil som ligger i gemini-ligner/kilder/vegg-materiale.json: {"hus": {"<bygg-id>": "panel" | "puss" | "tegl"}}, lest fra Street View-bildene (292 hus).
+
+Det som skal lages:
+1. DATA (datalag.py, i alle(), helt til slutt, rett før «return data» i alle()): les kilder/vegg-materiale.json hvis den finnes. For hvert bygg x (slå opp x['id'], og for deler med id «<hus>~<n>» også <hus>): «panel» -> x['vegg_panel'] = 1, «puss» -> x['vegg_puss'] = 1, «tegl» -> x['vegg_tegl_lest'] = 1. Sett ingen av dem når x allerede har vegg_tegl. Rør ikke vegg_tegl.
+2. BRYTER: const TEKSTUR = Q0.get('tekstur') === '1'; (der det passer, før den brukes). Når TEKSTUR er false skal ingen nye opt-felt, flagg eller uniformverdier settes, så bildet blir som i dag.
+3. TEGNER (07): veggene får opt panel: TEKSTUR && !!b.vegg_panel, puss: TEKSTUR && !!b.vegg_puss, og tegl: !!b.vegg_tegl || (TEKSTUR && !!b.vegg_tegl_lest), begge stedene vegg_tegl brukes i dag. I samleMesh føres panel og puss videre som flagg i aSkygge.b (for eksempel + 2 for panel, + 4 for puss), på samme måte som fr og fg.
+4. MATERIALE (05): mat() får opt.panel og opt.puss: med i nøkkelen (ellers deler to hus feil materiale), egne uniformer (uPanel, uPuss), og flaggene leses ut av SK.b i FARGE_ATTR-grenen slik tegl og forv leses i dag (trekk flagget fra SK.b igjen før SK brukes). matA trenger ingen ny variant.
+5. SKYGGEREN (05), bare på vegg (abs(nq.y) < 0.3), og bare når flagget er satt:
+   - PANEL, liggende: bord på ca. 0,13 m (wq.y), en tynn mørk skyggestrek i underkanten av hvert bord, litt lysere øverst på bordet, svak tone per bord og en svak skjøt her og der langs veggen (uq) forskjøvet per rad. Tegnet, ikke foto: lav kontrast (strek ca. 10–14 % mørkere, tone ± 3 %).
+   - PUSS: fint korn og store, svake skjolder (± 2–3 %), ingen linjer.
+   - Begge skal forsvinne på avstand med samme slags fwidth-basert «vis» som mursteinen, så kartet ikke flimrer sett ovenfra på mobil. Ingen nye teksturer, ingen nye tegnekall, bare GLSL i den eksisterende skyggeren. Bruk hh() og nn() som finnes.
+
+Lever ETT Python-skript, oppdrag/29-tekstur.py (ligger i gemini-test/oppdrag/, finner ../../gemini-ligner/ fra sin egen plassering). Det retter datalag.py, src/00_oppsett.js (bare hvis bryteren legges der), src/05_bygg.js og src/07_vinduer-dører-og-porter.js med NØYAKTIGE tekstbytter: for hvert bytte en assert på at ankerteksten finnes nøyaktig én gang (eller nøyaktig to ganger der du bytter begge vegg_tegl-stedene med replace), og skriptet skal kunne kjøres flere ganger uten å rette to ganger (sjekk på en markør, for eksempel «TEKSTUR»). Filnavnet til 07 har norske tegn: finn den med glob('src/07_*.js'). Ankertekstene må kopieres tegn for tegn fra de vedlagte filene; korte og entydige ankere er tryggest. Ikke bruk regex der en ren str.replace holder. Husk at GLSL-koden står inne i en JavaScript-malstreng (backticks): ingen backticks og ingen ${ i GLSL-en du legger inn.
+
+Skriptet skriver ut: TEKSTUR: datalag, 00, 05, 07 rettet (eller «allerede rettet»), og for hver fil hvor mange bytter som ble gjort.
+
+Viktig: det du ikke finner sikkert i de vedlagte filene, skal du lese deg til i filene, ikke gjette. Går noe ikke, si det i linjene øverst.
+
+Svar slik: først maks fem korte linjer om hva du gjorde og hva som er usikkert. Deretter koden.
+Koden MÅ stå i kodeblokk: en linje med tre backticks og ordet python, deretter linja
+# FIL: oppdrag/29-tekstur.py
+så hele skriptet, så linja
+# SLUTT FIL
+og til slutt en linje med tre backticks.

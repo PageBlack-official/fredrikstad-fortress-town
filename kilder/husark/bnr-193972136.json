@@ -1,0 +1,565 @@
+{
+ "id": "bnr-193972136",
+ "navn": "Uthus, Kirkegata 29A (SEFRAK: uthus I)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1966",
+  "grunn": "PAG-1966 (DØRER 4): N-langveggen (14°) er nå lest fra skråfoto 2024 mot S (3 dører + 3 vinduer, hvit puss) og ført som fasade, men bare ± 1 m langs veggen: Ø-enden står under nabotakets renne og kanten 24° (3,6 m) kan ikke skilles fra en mulig port. V-gavlen (290°) er usett etter alle dørene (TEGN USETT). Ikke godkjent: målene er for usikre til at arket kan kontrolleres mot et foto, og teglmuren foran mangler i modellen (geometri/omgivelse) | Revisjon 5 (PAG-1798): ikke lenger usett. Alle panoramaår ble prøvd (2010, 2017, 2018, 2020, 2024): i nov. 2018 står porten i teglmuren åpen, og N-langveggen ses gjennom den (hvit puss, brune dører og vinduer, luke oppe, mørk grå takstein), bekreftet med stråletest mot omrissene. Den stemmer med skråfoto 2024 og arkets farger og pulttak. Veggen kan ikke måles derfra (33 m, 57°, delvis bak en bil), og ingen andre standpunkter ser den, så ingen fasade er ført og arket kan ikke godkjennes. Teglmuren mangler i modellen.",
+  "dato": "2026-11-27"
+ },
+ "lest_av": "Studio 22.11 (lesebildene v0, v1 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "gavlen mot vest: ikke synlig, bak en teglmur",
+   "pano": "igwQ3ifijqy2VJA41nt9IQ",
+   "dato": "mai 2024",
+   "adresse": "28 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (37° fra normalen, 28,4 m, hele bredden)"
+  },
+  {
+   "del": "v1",
+   "fasade": "langsida mot nord: ikke synlig, bak en teglmur",
+   "pano": "igwQ3ifijqy2VJA41nt9IQ",
+   "dato": "mai 2024",
+   "adresse": "28 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (58° fra normalen, 32,1 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "Ingenting målt. N-langveggen ses delvis gjennom den åpne porten i teglmuren i nov. 2018 (byDLUCfNr3X86M6w1lmPoQ, ca. 33 m, ca. 57° på veggen, stråletest: første omriss i siktlinja er dette huset), men for skrått og for langt unna til mål; i alle andre år er porten lukket og muren skjuler huset. Skråfoto 2024 viser hele N-langveggen. Høydene er fra DOM−DTM.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-132 (kilder/arkiv/bnr-193972136/sefrak.json)",
+   "sier": "UTHUS I, KIRKEGT. 29 A, 181 - Garasje, uthus, anneks til bolig, Hus i 1 1/2 etasje, Pulttak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1800-1899, 15.0 × 7.0 m"
+  },
+  {
+   "kilde": "Vegars kvartaltegning strektegninger/Kvartal8BITMAP.tif (Vegar Bakken 2015) (kilder/arkiv/bnr-193972136/dropbox-tegning.json)",
+   "klasse": "tegning",
+   "sier": "Omrisset faller på en lang, lav kropp mellom to høyere hus, med ett takplan (pultform) og ingen vinduer eller dører tegnet på langveggen som vender mot tegneren. Endene skjules av nabohusene. Identitet middels: registreringen er laget for en annen blokk."
+  }
+ ],
+ "hus": {
+  "vegg": [
+   244,
+   244,
+   244
+  ],
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "takfot": 4.8,
+  "merknad": "vegg og tak sett i skråfoto 2024-05-02; høyder fra DOM−DTM; ingen fasade målt (usett fra gata)",
+  "mone": 7.3,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     62.84,
+     57.56
+    ],
+    "b": [
+     72.72,
+     54.69
+    ]
+   }
+  },
+  "vegg_merknad": "hvit puss på N-langveggen i skråfoto 2024 (kamera mot S), i skygge grå; SEFRAK: pusset tegl",
+  "tak_merknad": "mørk grå takstein i skråfoto 2024 (alle fire retninger, dis løfter tonen til ca. 125/124/115); modellens grå beholdt"
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "nord",
+   "vender": "N (14°), mot gården bak teglmuren i Kirkegata",
+   "venstre": [
+    72.33,
+    62.57
+   ],
+   "hoyre": [
+    60.49,
+    65.62
+   ],
+   "lengde": 12.23,
+   "bilde": "skråfoto 2024 mot S (02.05.2024), rapport/dorer4/ark (lokalt)",
+   "z_over": "bakken",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 2.7,
+     "z": 0.0,
+     "b": 1.0,
+     "h": 2.3,
+     "farge": [
+      72,
+      52,
+      42
+     ],
+     "usikker": "skråfoto alene: ± 1 m langs veggen (endene kan ikke festes, se ikke_uttrykt), ± 0,5 m i høyden"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.2,
+     "z": 1.2,
+     "b": 1.2,
+     "h": 1.1,
+     "usikker": "skråfoto alene, ± 1 m / ± 0,5 m; brun karm"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 5.7,
+     "z": 0.0,
+     "b": 0.9,
+     "h": 2.3,
+     "farge": [
+      72,
+      52,
+      42
+     ],
+     "usikker": "skråfoto alene, ± 1 m / ± 0,5 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.3,
+     "z": 1.2,
+     "b": 1.2,
+     "h": 1.1,
+     "usikker": "skråfoto alene, ± 1 m / ± 0,5 m"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 9.1,
+     "z": 0.0,
+     "b": 1.1,
+     "h": 2.3,
+     "farge": [
+      72,
+      52,
+      42
+     ],
+     "usikker": "skråfoto alene, ± 1 m / ± 0,5 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.9,
+     "z": 1.2,
+     "b": 1.2,
+     "h": 1.1,
+     "usikker": "skråfoto alene, ± 1 m / ± 0,5 m"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024-05-02 (S): hvit puss; SEFRAK pusset tegl",
+  "tak": "skråfoto 2024-05-02 (N, E, S, W): mørk grå takstein",
+  "takfot": "Kartverket DOM 1 m − DTM 1 m (B_domkart): lav N-kant 5,0–5,5 m, minus ca. 0,4 ved kanten → 4,8",
+  "vinduer_dorer": "N-langveggen (14°) lest i PAG-1966 fra skråfoto 2024 mot S (02.05.2024): hvit puss, rekkefølgen dør–vindu–dør–vindu–dør–vindu fra Ø mot V (tre brune dører, tre liggende vinduer), u fra andel av den hvite veggen (ca. 510 px ≈ 12,2 m), høyder fra eave-/bakkelinja med takfoten 4,8 (DOM). ± 1 m langs veggen, ± 0,5 m i høyden. Street View nov. 2018 (byDLUCfN, gjennom porten, 33 m, 57°) bekrefter hvit puss og brune dører.",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (B_domkart): høy S-kant 7,1–7,6 m, satt 7,3",
+  "takform": "pult",
+  "vegger_ikke_sett": "ikke sett: 290°, 24°, 119°, 91°, 196°, 202°, 306° | GEOMETRI 9 (PAG-1986): digitaltmuseum:021018199522 (udatert, «Bakgård Kirkegt. 29a Rosinggården, uthus 2 og 3 (tegl)») åpnet: rød teglbygning i to etasjer med tegl saltak og takfoten mot kamera, rundbuet dør, rundbuet vindu, to brede porter, vinduer i 2. etg., stort kastanjetre foran. Bildet viser uthus 2 og 3 etter tittelen; dette arket er SEFRAK uthus I (hvit puss, pulttak), så bildet knyttes ikke til en vegg her. Ikke målt (ingen kjente punkter, retning ukjent)."
+ },
+ "ukjent": [
+  "alle fasader: usett fra gata (teglmuren); bare skråfoto",
+  "vindus- og dørplassering"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "teglmuren mellom Kirkegata 28 og gården (ca. 15 m, 3,4 m høy, tannsnittgesims, innfelte felt, tofløyet plankeport)",
+   "hvorfor": "muren finnes ikke i modellen, så kalkylen og kartet ser fri sikt. Skråfotoet viser at muren ikke er uthusets vegg: N-langveggen er hvit puss med dører og vinduer mot en gårdsplass innenfor"
+  },
+  {
+   "hva": "motsigelse om åpninger",
+   "hvorfor": "skråfoto 2024 viser tre dører og tre vinduer på N-langveggen; kvartaltegningen (2015) tegner langveggen den viser uten åpninger. Hvilken langvegg tegningen viser, avhenger av registreringen (blokk BD, laget for et annet hus). Ikke overført"
+  },
+  {
+   "hva": "N-langveggen: hvit puss, fra venstre en bred brun glassdør/vindu, brun dør, vindu, brun dør med skilt, vindu, og en brun luke oppe med to murankre; mørk grå takstein; til venstre et lavere hvitt bygg med brun dør under rødt tegltak",
+   "hvorfor": "sett gjennom den åpne porten i teglmuren i mz/ma (Street View nov. 2018, 33 m, 57°, delvis bak en varebil) og i skråfoto 2024 (S); ikke målt, så modellens elementer står"
+  },
+  {
+   "hva": "Ø-enden av N-sida (kanten 24°, 3,6 m) og en mørk åpning ved Ø-enden av den hvite veggen (ca. 2 m bred, toppen ca. 3,3 m) i skråfoto mot S",
+   "hvorfor": "nabotakets takrenne og skygge dekker hjørnet; kan være en port på kanten 24° eller skygge. Derfor kan endene av den leste veggen ikke festes (± 1 m), og åpningen er ikke tegnet (ingen gjettede åpninger)"
+  },
+  {
+   "hva": "V-gavlen (290°, kalkylens gatefasade) er usett",
+   "hvorfor": "PAG-1966: alle dører prøvd: Street View 126 panoramaer ≤ 60 m 2010–2024 (0 frie linjer; teglmuren mellom Kirkegata 28 og 29 og bnr-193868290 foran), q0a–c mai 2024/okt. 2022/nov. 2020 viser muren og nabohusene; skråfoto mot E viser bare takflaten og nabotaket; ortofoto og DOM gir bare taket; SEFRAK -132, Matrikkel, kvartaltegning (ingen fasade), Askeladden 0 treff, Vegars bilder (ingen), Dropbox-indeksen (ingen treff på adressen). TEGN USETT: blank i veggfargen"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 5.8 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.61))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 3"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fra den publiserte /prove/-versjonen 26.10 18.43, "
+  ],
+  "bygg": {
+   "id": "bnr-193972136",
+   "p": [
+    [
+     59.02,
+     61.61
+    ],
+    [
+     60.49,
+     65.62
+    ],
+    [
+     72.33,
+     62.57
+    ],
+    [
+     75.61,
+     61.13
+    ],
+    [
+     72.75,
+     55.92
+    ],
+    [
+     72.72,
+     54.69
+    ],
+    [
+     62.84,
+     57.56
+    ],
+    [
+     57.61,
+     59.68
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    66.6,
+    60.35,
+    16.88,
+    7.46,
+    -16.2
+   ],
+   "rf": 0.88,
+   "tk": [
+    [
+     66.6,
+     60.35,
+     16.88,
+     7.46,
+     -16.2
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.0,
+   "tak2": [
+    [
+     [
+      60.49,
+      65.62,
+      1.096
+     ],
+     [
+      59.02,
+      61.61,
+      5.367
+     ],
+     [
+      57.61,
+      59.68,
+      7.658
+     ],
+     [
+      62.84,
+      57.56,
+      7.902
+     ],
+     [
+      72.72,
+      54.69,
+      7.293
+     ],
+     [
+      72.75,
+      55.92,
+      6.124
+     ],
+     [
+      75.61,
+      61.13,
+      0.257
+     ],
+     [
+      72.33,
+      62.57,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      59.02,
+      61.61,
+      5.367
+     ],
+     [
+      60.49,
+      65.62,
+      1.096
+     ]
+    ],
+    [
+     [
+      60.49,
+      65.62,
+      1.096
+     ],
+     [
+      72.33,
+      62.57,
+      0.0
+     ]
+    ],
+    [
+     [
+      72.33,
+      62.57,
+      0.0
+     ],
+     [
+      75.61,
+      61.13,
+      0.257
+     ]
+    ],
+    [
+     [
+      75.61,
+      61.13,
+      0.257
+     ],
+     [
+      72.75,
+      55.92,
+      6.124
+     ]
+    ],
+    [
+     [
+      72.75,
+      55.92,
+      6.124
+     ],
+     [
+      72.72,
+      54.69,
+      7.293
+     ]
+    ],
+    [
+     [
+      72.72,
+      54.69,
+      7.293
+     ],
+     [
+      62.84,
+      57.56,
+      7.902
+     ]
+    ],
+    [
+     [
+      62.84,
+      57.56,
+      7.902
+     ],
+     [
+      57.61,
+      59.68,
+      7.658
+     ]
+    ],
+    [
+     [
+      57.61,
+      59.68,
+      7.658
+     ],
+     [
+      59.02,
+      61.61,
+      5.367
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     61.41,
+     58.41,
+     7.46,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     66.45,
+     64.09,
+     1.86,
+     0.9685,
+     -0.2492,
+     0.2492,
+     0.9685,
+     1.5,
+     1.1,
+     0,
+     0,
+     1
+    ],
+    [
+     70.22,
+     63.12,
+     1.98,
+     0.9685,
+     -0.2492,
+     0.2492,
+     0.9685,
+     1.28,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     59.75,
+     63.61,
+     1.6,
+     0.3434,
+     0.9392,
+     -0.9392,
+     0.3434,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972136,
+     "uuid": "c0107fe9-46ae-5b5e-be1d-ec15b868e856",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391065"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.61))",
+   "takform": "pult",
+   "th": 0.39,
+   "tak_kilde": "ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.61))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "karm_farge": "#2f5b55"
+  }
+ },
+ "takform_merknad": "Ett takplan i alle fire skråfoto 2024. DOM−DTM faller jevnt fra S-langveggen (7,1–7,6) mot N-langveggen (5,0–5,5), og litt fra V mot Ø. SEFRAK -132: pulttak, 15,0 × 7,0 m (omrisset ca. 15 × 6,5, stemmer).",
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "skråfoto 2024-05-02 (fire retninger) og DOM−DTM; SEFRAK -132 sier det samme",
+   "dato": "2024-05-02"
+  }
+ },
+ "usett": false
+}

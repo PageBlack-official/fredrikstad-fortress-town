@@ -1,0 +1,110 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.944571069257387,59.20550814056994,10.945449496336968,59.205964100857905",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": null,
+    "askeladdenId": null,
+    "bredde": 430,
+    "bygningsendring": null,
+    "bygningsnummer": 193820417,
+    "bygningstype": "181",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "FREDRIKSTAD, 28/1-94 GUNN AAGAARD\nSARPSBORG, 20/7-94  HANS ARILD JAKSJØ",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "12",
+    "husløpenr": "089",
+    "registreringkretsnr": "0301",
+    "SEFRAKkommune": "0106",
+    "kjeller": "15",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 570,
+    "lokaltNavn": null,
+    "objektnavn": "TRANSFORMATORKIOSK, OVE RAMSGT. 9",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-0301-089",
+    "takform": "33",
+    "taktekking": null,
+    "tidsangivelse": "192",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-0301-089",
+    "objektnavn": "TRANSFORMATORKIOSK, OVE RAMSGT. 9",
+    "feltregistrert": "FREDRIKSTAD, 28/1-94 GUNN AAGAARD\nSARPSBORG, 20/7-94  HANS ARILD JAKSJØ",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 5.7,
+    "bredde_m": 4.3,
+    "takform": {
+     "kode": "33",
+     "betyr": "Flatt tak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "192",
+     "betyr": "Mellom årene 1925-1949"
+    },
+    "kjeller": {
+     "kode": "15",
+     "betyr": "Støpt golv direkte på grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": null,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "181"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 10.3,
+   "sefrakId": "0106-0301-088",
+   "objektnavn": "BOLIGHUS, OVE RAMSGT. 9",
+   "bygningsnummer": 193820409
+  },
+  {
+   "avstand_m": 16.7,
+   "sefrakId": "0106-0301-091",
+   "objektnavn": "BOLIGHUS, OVE RAMS GATE 11",
+   "bygningsnummer": 13416567
+  },
+  {
+   "avstand_m": 24.9,
+   "sefrakId": "0106-0301-053",
+   "objektnavn": "UTHUS, BJARNE AAS GATE 4",
+   "bygningsnummer": 193820395
+  }
+ ]
+}

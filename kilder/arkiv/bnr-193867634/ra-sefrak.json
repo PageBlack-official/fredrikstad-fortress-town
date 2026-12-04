@@ -1,0 +1,108 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.954579382233618,59.201755358345466,10.955734497242714,59.20237814554749",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 3,
+    "askeladdenId": "116956-14",
+    "bredde": 730,
+    "bygningsendring": null,
+    "bygningsnummer": 193867634,
+    "bygningstype": "311",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "282",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "14",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 2400,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, VOLDGT. 97 (VOLLMESTERBOLIG)",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-282",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "183",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-282",
+    "objektnavn": "HOVEDBYGNING, VOLDGT. 97 (VOLLMESTERBOLIG)",
+    "lokalt_navn": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": "1",
+    "lengde_m": 24.0,
+    "bredde_m": 7.3,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": null,
+    "tidsangivelse": {
+     "kode": "183",
+     "betyr": "Mellom årene 1850-1874"
+    },
+    "kjeller": {
+     "kode": "14",
+     "betyr": "Tregolv mindre enn ca. 50 cm over grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 3,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "311"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 22.2,
+   "sefrakId": "0106-1105-281",
+   "objektnavn": "UTHUS, VOLDGT. 97",
+   "bygningsnummer": 193867685
+  },
+  {
+   "avstand_m": 23.7,
+   "sefrakId": "0106-1105-064",
+   "objektnavn": "SIDEBYGNING, KASERNEGT. 55",
+   "bygningsnummer": 193867715
+  },
+  {
+   "avstand_m": 23.7,
+   "sefrakId": "0106-1105-063",
+   "objektnavn": "HOVEDBYGNING, KASERNEGT. 55 (MICHAEL MØRCHS MINDE)",
+   "bygningsnummer": 193867715
+  },
+  {
+   "avstand_m": 23.7,
+   "sefrakId": "0106-1105-065",
+   "objektnavn": "UTHUS, KASERNEGT. 55",
+   "bygningsnummer": 193867715
+  }
+ ]
+}

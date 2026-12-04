@@ -1,0 +1,67 @@
+{
+ "PAG-1795 (Studio 23.11, løp D)": {
+  "panoramaer": [
+   "g7a okt. 2022 (tomLpXF4ubrMz1y-wyjioQ, 4,5 m, 1°)",
+   "g7b mai 2024 (maL6vAE3geOJJtiU_hlumg, 14,3 m, 26°)",
+   "g7d okt. 2019 (6,8 m, 38°)",
+   "v7bh sep. 2018 (5°, 6 m)",
+   "g5a nov. 2020 (YJMvk0xRJ9TYsHVxjzW7MA, 4 m, 37°)",
+   "v5b okt. 2022 (0diitH7j_x3RMQ45czLPyw, 21 m, 63°)"
+  ],
+  "skraafoto": "Urbex 2024 E og S åpnet (N og W hentet, ikke brukt)",
+  "dom": "tvers2.py k7 og k5 (hus17-verktoy): takfot 4,85 og 4,6, møne 7,6 og 7,3; DTM under kameraet i g7a/g7b (dtm.py) er lik bakken ved veggen",
+  "sefrak": "-166 og -167 (arkivert)",
+  "godkjente_rettinger": "kilder/gate/rett-944-therese.json (PAG-1653) lest; erstattet etter g7a, se felt_kilder.vinduer_dorer",
+  "kvartaltegning": "Kvartal9 åpnet (tegnut.py H_BE.npy, syn/D-teg-944.jpg): gårdssida mot SØ med vinduer og dør, ikke gatefasadene. kilder/fasade-tegning/Kvartal9.json har vegg 3 (SØ, gården, 5 elementer). Ingen dropbox-tegning.json.",
+  "dropbox": "_dropbox-indeks.json søkt på «therese», adresse og gatenavn: ingen treff for huset",
+  "ikke_lest": "langsida u 13–28,7 (markise og varer i g5a nov. 2020 og v5b okt. 2022); ingen 2019+ panorama under 50° og over 6 m for langsida"
+ },
+ "tidligere": {
+  "hentet": "2026-11-22",
+  "dorer": [
+   {
+    "dor": "Street View, alle år",
+    "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+   },
+   {
+    "dor": "ortofoto 2024",
+    "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+   },
+   {
+    "dor": "DOM/DTM",
+    "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+   },
+   {
+    "dor": "skråfoto",
+    "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+   },
+   {
+    "dor": "kulturminnesøk",
+    "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+   },
+   {
+    "dor": "gamle foto",
+    "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+   },
+   {
+    "dor": "Vegars bilder i Dropbox",
+    "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+   },
+   {
+    "dor": "tidligere måling",
+    "hva": "kilder/gate/rett-944-therese.json (PAG-1653 17.11, godkjent): to butikkvinduer med flat segmentbue mot Voldportgata"
+   },
+   {
+    "dor": "Vegars Dropbox",
+    "hva": "«therese M logo» finnes under Jul i Gamlebyen/JULEKALENDER/logoer (bare logo, ingen fasadebilder)"
+   }
+  ]
+ },
+ "PAG-1798 (Studio 23.11, rev5 fork A)": {
+  "panoramaer": "pano.py (alle år, 40 m): langsida mot Rådhusgata har ingen standpunkt over 4 m vinkelrett i noe år (gata ca. 3 m). Hentet tolv vinkelrette bilder langs veggen fra alle år: r0–r2 mai 2024, r3–r5 nov. 2020, r6–r7 okt. 2019, r8–r9 nov. 2018, r10 juli 2017, r11 aug. 2010 (pitch 100, synsvinkel 100), pluss l1 (22 m) og l2 (24 m, sperret av nabohuset) og r0h vannrett. I mai 2024 står varene inne og hele butikkdelen ses under markisen.",
+  "maaling": "kameramodell (rev5-verktoy/A/plan.py) i r0, r1 og r9: avstand og kamerahøyde fra veggfoten og takrenna (0,35 m foran veggen), u forskjøvet etter vinduet ved 11,55 og veggenden ved 28,7",
+  "takfot": "g7a-målingen rettet for takrenna foran veggen: ca. 4,9, lik DOM 4,85",
+  "dropbox": "_dropbox-indeks.json søkt på Therese, Rådhusgata, Voldport: ingen treff for huset",
+  "ikke_prøvd": "skråfoto, kvartaltegning og kulturminnesøk ikke åpnet på nytt i rev5 (dørene fra PAG-1795 står)"
+ }
+}

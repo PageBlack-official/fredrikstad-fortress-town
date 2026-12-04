@@ -1,0 +1,2376 @@
+{
+ "id": "pb-2",
+ "navn": "Sprøytehuset / Proviantboden (ved Provianthuset, Toldbodgata 107)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1973",
+  "dato": "2026-11-27",
+  "grunn": "GODKJENN G1 (PAG-1973): ikke godkjent. Ark 1-q1a: modelltrærne dekker NØ-gavlen i kontrollkameraet; Provianthusets omrisspiss foran SØ-fasaden (regel 48, PAG-1966) står, og GEOMETRI 1 endret ingenting. Ingen ny geometri for hånd. | PAG-1970 (GEOMETRI 1, verktoy/omriss_dom.py): ingen endring fra DOM/DTM; areal 63.5 → 63.5 m². bakke ved veggene -0.48…-0.16 (DTM), kartets fot -0.32 mot DTM-median -0.25. Ikke godkjent: geometrien er ikke rettet der fotoet sier feil (se kan_ikke), så husets hinder står. | DØRER 4 (PAG-1966): begge uleste gatefasader er nå lest. NØ-gavlen (q1a mai 2024, 3°, kontroll 2010–2020): hvitkalket, én stor tofløyet port midt på (u 1,55, b 3,31, h 2,73). NV-langsida: blank (skråfoto 2024 mot E, q0b apr. 2010). Ikke godkjent (geometri): Provianthusets omriss har en spiss med vindusrekker 0,3 m foran SØ-fasaden, så ark g0/v0 kan ikke stemme før omrisset til bnr-193870317 er rettet (egen runde). Modelltrærne foran NØ-gavlen er kontrollkamera, ikke arket."
+ },
+ "lest_av": "Studio 22.11 (PAG-1743): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (lesebildene fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/pb-2/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen",
+   "resultat": "1 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/pb-2/ra-sefrak.json",
+    "kilder/arkiv/pb-2/kulturminneplan.json",
+    "kilder/arkiv/pb-2/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, Vegars Dropbox)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/pb-2/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "fasade": "langsida mot SØ (9,5 m i modellen), 7° fra normalen, 11,8 m",
+   "pano": "EHfkyOFvVDYGQm8_sxE7AA",
+   "dato": "mai 2024",
+   "adresse": "107 Toldbodgaten",
+   "valgt_av": "verktoy/husark_bilde.py (7° fra normalen, 11,8 m, hele bredden)",
+   "del": "v0"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-3 Sprøytehuset / Proviantboden (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "klasse": "dokument",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-3",
+   "datering": "1827",
+   "sier": "Inventar nr 0003 Opprinnelig lager for brannsprøyter. Bygningen er meget enkel, men har i kraft av sin betydelige alder en selvfølgelig plass inntil proviantmagasinet.",
+   "arkiv": "kilder/arkiv/pb-2/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-267 SPRØYTEHUSET, WILLWN COUCHERONSV. 106",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 10.5 × 6.3 m, Helvalmtak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), Mellom årene 1825-1849",
+   "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+   "arkiv": "kilder/arkiv/pb-2/ra-sefrak.json"
+  },
+  {
+   "kilde": "Kobling",
+   "sier": "RA 116956-3 Sprøytehuset / Proviantboden ligger 0,0 m fra pb-2 og SEFRAK 0106-1105-267 SPRØYTEHUSET (10,5 × 6,3 m) passer med fotavtrykket (10,4 × 6,8). Begge står i RA under bygningsnummer 193870317, som er Provianthuset i modellen; koblet her på sted og mål, ikke på nummer"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "v0 (mai 2024, 7°, 11,8 m): bakken z 0,00/0,16, takfoten 2,98/2,90 i begge hjørner, valmens øvre kant 5,26 i fasadeplanet (ca. 6,0 regnet om med 3,4 m innrykk). Huset er bredere i bildet (hjørnene u −0,77 og 10,18: 10,95 m) enn veggen i modellen (9,5 m); SEFRAK sier 10,5. Elementene står med u fra modellens venstre hjørne.",
+ "hus": {
+  "vegg": [
+   236,
+   236,
+   232
+  ],
+  "vegg_merknad": "hvitkalket tegl; fasaden ligger i skygge (v0 126/122/128 og 133/135/143). Modellen hadde 236/240/240",
+  "listverk": [
+   79,
+   75,
+   74
+  ],
+  "listverk_merknad": "mørk brun-grå port (v0)",
+  "tak": [
+   69,
+   64,
+   77
+  ],
+  "tak_merknad": "mørk brun-grå tegl (v0, delvis skygge). Modellen hadde 244/120/104",
+  "takfot": 2.94,
+  "takfot_merknad": "takfoten 2,90–2,98 (v0, begge hjørner). Modellen hadde 6,0 (som er omtrent mønet: ca. 6,0)",
+  "mone": 6.4,
+  "mone_merknad": "regnet om fra 5,26 i fasadeplanet (usikker ±0,4)",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside_so",
+   "vender": "SØ, mot Toldbodgata",
+   "venstre": [
+    -164.46,
+    -96.34
+   ],
+   "hoyre": [
+    -158.39,
+    -89.01
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 4.61,
+     "z": 0.0,
+     "b": 3.6,
+     "h": 2.49,
+     "farge": [
+      79,
+      75,
+      74
+     ],
+     "merknad": "stor tofløyet plankeport, venstre fløy åpen med glassdør innenfor",
+     "usikker": "bredden: 3,6–4,0 m med den åpne fløyen"
+    },
+    {
+     "form": "vindu",
+     "type": "oval_gitter",
+     "u": 3.74,
+     "z": 2.58,
+     "b": 0.3,
+     "h": 0.3,
+     "merknad": "lite rundt vindu (okulus) over porten"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_no",
+   "vender": "NØ, mot plassen ved Provianthusets gavl",
+   "venstre": [
+    -158.39,
+    -89.01
+   ],
+   "hoyre": [
+    -163.26,
+    -84.95
+   ],
+   "lengde": 6.34,
+   "bilde": "q1a (DØRER 4: mai 2024, 22,9 m, 3° fra normalen, pano fra hent-q*.json); kontroll q1c nov. 2020 (24,6 m, 0°), q1f juli 2017, q1g aug. 2010, q0b apr. 2010",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "tofloyet",
+     "u": 3.2,
+     "z": 0.0,
+     "b": 3.31,
+     "h": 2.73,
+     "farge": [
+      79,
+      75,
+      74
+     ],
+     "merknad": "stor tofløyet plankeport midt på gavlen (fiskebeinsbord), ingen gangdør; lys list over. u (midten) og b fra q1a som andel av veggen (porten x 526–727) (hjørnene x 432/817 = 6,34 m, 60,7 px/m), h fra samme målestokk (2,73; veggen leses 2,80 til takfoten mot arkets 2,94). Fargen satt lik SØ-porten; q1a rå 98/97/93 mot veggen i skygge 138–152 (grå); apr. 2010 (q0b) brun"
+    }
+   ]
+  },
+  {
+   "navn": "langside_nv",
+   "vender": "NV, mot hjørnet av Provianthuset",
+   "venstre": [
+    -163.51,
+    -84.74
+   ],
+   "hoyre": [
+    -169.47,
+    -92.2
+   ],
+   "lengde": 9.55,
+   "bilde": "skråfoto 2024 mot E (Blom 02.05.2024, kameraet ser veggen fra V, hele veggen fra takfot til bakken i skygge) og Street View q0b apr. 2010 (48,9 m, 80° fra normalen)",
+   "elementer": [],
+   "merknad": "blank hvitkalket vegg uten åpninger i begge bildene; et lavt mørkt stativ/søppelstativ står langs foten (q0b, skråfoto). Modellens fire gjettede vinduer på veggen faller bort når fasaden er lest. ± : ingen mål, men en åpning ≥ 0,5 m ville synes i skråfotoet (ca. 15 px/m her)"
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "dokument",
+   "verdi": "10,5 × 6,3 m",
+   "kilde": "SEFRAK 0106-1105-267; v0: 10,95 m langs SØ-sida",
+   "dato": "1995",
+   "registeret_hadde": "registeret: kommunekart FKB 29.10",
+   "kontroll": "SEFRAK 0106-1105-267: 10.5 × 6.3 m; modellen 10.4 × 6.8 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.0 m",
+   "dato": "2026-11-10"
+  },
+  "takform": {
+   "klasse": "foto",
+   "verdi": "helvalm",
+   "kilde": "Street View g0 mai 2024 (SØ-sida: takflaten er et trapes, mønet kortere enn takfoten) og g4 nov. 2020, løv av (NØ-enden over porten er valmet); SEFRAK 0106-1105-267 «Helvalmtak»",
+   "dato": "2020 / 2024"
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "mur av teglstein, kalkpuss (hvitkalket)",
+   "kilde": "SEFRAK 0106-1105-267; Street View v0 mai 2024",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: trykkfila 2015 (grunndata)"
+  },
+  "tak": {
+   "klasse": "tegning",
+   "kilde": "registeret: trykkfila 2015 (grunndata)",
+   "dato": "2015"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-267",
+   "dato": "1995"
+  },
+  "piper": {
+   "klasse": "foto",
+   "verdi": 0,
+   "kilde": "SEFRAK oppgir ingen skorstein; v0 viser ingen pipe (modellen har 2)",
+   "dato": "2024",
+   "registeret_hadde": "registeret: Street View-fasader (Vegars Chrome 29.10.2026)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "SØ-sida fra Street View v0 mai 2024; resten: modellens elementer (behold_ulest)",
+   "dato": "2024"
+  },
+  "takform_sefrak": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "helvalm",
+   "kilde": "SEFRAK 0106-1105-267: «Helvalmtak»; Street View v0 mai 2024 viser valm",
+   "dato": "1995 / 2024",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 (skygge)",
+  "listverk": "Street View v0 mai 2024",
+  "tak": "Street View v0 mai 2024",
+  "takfot": "Street View v0 mai 2024, målt",
+  "vinduer_dorer": "SØ: Street View v0 mai 2024. NØ-gavlen: q1a mai 2024 (22,9 m, 3°), kontrollert i q1c nov. 2020, q1f juli 2017, q1g aug. 2010 (DØRER 4, PAG-1966). NV: blank, skråfoto 2024 mot E og q0b apr. 2010 (PAG-1966). SV-enden (217°): ikke kalkylens gatefasade; i skråfoto mot N hvit med en mørk dør nede, ikke målt; modellen har ingen elementer der",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.8 m; arket hadde 6.0 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.07, 0.07]; under 0,20 = gavl). Motsier dokumentet (valm: SEFRAK 0106-1105-267: «Helvalmtak»; Street View v0 mai 2024 viser valm)",
+  "takform": "valm"
+ },
+ "ukjent": [
+  "veggens lengde: modellen 9,5, bildet 10,95, SEFRAK 10,5",
+  "SV-enden (217°): døra ikke målt",
+  "SV-enden (217°): døra ikke målt"
+ ],
+ "usett": [
+  "NV-sida mot plassen: 08.2019 bak løv, 60° (kalkylen)",
+  "NØ-gavlen: 11.2020 i kalkylen (løv av, 24,6 m), ikke i husark_bilde.py-utvalget"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "modellens 2 piper",
+   "hvorfor": "arket endrer ikke piper; bildet viser ingen"
+  },
+  {
+   "hva": "RA/SEFRAK fører huset under bygningsnummeret til Provianthuset (193870317)",
+   "hvorfor": "koblingen er gjort på sted og mål; registeret bør vite det"
+  },
+  {
+   "hva": "Provianthusets omriss (bnr-193870317) har en spiss langs SØ-veggen til Sprøytehuset",
+   "hvorfor": "punktene (-164,5,-96,3) → (-158,7,-89,3) → (-164,6,-96,6) gir en vegg på 5,9 m med Provianthusets to vindusrekker 0,3 m foran Sprøytehusets SØ-fasade. I ark g0 (mai 2024) dekker den hele huset, også med arket godkjent i kopien. Omrisset til Provianthuset må rettes (PAG-1738); dataene i dette arket kan ikke rette det"
+  },
+  {
+   "hva": "NØ-gavlen (g4, nov. 2020) skjules av modellens trær",
+   "hvorfor": "fotoet viser gavlen med valm over porten fritt; i modellen står trekroner foran. Trærne er ikke husarkets felt"
+  },
+  {
+   "hva": "veggens lengde: modellen 9,5 m, bildet 10,95 m, SEFRAK 10,5 m",
+   "hvorfor": "omrisset endres ikke i arket"
+  },
+  {
+   "hva": "SV-enden (217°) er bare sett i skråfoto 2024 mot N (hvit vegg, en mørk dør nede til høyre)",
+   "hvorfor": "ikke kalkylens gatefasade og ikke målt i DØRER 4; modellen har ingen elementer der, så den tegnes blank"
+  },
+  {
+   "hva": "SV-enden (217°) er bare sett i skråfoto 2024 mot N (hvit vegg, en mørk dør nede til høyre)",
+   "hvorfor": "ikke kalkylens gatefasade og ikke målt i DØRER 4; modellen har ingen elementer der, så den tegnes blank"
+  },
+  {
+   "hva": "farge: taket [69,64,77] tegnes fiolett-mørkt (53/50/67) og portene nesten svarte (58/54/53) mot veggen 205–216 i ark pb-2-1-q1a; i fotoet er forholdet tak/vegg og port/vegg ca. 0,67",
+   "hvorfor": "ikke rettet i DØRER 4 (saken gjelder dørene); må kalibreres i byggerunder før godkjenning (B > G gir fiolett, se GAMLEBYEN)"
+  }
+ ],
+ "modell": {
+  "takform_ord": "saltak (gavler i modellen)",
+  "tegnet_takform": [
+   "gavler",
+   3.4
+  ],
+  "fotavtrykk_m": [
+   10.4,
+   6.8
+  ],
+  "h": 6.0,
+  "vegg": [
+   236,
+   240,
+   240
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "vinduer_dorer": 6,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b; tegnet takform med husregister/datalag.tegnet_takform"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.07,
+   0.07
+  ],
+  "mone": 6.4,
+  "takfot": 3.8,
+  "ende_xy": [
+   [
+    -160.95,
+    -86.87
+   ],
+   [
+    -167.18,
+    -94.39
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.0 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-2",
+   "p": [
+    [
+     -158.39,
+     -89.01
+    ],
+    [
+     -158.66,
+     -89.34
+    ],
+    [
+     -164.46,
+     -96.34
+    ],
+    [
+     -169.16,
+     -92.74
+    ],
+    [
+     -169.47,
+     -92.2
+    ],
+    [
+     -163.51,
+     -84.74
+    ],
+    [
+     -163.26,
+     -84.95
+    ]
+   ],
+   "h": 3.9,
+   "r": [
+    -164.01,
+    -90.64,
+    9.77,
+    6.66,
+    50.9
+   ],
+   "rf": 0.98,
+   "tk": [
+    [
+     -164.01,
+     -90.64,
+     9.77,
+     6.66,
+     50.9
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": "Sprøytehuset / Proviantboden",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    192,
+    196,
+    196
+   ],
+   "tegnet_h": 2.2,
+   "tak2": [
+    [
+     [
+      -160.95,
+      -86.88,
+      3.333
+     ],
+     [
+      -167.06,
+      -94.35,
+      3.333
+     ],
+     [
+      -164.46,
+      -96.34,
+      0.064
+     ],
+     [
+      -158.66,
+      -89.34,
+      0.0
+     ],
+     [
+      -158.39,
+      -89.01,
+      0.0
+     ]
+    ],
+    [
+     [
+      -167.06,
+      -94.35,
+      3.333
+     ],
+     [
+      -160.95,
+      -86.88,
+      3.333
+     ],
+     [
+      -163.26,
+      -84.95,
+      0.326
+     ],
+     [
+      -163.51,
+      -84.74,
+      0.0
+     ],
+     [
+      -169.47,
+      -92.2,
+      0.103
+     ],
+     [
+      -169.16,
+      -92.74,
+      0.685
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -158.66,
+      -89.34,
+      0.0
+     ],
+     [
+      -164.46,
+      -96.34,
+      0.064
+     ]
+    ],
+    [
+     [
+      -164.46,
+      -96.34,
+      0.064
+     ],
+     [
+      -167.06,
+      -94.35,
+      3.333
+     ]
+    ],
+    [
+     [
+      -167.06,
+      -94.35,
+      3.333
+     ],
+     [
+      -169.16,
+      -92.74,
+      0.685
+     ]
+    ],
+    [
+     [
+      -169.16,
+      -92.74,
+      0.685
+     ],
+     [
+      -169.47,
+      -92.2,
+      0.103
+     ]
+    ],
+    [
+     [
+      -169.47,
+      -92.2,
+      0.103
+     ],
+     [
+      -163.51,
+      -84.74,
+      0.0
+     ]
+    ],
+    [
+     [
+      -163.51,
+      -84.74,
+      0.0
+     ],
+     [
+      -163.26,
+      -84.95,
+      0.326
+     ]
+    ],
+    [
+     [
+      -160.95,
+      -86.88,
+      3.333
+     ],
+     [
+      -158.39,
+      -89.01,
+      0.0
+     ]
+    ],
+    [
+     [
+      -163.26,
+      -84.95,
+      0.326
+     ],
+     [
+      -160.95,
+      -86.88,
+      3.333
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "streetview",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.51,
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010",
+    "sikkerhet": "middels",
+    "side": "SØ (fasaden som vender mot panoramaet; kamera så mot 310°)",
+    "vegg": [
+     -161.43,
+     -92.68
+    ],
+    "n": [
+     0.7702,
+     -0.6378
+    ],
+    "kamera": [
+     -152.6,
+     -100.1
+    ],
+    "heading": 310.0,
+    "rader": [
+     0
+    ],
+    "dorer": 0
+   },
+   "arker": [],
+   "dor_farge": "#504c4a",
+   "karm_farge": "#504c4a",
+   "takform_lest": "valm"
+  }
+ },
+ "takform_merknad": "PAG-1790: valm sett i to bilder (g0, g4), samme som SEFRAK. DOM (tak_dom 22.11) leste gavl/gavl med endefall 0,07 på et hus på 10 × 6 m inntil Provianthuset og under trekroner; fotoet avgjør.",
+ "geometri_dom": {
+  "id": "pb-2",
+  "areal_for": 63.5,
+  "kan_ikke": [],
+  "inne_over_terskel": 1.0,
+  "p90_inne": 9.14,
+  "kropper": [
+   {
+    "krone": 0.0,
+    "ujevn": false,
+    "ruter": 50,
+    "ruter_inne": 50,
+    "andel_inne": 1.0,
+    "areal": 58.6,
+    "takfot": 3.9,
+    "mone": 5.6,
+    "maks": 7.1,
+    "form": {
+     "form": "sal",
+     "rms": 0.58,
+     "rms_ett_plan": 1.02,
+     "rms_to_plan": 0.58,
+     "mone_langs_xy": [
+      [
+       -166.28,
+       -93.28
+      ],
+      [
+       -161.92,
+       -89.16
+      ]
+     ]
+    },
+    "omriss": [
+     [
+      -169.49,
+      -92.07
+     ],
+     [
+      -169.49,
+      -92.06
+     ],
+     [
+      -169.49,
+      -90.65
+     ],
+     [
+      -169.49,
+      -90.65
+     ],
+     [
+      -169.49,
+      -90.65
+     ],
+     [
+      -168.62,
+      -90.65
+     ],
+     [
+      -168.6,
+      -90.65
+     ],
+     [
+      -168.59,
+      -90.64
+     ],
+     [
+      -168.57,
+      -90.64
+     ],
+     [
+      -168.56,
+      -90.64
+     ],
+     [
+      -168.55,
+      -90.63
+     ],
+     [
+      -168.53,
+      -90.62
+     ],
+     [
+      -168.52,
+      -90.61
+     ],
+     [
+      -168.51,
+      -90.6
+     ],
+     [
+      -168.5,
+      -90.59
+     ],
+     [
+      -168.49,
+      -90.58
+     ],
+     [
+      -168.49,
+      -90.57
+     ],
+     [
+      -168.48,
+      -90.55
+     ],
+     [
+      -168.47,
+      -90.54
+     ],
+     [
+      -168.47,
+      -90.53
+     ],
+     [
+      -168.47,
+      -90.51
+     ],
+     [
+      -168.47,
+      -90.5
+     ],
+     [
+      -168.47,
+      -89.68
+     ],
+     [
+      -168.47,
+      -89.68
+     ],
+     [
+      -168.46,
+      -89.68
+     ],
+     [
+      -167.59,
+      -89.68
+     ],
+     [
+      -167.58,
+      -89.68
+     ],
+     [
+      -167.56,
+      -89.67
+     ],
+     [
+      -167.55,
+      -89.67
+     ],
+     [
+      -167.53,
+      -89.67
+     ],
+     [
+      -167.52,
+      -89.66
+     ],
+     [
+      -167.51,
+      -89.65
+     ],
+     [
+      -167.5,
+      -89.64
+     ],
+     [
+      -167.49,
+      -89.63
+     ],
+     [
+      -167.48,
+      -89.62
+     ],
+     [
+      -167.47,
+      -89.61
+     ],
+     [
+      -167.46,
+      -89.6
+     ],
+     [
+      -167.45,
+      -89.58
+     ],
+     [
+      -167.45,
+      -89.57
+     ],
+     [
+      -167.44,
+      -89.56
+     ],
+     [
+      -167.44,
+      -89.54
+     ],
+     [
+      -167.44,
+      -89.53
+     ],
+     [
+      -167.44,
+      -88.71
+     ],
+     [
+      -167.44,
+      -88.71
+     ],
+     [
+      -167.44,
+      -88.71
+     ],
+     [
+      -166.57,
+      -88.71
+     ],
+     [
+      -166.55,
+      -88.71
+     ],
+     [
+      -166.54,
+      -88.7
+     ],
+     [
+      -166.52,
+      -88.7
+     ],
+     [
+      -166.51,
+      -88.7
+     ],
+     [
+      -166.49,
+      -88.69
+     ],
+     [
+      -166.48,
+      -88.68
+     ],
+     [
+      -166.47,
+      -88.67
+     ],
+     [
+      -166.46,
+      -88.66
+     ],
+     [
+      -166.45,
+      -88.65
+     ],
+     [
+      -166.44,
+      -88.64
+     ],
+     [
+      -166.43,
+      -88.63
+     ],
+     [
+      -166.43,
+      -88.61
+     ],
+     [
+      -166.42,
+      -88.6
+     ],
+     [
+      -166.42,
+      -88.59
+     ],
+     [
+      -166.42,
+      -88.57
+     ],
+     [
+      -166.42,
+      -88.56
+     ],
+     [
+      -166.42,
+      -87.74
+     ],
+     [
+      -166.41,
+      -87.74
+     ],
+     [
+      -166.41,
+      -87.74
+     ],
+     [
+      -165.0,
+      -87.74
+     ],
+     [
+      -165.0,
+      -87.74
+     ],
+     [
+      -164.99,
+      -87.74
+     ],
+     [
+      -164.98,
+      -87.74
+     ],
+     [
+      -164.97,
+      -87.75
+     ],
+     [
+      -164.96,
+      -87.76
+     ],
+     [
+      -164.95,
+      -87.76
+     ],
+     [
+      -164.93,
+      -87.76
+     ],
+     [
+      -164.92,
+      -87.77
+     ],
+     [
+      -164.91,
+      -87.77
+     ],
+     [
+      -164.54,
+      -87.77
+     ],
+     [
+      -164.53,
+      -87.77
+     ],
+     [
+      -164.51,
+      -87.76
+     ],
+     [
+      -164.5,
+      -87.76
+     ],
+     [
+      -164.48,
+      -87.75
+     ],
+     [
+      -164.47,
+      -87.75
+     ],
+     [
+      -164.46,
+      -87.74
+     ],
+     [
+      -164.45,
+      -87.73
+     ],
+     [
+      -164.44,
+      -87.72
+     ],
+     [
+      -164.43,
+      -87.71
+     ],
+     [
+      -164.42,
+      -87.7
+     ],
+     [
+      -164.41,
+      -87.69
+     ],
+     [
+      -164.4,
+      -87.67
+     ],
+     [
+      -164.4,
+      -87.66
+     ],
+     [
+      -164.39,
+      -87.65
+     ],
+     [
+      -164.39,
+      -87.63
+     ],
+     [
+      -164.39,
+      -87.62
+     ],
+     [
+      -164.39,
+      -86.8
+     ],
+     [
+      -164.39,
+      -86.8
+     ],
+     [
+      -164.39,
+      -86.8
+     ],
+     [
+      -162.97,
+      -86.8
+     ],
+     [
+      -162.97,
+      -86.8
+     ],
+     [
+      -162.97,
+      -86.8
+     ],
+     [
+      -162.97,
+      -88.21
+     ],
+     [
+      -162.97,
+      -88.22
+     ],
+     [
+      -162.97,
+      -88.22
+     ],
+     [
+      -162.98,
+      -88.23
+     ],
+     [
+      -162.99,
+      -88.24
+     ],
+     [
+      -162.99,
+      -88.26
+     ],
+     [
+      -163.0,
+      -88.27
+     ],
+     [
+      -163.0,
+      -88.29
+     ],
+     [
+      -163.0,
+      -88.3
+     ],
+     [
+      -163.0,
+      -88.67
+     ],
+     [
+      -163.0,
+      -88.69
+     ],
+     [
+      -163.0,
+      -88.7
+     ],
+     [
+      -162.99,
+      -88.72
+     ],
+     [
+      -162.99,
+      -88.73
+     ],
+     [
+      -162.98,
+      -88.74
+     ],
+     [
+      -162.98,
+      -88.76
+     ],
+     [
+      -162.97,
+      -88.77
+     ],
+     [
+      -162.96,
+      -88.78
+     ],
+     [
+      -162.95,
+      -88.79
+     ],
+     [
+      -162.93,
+      -88.8
+     ],
+     [
+      -162.92,
+      -88.81
+     ],
+     [
+      -162.91,
+      -88.81
+     ],
+     [
+      -162.89,
+      -88.82
+     ],
+     [
+      -162.88,
+      -88.82
+     ],
+     [
+      -162.87,
+      -88.82
+     ],
+     [
+      -162.85,
+      -88.82
+     ],
+     [
+      -162.58,
+      -88.82
+     ],
+     [
+      -162.56,
+      -88.82
+     ],
+     [
+      -162.55,
+      -88.82
+     ],
+     [
+      -162.53,
+      -88.82
+     ],
+     [
+      -162.52,
+      -88.81
+     ],
+     [
+      -162.51,
+      -88.81
+     ],
+     [
+      -162.49,
+      -88.8
+     ],
+     [
+      -162.48,
+      -88.79
+     ],
+     [
+      -162.47,
+      -88.78
+     ],
+     [
+      -162.46,
+      -88.77
+     ],
+     [
+      -162.45,
+      -88.76
+     ],
+     [
+      -162.44,
+      -88.74
+     ],
+     [
+      -162.44,
+      -88.73
+     ],
+     [
+      -162.43,
+      -88.72
+     ],
+     [
+      -162.43,
+      -88.7
+     ],
+     [
+      -162.43,
+      -88.69
+     ],
+     [
+      -162.43,
+      -88.67
+     ],
+     [
+      -162.43,
+      -87.86
+     ],
+     [
+      -162.43,
+      -87.85
+     ],
+     [
+      -162.42,
+      -87.85
+     ],
+     [
+      -161.01,
+      -87.85
+     ],
+     [
+      -161.01,
+      -87.85
+     ],
+     [
+      -161.01,
+      -87.85
+     ],
+     [
+      -160.99,
+      -87.86
+     ],
+     [
+      -160.98,
+      -87.87
+     ],
+     [
+      -160.96,
+      -87.88
+     ],
+     [
+      -160.95,
+      -87.88
+     ],
+     [
+      -160.93,
+      -87.88
+     ],
+     [
+      -160.92,
+      -87.88
+     ],
+     [
+      -160.01,
+      -87.88
+     ],
+     [
+      -160.01,
+      -87.88
+     ],
+     [
+      -160.01,
+      -87.88
+     ],
+     [
+      -160.0,
+      -87.89
+     ],
+     [
+      -159.99,
+      -87.9
+     ],
+     [
+      -159.97,
+      -87.9
+     ],
+     [
+      -159.96,
+      -87.91
+     ],
+     [
+      -159.95,
+      -87.91
+     ],
+     [
+      -159.93,
+      -87.91
+     ],
+     [
+      -159.92,
+      -87.91
+     ],
+     [
+      -159.01,
+      -87.91
+     ],
+     [
+      -159.01,
+      -87.91
+     ],
+     [
+      -159.01,
+      -87.92
+     ],
+     [
+      -159.01,
+      -89.33
+     ],
+     [
+      -159.01,
+      -89.33
+     ],
+     [
+      -159.01,
+      -89.33
+     ],
+     [
+      -159.02,
+      -89.34
+     ],
+     [
+      -159.03,
+      -89.36
+     ],
+     [
+      -159.03,
+      -89.37
+     ],
+     [
+      -159.04,
+      -89.39
+     ],
+     [
+      -159.04,
+      -89.4
+     ],
+     [
+      -159.04,
+      -89.42
+     ],
+     [
+      -159.04,
+      -90.33
+     ],
+     [
+      -159.04,
+      -90.33
+     ],
+     [
+      -159.04,
+      -90.33
+     ],
+     [
+      -159.05,
+      -90.34
+     ],
+     [
+      -159.06,
+      -90.36
+     ],
+     [
+      -159.06,
+      -90.37
+     ],
+     [
+      -159.07,
+      -90.39
+     ],
+     [
+      -159.07,
+      -90.4
+     ],
+     [
+      -159.07,
+      -90.42
+     ],
+     [
+      -159.07,
+      -91.33
+     ],
+     [
+      -159.07,
+      -91.33
+     ],
+     [
+      -159.07,
+      -91.33
+     ],
+     [
+      -159.95,
+      -91.33
+     ],
+     [
+      -159.96,
+      -91.33
+     ],
+     [
+      -159.98,
+      -91.33
+     ],
+     [
+      -159.99,
+      -91.34
+     ],
+     [
+      -160.0,
+      -91.34
+     ],
+     [
+      -160.02,
+      -91.35
+     ],
+     [
+      -160.03,
+      -91.36
+     ],
+     [
+      -160.04,
+      -91.36
+     ],
+     [
+      -160.05,
+      -91.37
+     ],
+     [
+      -160.06,
+      -91.39
+     ],
+     [
+      -160.07,
+      -91.4
+     ],
+     [
+      -160.08,
+      -91.41
+     ],
+     [
+      -160.08,
+      -91.42
+     ],
+     [
+      -160.09,
+      -91.44
+     ],
+     [
+      -160.09,
+      -91.45
+     ],
+     [
+      -160.1,
+      -91.47
+     ],
+     [
+      -160.1,
+      -91.48
+     ],
+     [
+      -160.1,
+      -92.3
+     ],
+     [
+      -160.1,
+      -92.3
+     ],
+     [
+      -160.1,
+      -92.3
+     ],
+     [
+      -160.97,
+      -92.3
+     ],
+     [
+      -160.99,
+      -92.3
+     ],
+     [
+      -161.0,
+      -92.3
+     ],
+     [
+      -161.02,
+      -92.31
+     ],
+     [
+      -161.03,
+      -92.31
+     ],
+     [
+      -161.04,
+      -92.32
+     ],
+     [
+      -161.06,
+      -92.33
+     ],
+     [
+      -161.07,
+      -92.33
+     ],
+     [
+      -161.08,
+      -92.34
+     ],
+     [
+      -161.09,
+      -92.36
+     ],
+     [
+      -161.1,
+      -92.37
+     ],
+     [
+      -161.1,
+      -92.38
+     ],
+     [
+      -161.11,
+      -92.39
+     ],
+     [
+      -161.12,
+      -92.41
+     ],
+     [
+      -161.12,
+      -92.42
+     ],
+     [
+      -161.12,
+      -92.44
+     ],
+     [
+      -161.12,
+      -92.45
+     ],
+     [
+      -161.12,
+      -93.27
+     ],
+     [
+      -161.12,
+      -93.27
+     ],
+     [
+      -161.13,
+      -93.27
+     ],
+     [
+      -162.0,
+      -93.27
+     ],
+     [
+      -162.01,
+      -93.27
+     ],
+     [
+      -162.03,
+      -93.27
+     ],
+     [
+      -162.04,
+      -93.28
+     ],
+     [
+      -162.06,
+      -93.28
+     ],
+     [
+      -162.07,
+      -93.29
+     ],
+     [
+      -162.08,
+      -93.3
+     ],
+     [
+      -162.09,
+      -93.3
+     ],
+     [
+      -162.1,
+      -93.31
+     ],
+     [
+      -162.11,
+      -93.33
+     ],
+     [
+      -162.12,
+      -93.34
+     ],
+     [
+      -162.13,
+      -93.35
+     ],
+     [
+      -162.14,
+      -93.36
+     ],
+     [
+      -162.14,
+      -93.38
+     ],
+     [
+      -162.15,
+      -93.39
+     ],
+     [
+      -162.15,
+      -93.41
+     ],
+     [
+      -162.15,
+      -93.42
+     ],
+     [
+      -162.15,
+      -94.24
+     ],
+     [
+      -162.15,
+      -94.24
+     ],
+     [
+      -162.15,
+      -94.24
+     ],
+     [
+      -163.03,
+      -94.24
+     ],
+     [
+      -163.04,
+      -94.24
+     ],
+     [
+      -163.05,
+      -94.24
+     ],
+     [
+      -163.07,
+      -94.25
+     ],
+     [
+      -163.08,
+      -94.25
+     ],
+     [
+      -163.1,
+      -94.26
+     ],
+     [
+      -163.11,
+      -94.27
+     ],
+     [
+      -163.12,
+      -94.27
+     ],
+     [
+      -163.13,
+      -94.28
+     ],
+     [
+      -163.14,
+      -94.29
+     ],
+     [
+      -163.15,
+      -94.31
+     ],
+     [
+      -163.16,
+      -94.32
+     ],
+     [
+      -163.16,
+      -94.33
+     ],
+     [
+      -163.17,
+      -94.35
+     ],
+     [
+      -163.17,
+      -94.36
+     ],
+     [
+      -163.17,
+      -94.38
+     ],
+     [
+      -163.18,
+      -94.39
+     ],
+     [
+      -163.18,
+      -95.21
+     ],
+     [
+      -163.18,
+      -95.21
+     ],
+     [
+      -163.18,
+      -95.21
+     ],
+     [
+      -163.18,
+      -95.22
+     ],
+     [
+      -163.19,
+      -95.24
+     ],
+     [
+      -163.2,
+      -95.25
+     ],
+     [
+      -163.2,
+      -95.27
+     ],
+     [
+      -163.2,
+      -95.28
+     ],
+     [
+      -163.2,
+      -95.3
+     ],
+     [
+      -163.2,
+      -96.21
+     ],
+     [
+      -163.2,
+      -96.21
+     ],
+     [
+      -163.21,
+      -96.21
+     ],
+     [
+      -164.62,
+      -96.21
+     ],
+     [
+      -164.62,
+      -96.21
+     ],
+     [
+      -164.63,
+      -96.21
+     ],
+     [
+      -164.64,
+      -96.2
+     ],
+     [
+      -164.65,
+      -96.2
+     ],
+     [
+      -164.66,
+      -96.19
+     ],
+     [
+      -164.67,
+      -96.19
+     ],
+     [
+      -164.69,
+      -96.18
+     ],
+     [
+      -164.7,
+      -96.18
+     ],
+     [
+      -164.71,
+      -96.18
+     ],
+     [
+      -165.62,
+      -96.18
+     ],
+     [
+      -165.62,
+      -96.18
+     ],
+     [
+      -165.62,
+      -96.18
+     ],
+     [
+      -165.62,
+      -95.3
+     ],
+     [
+      -165.62,
+      -95.29
+     ],
+     [
+      -165.62,
+      -95.27
+     ],
+     [
+      -165.63,
+      -95.26
+     ],
+     [
+      -165.63,
+      -95.24
+     ],
+     [
+      -165.64,
+      -95.23
+     ],
+     [
+      -165.65,
+      -95.22
+     ],
+     [
+      -165.66,
+      -95.21
+     ],
+     [
+      -165.67,
+      -95.2
+     ],
+     [
+      -165.68,
+      -95.19
+     ],
+     [
+      -165.69,
+      -95.18
+     ],
+     [
+      -165.7,
+      -95.17
+     ],
+     [
+      -165.71,
+      -95.16
+     ],
+     [
+      -165.73,
+      -95.16
+     ],
+     [
+      -165.74,
+      -95.15
+     ],
+     [
+      -165.76,
+      -95.15
+     ],
+     [
+      -165.77,
+      -95.15
+     ],
+     [
+      -166.59,
+      -95.15
+     ],
+     [
+      -166.59,
+      -95.15
+     ],
+     [
+      -166.59,
+      -95.15
+     ],
+     [
+      -166.59,
+      -94.27
+     ],
+     [
+      -166.59,
+      -94.26
+     ],
+     [
+      -166.59,
+      -94.24
+     ],
+     [
+      -166.6,
+      -94.23
+     ],
+     [
+      -166.6,
+      -94.22
+     ],
+     [
+      -166.61,
+      -94.2
+     ],
+     [
+      -166.62,
+      -94.19
+     ],
+     [
+      -166.62,
+      -94.18
+     ],
+     [
+      -166.63,
+      -94.17
+     ],
+     [
+      -166.64,
+      -94.16
+     ],
+     [
+      -166.66,
+      -94.15
+     ],
+     [
+      -166.67,
+      -94.14
+     ],
+     [
+      -166.68,
+      -94.13
+     ],
+     [
+      -166.7,
+      -94.13
+     ],
+     [
+      -166.71,
+      -94.13
+     ],
+     [
+      -166.73,
+      -94.12
+     ],
+     [
+      -166.74,
+      -94.12
+     ],
+     [
+      -167.55,
+      -94.12
+     ],
+     [
+      -167.56,
+      -94.12
+     ],
+     [
+      -167.56,
+      -94.12
+     ],
+     [
+      -167.56,
+      -93.24
+     ],
+     [
+      -167.56,
+      -93.23
+     ],
+     [
+      -167.56,
+      -93.22
+     ],
+     [
+      -167.56,
+      -93.2
+     ],
+     [
+      -167.57,
+      -93.19
+     ],
+     [
+      -167.58,
+      -93.17
+     ],
+     [
+      -167.58,
+      -93.16
+     ],
+     [
+      -167.59,
+      -93.15
+     ],
+     [
+      -167.6,
+      -93.14
+     ],
+     [
+      -167.61,
+      -93.13
+     ],
+     [
+      -167.62,
+      -93.12
+     ],
+     [
+      -167.64,
+      -93.11
+     ],
+     [
+      -167.65,
+      -93.11
+     ],
+     [
+      -167.66,
+      -93.1
+     ],
+     [
+      -167.68,
+      -93.1
+     ],
+     [
+      -167.69,
+      -93.1
+     ],
+     [
+      -167.71,
+      -93.09
+     ],
+     [
+      -168.52,
+      -93.09
+     ],
+     [
+      -168.53,
+      -93.09
+     ],
+     [
+      -168.53,
+      -93.09
+     ],
+     [
+      -168.53,
+      -92.22
+     ],
+     [
+      -168.53,
+      -92.2
+     ],
+     [
+      -168.53,
+      -92.19
+     ],
+     [
+      -168.53,
+      -92.17
+     ],
+     [
+      -168.54,
+      -92.16
+     ],
+     [
+      -168.54,
+      -92.15
+     ],
+     [
+      -168.55,
+      -92.13
+     ],
+     [
+      -168.56,
+      -92.12
+     ],
+     [
+      -168.57,
+      -92.11
+     ],
+     [
+      -168.58,
+      -92.1
+     ],
+     [
+      -168.59,
+      -92.09
+     ],
+     [
+      -168.61,
+      -92.08
+     ],
+     [
+      -168.62,
+      -92.08
+     ],
+     [
+      -168.63,
+      -92.07
+     ],
+     [
+      -168.65,
+      -92.07
+     ],
+     [
+      -168.66,
+      -92.07
+     ],
+     [
+      -168.68,
+      -92.07
+     ],
+     [
+      -169.49,
+      -92.07
+     ]
+    ]
+   }
+  ],
+  "vegger": [
+   {
+    "a": [
+     -158.39,
+     -89.01
+    ],
+    "b": [
+     -164.46,
+     -96.34
+    ],
+    "L": 9.52,
+    "retn": 130,
+    "mot": "SØ",
+    "punkter": 17,
+    "maalt": 16,
+    "tak_fortsetter": 1,
+    "d_dom": 0.2,
+    "D0": 0.13,
+    "d": 0.07,
+    "n": [
+     0.7702,
+     -0.6378
+    ],
+    "spredning": 0.2,
+    "status": "stemmer",
+    "bakke": {
+     "median": -0.16,
+     "min": -0.31,
+     "maks": -0.08,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.36,
+     "median": 0.83,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 17.1
+   },
+   {
+    "a": [
+     -164.46,
+     -96.34
+    ],
+    "b": [
+     -169.16,
+     -92.74
+    ],
+    "L": 5.92,
+    "retn": 217,
+    "mot": "SV",
+    "punkter": 9,
+    "maalt": 0,
+    "tak_fortsetter": 9,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": -0.24,
+     "min": -0.44,
+     "maks": -0.13,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 67.2
+   },
+   {
+    "a": [
+     -169.16,
+     -92.74
+    ],
+    "b": [
+     -169.47,
+     -92.2
+    ],
+    "L": 0.62,
+    "retn": 240,
+    "mot": "SV",
+    "punkter": 1,
+    "maalt": 0,
+    "tak_fortsetter": 1,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": -0.48,
+     "min": -0.59,
+     "maks": -0.38,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": null
+   },
+   {
+    "a": [
+     -169.47,
+     -92.2
+    ],
+    "b": [
+     -163.51,
+     -84.74
+    ],
+    "L": 9.55,
+    "retn": 309,
+    "mot": "NV",
+    "punkter": 17,
+    "maalt": 8,
+    "tak_fortsetter": 9,
+    "d_dom": -0.05,
+    "D0": 0.28,
+    "d": -0.33,
+    "n": [
+     -0.7813,
+     0.6242
+    ],
+    "spredning": 0.14,
+    "status": "stemmer",
+    "bakke": {
+     "median": -0.33,
+     "min": -0.37,
+     "maks": -0.28,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.37,
+     "median": 0.74,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 14.5
+   },
+   {
+    "a": [
+     -163.51,
+     -84.74
+    ],
+    "b": [
+     -158.39,
+     -89.01
+    ],
+    "L": 6.67,
+    "retn": 40,
+    "mot": "NØ",
+    "punkter": 11,
+    "maalt": 0,
+    "tak_fortsetter": 11,
+    "status": "kan ikke måles: taket fortsetter forbi veggen (nabotak/tilbygg)",
+    "bakke": {
+     "median": -0.29,
+     "min": -0.33,
+     "maks": -0.25,
+     "kilde": "dtm2015"
+    },
+    "flate_over_bakke": {
+     "andel": 0.0,
+     "median": null,
+     "kilde": "dom2015−dtm2015, 0,5–3 m ut"
+    },
+    "orto_kant": 26.6
+   }
+  ],
+  "terreng": {
+   "min": -0.48,
+   "maks": -0.16,
+   "spenn": 0.32,
+   "kilde": "dtm2015",
+   "merknad": "kartets bakke er DTM (data/bakke.json, 2 m), og src/07 regner bakken foran hver lest fasade fra den; tallene per vegg er DTM 1 m 0,5–2 m ut"
+  },
+  "forslag": {
+   "deler": [],
+   "kan_ikke": []
+  },
+  "fot": {
+   "kart": -0.32,
+   "hvordan": "laveste kartbakke langs veggen nærmest en vei (innenfor 20 m)",
+   "dtm_vegg": {
+    "median": -0.25,
+    "min": -0.33,
+    "maks": -0.11
+   },
+   "kilde": "dtm2015 (veggene), data/bakke.json (kartet)"
+  },
+  "kalibrering": {
+   "D0": 0.21,
+   "sx": 0.19,
+   "sy": 0.35,
+   "rest_p25": -0.26,
+   "rest_p75": 0.21,
+   "n": 288,
+   "hus": 103,
+   "grunn": "kanten i DOM mot veggen på godkjente husark (frie vegger ≥ 4 m, spredning < 0,6 m): d = D0 + sx·sin(retn) + sy·cos(retn) (minste kvadrater). D0 = takutstikk + 1 m-uskarphet; (sx, sy) = DOM 2015 forskjøvet mot modellen (m mot Ø, N)"
+  },
+  "verktoy": "omriss_dom 1 (PAG-1970)",
+  "kilder": {
+   "dom2015": "rapport/hoyder/kilder/dom1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "dtm2015": "rapport/hoyder/kilder/dtm1_25832.tif (Kartverket NHM, CC BY 4.0)",
+   "ortofoto2024": "kilder/ortofoto-2024 (kontroll: orto_kant)"
+  }
+ }
+}

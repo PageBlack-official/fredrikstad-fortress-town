@@ -1,0 +1,630 @@
+{
+ "id": "bnr-16290424",
+ "navn": "Voldportgaten 72, sidebygning («Bakgårn»)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "grunn": "Eneste gatefasade (SV mot Voldportgaten) stemmer med g2b (mai 2024) og g2a (okt. 2019): pulttaket faller fra NV-hjørnet (ca. 8,4) til SØ-hjørnet (ca. 5,5) som i fotoet, tre vinduer oppe og to nede på riktig plass, hvit stående panel, lys sokkelstripe, lyse vindusrammer. Pultretningen (hoy_side) er satt etter DOM og fotoet, og arket stopper ikke lenger. Taket ses ikke fra gata (farge fra skråfoto). Ikke uttrykt: omramminger, takvindu og pipe, fasaden 7,6–8,3 m mot 8,6 i omrisset. + Fable mottak 23.11 05:25: ark lest",
+  "dato": "2026-11-23"
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py og median-RGB på lesebildet v2)",
+ "dokumentasjon": {
+  "fredet": "nei (RA Freda bygninger: ingen post med bygningsnummer 16290424)",
+  "kulturminneplan": "ingen egen oppføring",
+  "sefrak": {
+   "sefrakId": "0106-1105-188",
+   "objektnavn": "SIDEBYGNING, VOLDPORTGT. 72",
+   "lokalt_navn": "BAKGÅRN",
+   "feltregistrert": "SARPSBORG, 18/12-95 EDITH SAND MELUMSVIK",
+   "etasjetall": "2",
+   "lengde_m": 10.0,
+   "bredde_m": 5.7,
+   "takform": "31 Pulttak",
+   "yttervegg": "15 Lafteverk",
+   "fasade": "10 Ingen kledning utenpå konstruksjonen",
+   "tidsangivelse": "194 Mellom årene 1975-1999",
+   "underbygning": "19 Annen type grunnmur, se merknad",
+   "kjeller": "15 Støpt golv direkte på grunnen",
+   "skorsteiner": 1,
+   "forhold_andre_hus": "AS del av anlegg, sammenbygd",
+   "kilde": "kilder/arkiv/bnr-16290424/ra-sefrak.json"
+  },
+  "avvik": "SEFRAK sier fasade 10 «ingen kledning» og lafteverk; fotoet 2024 viser stående panel (ser ut som over- og underligger eller lektepanel). Panelet kan være lagt på etter registreringen 1995. Tidsangivelsen 1975–1999 er uvanlig for en SEFRAK-post (registeret gjelder hus eldre enn 1900) og kan være registreringens tidspunkt for en ombygging; ikke tolket videre."
+ },
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "gatefasade mot Voldportgaten",
+   "pano": "p2rDOyP-FAMV_Y0YZwZeRA",
+   "dato": "mai 2024",
+   "adresse": "72 Voldportgaten",
+   "valgt_av": "verktoy/husark_bilde.py-rangeringen (32° fra normalen, 7,0 m, hele veggen)"
+  }
+ ],
+ "maalt_mot": "Hjørnene ga 7,6–8,3 m (u 0,4–1,0 til 8,3–8,7) mot 8,6 i fotavtrykket; SEFRAK oppgir 10,0 × 5,7 m. Ikke skalert (faktor ca. 1,05–1,1 mot fotavtrykket). u = midten av elementet fra venstre hjørne, z = underkanten.",
+ "hus": {
+  "vegg": [
+   238,
+   241,
+   233
+  ],
+  "vegg_merknad": "lys grå/hvit stående panel, solbelyst (median 640,340,720,380 og 860,300,930,380 like)",
+  "listverk": [
+   235,
+   213,
+   179
+  ],
+  "listverk_merknad": "vindusrammene er lyse beige/natur; omrammingen utenfor er grå (ikke målt eget felt)",
+  "takfot": 5.4,
+  "mone": 8.4,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     95.0,
+     93.65
+    ],
+    "b": [
+     100.51,
+     101.49
+    ]
+   }
+  },
+  "takform_merknad": "pulttak med høy side mot NV-veggen (mot bnr-972187) og fall mot SØ. DOM − DTM stiger jevnt fra 5,0–5,2 ved SØ-veggen til 7,7–7,8 ved NV-veggen (B_domkart 1 m, kantpikslene leser lavt); Street View g2b mai 2024: NV-hjørnet ca. 8,4–8,9, SØ-hjørnet ca. 5,5 (hjørnene projisert fra kameraet)",
+  "tak": [
+   125,
+   112,
+   100
+  ],
+  "tak_merknad": "brungrå tegl (skråfoto mai 2024, N og W i sol: 147/134/119 og 155/141/128 med dis, tolket litt mørkere). Ses ikke fra gata",
+  "sokkel": {
+   "h": 0.3,
+   "type": "puss",
+   "farge": [
+    196,
+    192,
+    182
+   ]
+  },
+  "sokkel_merknad": "lav lys grå sokkelstripe nederst på gatefasaden (g2b mai 2024, v2)"
+ },
+ "felt_kilde": {
+  "vegg": "Street View mai 2024 v2, median (640,340,720,380)",
+  "listverk": "Street View mai 2024 v2, median vindusrammen (744,300,750,500); omrammingen (733,395,740,515) er grå 180/169/155",
+  "takfot": "Street View v2 høyre hjørne topp (1003,160) z 5,26 og (1003,140) z 5,48",
+  "mone": "Street View v2 venstre hjørne topp (478,135) z 8,40",
+  "takform": "SEFRAK 0106-1105-188 takform 31 Pulttak; fallet sett i v2"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "SV, mot Voldportgaten",
+   "venstre": [
+    95.0,
+    93.65
+   ],
+   "hoyre": [
+    102.89,
+    90.23
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.62,
+     "z": 1.42,
+     "b": 1.35,
+     "h": 1.47,
+     "merknad": "tofløyet, tre ruter per fløy, grå omramming"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.34,
+     "z": 1.46,
+     "b": 1.21,
+     "h": 1.5
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.03,
+     "z": 4.06,
+     "b": 1.36,
+     "h": 1.85,
+     "usikker": "høyden ser stor ut mot vinduene i 1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.67,
+     "z": 4.04,
+     "b": 1.27,
+     "h": 1.88,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.34,
+     "z": 4.02,
+     "b": 1.22,
+     "h": 1.59
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "den hvitpussede bygningen med buede vinduer og grønn dør til venstre",
+   "hvorfor": "naboen (Voldportgaten 72A, eget hus), ikke dette fotavtrykket"
+  },
+  {
+   "hva": "det hvite plankegjerdet til høyre",
+   "hvorfor": "gjerde, ikke hus"
+  },
+  {
+   "hva": "takvinduet og pipa på taket (skråfoto N og W)",
+   "hvorfor": "ikke målt inn i plan; modellens står"
+  },
+  {
+   "hva": "grå omramming rundt vinduene og stående panel",
+   "hvorfor": "kartet tegner ikke omramminger og kledning"
+  },
+  {
+   "hva": "gatefasaden måler 7,6–8,3 m mot 8,6 i omrisset (SEFRAK 10,0 m)",
+   "hvorfor": "omrisset står; elementene er plassert fra venstre hjørne"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "de andre tre fasadene",
+   "hvorfor": "mot gårdsrommet og naboene; ingen panorama"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana og nb.no 0 treff"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 10.1 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (lys grå/gråhvit) = kvartaltegningen kvartal5 (lys side, IoU 0.57): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 5"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-16290424",
+   "p": [
+    [
+     100.51,
+     101.49
+    ],
+    [
+     106.48,
+     99.35
+    ],
+    [
+     107.81,
+     98.7
+    ],
+    [
+     106.38,
+     96.03
+    ],
+    [
+     102.89,
+     90.23
+    ],
+    [
+     95.0,
+     93.65
+    ]
+   ],
+   "h": 4.7,
+   "r": [
+    101.47,
+    96.14,
+    10.92,
+    8.53,
+    59.0
+   ],
+   "rf": 0.85,
+   "tk": [
+    [
+     101.47,
+     96.14,
+     10.92,
+     8.53,
+     59.0
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    188,
+    190,
+    192
+   ],
+   "navn": null,
+   "type": "hotel",
+   "adr": null,
+   "cov": 0.95,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.5,
+   "tak2": [
+    [
+     [
+      105.25,
+      94.15,
+      5.225
+     ],
+     [
+      98.03,
+      97.96,
+      5.225
+     ],
+     [
+      95.0,
+      93.65,
+      0.0
+     ],
+     [
+      102.89,
+      90.23,
+      0.662
+     ]
+    ],
+    [
+     [
+      98.03,
+      97.96,
+      5.225
+     ],
+     [
+      105.25,
+      94.15,
+      5.225
+     ],
+     [
+      106.38,
+      96.03,
+      3.029
+     ],
+     [
+      107.81,
+      98.7,
+      0.0
+     ],
+     [
+      106.48,
+      99.35,
+      0.047
+     ],
+     [
+      100.51,
+      101.49,
+      0.944
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      100.51,
+      101.49,
+      0.944
+     ],
+     [
+      106.48,
+      99.35,
+      0.047
+     ]
+    ],
+    [
+     [
+      106.48,
+      99.35,
+      0.047
+     ],
+     [
+      107.81,
+      98.7,
+      0.0
+     ]
+    ],
+    [
+     [
+      107.81,
+      98.7,
+      0.0
+     ],
+     [
+      106.38,
+      96.03,
+      3.029
+     ]
+    ],
+    [
+     [
+      105.25,
+      94.15,
+      5.225
+     ],
+     [
+      102.89,
+      90.23,
+      0.662
+     ]
+    ],
+    [
+     [
+      106.38,
+      96.03,
+      3.029
+     ],
+     [
+      105.25,
+      94.15,
+      5.225
+     ]
+    ],
+    [
+     [
+      102.89,
+      90.23,
+      0.662
+     ],
+     [
+      95.0,
+      93.65,
+      0.0
+     ]
+    ],
+    [
+     [
+      95.0,
+      93.65,
+      0.0
+     ],
+     [
+      98.03,
+      97.96,
+      5.225
+     ]
+    ],
+    [
+     [
+      98.03,
+      97.96,
+      5.225
+     ],
+     [
+      100.51,
+      101.49,
+      0.944
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [
+    [
+     97.34,
+     92.64,
+     1.38,
+     -0.9175,
+     0.3977,
+     -0.3977,
+     -0.9175,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     100.98,
+     91.06,
+     1.38,
+     -0.9175,
+     0.3977,
+     -0.3977,
+     -0.9175,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     96.78,
+     92.88,
+     3.83,
+     -0.9175,
+     0.3977,
+     -0.3977,
+     -0.9175,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     98.88,
+     91.97,
+     3.83,
+     -0.9175,
+     0.3977,
+     -0.3977,
+     -0.9175,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ],
+    [
+     101.11,
+     91.0,
+     3.83,
+     -0.9175,
+     0.3977,
+     -0.3977,
+     -0.9175,
+     1.3,
+     1.15,
+     0,
+     0,
+     0
+    ]
+   ],
+   "tegnet_vegger": [
+    2,
+    1
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 16290424,
+     "uuid": "ce5a4be8-2d8c-5f7c-8b8a-c8f6f1c335a7",
+     "type": 239,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876054"
+     ],
+     "matrikkelenheter": [
+      "486065221"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.51,
+   "vegg_kilde": "Street View 2024 (lys grå/gråhvit) = kvartaltegningen kvartal5 (lys side, IoU 0.57): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "4": {
+     "tegning": "kvartal5",
+     "rader": [
+      2,
+      3
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (lys grå/gråhvit) = kvartaltegningen kvartal5 (lys side, IoU 0.57): tegningens farge; tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "sokkel": {
+    "h": 0.4,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#857a70"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View mai 2024 (v2, g2b)",
+  "listverk": "Street View mai 2024 (v2)",
+  "tak": "skråfoto mai 2024",
+  "takfot": "Street View v2 mai 2024, SØ-hjørnet; DOM 5,0–5,2 + 0,4",
+  "mone": "Street View v2/g2b mai 2024, NV-hjørnet; DOM 7,7–7,8 ved kanten",
+  "takform": "pult",
+  "takform_merknad": "SEFRAK pulttak; DOM stiger jevnt mot NV; Street View g2b viser fallet langs gatefasaden",
+  "sokkel": "Street View mai 2024 (g2b)",
+  "vinduer_dorer": "gatefasaden: Street View v2 mai 2024, kontrollert i g2a okt. 2019, g2b mai 2024 og skråfoto N (tre vinduer oppe, to nede)"
+ }
+}

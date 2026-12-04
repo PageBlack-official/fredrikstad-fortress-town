@@ -1,0 +1,690 @@
+{
+ "id": "bnr-16312916",
+ "navn": "Uthus, Toldbodgata 39B (SEFRAK 0106-1105-242 ligger i fotavtrykket)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1745). Fasadene er lest og talt i Street View, ikke målt i meter. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1745): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (alle år og nabogater i kalkylen)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/bnr-16312916/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen (registeret)",
+   "resultat": "0 SEFRAK-post(er) på bygningsnummeret",
+   "arkiv": [
+    "kilder/arkiv/bnr-16312916/ra-sefrak.json",
+    "kilder/arkiv/bnr-16312916/kulturminneplan.json",
+    "kilder/arkiv/bnr-16312916/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, lokalhistoriewiki, Vegars Dropbox)",
+   "resultat": "0 bilder sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-16312916/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View, alle år og nabogater",
+   "resultat": "1 bilde(r) lest",
+   "arkiv": "kilder/arkiv/bnr-16312916/street-view.json",
+   "hentet": "2026-11-22"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-242 UTHUS I, TOLDBODGT. 39 B (nær, ikke koblet: bygningsnummer 193972233)",
+   "klasse": "dokument",
+   "avstand_m": 0.0,
+   "sier": "etasjer 1.5, 13.0 × 4.8 m, takformkode 11",
+   "arkiv": "kilder/arkiv/bnr-16312916/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "sett": [
+  {
+   "fasade": "langsida mot Toldbodgata (NV, 13,7 m)",
+   "bilde": "k5",
+   "pano": "T2xNHzZMcR3yAsj9AhArKw",
+   "dato": "mai 2024",
+   "avstand_m": 3.7,
+   "skraa": 5,
+   "lest": "okergul stående panel med lekter; to små vinduer oppe til venstre og to oppe til høyre, ett sprossevindu (2 × 3 ruter) midt nede; grå tofløyet port med fiskebeinsmønster (diagonale bord) i høyre ende; hvite vindusomramminger; lav natursteinsokkel; vegglampe. Venstre ende av veggen er utenfor bildet.",
+   "tak": "rødbrun tegl med mose, to takluker, én teglpipe med hvitt bånd ved venstre ende"
+  }
+ ],
+ "usett": [
+  "v1 og v3 (SØ, mot plassen): skjult av hus i alle panoramaer (kalkylen)"
+ ],
+ "maalt_mot": "Ingenting målt i meter i bilde. Farger er median RGB i en rute i Street View-bildet; antall vinduer er talt. Mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   172,
+   139,
+   89
+  ],
+  "tak": [
+   138,
+   124,
+   112
+  ],
+  "takfot": 4.5,
+  "merknad": "vegg fra Street View (fotoet vinner på farge); tak og takfot fra modellen der ikke annet står",
+  "vegg_merknad": "okergul stående panel med lekter; Street View k5 mai 2024 (3,7 m, 5°: sol, delvis treskygge)",
+  "tak_merknad": "rødbrun tegl med mose; Street View k5 mai 2024 (i sol)"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 4.5 m",
+   "dato": "2026-11-10",
+   "etasjer": "1,5 etasje",
+   "etasjer_kilde": "SEFRAK 0106-1105-242 (ikke koblet på bygningsnummer)"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-242 (Uthus I, Toldbodgt. 39 B): «Vanlig saltak», 13,0 × 4,8 m. Posten har bygningsnummer 193972233, ikke 16312916, men ligger i fotavtrykket (0,0 m). Gavlene er ikke sett.",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "verdi": "okergul stående panel med lekter",
+   "farge": [
+    172,
+    139,
+    89
+   ],
+   "kilde": "Street View k5 mai 2024 (3,7 m, 5°: sol, delvis treskygge)",
+   "registeret_hadde": "registeret: 2015-trykkfila (ikke dømt)"
+  },
+  "tak": {
+   "klasse": "foto",
+   "verdi": "rødbrun tegl med mose",
+   "farge": [
+    138,
+    124,
+    112
+   ],
+   "kilde": "Street View k5 mai 2024 (i sol)",
+   "registeret_hadde": "registeret: ortofoto 2024 (falmet tegl)"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "verdi": "lav natursteinsokkel",
+   "kilde": "Street View k5 mai 2024"
+  },
+  "piper": {
+   "klasse": "foto",
+   "verdi": "1 teglpipe med hvitt bånd, ved venstre ende",
+   "kilde": "Street View k5 mai 2024",
+   "registeret_hadde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "verdi": "mot gata: 4 små vinduer oppe, 1 sprossevindu nede, 1 tofløyet port",
+   "kilde": "Street View k5 mai 2024 (talt, ikke målt i meter)",
+   "registeret_hadde": "registeret: foto 11"
+  }
+ },
+ "ukjent": [],
+ "usett_felt": [],
+ "ikke_lest": [
+  "vindusplassering i meter: ingen fasade målt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takform: modellen har valm (ingen gavler), SEFRAK 242 sier saltak",
+   "hvorfor": "posten er ikke koblet på bygningsnummeret; gavlene er ikke sett fra noe panorama"
+  }
+ ],
+ "modell": {
+  "takform": "valm (ingen gavler i modellen)",
+  "fotavtrykk_m": [
+   13.9,
+   6.6
+  ],
+  "h": 4.5,
+  "vinduer_dorer": 11,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 4.5 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 11"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-16312916",
+   "p": [
+    [
+     62.13,
+     216.49
+    ],
+    [
+     67.3,
+     212.28
+    ],
+    [
+     61.17,
+     204.59
+    ],
+    [
+     60.57,
+     205.22
+    ],
+    [
+     57.77,
+     201.98
+    ],
+    [
+     53.22,
+     206.04
+    ]
+   ],
+   "h": 5.1,
+   "r": [
+    60.34,
+    209.0,
+    14.02,
+    7.0,
+    49.5
+   ],
+   "rf": 0.94,
+   "tk": [
+    [
+     60.34,
+     209.0,
+     14.02,
+     7.0,
+     49.5
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    252,
+    228,
+    156
+   ],
+   "navn": null,
+   "type": "apartments",
+   "adr": null,
+   "cov": 0.46,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 7.8,
+   "tak2": [
+    [
+     [
+      64.79,
+      214.32,
+      3.506
+     ],
+     [
+      55.84,
+      203.7,
+      3.506
+     ],
+     [
+      57.77,
+      201.98,
+      0.916
+     ],
+     [
+      60.57,
+      205.22,
+      0.865
+     ],
+     [
+      61.17,
+      204.59,
+      0.0
+     ],
+     [
+      67.3,
+      212.28,
+      0.272
+     ]
+    ],
+    [
+     [
+      55.84,
+      203.7,
+      3.506
+     ],
+     [
+      64.79,
+      214.32,
+      3.506
+     ],
+     [
+      62.13,
+      216.49,
+      0.074
+     ],
+     [
+      53.22,
+      206.04,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      64.79,
+      214.32,
+      3.506
+     ],
+     [
+      67.3,
+      212.28,
+      0.272
+     ]
+    ],
+    [
+     [
+      62.13,
+      216.49,
+      0.074
+     ],
+     [
+      64.79,
+      214.32,
+      3.506
+     ]
+    ],
+    [
+     [
+      67.3,
+      212.28,
+      0.272
+     ],
+     [
+      61.17,
+      204.59,
+      0.0
+     ]
+    ],
+    [
+     [
+      61.17,
+      204.59,
+      0.0
+     ],
+     [
+      60.57,
+      205.22,
+      0.865
+     ]
+    ],
+    [
+     [
+      60.57,
+      205.22,
+      0.865
+     ],
+     [
+      57.77,
+      201.98,
+      0.916
+     ]
+    ],
+    [
+     [
+      57.77,
+      201.98,
+      0.916
+     ],
+     [
+      55.84,
+      203.7,
+      3.506
+     ]
+    ],
+    [
+     [
+      55.84,
+      203.7,
+      3.506
+     ],
+     [
+      53.22,
+      206.04,
+      0.0
+     ]
+    ],
+    [
+     [
+      53.22,
+      206.04,
+      0.0
+     ],
+     [
+      62.13,
+      216.49,
+      0.074
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     62.76,
+     212.3,
+     6.76,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     66.81,
+     211.58,
+     1.6,
+     -0.6884,
+     -0.7253,
+     0.7253,
+     -0.6884,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     64.73,
+     209.39,
+     1.6,
+     -0.6884,
+     -0.7253,
+     0.7253,
+     -0.6884,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     62.65,
+     207.19,
+     1.6,
+     -0.6884,
+     -0.7253,
+     0.7253,
+     -0.6884,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     60.15,
+     204.55,
+     1.6,
+     -0.6884,
+     -0.7253,
+     0.7253,
+     -0.6884,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     58.48,
+     202.8,
+     1.6,
+     -0.6884,
+     -0.7253,
+     0.7253,
+     -0.6884,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     61.05,
+     215.22,
+     3.57,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     0.51,
+     0.59,
+     0,
+     0,
+     1
+    ],
+    [
+     59.62,
+     213.55,
+     3.68,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     0.65,
+     0.85,
+     0,
+     0,
+     1
+    ],
+    [
+     55.14,
+     208.29,
+     3.69,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     0.88,
+     1.0,
+     0,
+     0,
+     1
+    ],
+    [
+     54.43,
+     207.46,
+     3.7,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     0.94,
+     0.99,
+     0,
+     0,
+     1
+    ],
+    [
+     57.12,
+     210.61,
+     2.06,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     1.32,
+     1.12,
+     0,
+     0,
+     1
+    ],
+    [
+     54.91,
+     208.02,
+     1.2,
+     0.6488,
+     0.761,
+     -0.761,
+     0.6488,
+     2.94,
+     2.4,
+     2,
+     0,
+     1,
+     "#5d5f58"
+    ]
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 16312916,
+     "uuid": "25979aeb-4f7e-591d-a49d-ce4ceb292025",
+     "type": 144,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17874401"
+     ],
+     "matrikkelenheter": [
+      "6376741778"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (falmet tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (falmet tegl)",
+   "fasade_sv": {
+    "kilde": "Street View mai 2024, lest 07.11; standpunkt sv-bnr-16312916-0 (mai 2024)",
+    "vegg": [
+     57.67,
+     211.26
+    ],
+    "n": [
+     -0.761,
+     0.6488
+    ],
+    "rader": [],
+    "dorer": 1
+   },
+   "karm_farge": "#e8e6de",
+   "takform_lest": "sal"
+  }
+ }
+}

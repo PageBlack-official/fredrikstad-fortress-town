@@ -1,0 +1,623 @@
+{
+ "id": "bnr-193972160",
+ "navn": "mørkegrønt gårdshus med takterrasse og carport bak Rådhusgaten 18–19, «KINO»-skilt foran (SEFRAK Uthus III, Raadhusgt. 18)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio",
+  "dato": null,
+  "gjelder": "PAG-1755 (HUS 15): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: omrisset dekker to takkropper (rødt tegltak og grått lavt tak).",
+  "forslag": false,
+  "grunn": "OMRISS 2 (PAG-1893): delt med deler[] i tre kropper: den røde tegltakkroppen i nord (type hus, pult med høy side mot NØ-naboen, takfot 3,8, møne 7,5, DOM − DTM og skråfoto 2024 Ø), carporten med takterrasse mot passasjen (type hus, flatt 3,2, DOM 2,4–3,3, skråfoto Ø), og hovedkroppen er den grå boksen (lav pult, takfot 5,6 mot terrassen, møne 6,7 mot SØ, DOM). Pipa følger den røde kroppen. Skråfoto | modell (3-skraa) viser de tre takene. Forslag fortsatt false: huset ses bare gjennom passasjen fra Rådhusgaten 19 ca. 25 m unna (1-k7a, 2-k1b), og ingen 2019+-bilde viser en fasade fritt (Fable 25.11: 25–40 m eller gjennom en port er false uansett omriss). Fasaden «gårdsvegg» ligger nå på carport-delen: porten er flyttet dit, de tre vinduene på z 4,2 (over carporttaket 3,2) tegnes ikke; de sitter i den grå boksens NV-vegg bak terrassen, som er en kuttvegg uten fasade. | PAG-1884: gårdshuset ses bare gjennom passasjen fra Rådhusgaten 19 (mai 2024, ca. 25 m): øvre del av den mørkegrønne veggen, carport med varebil og port foran, rødt tegltak og KINO-skiltet. Ingen 2019+-bilde viser en fasade fritt (k1–k7, 14 bilder: nabohusene i Rådhusgaten, Voldgaten, Voldportgata og Færgeportgata står foran). Omrisset dekker to takkropper (rødt tegl i nord, lavt grått tak i sør) og må deles før godkjenning. Ikke grunnlag for true."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v5k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v5k",
+   "fasade": "veggen mot NV, mai 2024 (kalkylens valg, eneste panorama), 10°, 26 m, fra Rådhusgaten 19 gjennom en smal passasje: i enden et mørkegrønt trehus i to etasjer; nederst en carport under et lavt rustbrunt tak (blå varebil inne), oppe tre lave vinduer med lyse karmer og blomsterkasser på en terrasse, over det rød tegl. Foran står en pergola med skiltet «KINO». Venstre del (u 0–2,3) skjult av det grønne nabohuset; målt mot rutenettet (z ved bakken −0,09)",
+   "pano": "6O5NKSOCsGhEaCSz753MYg",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (10° fra normalen, 26,1 m)"
+  }
+ ],
+ "maalt_mot": "v5k: bakken i passasjen (z −0,09), carporttakets kant (z 3,2), de tre vinduene i 2. etasje (z 4,2), den røde takkanten (z 5,9) og takets topp (6,8). Hjørnene ses ikke sikkert (venstre bak nabohuset, høyre bak husveggen i passasjen); u kan være 1–1,5 m feil.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-209 UTHUS III, RAADHUSGT. 18",
+  {
+   "kilde": "SEFRAK 0106-1105-209 (kilder/arkiv/bnr-193972160/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS III, RAADHUSGT. 18, 181 - Garasje, uthus, anneks til bolig, Hus i 2 etasjer, Pulttak, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1800-1899, 7.5 × 15.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.56 m, p90 6.62 m, sikkerhet middels (rest 1.3 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   52,
+   62,
+   46
+  ],
+  "vegg_merknad": "mørkegrønt beiset/malt tre, i skygge (v5k 44/44/36 og 47/53/42)",
+  "listverk": [
+   200,
+   190,
+   170
+  ],
+  "listverk_merknad": "lyse vinduskarmer (hvite og lysbrune) i 2. etasje (v5k)",
+  "tak": [
+   120,
+   122,
+   120
+  ],
+  "tak_merknad": "skråfoto 2024 (E): grått lavt tak over den grønne kroppen; Street View v5k viser rød tegl over (163/123/106) som trolig hører til den røde takflaten nord i omrisset. Modellen hadde rød 197/99/86",
+  "takfot": 5.6,
+  "takfot_merknad": "tak_dom.json: takfot 5,5, møne 6,5; v5k: rød takkant 5,9, carporttaket 3,2",
+  "mone": 6.7,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     176.07,
+     81.48
+    ],
+    "b": [
+     180.18,
+     89.11
+    ]
+   }
+  },
+  "takform_merknad": "OMRISS 2 (PAG-1893): hovedkroppen er nå den grå boksen alene (deler[]: den røde takkroppen og carporten er egne kropper). DOM − DTM (domkart 1 m): 5,3–5,9 ved NV-kanten mot terrassen, 6,4–6,8 ved SØ-veggen; lav pult med høy side mot SØ (skråfoto 2024 mot Ø: lavt grått tak med liten helning; SEFRAK pulttak)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gårdsvegg",
+   "vender": "NV, mot passasjen fra Rådhusgaten 19",
+   "venstre": [
+    170.53,
+    94.18
+   ],
+   "hoyre": [
+    166.24,
+    86.31
+   ],
+   "bilde": "v5k",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "u": 4.9,
+     "z": 0.0,
+     "b": 4.2,
+     "h": 3.0,
+     "farge": [
+      24,
+      23,
+      18
+     ],
+     "merknad": "åpen carport under et lavt rustbrunt tak (takkant z 3,2), varebil inne; smijernsport foran",
+     "usikker": "kantene ikke målt; åpningen anslått under carporttaket"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 3.82,
+     "z": 4.26,
+     "b": 0.86,
+     "h": 0.42,
+     "merknad": "lavt vindu med lys karm, blomsterkasse foran"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.94,
+     "z": 4.21,
+     "b": 0.93,
+     "h": 0.63,
+     "merknad": "vindu med brun/lys karm"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 6.07,
+     "z": 4.25,
+     "b": 0.92,
+     "h": 0.41,
+     "merknad": "lavt vindu med hvit karm"
+    }
+   ],
+   "lest_u": [
+    2.3,
+    8.5
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v5k mai 2024 (i skygge)",
+  "listverk": "Street View v5k",
+  "tak": "skråfoto 2024 (E) for den grønne kroppen; Street View v5k for den røde takflaten",
+  "takfot": "OMRISS 2 (PAG-1893): DOM − DTM (domkart 1 m) 5,3–5,9 langs NV-kanten av den grå boksen, satt 5,6 | før: DOM (tak_dom.json) og Street View v5k",
+  "takform": "SEFRAK og skråfoto (se felt.takform)",
+  "vinduer_dorer": "Street View v5k mai 2024, målt mot rutenettet (26 m, usikker u)",
+  "mone": "OMRISS 2 (PAG-1893): DOM − DTM (domkart 1 m) 6,4–6,8 langs SØ-veggen av den grå boksen, satt 6,7 | før: Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.5 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 5.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (møne − takfot 1.1 m (flatt tak eller støy)). Dokumentet: pult (SEFRAK 0106-1105-209 (pulttak); skråfoto 2024 (E, S) viser et lavt grått tak med liten helning over den grønne kroppen; DOM kan ikke måle formen (møne − takfot )"
+ },
+ "ukjent": [
+  "veggen u 0–2,3 mot NV: skjult av nabohuset i passasjen",
+  "de andre veggene: inne i kvartalet; bare skråfoto, ingen panorama",
+  "hvilket hus den røde tegltakflaten nord i omrisset hører til"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pergola med «KINO»-skilt foran",
+   "hvorfor": "kartet har ikke skilt"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (møne − takfot 1.1 m (flatt tak eller støy)); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  },
+  {
+   "hva": "carporten mot passasjen tegnes som en rundbuet åpning; fotoet (mai 2024) viser rett overkant med bjelke og takterrasse over",
+   "hvorfor": "formen for åpen carport finnes ikke i husarket"
+  },
+  {
+   "hva": "de tre vinduene på z 4,2 i fasaden «gårdsvegg» står i den grå boksens NV-vegg bak takterrassen (ca. 4,4 m inn fra omrisskanten), ikke i omrisskanten",
+   "hvorfor": "fasaden ligger på omrisskanten, som nå er carport-delens vegg (takfot 3,2), så vinduene over takfoten tas ut; en fasade på en kuttvegg mellom to deler kan ikke uttrykkes"
+  },
+  {
+   "hva": "takterrassen med blomsterkasser og rekkverk over carporten, og at carporten er åpen mot passasjen",
+   "hvorfor": "carporten er nå en egen lav kropp (deler[], flatt 3,2), men rekkverk, kasser og en åpen side kan ikke tegnes"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pulttak",
+   "kilde": "SEFRAK 0106-1105-209 (pulttak); skråfoto 2024 (E, S) viser et lavt grått tak med liten helning over den grønne kroppen; DOM kan ikke måle formen (møne − takfot 1,1 m)"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972160/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 6.5,
+   "takfot": 5.5,
+   "grunn": "møne − takfot 1.1 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 5,
+   "vender": "NV",
+   "lengde": 9.0,
+   "beste": {
+    "pano": "6O5NKSOCsGhEaCSz753MYg",
+    "dato": "05.2024",
+    "vinkel": 10,
+    "avstand": 26.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "id etter Matrikkelen (29.10): kommunehuset fkb-174.9_91.0 har Matrikkelens punkt 193972160 (uthus), men hadde id bnr-193867995",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 9.2 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "maalt",
+    "kilde": "id etter Matrikkelen (29.10): kommunehuset fkb-174.9_91.0 har Matrikkelens punkt 193972160 (uthus), men hadde id bnr-193867995",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen kvartal6 (IoU 0.51) (ortofoto 2024: for lite tak å måle)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "maalt",
+    "kilde": "id etter Matrikkelen (29.10): kommunehuset fkb-174.9_91.0 har Matrikkelens punkt 193972160 (uthus), men hadde id bnr-193867995",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 12"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972160",
+   "p": [
+    [
+     169.2,
+     94.84
+    ],
+    [
+     170.55,
+     94.8
+    ],
+    [
+     173.3,
+     100.75
+    ],
+    [
+     183.72,
+     95.16
+    ],
+    [
+     181.66,
+     91.9
+    ],
+    [
+     177.49,
+     84.02
+    ],
+    [
+     176.07,
+     81.48
+    ],
+    [
+     166.24,
+     86.31
+    ],
+    [
+     170.53,
+     94.18
+    ]
+   ],
+   "h": 5.6,
+   "r": [
+    174.35,
+    91.07,
+    12.65,
+    16.05,
+    -28.2
+   ],
+   "rf": 0.87,
+   "tk": [
+    [
+     174.35,
+     91.07,
+     12.65,
+     16.05,
+     -28.2
+    ]
+   ],
+   "tak": [
+    197,
+    99,
+    86
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 15.8,
+   "tak2": [
+    [
+     [
+      160.75,
+      100.37,
+      0.861
+     ],
+     [
+      161.32,
+      99.12,
+      0.031
+     ],
+     [
+      169.2,
+      94.84,
+      0.0
+     ],
+     [
+      170.55,
+      94.8,
+      0.605
+     ],
+     [
+      173.3,
+      100.75,
+      7.148
+     ],
+     [
+      170.02,
+      102.19,
+      6.86
+     ],
+     [
+      164.22,
+      105.56,
+      7.076
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      161.32,
+      99.12,
+      0.031
+     ],
+     [
+      160.75,
+      100.37,
+      0.861
+     ]
+    ],
+    [
+     [
+      160.75,
+      100.37,
+      0.861
+     ],
+     [
+      164.22,
+      105.56,
+      7.076
+     ]
+    ],
+    [
+     [
+      164.22,
+      105.56,
+      7.076
+     ],
+     [
+      170.02,
+      102.19,
+      6.86
+     ]
+    ],
+    [
+     [
+      170.02,
+      102.19,
+      6.86
+     ],
+     [
+      173.3,
+      100.75,
+      7.148
+     ]
+    ],
+    [
+     [
+      173.3,
+      100.75,
+      7.148
+     ],
+     [
+      170.55,
+      94.8,
+      0.605
+     ]
+    ],
+    [
+     [
+      170.55,
+      94.8,
+      0.605
+     ],
+     [
+      169.2,
+      94.84,
+      0.0
+     ]
+    ],
+    [
+     [
+      169.2,
+      94.84,
+      0.0
+     ],
+     [
+      161.32,
+      99.12,
+      0.031
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     175.57,
+     94.26,
+     5.6,
+     -116.4
+    ],
+    [
+     173.49,
+     87.63,
+     5.6,
+     -116.4
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972160,
+     "uuid": "d1537057-db09-5115-9ae9-fbcc59b99bff",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17537207"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: kvartaltegningen kvartal6 (IoU 0.51) (ortofoto 2024: for lite tak å måle)",
+   "sk": null,
+   "tak_aar": 2015,
+   "tak_kilde": "kvartaltegningen kvartal6 (IoU 0.51) (ortofoto 2024: for lite tak å måle)",
+   "takform": "pult",
+   "th": 0.51,
+   "vegg_aar": 2015,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "register_ukjent": [
+    "vinduer (12 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "møne − takfot 1.1 m (flatt tak eller støy)",
+  "mone": 6.5,
+  "takfot": 5.5,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "deler": [
+  {
+   "navn": "den røde takkroppen i nord (pulttak i tegl, høy side mot NØ-naboen)",
+   "type": "hus",
+   "omriss": [
+    [
+     170.55,
+     94.8
+    ],
+    [
+     173.3,
+     100.75
+    ],
+    [
+     183.72,
+     95.16
+    ],
+    [
+     181.66,
+     91.9
+    ],
+    [
+     180.18,
+     89.11
+    ],
+    [
+     169.53,
+     94.83
+    ]
+   ],
+   "takfot": 3.8,
+   "mone": 7.5,
+   "takform": {
+    "form": "pult",
+    "hoy_side": {
+     "a": [
+      173.3,
+      100.75
+     ],
+     "b": [
+      183.72,
+      95.16
+     ]
+    }
+   },
+   "tak": [
+    158,
+    96,
+    82
+   ],
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset delt på en linje parallell med NØ-veggen (173,30/100,75–183,72/95,16), 7,0 m inn: DOM − DTM (domkart 1 m) går fra den jevnt fallende tegltakflaten (4,3–4,9) til det flate grå taket (5,8–6,0) ca. 7 m inn (x 178,2 mellom y 90,8 og 89,8; x 174,2 mellom y 92,8 og 90,8); skråfoto 2024 mot Ø viser den røde takflaten som én kropp nord for takterrassen og den grå boksen",
+    "takfot": "DOM − DTM: 3,5–4,4 langs den lave kanten 6–7 m inn fra NØ-veggen",
+    "mone": "DOM − DTM: 7,1–7,7 langs NØ-veggen (høyden faller ca. 0,55 m per meter inn fra NØ-veggen)",
+    "takform": "DOM − DTM: høyden avtar jevnt vinkelrett ut fra NØ-veggen (pult); skråfoto 2024 mot Ø: én rød takflate med pipe ved den høye kanten",
+    "tak": "skråfoto 2024 mot Ø: rødt tegl (rå 173/132/126 i dis), satt mettet teglrød",
+    "vegg": "hovedkroppens (ikke lest)",
+    "vegger": "ikke sett: NV-gavlen (6,6 m), SØ-gavlen (6,3 m) og SV-veggen mot terrassen og den grå boksen (ca. 11,9 m); NØ-veggen står mot nabohuset. Ingen kilde viser veggene; de står blanke i kartet og er ukjente, ikke feil."
+   }
+  },
+  {
+   "navn": "carporten med takterrasse mot passasjen (SV-delen mot Rådhusgaten 19)",
+   "type": "hus",
+   "omriss": [
+    [
+     174.45,
+     92.19
+    ],
+    [
+     170.19,
+     84.37
+    ],
+    [
+     166.24,
+     86.31
+    ],
+    [
+     170.53,
+     94.18
+    ],
+    [
+     169.2,
+     94.84
+    ],
+    [
+     169.53,
+     94.83
+    ]
+   ],
+   "takfot": 3.2,
+   "mone": 3.2,
+   "takform": {
+    "form": "flatt"
+   },
+   "tak": [
+    138,
+    138,
+    140
+   ],
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset: stripa 4,4 m inn fra NV-veggen mot passasjen (166,24/86,31–170,53/94,18), sør for den røde takkroppen; DOM − DTM 2,4–3,3 her mot 5,3–6,7 i den grå boksen (overgangen x 172,7–173,7 i radene y 87,8–90,8); skråfoto 2024 mot Ø: åpen carport med varebil under et lavt tak med takterrasse og blomsterkasser, foran den grå boksen",
+    "takfot": "arkets lesning (carporttaket z 3,2 i v5k mai 2024); DOM − DTM 2,5–3,3",
+    "mone": "flatt tak: møne = takfot",
+    "takform": "skråfoto 2024 mot Ø: flat takterrasse over carporten",
+    "tak": "skråfoto 2024 mot Ø: lys grå terrassedekke (rå 174/179/166 i dis) med rustbrun takkant mot passasjen; satt grå med B ≥ R",
+    "vegg": "hovedkroppens (mørkegrønn)",
+    "vegger": "ikke sett: SV-veggen mot naboen (4,4 m). Ingen kilde viser veggen; den står blank i kartet og er ukjent, ikke feil."
+   }
+  }
+ ]
+}

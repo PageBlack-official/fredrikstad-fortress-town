@@ -1,0 +1,1083 @@
+{
+ "id": "bnr-193870295",
+ "navn": "Bakeribygningen / Baker- og bryggerhuset",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1741). Godkjenning og fletting: PAG-1738 (Fable/Vegar).",
+  "grunn": "GEOMETRI 9 (PAG-1986, F4): ikke godkjent, ingen endring. Ingen av de 12 nye digitaltmuseum-bildene (rapport/geometri8/digitaltmuseum) gjelder Bakeriet. Ø-veggen er fortsatt bare sett i 021018005266 (gammelt foto uten kjente punkter, kan ikke måles), og mur og stakitt foran Ø (rapport/geometri7/gjerder-bakeriet-utkast.json) er ikke i data. | GEOMETRI 8 (PAG-1982): ikke godkjent: Ø-veggen er ikke lest (det gamle fotoet viser åpningene, men kan ikke måles), gavlene og takvinduene er ikke målt"
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py, kalibrert per bilde mot hjørne og DOM-høyde)",
+ "kilder": [
+  {
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "id": "116956-6",
+   "navn": "Bakeribygningen / Baker- og bryggerhuset",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-6",
+   "kulturminnesok": "https://kulturminnesok.no/ra/lokalitet/116956",
+   "datering": "Etter 1764, før 1775",
+   "hovedmateriale": "Murstein",
+   "vern": "FOR KML 22a (Fredning av byggverk og anlegg i statens eie) (2008-12-11)",
+   "arkiv": "kilder/arkiv/bnr-193870295/ra-freda-bygning.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "dokument": "SEFRAK (Riksantikvaren)",
+   "arkiv": "kilder/arkiv/bnr-193870295/ra-sefrak.json",
+   "hentet": "2026-11-22",
+   "bruk": "kontroll av lengde/bredde (cm), etasjetall og skorsteiner"
+  },
+  {
+   "del": "v0",
+   "fasade": "langside mot vest",
+   "pano": "g2Woxjugjf38LcGUfrGPEQ",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py"
+  }
+ ],
+ "maalt_mot": "Hvert bilde er kalibrert: u=0 i hjørnet og husfot→takfot skalert til takfoten Kartverkets DOM gir (modellens h). Googles posisjon kan ligge 1–3 m feil; plassene langs veggen er usikre ±0,5 m.",
+ "hus": {
+  "vegg": [
+   254,
+   190,
+   146
+  ],
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "takfot": 3.6,
+  "vegg_merknad": "kalket rød tegl (murstein, RA 04): lys rosa-hvit med rød tegl gjennom; modellens laksefarge står (ingen ny farge)",
+  "tak_merknad": "rød tegl med takvinduer (v0 mai 2024)",
+  "mone": 8.3,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      -146.14,
+      -125.99
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      -137.2,
+      -89.77
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 5.39
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside mot vest",
+   "vender": "V, mot Toldbodgaten",
+   "venstre": [
+    -141.85,
+    -88.69
+   ],
+   "hoyre": [
+    -150.77,
+    -124.84
+   ],
+   "bilde": "v0",
+   "maalt_mot": "hjørnet (venstre) u=0 og høyden husfot→takfot = 3.6 m (Kartverket DOM, modellens h) i samme bilde; skala 1.11",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.97,
+     "z": 1.21,
+     "b": 1.0,
+     "h": 1.5,
+     "merknad": "småruta, hvit karm",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.19,
+     "z": 1.3,
+     "b": 1.1,
+     "h": 1.4,
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.18,
+     "z": 1.26,
+     "b": 1.1,
+     "h": 1.3,
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 11.06,
+     "z": 0.0,
+     "b": 0.9,
+     "h": 2.0,
+     "maalt_z": 0.37,
+     "merknad_z": "døra står på bakken/trappa i bildet; målt z er perspektivavvik",
+     "farge": [
+      150,
+      150,
+      120
+     ],
+     "merknad": "grønngrå fyllingsdør, steintrapp foran",
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.86,
+     "z": 1.26,
+     "b": 1.2,
+     "h": 1.4,
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 14.82,
+     "z": 1.24,
+     "b": 1.1,
+     "h": 1.5,
+     "kilde": "v0 mai 2024"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 36.39,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "kilde": "modellen, ikke lest i bilde: tegning v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fr",
+     "ulest": true
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 33.65,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "kilde": "modellen, ikke lest i bilde: tegning v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fr",
+     "ulest": true
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 30.91,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "kilde": "modellen, ikke lest i bilde: tegning v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fr",
+     "ulest": true
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 28.18,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "kilde": "modellen, ikke lest i bilde: tegning v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fr",
+     "ulest": true
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 25.44,
+     "z": 0.9,
+     "b": 0.85,
+     "h": 1.4,
+     "kilde": "modellen, ikke lest i bilde: tegning v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fr",
+     "ulest": true
+    }
+   ],
+   "merknad": "bildet ser den søndre delen av langsida skrått, u 0–23; fra u ca. 16 er veggen blank så langt bildet når. u > 23,5 er utenfor bildet: modellens elementer står (ulest)"
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.0 m",
+   "dato": "2026-10-30"
+  },
+  "takform": {
+   "klasse": "foto",
+   "kilde": "Gatevandring (gatekamera + Street View med dato)",
+   "dato": "2026-11-16"
+  },
+  "vegg": {
+   "klasse": "tegning",
+   "kilde": "2019-trykket (dømt)",
+   "dato": "2019"
+  },
+  "tak": {
+   "klasse": "tegning",
+   "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "v0 mai 2024: ingen sokkel synlig, teglen går ned til bakken",
+   "dato": "2024"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "SEFRAK «BAKERIBYGNINGEN»: 3 skorsteiner; v0 mai 2024 viser 2 på denne delen. Modellen har 4",
+   "dato": "1993/2024"
+  },
+  "vinduer": {
+   "klasse": "husark",
+   "kilde": "lest i v0 (fasadene i arket); fasader uten bilde: modellens elementer står (behold_ulest)",
+   "dato": "2024"
+  }
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "takvinduer (tre små på denne takflaten)",
+   "hvorfor": "husarket eier ikke takvinduer"
+  },
+  {
+   "hva": "nordre del av langsida og gavlene",
+   "hvorfor": "ikke i bildet; modellens elementer står (behold_ulest)"
+  },
+  {
+   "hva": "Ø-langsida etter digitaltmuseum 021018005266 (udatert): ett + to vinduer, dør, to vinduer fra S-hjørnet, lav tilbygning med rundbuet dør ved S-gavlen",
+   "hvorfor": "GEOMETRI 8 (PAG-1982): gammelt foto uten kjente punkter på veggen kan ikke gi u; modellens sju vinduer står (behold_ulest)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 28"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "v33 (25.10): vinduer og dører lest på nytt fra kvartaltegningene med etasjene strukket til målt høyde. Hentet fra den publiserte /prove/-versjonen 26.10 18.43, "
+  ],
+  "bygg": {
+   "id": "bnr-193870295",
+   "p": [
+    [
+     -150.77,
+     -124.84
+    ],
+    [
+     -141.85,
+     -88.69
+    ],
+    [
+     -132.57,
+     -90.92
+    ],
+    [
+     -141.61,
+     -127.07
+    ]
+   ],
+   "h": 3.6,
+   "r": [
+    -141.67,
+    -107.88,
+    37.28,
+    9.55,
+    76.1
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     -141.67,
+     -107.88,
+     37.28,
+     9.55,
+     76.1
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    254,
+    190,
+    146
+   ],
+   "navn": "Bakeriet",
+   "type": "civic",
+   "adr": null,
+   "cov": 0.93,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 12.1,
+   "tak2": [
+    [
+     [
+      -137.21,
+      -89.8,
+      4.772
+     ],
+     [
+      -146.14,
+      -125.97,
+      4.772
+     ],
+     [
+      -141.61,
+      -127.07,
+      0.105
+     ],
+     [
+      -132.57,
+      -90.92,
+      0.0
+     ]
+    ],
+    [
+     [
+      -146.14,
+      -125.97,
+      4.772
+     ],
+     [
+      -137.21,
+      -89.8,
+      4.772
+     ],
+     [
+      -141.85,
+      -88.69,
+      0.0
+     ],
+     [
+      -150.77,
+      -124.84,
+      0.012
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -137.21,
+      -89.8,
+      4.772
+     ],
+     [
+      -132.57,
+      -90.92,
+      0.0
+     ]
+    ],
+    [
+     [
+      -141.85,
+      -88.69,
+      0.0
+     ],
+     [
+      -137.21,
+      -89.81,
+      4.772
+     ]
+    ],
+    [
+     [
+      -132.57,
+      -90.92,
+      0.0
+     ],
+     [
+      -141.61,
+      -127.07,
+      0.105
+     ]
+    ],
+    [
+     [
+      -141.61,
+      -127.07,
+      0.105
+     ],
+     [
+      -146.14,
+      -125.97,
+      4.772
+     ]
+    ],
+    [
+     [
+      -146.14,
+      -125.97,
+      4.772
+     ],
+     [
+      -150.77,
+      -124.84,
+      0.012
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -144.26,
+     -119.38,
+     8.35,
+     75.8
+    ],
+    [
+     -142.29,
+     -111.42,
+     8.35,
+     75.8
+    ],
+    [
+     -140.36,
+     -101.99,
+     8.47,
+     75.8
+    ],
+    [
+     -138.47,
+     -95.96,
+     8.35,
+     75.8
+    ]
+   ],
+   "vind": [
+    [
+     -150.57,
+     -124.02,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -149.91,
+     -121.36,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -149.25,
+     -118.7,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -148.6,
+     -116.05,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -147.95,
+     -113.39,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -147.29,
+     -110.75,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -146.64,
+     -108.09,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -145.33,
+     -102.78,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -144.68,
+     -100.13,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -144.02,
+     -97.47,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -143.37,
+     -94.82,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -142.71,
+     -92.17,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -142.06,
+     -89.51,
+     1.6,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -145.98,
+     -105.44,
+     1.1,
+     0.2394,
+     0.9709,
+     -0.9709,
+     0.2394,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     -141.06,
+     -88.88,
+     1.6,
+     0.9722,
+     -0.2341,
+     0.2341,
+     0.9722,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -138.5,
+     -89.5,
+     1.6,
+     0.9722,
+     -0.2341,
+     0.2341,
+     0.9722,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -135.93,
+     -90.12,
+     1.6,
+     0.9722,
+     -0.2341,
+     0.2341,
+     0.9722,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -133.36,
+     -90.73,
+     1.6,
+     0.9722,
+     -0.2341,
+     0.2341,
+     0.9722,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -133.39,
+     -94.19,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -134.62,
+     -99.13,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -135.86,
+     -104.06,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -137.09,
+     -108.99,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -138.32,
+     -113.93,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -139.56,
+     -118.87,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -140.79,
+     -123.8,
+     1.87,
+     -0.2425,
+     -0.9701,
+     0.9701,
+     -0.2425,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -146.18,
+     -125.95,
+     1.05,
+     -0.9716,
+     0.2367,
+     -0.2367,
+     -0.9716,
+     1.1,
+     2.1,
+     1,
+     0,
+     1
+    ],
+    [
+     -144.28,
+     -126.42,
+     1.87,
+     -0.9716,
+     0.2367,
+     -0.2367,
+     -0.9716,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -148.1,
+     -125.49,
+     1.87,
+     -0.9716,
+     0.2367,
+     -0.2367,
+     -0.9716,
+     0.95,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "osm_navn": "Kruttårnet",
+   "nr": 12,
+   "tekst": "Gjenoppført etter brannen i 1764. Fra 1824 hadde festningsvakten to rom her for befal og mannskap. Også arrestrom for urolige arrestanter.",
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870295,
+     "uuid": "6f413f78-ae00-59c9-9495-c9211e6602dc",
+     "type": 669,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17874408"
+     ],
+     "matrikkelenheter": [
+      "17391156"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 1.05,
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2010 (rød/brun tegl)); tegningen har rød (2019-trykket (dømt))",
+   "dor_farge": "#8a8a72",
+   "karm_farge": "#8f8c70",
+   "takform_lest": "sal"
+  }
+ },
+ "felt_kilder": {
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): Ø k2 104° (37,3 m): digitaltmuseum 021018005266 (udatert, «Tøihuset»-tittel) viser etter mitt syn Bakeriets Ø-langside: halvvalm-enden (S, som DOM og arket) står til venstre og langsida til høyre, altså sett fra SØ. Fra S-hjørnet: en lav tilbygning med rundbuet dør ved S-gavlen, så ett vindu, to vinduer, en dør og to vinduer til (resten utenfor bildet), tre piper og to takvinduer på Ø-flaten. Modellen har sju vinduer jevnt fordelt og ingen dør på Ø. Bildet kan ikke måles: ingen kjente punkter på veggen (bare S-hjørnet; N-enden er utenfor), så homografi/u_fra_px gir ikke u; og fotoet er gammelt (døra og tilbygningen er ikke kontrollert i dag). Veggen er derfor fortsatt IKKE lest. 021017274231 (udatert, Tordenskjold museum) viser S-gavlen med halvvalm (bekrefter takformen) og V-langsida; 021018005295 og 011015126730 (samme postkort 1549) viser V-langsida langs Toldbodgata. Ingen av de fire viser Ø-veggen målbart. Mur/stakitt-utkastet (rapport/geometri7/gjerder-bakeriet-utkast.json) er ikke tatt inn i data (regel 33). Øvrige dører som GEOMETRI 7: dorer8 18 av 34 frie, men bak frukthagen; f42a (59 m) er beste dør i dag | GEOMETRI 7 (PAG-1981): Ø k2 104° (37,3 m) mot frukthagen: dorer8.py med kantindeks k2 og gjerder/murer som hindre: 34 panoramaer, 18 med fri linje, uendret med den nye muren gj-520 (2,1 m, Laboratoriegaten) og stakittet gj-521 (1,4 m) (utkast i rapport/geometri7/gjerder-bakeriet-utkast.json, ikke i data: regel 33 sier at de krysser gateareal): begge står under siktlinja (øye DTM+2,5 mot veggfot+1,5). Fotoene sier det samme: f42a mai 2024 (e4o4MxQg, 59 m, 16°) ser Ø-veggen over muren, men bak frukttrær og bare ca. 11 px/m; f42c nov. 2020 (54 m, 57°) ser den over stakittet bak nakne frukttrær. Hinderet er vegetasjonen (frukthagen) og avstanden, som verktøyet ikke har. Veggen er ikke lest i dette løpet; f42a er den beste døra (nesten rett på). Skråfoto 2024 mot W åpnet: bare takflaten og takfoten med en del av veggen. Ortofoto/DOM: tak. SEFRAK/Askeladden/Kvartal som i GEOMETRI 6. Digitaltmuseum: rapport/geometri7/digitaltmuseum-F3.md. | GEOMETRI 6 / DØRER 7 (PAG-1980): ikke lest: Ø-langsida k2 104° (37,3 m). Street View: dorer7.py 34 panoramaer 2010–2024, 18 med frie punkter også med voll-hinder (alle 46–59 m fra Laboratoriegaten over hagen, sperret ellers av pb-68). Åpnet: f42a mai 2024 (59,1 m, 16°) = en tegl-/kalkmur i forgrunnen dekker nedre del, huset langt bak i trærne; f42b mai 2024 (53,5 m, 76°) og f42c nov. 2020 (59,0 m, 57°) = stakittgjerde og frukthage foran, et langt lavt teglhus med tegltak i bakgrunnen, for langt og skrått til å lese. Muren og stakittet står ikke i modellen (modellen tegner en høy beige flate foran, ark 1-f42c). Skråfoto 2024: rød tegl, halvvalm (SEFRAK), tre piper; mot W ser Ø-veggen delvis (små vinduer i en lav teglvegg), ikke målbar. SEFRAK: mur av teglstein, halvvalmtak, 37,2 × 9,0 m. Askeladden-API (fredabygninger + brukerminner ≤ 10 m): 0 treff. DOM-DTM: rapport/hoyder/hoyder.json har ingen post for huset. digitaltmuseum: ikke prøvd (Cloudflare, krever et menneske i nettleser på iMac). Ortofoto 2024: viser bare taket, ikke veggen.",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 8.3 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.1 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.37, 0.16]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: SEFRAK (bygningsnummeret): «Halvvalmtak»)"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.37,
+   0.16
+  ],
+  "mone": 8.3,
+  "takfot": 4.1,
+  "ende_xy": [
+   [
+    -146.14,
+    -125.99
+   ],
+   [
+    -137.2,
+    -89.77
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

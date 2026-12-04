@@ -1,0 +1,819 @@
+{
+ "id": "bnr-193820409",
+ "navn": "Ove Ramms gate 9 (SEFRAK: bolighus)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "OMRISS 1 (PAG-1892): omrisset er delt i arket (deler[]): den lave fløya i én etasje vest for gavlkroppen (nordfasaden u 9,2–11, takfot 2,9, møne 3,6, pult mot gavlkroppen; k1a mai 2024, skråfoto S og DOM − DTM) er egen del, gavlkroppen har halvvalm, takfot 6,3, møne 8,7 som før. Ark 2-k1a viser nå trinnet ned til den lave fløya. Forslag false som før: østsida er dekket av villvin og hekk (k2a sep. 2023), vestveggene er skjult av teglblokka i Ridehusgata 4 (mangler i modellen), og teglgavlen over takfoten tegnes i pussfargen. | Før OMRISS 1: PAG-1889 (revisjon 6, 25.11): Uendret: nordgavlen er en toetasjes gavlkropp med halvvalm og en lav fløy vest for den. Omrisset må deles (PAG-1738). Østsida er dekket av villvin og hekk foran 1. etasje (k2a sep. 2023). Vestveggene er skjult av teglblokka i Ridehusgata 4, som mangler i modellen.",
+  "forrige": "PAG-1790: østsida (g2) stemmer i vindusrekker, antall og takfot. Nordgavlen (g1) stemmer ikke i form: fotoet viser en toetasjes gavlkropp med halvvalm over u 0–9,2 og en lav fløy vest for den, mens kartet tegner to etasjer over hele omrisset med skjevt tak. Det krever at omrisset deles (ikke husarkdata). Vestveggene (g0, g4) er skjult av teglblokka i Ridehusgata 4 og sørgavlen (g3) av gran og hekk; ikke målt."
+ },
+ "lest_av": "Studio 22.11 (lesebildene k1, k2, v1, v2, k3, v3, v0, k4 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "k1",
+   "fasade": "gavlen mot Ove Ramms gate (N), nov. 2020",
+   "pano": "lCKhJK_g6YSyaq5Ao7ErkA",
+   "dato": "nov. 2020",
+   "adresse": "9 Ove Ramms gate",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 17° fra normalen, 7,0 m)"
+  },
+  {
+   "del": "k2",
+   "fasade": "langsida mot Cicignongata (Ø), nov. 2020",
+   "pano": "0slD4h_ivb6Kh1kBTk4ODw",
+   "dato": "nov. 2020",
+   "adresse": "3 Cicignongata",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 6° fra normalen, 10,0 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "gavlen mot nord, mai 2024: kontroll (samme dør og vinduer, halvvalmen synlig)",
+   "pano": "JsBifHmD02EvonmlpqshNA",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (21° fra normalen, 6,1 m, hele bredden)"
+  },
+  {
+   "del": "v2",
+   "fasade": "langsida mot øst, mai 2024: kontroll og farge i sol (overeksponert)",
+   "pano": "GhHUFLm_PKcABfq6vkIM5A",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (13° fra normalen, 11,7 m, hele bredden)"
+  },
+  {
+   "del": "k3",
+   "fasade": "langsida mot sør fra Cicignongata, nov. 2020: 25 m, gran og busker foran",
+   "pano": "XHuL9Pbh2ka1bwnt8eKKKA",
+   "dato": "nov. 2020",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 34° fra normalen, 25,5 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "langsida mot sør, mai 2024: gran foran",
+   "pano": "hoHyZtwYAnXGYSdQIDgXrw",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (34° fra normalen, 26,2 m, hele bredden)"
+  },
+  {
+   "del": "v0",
+   "fasade": "gavlen mot vest fra Ove Ramms gate, mai 2024: 44 m, nabohuset foran",
+   "pano": "A8q6OUUXocx10U2WjLYxUw",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py (11° fra normalen, 44,1 m, hele bredden)"
+  },
+  {
+   "del": "k4",
+   "fasade": "gavlen mot vest fra Ridehusgata, sep. 2023: bildet viser blokka i Ridehusgata 4",
+   "pano": "gaa9529hrws4C5RoGPmwbw",
+   "dato": "sep. 2023",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 5° fra normalen, 54,5 m)"
+  },
+  {
+   "del": "skraa-S",
+   "fasade": "nordgavlen ovenfra med halvvalmen",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning S (kameraet ser mot S); viseren gir ikke bilde-ID, bare dato"
+  },
+  {
+   "del": "skraa-N",
+   "fasade": "sørgavlen med veranda",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning N (kameraet ser mot N); viseren gir ikke bilde-ID, bare dato"
+  },
+  {
+   "del": "skraa-E",
+   "fasade": "langsida mot vest",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E (kameraet ser mot E); viseren gir ikke bilde-ID, bare dato"
+  }
+ ],
+ "maalt_mot": "k1 (7 m, 17°): gavlhjørnene ved takfoten z 6,31 (u −0,1) og 6,37 (u 9,9); teglfeltets underkant 6,2–6,3, altså over takfoten. k2 (10 m, 6°): omrisset treffer hjørnene; takrenna 6,22 og 6,39.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-0301-088 (kilder/arkiv/bnr-193820409/sefrak.json)",
+   "sier": "BOLIGHUS, OVE RAMSGT. 9, 111 - Enebolig, Hus i 2 etasjer, Halvvalmtak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Betong, 1925-1949, 10.9 × 8.6 m"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "mønet 14,5–14,9 moh, N–S; takfoten 12,0 moh; halvvalmen tar de siste ca. 1,2 m av mønet; bakken 5,76–5,99 moh"
+  },
+  {
+   "kilde": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, 02.05.2024",
+   "sier": "sørgavlen: hvit puss, veranda med søyler nede, dør og vindu til balkong oppe, halvvalm (N). Vestsida: grå puss, 4–5 vinduer oppe, rød dør og vinduer nede, lavt tilbygg med rødt tak (E). Ikke målt: skråfotoet er ikke kalibrert"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   152,
+   151,
+   150
+  ],
+  "vegg_merknad": "lys grå grovpuss (k2 nov. 2020 overskyet 152/151/150; i sol mai 2024 overeksponert 243–250). Gavltrekanten over takfoten er rød tegl uten puss (k1 135/109/97). Modellen hadde 176/176/172",
+  "listverk": [
+   244,
+   244,
+   242
+  ],
+  "listverk_merknad": "hvite vinduer og vindskier (k1, k2); modellens karmfarge står",
+  "tak": [
+   118,
+   75,
+   73
+  ],
+  "tak_merknad": "rødbrun tegl (k2 118/75/73)",
+  "takfot": 6.3,
+  "takfot_merknad": "6,22–6,39 (k1 og k2, fire punkter). Modellen hadde h 6,3",
+  "mone": 8.7,
+  "mone_merknad": "DOM 14,55 moh (mønelinja 14,5–14,9) minus bakken ved nordgavlen 5,79 (DTM-celle E611078,5 N6564595,5) og østsida 5,82 (E611084,5 N6564584,5)",
+  "takform": {
+   "form": "halvvalm",
+   "ende": "gavl",
+   "gavl_til": 7.5,
+   "andre_ende": "halvvalm",
+   "mone_langs": "langside",
+   "usikker": "gavl_til fra DOM-pikselen 0,2 m inn fra nordgavlen (13,28 moh); ±0,4 m. Sørenden satt lik nordenden etter skråfotoet (N)"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl",
+   "vender": "N, mot Ove Ramms gate",
+   "venstre": [
+    -424.93,
+    336.27
+   ],
+   "hoyre": [
+    -435.77,
+    337.96
+   ],
+   "bilde": "k1",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 2.64,
+     "z": 0.77,
+     "b": 1.1,
+     "h": 2.07,
+     "farge": [
+      93,
+      36,
+      28
+     ],
+     "merknad": "rød fyllingsdør med glassrute, trapp og lite skjermtak over",
+     "usikker": "bredde: målt 1,40 med karm"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.71,
+     "z": 4.43,
+     "b": 1.34,
+     "h": 1.07,
+     "merknad": "andre etasje, hvit karm"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.71,
+     "z": 7.22,
+     "b": 0.95,
+     "h": 0.46,
+     "merknad": "lite vindu i teglgavlen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.51,
+     "z": 1.79,
+     "b": 0.83,
+     "h": 0.48,
+     "merknad": "lavt sprossevindu"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.75,
+     "z": 1.77,
+     "b": 0.84,
+     "h": 0.48
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.0,
+     "z": 1.78,
+     "b": 0.9,
+     "h": 0.47
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.53,
+     "z": 1.79,
+     "b": 0.4,
+     "h": 0.48,
+     "merknad": "smalt"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 5.55,
+     "z": 0.2,
+     "b": 0.75,
+     "h": 0.27,
+     "merknad": "kjellervindu"
+    }
+   ]
+  },
+  {
+   "navn": "langside",
+   "vender": "Ø, mot Cicignongata",
+   "venstre": [
+    -426.63,
+    325.31
+   ],
+   "hoyre": [
+    -424.93,
+    336.27
+   ],
+   "bilde": "k2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.52,
+     "z": 1.94,
+     "b": 1.87,
+     "h": 0.96,
+     "merknad": "bredt stuevindu, hvit karm"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.67,
+     "z": 1.92,
+     "b": 1.81,
+     "h": 0.97,
+     "merknad": "bredt stuevindu"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.83,
+     "z": 4.57,
+     "b": 1.25,
+     "h": 0.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.42,
+     "z": 4.58,
+     "b": 1.17,
+     "h": 0.94
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.07,
+     "z": 4.61,
+     "b": 1.23,
+     "h": 0.92
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View k2 nov. 2020 (overskyet); teglgavlen k1",
+  "listverk": "Street View k1 og k2",
+  "tak": "Street View k2 nov. 2020 (farge); formen: SEFRAK halvvalmtak, halvvalmen synlig i k1 og v1",
+  "takfot": "Street View k1 og k2 nov. 2020, målt",
+  "vinduer_dorer": "Street View k1 (nordgavlen) og k2 (østsida) nov. 2020; øvrige vegger: modellens elementer (behold_ulest)",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 14,55 − 5,81 moh",
+  "takform": "SEFRAK (halvvalm) = skråfoto 2024 (S og N, 02.05.2024): halvvalm i begge ender, mønet N–S. DOM: takfoten 12,0 moh = 6,2 (Street View 6,3)"
+ },
+ "ukjent": [
+  "sørgavlen målt (bare sett i skråfoto N) (gran og busker foran i k3 og v3)",
+  "gavlen mot vest (v0: nabohuset foran; k4: blokka i Ridehusgata 4)",
+  "sokkelen på østsida (hekk foran)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "grovpuss",
+   "hvorfor": "kartet tegner ikke pussstruktur"
+  },
+  {
+   "hva": "teglgavlen over takfoten",
+   "hvorfor": "arket har én veggfarge"
+  },
+  {
+   "hva": "skjermtaket over døra og trappa",
+   "hvorfor": "kartet tegner dem ikke"
+  },
+  {
+   "hva": "villvin på østveggen",
+   "hvorfor": "kartet tegner ikke vegetasjon på vegg"
+  },
+  {
+   "hva": "pipene",
+   "hvorfor": "skråfoto viser to (én på mønet med hvit hette, én murt); posisjonene er ikke målt, modellens to står"
+  },
+  {
+   "hva": "vestveggene (g0, g4) og sørgavlen (g3)",
+   "hvorfor": "g0 mai 2024 og g4 sep. 2023 viser bare teglblokka i Ridehusgata 4, som mangler i modellen (modellbildet ser fritt fram); g3 nov. 2020: gran og hekk foran. Sørgavlen har veranda med hvite søyler (skråfoto N 2024). Ikke målt"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (grå (spritpuss/grovpuss))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 6"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-193820409",
+   "p": [
+    [
+     -436.54,
+     333.0
+    ],
+    [
+     -435.77,
+     337.96
+    ],
+    [
+     -424.93,
+     336.27
+    ],
+    [
+     -426.63,
+     325.31
+    ],
+    [
+     -436.56,
+     326.85
+    ],
+    [
+     -435.63,
+     332.85
+    ]
+   ],
+   "h": 6.3,
+   "r": [
+    -431.17,
+    331.81,
+    10.97,
+    11.64,
+    -8.8
+   ],
+   "rf": 0.93,
+   "tk": [
+    [
+     -430.1,
+     332.09,
+     11.0,
+     12.5,
+     -8.8
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    176,
+    176,
+    172
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "tak2": [
+    [
+     [
+      -435.63,
+      332.86,
+      0.0
+     ],
+     [
+      -436.54,
+      333.0,
+      0.0
+     ],
+     [
+      -436.16,
+      335.48,
+      2.509
+     ],
+     [
+      -432.77,
+      334.95,
+      2.51
+     ]
+    ],
+    [
+     [
+      -436.56,
+      326.85,
+      0.0
+     ],
+     [
+      -435.63,
+      332.86,
+      0.0
+     ],
+     [
+      -432.77,
+      334.95,
+      2.51
+     ],
+     [
+      -430.67,
+      332.08,
+      5.028
+     ],
+     [
+      -431.59,
+      326.08,
+      5.028
+     ]
+    ],
+    [
+     [
+      -424.93,
+      336.27,
+      0.0
+     ],
+     [
+      -426.63,
+      325.31,
+      0.0
+     ],
+     [
+      -431.59,
+      326.08,
+      5.028
+     ],
+     [
+      -430.67,
+      332.08,
+      5.028
+     ]
+    ],
+    [
+     [
+      -435.77,
+      337.95,
+      0.0
+     ],
+     [
+      -424.93,
+      336.27,
+      0.0
+     ],
+     [
+      -430.67,
+      332.08,
+      5.028
+     ],
+     [
+      -432.77,
+      334.95,
+      2.51
+     ],
+     [
+      -436.16,
+      335.48,
+      2.509
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -436.54,
+      333.0,
+      0.0
+     ],
+     [
+      -436.16,
+      335.48,
+      2.509
+     ]
+    ],
+    [
+     [
+      -436.16,
+      335.48,
+      2.509
+     ],
+     [
+      -435.77,
+      337.95,
+      0.0
+     ]
+    ],
+    [
+     [
+      -426.63,
+      325.31,
+      0.0
+     ],
+     [
+      -431.59,
+      326.08,
+      5.028
+     ]
+    ],
+    [
+     [
+      -431.59,
+      326.08,
+      5.028
+     ],
+     [
+      -436.56,
+      326.85,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -434.1,
+     335.41,
+     7.41,
+     -8.9
+    ],
+    [
+     -430.99,
+     328.67,
+     8.67,
+     -98.7
+    ]
+   ],
+   "vind": [
+    [
+     -430.35,
+     337.12,
+     1.1,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     -434.93,
+     337.83,
+     1.6,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -432.64,
+     337.47,
+     1.6,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -428.06,
+     336.76,
+     1.6,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -425.77,
+     336.4,
+     1.6,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     -430.35,
+     337.12,
+     4.6,
+     0.9881,
+     -0.154,
+     0.154,
+     0.9881,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193820409,
+     "uuid": "86fafd96-442b-59bf-9270-f4687f5f0f3f",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17868808"
+     ],
+     "matrikkelenheter": [
+      "17388570"
+     ]
+    }
+   ],
+   "th": 0.49,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "høy",
+    "side": "N (gatefasade, gavl mot gata)",
+    "vegg": [
+     -430.35,
+     337.12
+    ],
+    "n": [
+     0.154,
+     0.9881
+    ],
+    "kamera": [
+     -427.3,
+     342.4
+    ],
+    "heading": 190.0,
+    "rader": [
+     4,
+     1
+    ],
+    "dorer": 1
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (grå (spritpuss/grovpuss))",
+   "vegg_aar": 2024,
+   "dor_farge": "#8a3226",
+   "karm_farge": "#f4f4f2",
+   "takform_lest": "sal"
+  }
+ },
+ "deler": [
+  {
+   "navn": "lav fløy i én etasje vest for gavlkroppen",
+   "type": "hus",
+   "omriss": [
+    [
+     -434.02,
+     337.69
+    ],
+    [
+     -435.77,
+     337.96
+    ],
+    [
+     -436.54,
+     333.0
+    ],
+    [
+     -434.79,
+     332.71
+    ]
+   ],
+   "takfot": 2.9,
+   "mone": 3.6,
+   "takform": {
+    "form": "pult",
+    "hoy_side": {
+     "a": [
+      -434.02,
+      337.69
+     ],
+     "b": [
+      -434.79,
+      332.71
+     ]
+    }
+   },
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset: nordvestre hjørne (-435,77/337,96 og -436,54/333,0, der vestveggen har et knekk), delt fra nordgavlen ved u 9,2 (g1 nov. 2020, k1a mai 2024: gavlkroppen u 0–9,2) parallelt med langsida ned til knekket",
+    "takfot": "k1a mai 2024: den lave fløya står med takkanten ca. en tredjedel av gavlkroppens takfot (6,3); DOM − DTM 3,1–3,7 i rutene over fløya (x -435,6), takkanten ca. 2,9",
+    "mone": "DOM − DTM: 3,6–3,7 inntil gavlkroppen",
+    "takform": "skråfoto 2024 mot S (02.05.2024): et lavere, mørkere tak inntil gavlkroppens vestside; fallet ut fra gavlkroppen er ikke målt i DOM (1 m-piksler over en 1,8 m bred fløy)",
+    "vegg": "husets grå puss (k1a)",
+    "tak": "husets (skråfoto S)"
+   }
+  }
+ ]
+}

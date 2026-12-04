@@ -1,0 +1,344 @@
+{
+ "om": "Avvikslista (Vegar 02.11 16:44: «Kan du holde styr på dette slik at ting du gjør ikke havner i glemmeboken når du driver å fikser? ... nesten er ikke lov»). Hver feil Vegar eller vi selv ser i kartet står her til den er rettet OG bevist. Regel 36 er rød så lenge en sak er åpen, eller en lukket sak mangler bevis (skjermbilde før og etter som finnes i repoet) og vakt (regel eller test som fanger feilen hvis den kommer tilbake). Saker fjernes aldri; de lukkes.",
+ "saker": [
+  {
+   "id": "A1",
+   "dato": "2026-11-02",
+   "fra": "Vegar",
+   "hva": "Infanterikasernen (bnr-193867537): veggen mot vest mangler mange vinduer",
+   "hvor": {
+    "bygg_id": "bnr-193867537"
+   },
+   "status": "lukket",
+   "aarsak": "Versjonskonflikt i kjeden. Kasernens fasade etter ombyggingen (verktoy/kaserna.py, 27.10: akser på 3,4 m, granittsokkel med kjellervinduer, to etasjer, grønne dører mot torget) ble lagt inn utenfor kjeden (verktoy/bygg_kjede.py). 30.10 kl. 01.14 (195909a) la fasade_tegning.py legg_inn Kvartal11 og reglene over (3 rader på 1,6/4,6/7,6 m), og 01.35 (6b90384) fikk veggen mot torget (vegg 17, 44 m, normal 20°) Street View aug. 2010 der bare 6+5 vinduer synes: 11 vinduer i stedet for 45. grunnmur.py og streetview_fasader.py fredet Kasernen, fasade_tegning.py gjorde det ikke. Samme rot: gårdsmurene (data/teglmurer.json) stod med brannstasjonens gamle hjørner fra før grunnmuren, og tre «bed» langs vestveggen (bakke.py) var Kasernens tak som heller ut over torget i ortofotoet (sonen rundt hus var 1,25 m uansett høyde).",
+   "rettet_i": "c626945",
+   "bevis": [
+    "rapport/avvik/A1-foer-torgveggen-az160.jpg",
+    "rapport/avvik/A1-etter-torgveggen-az160.jpg",
+    "rapport/avvik/A1-foer-mobilretning-az193.jpg",
+    "rapport/avvik/A1-etter-mobilretning-az193.jpg",
+    "rapport/avvik/A1-foer-vestveggen-az235.jpg",
+    "rapport/avvik/A1-etter-vestveggen-az235.jpg",
+    "rapport/avvik/A1-foer-gaarden-az340.jpg",
+    "rapport/avvik/A1-etter-gaarden-az340.jpg"
+   ],
+   "vakt": "37_egne_fasader",
+   "rettelse": "datalag.EGNE_FASADER: Kasernen eies av kaserna.py; fasade_tegning.py hopper over den; kaserna.py står i kjeden etter landemerker.py og tar bare ut egne linjer. Dørene i gården fra Kvartal11 (gården er ikke i illustrasjonene). bakke.py: helningssone 0,2 × mønehøyden (min 1,25 m), de tre bed-flatene er skjult. Resultat: alle ni ytterveggene har kjellervinduer og vinduer i begge etasjer i hver akse (regel 37), vegg 17: 13+13+13. Kjeden kjørt i kopi gir samme data (regel 39)."
+  },
+  {
+   "id": "A2",
+   "dato": "2026-11-02",
+   "fra": "Vegar",
+   "hva": "Et rart lite hus foran en port, plassert feil, «rett ovenfor kirken» sett fra mobilens sluttbilde (asimut 193), dvs. i retning Tøihuset",
+   "hvor": {
+    "naer": "bnr-193867529 (Kirken), mot Tøihuset"
+   },
+   "status": "lukket",
+   "aarsak": "Porten i Kasernens gårdsmur mot Rådhusgaten (teglmurer mu-1) ble lagt midt i muren av verktoy/kaserna.py 27.10. 29.10 kom FKB-skuret pb-46 (5,4 × 2,4 m, grått tak i Kvartal11) inn fra kommunekartet akkurat der, med beige vegg og en dør satt av vinduer_regler.py: et lite hus inne i portbuen (bildet A2-foer-etter-porten-mot-gata-utsnitt.jpg, øverst). Kvartal11 tegner porten en firedel av muren fra fløyen og skuret midt på. Murens ender var dessuten de gamle hjørnene fra før grunnmuren (kaserna.py stod ikke i kjeden), så muren gikk 1,3 m² inn i skuret. Ved porten mot kirka (portbygget pb-51) gikk muren mu-2 tvers gjennom buen, og portbygget stod beige: murfargen satt for hånd 30.10 ble overstyrt av vegg_nye.py samme dag. Tolkning: «rett ovenfor kirken» = rett over for kirka, sett fra Kasernen; begge portene er mellom Kasernen og kirka.",
+   "rettet_i": "c626945",
+   "bevis": [
+    "rapport/avvik/A2-foer-etter-porten-mot-gata-utsnitt.jpg",
+    "rapport/avvik/A2-foer-muren-mot-gata-az64.jpg",
+    "rapport/avvik/A2-etter-muren-mot-gata-az64.jpg",
+    "rapport/avvik/A2-foer-porten-mot-gata-az60.jpg",
+    "rapport/avvik/A2-etter-porten-mot-gata-az60.jpg",
+    "rapport/avvik/A2-foer-porten-mot-kirka-az193.jpg",
+    "rapport/avvik/A2-etter-porten-mot-kirka-az193.jpg"
+   ],
+   "vakt": "38_porter_og_murer_fri",
+   "rettelse": "kaserna.py (nå i kjeden): porten i mu-1 på 23,5 % fra fløyen (Kvartal11), skuret pb-46 i murens tegl uten dør, «aapninger» i muren der et portbygg står (src/19), portbyggene i Kasernemurene i murens tegl. Usikkert: porten står under et tre (DOM-krone 1,5 m fra portens midte); ortofotoet kan ikke vise porten under kronene, så plassen er tegningens."
+  },
+  {
+   "id": "A3",
+   "dato": "2026-11-02",
+   "fra": "Vegar",
+   "hva": "Bygningsnr. 193972101 har fått «et eller annet rart foran huset»",
+   "hvor": {
+    "bygg_id": "bnr-193972101"
+   },
+   "status": "lukket",
+   "aarsak": "Parkeringsflaten til parkering-1-4627 (Torvgaten, beboerparkering): src/17 tegnet kommunens rad som en glatt grå flate 12 cm over brosteinen langs hele garasjefasaden, oppå den målte brosteinsflaten med oppmerking (fl-576). Det så ut som en mørk skrå plate foran huset. Samme feil på 19 andre rader med målt flate (bl.a. Kasernegaten ved Kasernen).",
+   "rettet_i": "ea0b5af",
+   "bevis": [
+    "rapport/avvik/A3-foer-torvgaten-az193.jpg",
+    "rapport/avvik/A3-etter-torvgaten-az193.jpg",
+    "rapport/avvik/A3-foer-etter-utsnitt.jpg"
+   ],
+   "vakt": "40_parkering_paa_brostein",
+   "rettelse": "src/17: der raden er målt som flate (flater[].parkering_id), tegnes bare flaten og oppmerkingen."
+  },
+  {
+   "id": "A4",
+   "dato": "2026-11-02",
+   "fra": "Vegar",
+   "hva": "«en del annet rart der også»: gå hele byen systematisk etter samme typer feil (manglende vinduer, løse/feilplasserte småbygg og objekter foran fasader og porter) og legg hvert funn inn her som egen sak",
+   "hvor": {
+    "hele": true
+   },
+   "status": "lukket",
+   "aarsak": "Runden kvartal for kvartal: funnene ble egne saker (A10, A13–A16), alle lukket med bevis og vakt.",
+   "rettet_i": "12ab1ca",
+   "bevis": [
+    "rapport/avvik/A4-kvartaler-tre-vinkler.jpg"
+   ],
+   "vakt": "36_avviksliste",
+   "merknad": "02.11 kveld: kontaktark for alle 17 kvartaler fra tre vinkler (asimut 193, 200 og 20) med A8–A15 på plass: rapport/avvik/A4-kvartaler-tre-vinkler.jpg. Funn rettet som egne saker: A13 (blanke vegger, vinduer over takfoten), A14 (Mellomporten), A15 (brostein på brostein), A10 gjenåpnet og lukket (steinetasjen). Funn som står åpent: A16 (hvit flekk ved Tell). A4 lukkes når A16 er lukket."
+  },
+  {
+   "id": "A5",
+   "dato": "2026-11-02",
+   "fra": "Vegar",
+   "hva": "«versjonskonflikt»: sjekk om rettelser som en gang var gjort (vinduer, småbygg, porter) har falt ut ved sammenslåinger av greiner",
+   "hvor": {
+    "hele": true
+   },
+   "status": "lukket",
+   "aarsak": "Rettelser lagt inn utenfor kjeden (verktoy/bygg_kjede.py) ble overstyrt neste gang kjeden gikk, eller ble stående med gamle mål. Funnet: (1) verktoy/kaserna.py (27.10) stod ikke i kjeden: vind overstyrt av fasade_tegning.py 30.10 01.14 (195909a) og Street View 01.35 (6b90384), gårdsmurene med brannstasjonens hjørner fra før grunnmuren 29.10 (A1, A2). (2) pb-51 sin murfarge satt for hånd 30.10 17.45 (4d44b76), overstyrt av vegg_nye.py (A2). (3) bakke.py overflater var ikke kjørt etter siste grunnmur: en ny kjøring gir 7 nye flater (fl-641–647). Sjekket uten funn: alle 9 204 linjer i rettelseslaget mot det kartet viser; v33-vinduene er overstyrt med vilje av tegningen som vektor (29.10, kjedens rekkefølge); regel 04-flyttingen (24.10) er overstyrt, men regel 04 er grønn; Vegars tre linjer (Torvgata gul, 24.10) gjelder fortsatt gjennom merknadene; alle 46 hus i kilder/bygg-merknader.json har det merknaden setter. Kjeden kjørt på nytt i en kopi gir nøyaktig dataene i repoet (bare et IoU-tall i en kildetekst flytter seg).",
+   "rettet_i": "c626945",
+   "bevis": [
+    "rapport/avvik/A1-foer-torgveggen-az160.jpg",
+    "rapport/avvik/A1-etter-torgveggen-az160.jpg",
+    "rapport/avvik/A2-foer-etter-porten-mot-gata-utsnitt.jpg",
+    "rapport/39_kjeden_stabil.md"
+   ],
+   "vakt": "39_kjeden_stabil",
+   "rettelse": "kaserna.py i kjeden med datalag.EGNE_FASADER; pb-51/pb-46 sin farge fra kaserna.py; bakke.py overflater kjørt (fl-641–647 i id-registeret). Ny regel 39 kjører kjeden i en kopi og er rød når noe i repoet bare lever fordi kjeden ikke er kjørt siden."
+  },
+  {
+   "id": "A6",
+   "dato": "2026-11-02",
+   "fra": "Claude (A4)",
+   "hva": "Parkeringsflaten parkering-1-4625 (Færgeportgaten, beboerparkering) lå over to hus og plenen i øst",
+   "hvor": {
+    "parkering_id": "parkering-1-4625",
+    "naer": [
+     205,
+     140
+    ]
+   },
+   "status": "lukket",
+   "aarsak": "Håndmålt ramme i kilder/flater-maalt.json (29.10) med seks grove hjørner: «nordkanten er usikker». Rammen tok med husveggene og plenkanten.",
+   "rettelse": "Målt på nytt i ortofoto 2024 langs husveggene og plenkanten (kilder/flater-maalt.json, verktoy/parkering.py lag). Regel 40 er utvidet: en parkeringsflate som tegnes, kan ikke ligge over 10 % på gress eller i hus (den gamle rammen: 16 % i hus).",
+   "rettet_i": "ea0b5af",
+   "bevis": [
+    "rapport/avvik/A6-foer-faergeportgaten-az200.jpg",
+    "rapport/avvik/A6-etter-faergeportgaten-az200.jpg"
+   ],
+   "vakt": "40_parkering_paa_brostein"
+  },
+  {
+   "id": "A7",
+   "dato": "2026-11-02",
+   "fra": "Claude (A4)",
+   "hva": "To små brune «bed» på brosteinen i Kasernegården, inntil gårdsmuren mot Rådhusgaten (fl-467, fl-476)",
+   "hvor": {
+    "naer": [
+     49,
+     -22
+    ]
+   },
+   "status": "lukket",
+   "aarsak": "bakke.py overflater leste murens og brannstasjonens halvskygge i ortofoto 2024 som bar jord. Kvartal11 og fotoet viser belagt gård.",
+   "rettelse": "bakke.py: bar jord (bed) må ses i sol på minst halve flaten (BED_SETT 0,5), som belagte flater allerede måtte. 30 av 61 bed i byen lå i skygge eller halvskygge og er tatt ut; ortofotoet sjekket for fl-278 og fl-341 (skygge av hus og tre). En håndflate langs muren ble prøvd først og tatt ut igjen (den ga en rett asfaltstripe). Regel 15 og 31 grønne.",
+   "rettet_i": "0ffb8c0",
+   "bevis": [
+    "rapport/avvik/A7-foer-kasernegaarden-ovenfra.jpg",
+    "rapport/avvik/A7-etter-kasernegaarden-ovenfra.jpg",
+    "rapport/avvik/A7-foer-etter-utsnitt.jpg"
+   ],
+   "vakt": "31_overflater"
+  },
+  {
+   "id": "A8",
+   "dato": "2026-11-02",
+   "fra": "Vegar (18.26, vedlegg 1 og 2)",
+   "hva": "«Tagger» som glitcher og vibrerer når man scroller: lyse takkete striper langs en liten rød portbygning (Mellomporten) og striper på bakken langs husvegger og stier",
+   "hvor": {
+    "naer": "Mellomporten pb-11 (-67, 75) og veikryss i hele byen"
+   },
+   "status": "lukket",
+   "aarsak": "Bakken er mange lag nesten i samme høyde: brostein 5 cm, gangveier 7 cm, flater 9 cm, kjøreveier 10 cm, parkering 12 cm, gress 28 cm. På avstand er dybdebufferen grovere enn centimeterne, så lag av ulik farge z-kjempet og flimret i fart: 139 kryss mellom veier med ulik flate (1 467 m²) og 2 overlapp mellom flater av ulik type lå i nøyaktig samme høyde. På vollene skar rette veibiter (punkter opptil 30 m fra hverandre) gjennom terrenget, som stakk opp som takker (ved Mellomporten).",
+   "rettelse": "src/03 BAKKELAG/bakkelag(): hvert bakkelag og hver farge i laget har egen polygonOffset (terreng/brostein < veier < flater < parkering < gress), så rekkefølgen ikke avhenger av centimeter; src/08: veibitene deles opp til halve terrengrutenettet og hver kant legges minst 6 cm over terrenget.",
+   "rettet_i": "7cd88da",
+   "bevis": [
+    "rapport/avvik/A8-foer-mellomporten-az200.jpg",
+    "rapport/avvik/A8-etter-mellomporten-az200.jpg",
+    "rapport/avvik/A8-foer-mellomporten-az20.jpg",
+    "rapport/avvik/A8-etter-mellomporten-az20.jpg",
+    "rapport/avvik/A8-foer-etter-utsnitt.jpg"
+   ],
+   "vakt": "42_bakkelag",
+   "merknad": "Flimringen i fart kan ikke filmes på programvare-GPU-en; stillbildene viser takkene ved Mellomporten (gress gjennom stien) før og etter. Vedlegg 2 (striper langs husvegger) er samme årsak: kryss mellom veier av ulik flate. Vegar bør se etter i Chrome når det er slått inn."
+  },
+  {
+   "id": "A9",
+   "dato": "2026-11-02",
+   "fra": "Vegar (18.26, vedlegg 3 og 4)",
+   "hva": "Artillerigården står «synket i jorden»: første etasje uten vinduer og dører til huset klikkes og løftes",
+   "hvor": {
+    "bygg_id": "bnr-193868061"
+   },
+   "status": "lukket",
+   "aarsak": "Ikke terrenget: src/19 tegnet en egen «granittsokkel» 16 cm utenfor veggen for alle hus med feltet sokkel (laget 27.10 for Kasernens 1,1 m). Artillerigården fikk 29.10 en natursteinsetasje på 3,1 m (merknad fra Vegars kvartalskontroll), så båndet dekket hele første etasje med vinduer og dør. Båndet lå i en egen gruppe som ikke ble løftet med huset, derfor kom vinduene fram ved klikk. Bare Artillerigården og Kasernen hadde sokkel; på Kasernen stod kjellervinduene 20 cm ut for å synes foran båndet.",
+   "rettelse": "src/19-båndet er tatt ut; sokkelen tegnes bare av src/07 (3 cm ut, vinduene 5 cm, løftes med huset). kaserna.py legger kjellervinduene i veggen.",
+   "rettet_i": "1c9f6e3",
+   "bevis": [
+    "rapport/avvik/A9-foer-artillerigaarden-az30.jpg",
+    "rapport/avvik/A9-etter-artillerigaarden-az30.jpg",
+    "rapport/avvik/A9-foer-artillerigaarden-az210.jpg",
+    "rapport/avvik/A9-etter-artillerigaarden-az210.jpg"
+   ],
+   "vakt": "41_sokkel_skjuler_ikke"
+  },
+  {
+   "id": "A10",
+   "dato": "2026-11-02",
+   "fra": "Vegar (18.26, vedlegg 5)",
+   "hva": "Artillerigårdens første etasje er grove natursteiner med tegl over; kartet hadde en brun flate",
+   "hvor": {
+    "bygg_id": "bnr-193868061"
+   },
+   "status": "lukket",
+   "aarsak": "Sokkelen hadde bare én farge (brun [178,150,138] fra tegningen) og ikke materiale. Street View-avlesningen har «kjeller_sokkel» for 160 sider, med naturstein/granitt/puss og høyde for mange hus, men den ble ikke brukt.",
+   "rettelse": "sokkel.type (naturstein/puss): src/05 tegner naturstein med skift, blokker, fuger og tone per stein (tegnet, ikke foto). Artillerigården: grå/rosa naturstein i merknaden (Vegar 02.11). Ny verktoy/sokkel.py i kjeden leser kjeller_sokkel i avlesningen: 48 hus fikk sokkel (43 naturstein, 5 puss), bare fra observasjoner som peker på huset (A12).",
+   "rettet_i": "ffcc0e4",
+   "bevis": [
+    "rapport/avvik/A10-etter-artillerigaarden-naer.jpg",
+    "rapport/avvik/A10-etter-artillerigaarden-steinetasje-az40.jpg",
+    "rapport/avvik/A10-foer-artillerigaarden-naer.jpg",
+    "rapport/avvik/A10-foer-artillerigaarden-steinetasje-az40.jpg",
+    "rapport/avvik/A10-foer-etter-steinetasje-utsnitt.jpg"
+   ],
+   "vakt": "41_sokkel_skjuler_ikke",
+   "gjenaapnet": "02.11 (koordinator, med A10-etter-bildet): steinen dekket bare et bånd under vinduene i første etasje. Vegar: hele første etasje er grov stein. Årsak: sokkelhøyden var et fast tall (3,1 m fra merknaden), mens huset har to høye etasjer (h 9,0) og de utegnede veggene fikk tre vindusrader fra reglene (3 m etasjehøyde), så første rad stod i steinen og to rader over. Rettelse: sokkel.etasje (merknaden) gir steinhøyden = underkant av andre etasjes vinduer, regnet hver gang (datalag.sokkel_etasje); utegnede vegger får husets tegnede rader (fasade_tegning.rader_som_tegnet), så Artillerigården har to rader overalt. De andre natursteinhusene: sokkel.py leser nå også materialet i Street View: 1 hel etasje (Artillerigården), 4 hus der hele veggen er stein (Krutthuset, Det grundmurede provianthus, Hovedvakten, Kruttårnet); de øvrige er lave sokler målt i Street View («ca. 1,2 m» o.l.), riktige som bånd. Vakt: regel 41 er rød når kildene sier steinetasje/steinvegg og steinen er lavere enn underkant av andre etasjes vinduer/veggen.",
+   "merknad": "Andre etasjes vinduer står i reglenes standardhøyde (4,6 m midt) under en takfot på 9,0 m; Street View viser vinduene høyere i den høye teglstasjen. Ikke rettet her."
+  },
+  {
+   "id": "A11",
+   "dato": "2026-11-02",
+   "fra": "Vegar (18.29, Street View-bilde)",
+   "hva": "Mormors Café er burgunder i kartet; skal være gul/oker",
+   "hvor": {
+    "bygg_id": "bnr-193867987"
+   },
+   "status": "lukket",
+   "aarsak": "Fargen kom fra kvartaltegningen kvartal6 (burgunder). Street View-avlesningen hadde «okergul» fra 2010 (eldre enn tegningen, derfor ikke brukt) og «lys okergul/gul» fra 2024 på siden mot Voldportgaten, men fargeregelen leste bare hovedbildet. Begge kamerastrålene treffer dessuten nabohusene (bnr-193971318 og bnr-193867979) først, så koblingen var usikker (A12).",
+   "rettelse": "Merknad på huset (kilder/bygg-merknader.json): okergul etter Vegar 02.11. sv_kobling.les() gjør nå nyeste godkjente observasjon til hovedavlesning.",
+   "rettet_i": "d60888d",
+   "bevis": [
+    "rapport/avvik/A11-foer-mormors-cafe.jpg",
+    "rapport/avvik/A11-etter-mormors-cafe.jpg"
+   ],
+   "vakt": "43_streetview_kobling"
+  },
+  {
+   "id": "A12",
+   "dato": "2026-11-02",
+   "fra": "Vegar (18.29)",
+   "hva": "Street View-bildene stemmer ikke helt med 3D-modellene: bilde→bygg-koblingen er feil for flere hus",
+   "hvor": {
+    "hele": true
+   },
+   "status": "lukket",
+   "aarsak": "Avlesningen (29.10) koblet bilder til hus etter adresse og retning uten å sjekke hva kameraet faktisk ser. Strålesjekk fra kamerapunkt og retning (pano_url) mot modellens omriss: 78 av 332 observasjoner (48 hus) har et annet hus først i den delen av bildet avlesningen sier (venstre/høyre/midten): nabohuset, huset over gata eller et skur foran. Eksempler: bnr-193972101 (A3-garasjene) fikk 67774 sin fasade, bnr-193867804 så 72462.",
+   "rettelse": "verktoy/sv_kobling.py i kjeden (før streetview_fasader.py): dommen per observasjon i kilder/streetview/kobling-geometri.json; streetview_farger, streetview_fasader, tak_farge/vegg_nye, sokkel og fasadesegmenter leser avlesningen gjennom sv_kobling.les(), så observasjoner som peker på et annet hus ikke brukes, og tegningen/trykket gjelder der. Endret: veggfarge på 12 hus, vinduer på 18, sokkel på 6, fasadekilde på 7.",
+   "rettet_i": "d60888d",
+   "bevis": [
+    "rapport/avvik/A12-straaler.png",
+    "kilder/streetview/kobling-geometri.json"
+   ],
+   "vakt": "43_streetview_kobling",
+   "merknad": "Strålesjekken er streng: en observasjon som beskriver huset helt ute i bildekanten bak et annet hus, regnes som feil og brukes ikke; da gjelder tegningen/trykket. Eksempel: bnr-193868525 (Torvet) går fra okergul til tegningens laks (Kvartal4BITMP), fordi 2024-bildet ser bnr-193971946 først. Vegar bør se over listen i kobling-geometri.json der han kjenner husene."
+  },
+  {
+   "id": "A13",
+   "dato": "2026-11-02",
+   "fra": "Koordinator (A4)",
+   "hva": "Frie vegger uten vinduer på hus som har vinduer på andre sider (bnr-16308102, Voldporten, bnr-194006187, Det nye rådhus, bnr-193972306, bnr-193972446 m.fl.), og vinduer over takfoten",
+   "hvor": {
+    "hele": true
+   },
+   "status": "lukket",
+   "aarsak": "Fasadeverktøyene ga vinduer bare til vegger med kilde (tegningen, Street View) eller til hus merket «antatt». Vegger tegningen ikke viser, på hus fra tegningen, og hus uten fasadekilde ble blanke: 52 frie vegger på 23 hus. Reglene ga også utegnede vegger etasjer etter 3 m (tre rader på Artillerigården). Vinduer lest mot en eldre, høyere høyde stod over takfoten (54 vinduer på 10 hus, f.eks. Det grundmurede provianthus med rader på 7,6 m og h 6,0).",
+   "rettelse": "verktoy/blanke_vegger.py i kjeden: frie vegger på minst 3 m uten vinduer og uten kilde for blank vegg får vinduer i husets egen rytme (radhøyder og vindusstørrelse fra husets vinduer, akser 2,8 m). fasade_tegning.rader_som_tegnet: reglenes rader flyttes til husets tegnede rader. datalag.hoyden_styrer tar ut vinduer over takfoten som ikke hører til en ark.",
+   "rettet_i": "ffcc0e4",
+   "bevis": [
+    "rapport/avvik/A13-etter-bnr-16308102-az202.jpg",
+    "rapport/avvik/A13-etter-bnr-193972306-az127.jpg",
+    "rapport/avvik/A13-etter-bnr-193972446-az26.jpg",
+    "rapport/avvik/A13-etter-bnr-194006187-az111.jpg",
+    "rapport/avvik/A13-etter-det-nye-raadhus-az195.jpg",
+    "rapport/avvik/A13-etter-provianthus-az200.jpg",
+    "rapport/avvik/A13-etter-voldporten-az206.jpg",
+    "rapport/avvik/A13-foer-bnr-16308102-az202.jpg",
+    "rapport/avvik/A13-foer-bnr-193972306-az127.jpg",
+    "rapport/avvik/A13-foer-bnr-193972446-az26.jpg",
+    "rapport/avvik/A13-foer-bnr-194006187-az111.jpg",
+    "rapport/avvik/A13-foer-det-nye-raadhus-az195.jpg",
+    "rapport/avvik/A13-foer-provianthus-az200.jpg",
+    "rapport/avvik/A13-foer-voldporten-az206.jpg"
+   ],
+   "vakt": "44_ingen_blanke_vegger",
+   "merknad": "Blanke vegger som står igjen er brannmurer mot lavere nabohus (felles vegg i kommunekartet, f.eks. Binggården), blanke etter tegningen eller merknad."
+  },
+  {
+   "id": "A14",
+   "dato": "2026-11-02",
+   "fra": "Koordinator (A4)",
+   "hva": "Mellomporten (pb-11) er rød etter en udømt trykkfarge",
+   "hvor": {
+    "bygg_id": "pb-11"
+   },
+   "status": "lukket",
+   "aarsak": "vegg_nye.py brukte 2015-trykkfila (ikke dømt mot 2019-trykket) når tegningen ikke hadde huset. Det finnes ingen Street View-observasjon av porten, og ortofotoet ser bare taket (mørk grå).",
+   "rettelse": "Portaler (data/porter.json typ mur) uten dømt kilde får grått puss [204,200,192] i vegg_nye.py til tegningen eller Street View avgjør. Kongeporten og pb-51 (Kasernen) har egne kilder.",
+   "rettet_i": "3adf404",
+   "bevis": [
+    "rapport/avvik/A14-etter-mellomporten-az200.jpg",
+    "rapport/avvik/A14-foer-mellomporten-az200.jpg"
+   ],
+   "vakt": "38_porter_og_murer_fri"
+  },
+  {
+   "id": "A15",
+   "dato": "2026-11-02",
+   "fra": "Koordinator (A4)",
+   "hva": "Rett skjøt i brosteinen over Torvet, og stripete/omrissede bånd langs gatene",
+   "hvor": {
+    "naer": "Torvet og Raadhusgaten"
+   },
+   "status": "lukket",
+   "aarsak": "Brostein lå oppå brosteinen: 24 brosteinsflater (bl.a. parkeringsfelt) og 16 veier med brosteinsflate ligger helt inne i brosteinsgrunnen (src/04) et par centimeter høyere. Mønsteret er det samme, men streken (src/01) tegnet kanten der høyden skifter: en rett skjøt over Torvet og omrissede bånd i gatene.",
+   "rettelse": "src/03 iBrostein/alleIBrostein; src/08 og src/17 tegner ikke brostein som ligger i brosteinsgrunnen (oppmerkingen står).",
+   "rettet_i": "3adf404",
+   "bevis": [
+    "rapport/avvik/A15-foer-torvet-az193.jpg",
+    "rapport/avvik/A15-etter-torvet-az193.jpg",
+    "rapport/avvik/A15-foer-gate-az320.jpg",
+    "rapport/avvik/A15-etter-gate-az320.jpg"
+   ],
+   "vakt": "45_brostein_paa_brostein"
+  },
+  {
+   "id": "A16",
+   "dato": "2026-11-02",
+   "fra": "Claude (A4, kontaktark fra tre vinkler)",
+   "hva": "Hvit flekk på vollen ved Tell (rundt x 150, y -80) som kommer og går med kameraet: asimut 193 gir hvitt, 194 gir grønt gress, 193 igjen hvitt (samme senter [158,-79], faktor 3)",
+   "hvor": {
+    "naer": [
+     150,
+     -80
+    ]
+   },
+   "status": "lukket",
+   "aarsak": "Ikke funnet. Utelukket med prøvebygg: lagforskyvningen (A8, polygonOffset av), papirtoningen i etterbehandlingen (farget magenta: uendret), bakgrunnsgrensen for dybden (>=1,0: uendret), frustum-culling av de sammenslåtte bakkeflatene (av: uendret), kontaktskyggen (av: uendret). Fantes også før dagens endringer (bygg fra før A8). Fargen (239,236,228) er nesten papirfargen. Ortofotoet viser en lys grusplass rundt de to husene, men den hvite flaten går også inn i gresset under trærne. 03.11 01:40: ikke gjenskapt i 12ab1ca (asimut 190, 193 og 194 gir grønt gress). Det som kom inn mellom: natt/samlet b6f7c26 (kontaktskyggen snudd ut og løftet over bakkelagene, punch, solgløtt) og agentens siste bygg med hTer/delPaaTerreng. Hvilken av dem som fjernet flekken, er ikke isolert.",
+   "rettelse": "Delvis: flatene og veiene legges nå på terrengnettets trekanter (hTer, src/08) og deles opp (delPaaTerreng, src/17), så de ikke skjærer gjennom vollene (vakt i regel 42). Flekken står igjen.",
+   "rettet_i": "12ab1ca",
+   "bevis": [
+    "rapport/avvik/A16-hvit-flekk-az193-194-193.jpg",
+    "rapport/avvik/A16-etter-az193-194.jpg"
+   ],
+   "vakt": "46_ingen_papirflekk"
+  }
+ ]
+}

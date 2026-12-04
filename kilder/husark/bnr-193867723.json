@@ -1,0 +1,335 @@
+{
+ "id": "bnr-193867723",
+ "navn": "Voldgaten 6 (Mammahuset), okergult panelt toetasjes hus mot Voldgaten",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": null,
+  "grunn": "Arket stemmer med fotoene (7 vinduer oppe, bredt vindu + dør med overlys + 4 vinduer nede, sal, takfot 7,5, farge hvitbalansert til sand/khaki, granittsokkel). Men huset tegnes fra Vegars dom (Del A, fryst), så godkjenning endrer ikke kartet, og kontrollarket (b1h, b3h) viser dommens blekgule vegg mot fotoets sand/khaki. Vegar avgjør om dommen skal følge arket.",
+  "gjelder": "PAG-1755 (HUS 15): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: omrisset er 15,3 m mot 17,0 m i kommunekartet og 16,8 m i SEFRAK, og det er ikke kontrollert hvilken ende som er kuttet. | PAG-1796 (GODKJENN 5, Studio 23.11): kontrollert foto | modell fra tre nye panoramaer foran fasaden (b1h nov. 2020 14 m 17°, b2h okt. 2019 6,4 m 2°, b3h mai 2024 6,7 m 13°); veggfarge, dørfarge og sokkel rettet; forslag false (Vegars dom)."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1c, v1, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1c",
+   "fasade": "gatefasaden mot SØ (Voldgaten), nov. 2020, 62°, 16,2 m, sett fra nord: hele fasaden mellom nedløpet mot det rosa nabohuset i sør (venstre) og nedløpet mot det hvite sveitserhuset i nord (høyre); 7 vinduer i 2. etasje, vindu + dør + 4 vinduer i 1. etasje, høy granittsokkel. Rutenettet bommer; målt med homografi fra de fire hjørnene (hom.py), takfot 7,5 fra DOM",
+   "pano": "TRcpbjAcHXOON0Z1jeceRQ",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (62° fra normalen, 16,2 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "samme fasade fra sør, mai 2024, 63°, 13,0 m (nyeste): olivengul/oker panel, mørke oliven/brune karmer, grønn tofløyet dør med overlys, det sørligste vinduet i 1. etasje er bredere med buet overstykke",
+   "pano": "aHqL9VkEm1JbIEH3j7W1pw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (63° fra normalen, 13,0 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme fasade, apr. 2010, 19°, 4,9 m (kalkylens valg, sørlige halvdel): sterkere gul, hvite karmer med profilerte overstykker (malt om etter 2010); samme vindusplassering",
+   "pano": "BS5IblYBDkfc8_bkZ_um3Q",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (19° fra normalen, 4,9 m)"
+  }
+ ],
+ "maalt_mot": "v1c: veggflatens hjørner (sør x 540, takfot y 352, bakken y 545; nord x 850/865, takfot y 206, bakken y 625) med homografi. Kontroll: sokkeloverkant z 1,16. Skrått bilde (62°): plassering u og underkant z er brukt; høydene drev fra 2,0 til 2,5 m mot høyre, så bredde og høyde er satt etter de venstre/midtre vinduene og merket usikre.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-061 SIDEBYGNING, VOLDGT. 6",
+  "kvartaltegning Kvartal12",
+  {
+   "kilde": "SEFRAK 0106-1105-062 (kilder/arkiv/bnr-193867723/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, VOLDGT. 6 (MAMMAHUSET), 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Pulttak, Lafteverk, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Grunnmur. Betong, 2 piper, 1875-1899, 16.8 × 8.8 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 9.35 m, p90 10.56 m, sikkerhet middels (rest 0.9 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   158,
+   142,
+   110
+  ],
+  "vegg_merknad": "sand/khaki (lys olivenoker) panel: v1 mai 2024 rå 146/135/107, hvitbalansert mot det hvite huset lenger nord i samme rekke og samme lys (rå 225/231/229 → ×1,07/1,04/1,03) = ca. 156/140/110 (PAG-1796). Var 205/186/138 (lysnet ×1,45 uten referanse), som kartet tegnet blekgult. 2010 (v1k2) sterkere gul med hvite karmer",
+  "listverk": [
+   92,
+   86,
+   70
+  ],
+  "listverk_merknad": "mørke oliven/brune karmer og etasjebånd (v1 2024, v1c 2020); hvite i 2010",
+  "tak": [
+   75,
+   75,
+   75
+  ],
+  "tak_merknad": "mørk grå taktekking (v1c 70/72/71); ortofoto 2024 brungrå (modellen 132/122/112)",
+  "takfot": 7.5,
+  "takfot_merknad": "DOM ved veggen 7,9 over gata (kant 3), takflaten d 1–4 m forlenget til veggen 7,95; 7,5 brukt. Mønet 11,1 m over gata 5 m inn (DOM)",
+  "mone": 10.5,
+  "takform": {
+   "form": "sal"
+  },
+  "sokkel": {
+   "h": 1.0,
+   "type": "naturstein",
+   "farge": [
+    112,
+    106,
+    94
+   ],
+   "merknad": "grå granittsokkel, ca. 0,9–1,1 m over gata (v1 mai 2024, v1k2 apr. 2010)"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "SØ, mot Voldgaten",
+   "venstre": [
+    131.18,
+    -54.86
+   ],
+   "hoyre": [
+    138.1,
+    -41.16
+   ],
+   "bilde": "v1c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.08,
+     "z": 5.0,
+     "b": 1.15,
+     "h": 1.9,
+     "merknad": "2. etasje, tofløyet, 3 ruter per fløy",
+     "usikker": "skrått bilde (62°); b og h satt etter de nærmeste målbare vinduene"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.67,
+     "z": 5.0,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.33,
+     "z": 5.0,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.69,
+     "z": 5.0,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.94,
+     "z": 5.05,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.52,
+     "z": 5.05,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.53,
+     "z": 5.1,
+     "b": 1.15,
+     "h": 1.9,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "tredelt",
+     "u": 1.58,
+     "z": 1.95,
+     "b": 1.55,
+     "h": 1.95,
+     "merknad": "1. etasje, bredere vindu med buet overstykke (v1 2024, v1k2 2010)",
+     "usikker": "skrått bilde"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 4.18,
+     "z": 0.4,
+     "b": 1.25,
+     "h": 2.45,
+     "farge": [
+      100,
+      96,
+      68
+     ],
+     "merknad": "grønn tofløyet dør (v1 mai 2024), trapp opp fra gata; farge rå 93/90/64 (v1 mai 2024)",
+     "usikker": "bredden fra v1k2-proporsjonene"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 4.18,
+     "z": 2.9,
+     "b": 1.25,
+     "h": 0.55,
+     "merknad": "overlys over døra med rutemønster"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.64,
+     "z": 1.85,
+     "b": 1.25,
+     "h": 2.0,
+     "merknad": "1. etasje, tofløyet",
+     "usikker": "skrått bilde"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.95,
+     "z": 1.8,
+     "b": 1.25,
+     "h": 2.0,
+     "usikker": "skrått bilde"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.58,
+     "z": 1.8,
+     "b": 1.25,
+     "h": 2.0,
+     "usikker": "skrått bilde"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.66,
+     "z": 1.8,
+     "b": 1.25,
+     "h": 2.0,
+     "usikker": "skrått bilde"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 mai 2024, hvitbalansert (PAG-1796)",
+  "listverk": "Street View v1 og v1c",
+  "tak": "Street View v1c",
+  "takfot": "DOM − DTM (tvers.py kant 3) og v1c",
+  "vinduer_dorer": "Street View v1c nov. 2020, homografi (plassering); v1 mai 2024 og v1k2 apr. 2010 for type og bredde",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 10.5 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.04, 0.04]; under 0,20 = gavl). Dokumentet: ingen (SEFRAK har flere poster på bygningsnummeret: ['Flatt tak', 'Pulttak'])",
+  "sokkel": "Street View v1 mai 2024 og v1k2 apr. 2010 (PAG-1796)"
+ },
+ "ukjent": [
+  "gårdsfasaden mot NV og fløyen mot vest (ikke sett fra gata; skråfoto ikke hentet)",
+  "takformen: SEFRAK sier pulttak for alle fire postene på Voldgt. 6, men DOM viser et møne 5 m inn fra gata med fall begge veier; ikke avgjort"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset: gatefasaden er 15,3 m i modellen, 17,0 m i det rå kommunekartet og 16,8 m for hovedbygningen i SEFRAK",
+   "hvorfor": "arket følger modellens 15,3 m; om omrisset er kuttet i feil ende er ikke kontrollert. PAG-1796: i b1h (nov. 2020, 14 m) står fasaden mellom det rosa nabohuset og det grå hjørnehuset i samme forhold som i modellen, så ingen synlig kutt i noen ende; ikke målt"
+  },
+  {
+   "hva": "lykt på arm ved døra",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "buet overstykke på det brede vinduet i 1. etasje",
+   "hvorfor": "tegnes som tredelt vindu"
+  },
+  {
+   "hva": "huset tegnes fra Vegars dom (verktoy/rett/del_a_frys.json, datalag.dom_hus), ikke fra arket",
+   "hvorfor": "Del A er fryst; et godkjent ark endrer ikke kartet (GAMLEBYEN, PAG-1791). Kontrollarkene viser derfor dommen: antall og plassering av vinduer og dør stemmer med b1h (nov. 2020, 14 m, 17°), men dommens veggfarge er blek gul, mens fotoene 2020 og 2024 viser sand/khaki (arket: 158/142/110). Sokkelen i dommen er lav/grå. Endring krever Vegars ja"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193867723/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 10.5,
+   "takfot": 4.5
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 15.3,
+   "beste": {
+    "pano": "TRcpbjAcHXOON0Z1jeceRQ",
+    "dato": "11.2020",
+    "vinkel": 62,
+    "avstand": 16.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.04,
+   0.04
+  ],
+  "mone": 10.5,
+  "takfot": 4.5,
+  "ende_xy": [
+   [
+    132.67,
+    -38.41
+   ],
+   [
+    124.86,
+    -53.88
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

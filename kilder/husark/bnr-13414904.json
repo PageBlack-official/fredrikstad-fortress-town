@@ -1,0 +1,1363 @@
+{
+ "id": "bnr-13414904",
+ "navn": "Torvgata 61 mot Torvet (SEFRAK: hovedbygning)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "grunn": "OMRISS 1 (PAG-1892): omrisset er delt med deler[]: det lave tilbygget mot SØ (1,35 × 6,6 m, DOM − DTM 3,1–4,0, skråfoto 2024 mot N og W) er en egen kropp med pulttak, takfot 3,0 og møne 4,0, og hovedkroppen slutter 11,5 m inn fra fasaden mot Torvet. Gavlen mot Torvgata tegnes nå 11,5 m (ark 2-k3a), ikke 12,9, og skråfoto + Fable mottak 25.11 21:35: ark 1 lest | modell (3-skraa, mot N) viser tilbygget lavt inntil SØ-veggen som i fotoet. Fasaden mot Torvet stemmer som i rev7 (ark 1-k5a, mai 2024, 22 m: 6 + 2 vinduer, 3 butikkvinduer og dør, tre arker, piper, farge). Det som gjenstår er utenfor huset: plankegjerdet med porten mot SØ (foran tilbygget i 2-k3a) mangler i modellen. Forslag true. | REVISJON 7 (PAG-1890): ark k5a (mai 2024, 22 m, 7°) mot Torvet stemmer i vinduer, dør, farge, tre arker og piper som før. Omrisset tar fortsatt med tilbygget 1,35 × 6,6 m mot SØ i full høyde under taket (gavlen 12,9 mot 11,5 m), uendret i de1e3dd. Forslag false til omrisset er delt (PAG-1738). | Før rev7: Fasaden mot Torvet stemmer (g5b nov. 2020 og g5a mai 2024: 6 + 2 vinduer, 3 butikkvinduer og dør, farge, mansardtak, tre arker, to piper). Forslag false fordi omrisset tar med et lavt tilbygg på 1,35 × 6,6 m mot SØ (DOM − DTM 3,1–4,0 m, skråfoto 2024 mot N og W) som kartet tegner i full høyde under mansardtaket; gavlen mot Torvgata blir 12,9 m mot 11,5 m. Målt på nytt i rev5 med DOM-profiler: tallet 9,0 m fra GODKJENN 4 var feil. Rettes i PAG-1738 (deling av omrisset). Veggene mot SØ står bak plankegjerdet i alle år.",
+  "dato": "2026-11-25"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v5, v5b, v5c, v3, v3b, v3c, v4, v4b, v4k, v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v5",
+   "fasade": "fasaden mot NV (Torvet), mai 2024, 7°, 22,5 m: hele fasaden, uteservering foran 1. etasje",
+   "pano": "m3HWU3jN_uW1Iz0RF97QTA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (7° fra normalen, 22,5 m)"
+  },
+  {
+   "del": "v5b",
+   "fasade": "samme fasade, aug. 2010, 5°, 13,9 m: hele fasaden fri; lest og målt",
+   "pano": "faTzKaPnU4xeXP74xNteNA",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 13,9 m)"
+  },
+  {
+   "del": "v5c",
+   "fasade": "samme fasade, nov. 2018, 15°, 18,2 m: hele fasaden, butikkvinduene røde",
+   "pano": "DltlfC8lg0BWsXpI1nFpQQ",
+   "dato": "nov. 2018",
+   "valgt_av": "løv av (nov.–apr.) (15° fra normalen, 18,2 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "kortveggen mot SØ (plassen ved Torvgata 62), mai 2024, 12°, 26 m: bak det grå plankegjerdet; bare 2. etasje og taket",
+   "pano": "f6vFKMoVpOAEPqGibjXDZw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (12° fra normalen, 25,9 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, okt. 2019, 22°: baksida over gjerdet: lys blågrå liggende panel, 4 vinduer i 2. etasje, rød tegl med takvinduer, gavl uten knekk; et lavt tilbygg med rødt tak og glassveranda",
+   "pano": "V3EOXA1xaxH7j8B6BZfyYQ",
+   "dato": "okt. 2019",
+   "valgt_av": "mest vinkelrett, alle år (22° fra normalen, 18,9 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "samme, nov. 2020: samme gjerde",
+   "pano": "z0-9okScjgFBSyIcM13axg",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (22° fra normalen, 20,1 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "gavlen mot S (Torvgata), nov. 2020, 34°: hele gavlen skrått, 3 butikkvinduer, 4 + 2 vinduer over",
+   "pano": "JF7hEz-zguw6kd8cKgz-eg",
+   "dato": "nov. 2020",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (34° fra normalen, 6,7 m)"
+  },
+  {
+   "del": "v4b",
+   "fasade": "samme gavl, aug. 2010, 2°, 5,6 m: hele gavlen; mansardprofil øverst (skrå hjørner over 2. etasje), 3 butikkvinduer, 4 vinduer i 2. etasje og 2 i mansarden; lest",
+   "pano": "Ua0vNifuJgXHlY0azm52Eg",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (2° fra normalen, 5,6 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "samme gavl, okt. 2019, 2°, 4,7 m: samme, røde vinduer i butikken",
+   "pano": "JN3F5UjkuGZp166dXPrNoA",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (2° fra normalen, 4,7 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "veggen mot SØ (gården), okt. 2019, 29°, 31 m: bak det grå plankegjerdet ved Torvgata 62; bare taket og 2. etasje over gjerdet (samme som v3b)",
+   "pano": "zSGx5dWSc1_IWhLfZnpWfA",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (29° fra normalen, 30,6 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, aug. 2010: samme gjerde",
+   "pano": "6xgo4425pY0ogaWj8g-Q9Q",
+   "dato": "aug. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (37° fra normalen, 26,4 m)"
+  }
+ ],
+ "maalt_mot": "v5b: hjørnene ved bakken (u 0,93 og 17,18: 16,3 m, SEFRAK 18,0, modellen 18,7; venstre hjørne kan ligge bak nabohuset), bakken (0,35–0,60 over kameraet, trukket fra alle høyder), takfoten (9,40 ved u 0,7, 8,88 ved u 17,6). v4b: hjørnene ved bakken (u 2,19 og 11,14: 9,0 m, SEFRAK 10,0); høydene er ikke brukt fordi blikket står bratt opp så nær.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-127 (kilder/arkiv/bnr-13414904/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, TORVGT. 61, 136 - Andre småhus med 3 boliger eller flere, Hus i 2 etasjer, Mansardtak, Bindingsverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1825-1849, 18.0 × 10.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 10.97 m, p90 12.12 m, sikkerhet høy (tegnet_h 2.2 gir 1.3 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   192,
+   196,
+   198
+  ],
+  "vegg_merknad": "lys grå liggende panel. Hvitbalansert mot de hvite karmene i g5b (nov. 2020, overskyet: vegg 141/145/152, karm 186/191/203 → vegg ca. 175/174/172 mot hvitt 230); i sol mai 2024 (g5a) 223–232. Forrige ark hadde 225/230/226, som tegnet huset nesten hvitt",
+  "listverk": [
+   244,
+   244,
+   242
+  ],
+  "listverk_merknad": "hvite karmer, foringer og hjørnebord (v5b); modellens #f4f4f2 står",
+  "tak": [
+   150,
+   98,
+   82
+  ],
+  "tak_merknad": "rødbrun tegl med mose (g5b nov. 2020: 112/92/85, hvitbalansert ca. 139/110/96; g5a mai 2024 i sol). Forrige ark hadde modellens 244/120/104, som tegnet taket laksrosa",
+  "takfot": 8.8,
+  "takfot_merknad": "v5b 8,9–9,4 over kameraet minus bakken 0,35–0,6. Modellen hadde 8,4; DOM-forslaget 7,3",
+  "mone": 12.4,
+  "takform": {
+   "form": "knekk",
+   "mone_langs": "fasade"
+  },
+  "knekk": {
+   "d": 1.5,
+   "z": 10.8,
+   "merknad": "DOM − DTM tvers over (B_domkart, rad y 45 og 47): ca. 1,1 m/m den første meteren inn fra takfoten, deretter 0,5 m/m til mønet, likt på begge sider; knekken ca. 1,5 m inn ved 10,6–10,9 m. Gavlen mot Torvgata (v4b aug. 2010) viser mansardprofilen"
+  },
+  "mone_merknad": "DOM − DTM, mønelinja 12,2–12,4 (B_domkart); tak_dom p90 12,6 tar med pipene",
+  "baand": {
+   "z": 8.45,
+   "h": 0.35,
+   "farge": [
+    236,
+    236,
+    232
+   ],
+   "ut": 0.1,
+   "merknad": "hvit profilert gesims under takfoten mot Torvet (g5b)"
+  },
+  "takarker": [
+   {
+    "fasade": "fasade",
+    "u": 2.75,
+    "inn": 0.35,
+    "b": 1.5,
+    "h": 1.4,
+    "farge": [
+     192,
+     196,
+     198
+    ]
+   },
+   {
+    "fasade": "fasade",
+    "u": 5.6,
+    "inn": 0.35,
+    "b": 1.5,
+    "h": 1.4,
+    "farge": [
+     192,
+     196,
+     198
+    ]
+   },
+   {
+    "fasade": "fasade",
+    "u": 10.5,
+    "inn": 0.35,
+    "b": 1.5,
+    "h": 1.4,
+    "farge": [
+     192,
+     196,
+     198
+    ]
+   }
+  ],
+  "takvinduer": [
+   {
+    "fasade": "fasade",
+    "u": 4.2,
+    "inn": 1.3,
+    "b": 0.6,
+    "h": 0.5
+   }
+  ],
+  "piper": [
+   {
+    "fasade": "fasade",
+    "u": 4.4,
+    "inn": 5.2,
+    "farge": [
+     150,
+     82,
+     66
+    ]
+   },
+   {
+    "fasade": "fasade",
+    "u": 11.6,
+    "inn": 5.2,
+    "farge": [
+     150,
+     82,
+     66
+    ]
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "fasade",
+   "vender": "NV, mot Torvet",
+   "venstre": [
+    47.67,
+    56.03
+   ],
+   "hoyre": [
+    39.92,
+    39.03
+   ],
+   "bilde": "v5b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.58,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.24,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.99,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.84,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.64,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 16.28,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm og foring; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v5b aug. 2010, 5°, 14 m; bredden målt 1,4–1,6 (inkl. hvit foring), satt 1,3"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.38,
+     "z": 2.3,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "1. etasje, hvit karm; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "bredden målt 1,99/1,66 med foring"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.15,
+     "z": 2.3,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "tofløyet med tverrpost, seks ruter (g5b)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.03,
+     "z": 0.9,
+     "b": 1.9,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "bredden målt 2,07–2,39 med ramme"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.8,
+     "z": 0.9,
+     "b": 1.9,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "bredden målt 2,07–2,39 med ramme"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.59,
+     "z": 0.9,
+     "b": 1.9,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "bredden målt 2,07–2,39 med ramme"
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_overlys",
+     "u": 16.34,
+     "z": 0.85,
+     "b": 1.2,
+     "h": 3.0,
+     "farge": [
+      235,
+      235,
+      230
+     ],
+     "merknad": "hvit dør i inngangsparti med to søyler og trapp, overlys",
+     "usikker": "døra ligger delvis bak søylene"
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "S, mot Torvgata",
+   "venstre": [
+    39.92,
+    39.03
+   ],
+   "hoyre": [
+    52.36,
+    35.35
+   ],
+   "bilde": "v4b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.35,
+     "z": 0.9,
+     "b": 2.6,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.63,
+     "z": 0.9,
+     "b": 2.6,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.74,
+     "z": 0.9,
+     "b": 2.6,
+     "h": 3.45,
+     "merknad": "butikkvindu med hvit ramme og overlys",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.6,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.69,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.68,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.66,
+     "z": 5.65,
+     "b": 1.3,
+     "h": 1.95,
+     "merknad": "2. etasje, hvit karm; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "v4b aug. 2010, 2°, men bare 5,6 m unna med blikket langt opp: høydene er satt lik fasaden mot Torvet (v5b), bare u er målt her"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.85,
+     "z": 9.6,
+     "b": 1.1,
+     "h": 1.3,
+     "merknad": "vindu i gavl-/mansardetasjen; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "z skalert fra v4b (10,9 × 0,886), ±0,5 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.8,
+     "z": 9.6,
+     "b": 1.1,
+     "h": 1.3,
+     "merknad": "vindu i gavl-/mansardetasjen; tofløyet med tverrpost, seks ruter (g5b)",
+     "usikker": "z skalert fra v4b (10,9 × 0,886), ±0,5 m"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View g5b nov. 2020 (hvitbalansert mot karmene) og g5a mai 2024",
+  "listverk": "Street View v5b",
+  "tak": "Street View g5b nov. 2020 og g5a mai 2024",
+  "takfot": "Street View v5b aug. 2010, målt",
+  "takform": "mansard",
+  "vinduer_dorer": "Street View v5b aug. 2010 (fasaden mot Torvet) og v4b aug. 2010 (gavlen mot Torvgata, bare u målt); kvartaltegningen Kvartal8BITMAP",
+  "mone": "DOM − DTM (B_domkart)",
+  "takform_merknad": "SEFRAK -127 mansardtak; gavlen i v4b aug. 2010 viser mansardprofil; DOM tvers over viser knekken ca. 1,5 m inn (B_domkart). Tegnes som knekk med målt knekk og møne",
+  "knekk": "DOM − DTM (B_domkart)",
+  "baand": "Street View g5b nov. 2020",
+  "takarker": "Street View g5b nov. 2020 og g5a mai 2024: tre arker mot Torvet over vindu 1, 2 og 4",
+  "takvinduer": "Street View g5b",
+  "piper": "Street View g5b: to piper i mønet"
+ },
+ "ukjent": [
+  "veggen mot SØ (v1, 10,9 m mot gården): bak plankegjerdet i alle år; modellens elementer står",
+  "høydene på gavlen mot Torvgata er satt lik fasaden mot Torvet, ikke målt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "inngangspartiet med søyler og trapp",
+   "hvorfor": "døra tegnes som dør med overlys"
+  },
+  {
+   "hva": "hvite hjørnebord og vindusomramminger",
+   "hvorfor": "kartet tegner ikke omramminger"
+  },
+  {
+   "hva": "veggene mot SØ (v1, v3) bak det grå plankegjerdet",
+   "hvorfor": "bare 2. etasje og taket ses over gjerdet (okt. 2019, nov. 2020, mai 2024); modellens elementer står"
+  },
+  {
+   "hva": "arkenes gavl og form",
+   "hvorfor": "takark tegnes som kasse med spiss, ikke målt reis"
+  },
+  {
+   "hva": "plankegjerdet med port langs Torvgata foran tilbygget mot SØ",
+   "hvorfor": "mangler i modellen (ikke en del av huset); står i 2-k3a (PAG-1892)"
+  }
+ ],
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.04,
+   0.19
+  ],
+  "mone": 12.6,
+  "takfot": 4.3,
+  "ende_xy": [
+   [
+    52.84,
+    54.04
+   ],
+   [
+    46.16,
+    36.63
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 9.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 11, foto 11"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-13414904",
+   "p": [
+    [
+     47.67,
+     56.03
+    ],
+    [
+     58.74,
+     51.77
+    ],
+    [
+     53.9,
+     41.95
+    ],
+    [
+     55.11,
+     41.3
+    ],
+    [
+     52.36,
+     35.35
+    ],
+    [
+     39.92,
+     39.03
+    ]
+   ],
+   "h": 8.4,
+   "r": [
+    49.5,
+    45.34,
+    13.37,
+    18.64,
+    -21.0
+   ],
+   "rf": 0.88,
+   "tk": [
+    [
+     49.5,
+     45.34,
+     13.37,
+     18.64,
+     -21.0
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    188,
+    220,
+    216
+   ],
+   "navn": null,
+   "type": "apartments",
+   "adr": null,
+   "cov": 0.98,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 2.2,
+   "tak2": [
+    [
+     [
+      53.23,
+      53.89,
+      6.574
+     ],
+     [
+      46.26,
+      37.15,
+      6.574
+     ],
+     [
+      52.36,
+      35.35,
+      0.249
+     ],
+     [
+      55.11,
+      41.3,
+      0.0
+     ],
+     [
+      53.9,
+      41.95,
+      1.367
+     ],
+     [
+      58.74,
+      51.77,
+      0.677
+     ]
+    ],
+    [
+     [
+      46.26,
+      37.15,
+      6.574
+     ],
+     [
+      53.23,
+      53.89,
+      6.574
+     ],
+     [
+      47.67,
+      56.03,
+      0.614
+     ],
+     [
+      39.92,
+      39.03,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      53.23,
+      53.89,
+      6.574
+     ],
+     [
+      58.74,
+      51.77,
+      0.677
+     ]
+    ],
+    [
+     [
+      47.67,
+      56.03,
+      0.614
+     ],
+     [
+      53.23,
+      53.89,
+      6.574
+     ]
+    ],
+    [
+     [
+      58.74,
+      51.77,
+      0.677
+     ],
+     [
+      53.9,
+      41.95,
+      1.367
+     ]
+    ],
+    [
+     [
+      53.9,
+      41.95,
+      1.367
+     ],
+     [
+      55.11,
+      41.3,
+      0.0
+     ]
+    ],
+    [
+     [
+      55.11,
+      41.3,
+      0.0
+     ],
+     [
+      52.36,
+      35.35,
+      0.249
+     ]
+    ],
+    [
+     [
+      52.36,
+      35.35,
+      0.249
+     ],
+     [
+      46.26,
+      37.15,
+      6.574
+     ]
+    ],
+    [
+     [
+      46.26,
+      37.15,
+      6.574
+     ],
+     [
+      39.92,
+      39.03,
+      0.0
+     ]
+    ],
+    [
+     [
+      39.92,
+      39.03,
+      0.0
+     ],
+     [
+      47.67,
+      56.03,
+      0.614
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     51.57,
+     49.25,
+     12.26,
+     161.7
+    ]
+   ],
+   "vind": [
+    [
+     41.31,
+     38.62,
+     1.6,
+     -0.9589,
+     0.2837,
+     -0.2837,
+     -0.9589,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     46.48,
+     37.09,
+     1.6,
+     -0.9589,
+     0.2837,
+     -0.2837,
+     -0.9589,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     49.73,
+     36.13,
+     1.6,
+     -0.9589,
+     0.2837,
+     -0.2837,
+     -0.9589,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     43.89,
+     37.86,
+     1.6,
+     -0.9589,
+     0.2837,
+     -0.2837,
+     -0.9589,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     58.24,
+     50.75,
+     1.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.0,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     57.56,
+     49.37,
+     1.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.02,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     56.84,
+     47.91,
+     1.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     0.97,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     57.51,
+     49.28,
+     4.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.21,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     58.19,
+     50.66,
+     4.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.16,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     56.78,
+     47.79,
+     4.6,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.24,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     55.92,
+     46.05,
+     1.3,
+     -0.4421,
+     -0.897,
+     0.897,
+     -0.4421,
+     1.8,
+     2.6,
+     2,
+     0,
+     0
+    ],
+    [
+     46.68,
+     53.86,
+     6.2,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.48,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     45.4,
+     51.04,
+     6.2,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.4,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     44.16,
+     48.34,
+     6.2,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.38,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     42.94,
+     45.65,
+     6.2,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.38,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     41.75,
+     43.05,
+     6.2,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.36,
+     2.08,
+     0,
+     0,
+     1
+    ],
+    [
+     40.62,
+     40.56,
+     6.24,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.32,
+     2.0,
+     0,
+     0,
+     1
+    ],
+    [
+     46.82,
+     54.16,
+     2.68,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     2.02,
+     2.24,
+     0,
+     0,
+     1
+    ],
+    [
+     45.44,
+     51.13,
+     2.74,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     1.96,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     44.16,
+     48.32,
+     2.18,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     2.06,
+     3.56,
+     0,
+     0,
+     1
+    ],
+    [
+     42.92,
+     45.61,
+     2.18,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     2.1,
+     3.56,
+     0,
+     0,
+     1
+    ],
+    [
+     41.7,
+     42.94,
+     2.18,
+     0.4148,
+     0.9099,
+     -0.9099,
+     0.4148,
+     2.1,
+     3.56,
+     0,
+     0,
+     1
+    ]
+   ],
+   "arker": [
+    [
+     57.0,
+     51.42,
+     9.71,
+     0.898,
+     -0.4399,
+     1.25,
+     1.35
+    ],
+    [
+     53.15,
+     43.56,
+     10.03,
+     0.898,
+     -0.4399,
+     1.25,
+     1.35
+    ],
+    [
+     51.17,
+     37.22,
+     9.66,
+     -0.3146,
+     -0.9492,
+     1.25,
+     1.35
+    ],
+    [
+     46.45,
+     38.79,
+     12.13,
+     -0.3146,
+     -0.9492,
+     1.25,
+     1.35
+    ],
+    [
+     41.72,
+     40.35,
+     9.1,
+     -0.3146,
+     -0.9492,
+     1.25,
+     1.35
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 13414904,
+     "uuid": "31819bd5-d62d-5e1e-802f-44f749abc987",
+     "type": 136,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17874505"
+     ],
+     "matrikkelenheter": [
+      "17511549",
+      "17511550",
+      "17511551",
+      "17511552"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.61,
+   "fasade_tegning": {
+    "4": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [
+      4
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [
+      3,
+      3
+     ],
+     "dorer": 1,
+     "notat": []
+    },
+    "3": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "karm_farge": "#f4f4f2",
+   "fasade_rett": [
+    5
+   ]
+  }
+ },
+ "takarker": "lest",
+ "deler": [
+  {
+   "navn": "lavt tilbygg mot SØ",
+   "type": "hus",
+   "omriss": [
+    [
+     51.05,
+     35.74
+    ],
+    [
+     52.36,
+     35.35
+    ],
+    [
+     55.11,
+     41.3
+    ],
+    [
+     53.9,
+     41.95
+    ]
+   ],
+   "takfot": 3.0,
+   "mone": 4.0,
+   "takform": {
+    "form": "pult",
+    "hoy_side": {
+     "a": [
+      51.05,
+      35.74
+     ],
+     "b": [
+      53.9,
+      41.95
+     ]
+    }
+   },
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset (kant k3, hjørnene 52,36/35,35 og 55,11/41,30) delt på hovedkroppens bakvegg 11,5 m inn fra fasaden mot Torvet (DOM-profiler rev5 PAG-1798: takflaten slutter 11,5 m inn)",
+    "takfot": "DOM − DTM 1 m-ruter (domkart): 3,1–4,0 m over tilbygget, takkanten ca. 3,0 (kantpikselen leser lavt)",
+    "mone": "DOM − DTM: høyeste ruter over tilbygget 4,0–4,3 inntil hovedkroppen",
+    "takform": "skråfoto 2024 mot N og W (rev5): eget lavt tak inntil SØ-veggen, fallet ut fra hovedkroppen (DOM)",
+    "vegg": "hovedkroppens (veggene står bak plankegjerdet i alle år, ikke lest)",
+    "tak": "hovedkroppens tegl (skråfoto 2024)",
+    "vegger": "ikke sett: SØ-veggen mot Torvgata-gården (115°, 6,6 m) står bak det grå plankegjerdet i alle bilder som er prøvd (k3a, rev7, omriss1). Ingen kilde viser veggen; den står blank i kartet og er ukjent, ikke feil (Fable 25.11, PAG-1893)."
+   }
+  }
+ ]
+}

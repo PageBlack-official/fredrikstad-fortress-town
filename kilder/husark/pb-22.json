@@ -1,0 +1,338 @@
+{
+ "id": "pb-22",
+ "navn": "Kruttmagasinet på Isegran: overdekket kruttmagasin av naturstein med gresstak, innebygd i vollen ved Mindre-alvs vei",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1780 (HUS 21): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": false,
+  "grunn": "MÅL USETT 3 (PAG-1903): false. Isegran har bare Street View fra apr. 2010 (2019 er svart), så fronten med de to rundbuede portene er ikke sett i dag. Skråfoto 2024 i fire retninger viser bare gresstaket i flukt med vollen og natursteinen langs gangveien (ark 1-skraa); modellen tegner en lav gressflate med en kant, uten porter. Arket har ingen fasader, og magasinet kan ikke uttrykkes i husarket uten at terrenget foran senkes (ikke_uttrykt fra HUS 21). Kontrollbildene fra Street View 2010 (k2n, u0) ble tegnet med øye 2,5 under bakken på Isegran og viste byen ovenfra; de er ikke lagt ved. Prøvd: Street View alle år (velg.py 22 frie siktlinjer, kalkylens noen gang per gatefasade, 8 bilder, alle apr. 2010), skråfoto 2024 fire retninger, ortofoto, DOM − DTM (0,0: DTM følger vollen), registerarkets SEFRAK/dokumentasjon"
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1, v2, v3, v4, v5, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "SØ-veggen i nisjen mellom de to fremspringene, apr. 2010, 14°, 6 m: tørrmurt/kalkfuget naturstein, rundbuet åpning med teglbue og mørk dør (venstre), sokkel av større blokker; gress over",
+   "pano": "ORPe5h4q6Hk08FhMAbiAqw",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (14° fra normalen, 6,2 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "SV-siden, apr. 2010, 4°, 16 m: bare gressbakken og busker, ingen mur synlig (magasinet ligger i vollen)",
+   "pano": "59W01J171-P31_8b5r0FTA",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (4° fra normalen, 16,0 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "NV-veggen, apr. 2010, 6°, 34 m: lav natursteinsmur, ca. 1–1,5 m, med tørt gress over (gresstak i flukt med vollen)",
+   "pano": "fuN5ORKrpqx5OiJGeD113g",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (6° fra normalen, 34,4 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "NØ-veggen, apr. 2010, 14°, 7 m: natursteinsmur med hjørnestein og avdekning, gress over; rutenettet treffer ikke foten (muren fortsetter forbi omrisset i begge retninger)",
+   "pano": "0AHc5v85tlL4yVkW7j2kHg",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (14° fra normalen, 6,8 m)"
+  },
+  {
+   "del": "v5",
+   "fasade": "SØ-fremspringet, apr. 2010, 44°, 6 m: rundbuet port med teglbue og mørk plankedør med grafitti, natursteinsmur over 2,6 m høy, gesims/avdekning øverst; ny rundbuet åpning til venstre (v1)",
+   "pano": "ORPe5h4q6Hk08FhMAbiAqw",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (44° fra normalen, 6,0 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Rutenettet treffer ikke foten i noen av de fem bildene (v5: døra står 1,2 m under rutenettets bakke; v4: muren går forbi omrisset). DOM − DTM er 0 over hele omrisset fordi DTM følger vollen og gresstaket.",
+ "dokumentasjon": [
+  "Askeladden 213446-1 Halvbastion Isegran",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 0.01 m, p90 0.02 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.0 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; 100 % av pikslene under 2 m (gårdsrom, feil omriss eller revet); tegnet_h 1.9 gir 1.1 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   150,
+   146,
+   138
+  ],
+  "vegg_merknad": "grå naturstein: skråfoto N 2024 i sol 147/147/129 og 175/173/155 (dis), Street View apr. 2010 i skygge 75/66/62. Modellens verdi står, den ligger innenfor lesningen",
+  "tak": [
+   128,
+   166,
+   112
+  ],
+  "tak_merknad": "gresstak i flukt med vollen: skråfoto 2024 grønt (91/111/93 i dis), Street View apr. 2010 tørt vintergress. Modellens grønne verdi står, så taket leser som vollen rundt",
+  "listverk": [
+   150,
+   146,
+   138
+  ],
+  "listverk_merknad": "ingen listverk; avdekningen øverst på muren er naturstein (v4, v5)",
+  "takfot": 0.5,
+  "takfot_merknad": "modellens, ikke lest: DOM − DTM 0,0 (DTM følger vollen). Muren står 2,6+ m over gangveien foran SØ-porten (v5), men bakken bak er vollen i takhøyde",
+  "mone": 0.5,
+  "mone_merknad": "flatt gresstak: møne = takfot",
+  "takform": {
+   "form": "flatt"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto N 2024 + Street View apr. 2010 (modellens verdi bekreftet)",
+  "tak": "skråfoto 2024 (modellens verdi bekreftet)",
+  "listverk": "Street View apr. 2010 v4/v5",
+  "takfot": "modellens, ikke lest",
+  "mone": "modellens, ikke lest",
+  "takform": "flatt",
+  "vegger_ikke_sett": "MÅL USETT 3 (PAG-1903): ikke sett som vegg i dag: SØ-fronten 137° (5,0 og 6,3 m) med de to rundbuede portene ses bare i Street View apr. 2010 (v1, v5 i HUS 21); NV 317° (11,3 m), NØ 47° (9,4 m) og SV 227° (7,7 og 1,6 m) ligger i vollen (gress til takkanten i skråfoto 2024, alle fire retninger). Panoramaene fra juli 2019 på Isegran er svarte"
+ },
+ "ukjent": [
+  "murhøyde og åpningenes mål: rutenettet treffer ikke foten i noe panorama, og DOM/DTM kan ikke skille magasinet fra vollen",
+  "fargen i dag (nyeste panorama er apr. 2010; skråfoto 2024 viser bare muren ovenfra i dis)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "SØ-fronten: to rundbuede åpninger med teglbue og mørke plankedører (v1, v5), mur over 2,6 m over gangveien",
+   "hvorfor": "kartet tegner magasinet som en 0,5 m høy gressflate oppå DTM, som følger vollen; murene er terrengkanter, ikke vegger i modellen. Kan ikke uttrykkes i husarket uten at terrenget foran senkes"
+  },
+  {
+   "hva": "NØ-muren (v4) og NV-muren (v3, 1–1,5 m) fortsetter som vollens forstøtningsmur forbi omrisset",
+   "hvorfor": "omrisset (trykkfila 2015) er bare selve magasinet; muren er ikke eget objekt"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "flatt",
+   "kilde": "Street View apr. 2010 (v3, v4, v5) og Fredrikstad kommunes skråfoto (Blom/Terratec Urbex) 02.05.2024, fire retninger (hus21-verktoy/skraa, ikke committet): gressdekt flatt tak i flukt med vollen, murkanter langs S og Ø",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": false,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/pb-22/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 0.0,
+   "takfot": -0.1,
+   "grunn": "møne − takfot 0.1 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 5.0,
+   "beste": {
+    "pano": "ORPe5h4q6Hk08FhMAbiAqw",
+    "dato": "04.2010",
+    "vinkel": 14,
+    "avstand": 6.2,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SV",
+   "lengde": 7.7,
+   "beste": {
+    "pano": "59W01J171-P31_8b5r0FTA",
+    "dato": "04.2010",
+    "vinkel": 4,
+    "avstand": 16.0,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 11.3,
+   "beste": {
+    "pano": "fuN5ORKrpqx5OiJGeD113g",
+    "dato": "04.2010",
+    "vinkel": 6,
+    "avstand": 34.4,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NØ",
+   "lengde": 9.4,
+   "beste": {
+    "pano": "0AHc5v85tlL4yVkW7j2kHg",
+    "dato": "04.2010",
+    "vinkel": 14,
+    "avstand": 6.8,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "SØ",
+   "lengde": 6.3,
+   "beste": {
+    "pano": "ORPe5h4q6Hk08FhMAbiAqw",
+    "dato": "04.2010",
+    "vinkel": 44,
+    "avstand": 6.0,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2024 + Kartverket DOM−DTM (29.10): Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress ov",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2024 + Kartverket DOM−DTM (29.10): Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress ov",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2024 + Kartverket DOM−DTM (29.10): Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress ov",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2024 + Kartverket DOM−DTM (29.10): Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress ov",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): ortofoto 2024 + Kartverket DOM−DTM (29.10): Kruttmagasinet finnes ikke i kommunekartet; ortofotoet viser gress ov",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-22",
+   "p": [
+    [
+     -329.21,
+     15.97
+    ],
+    [
+     -330.33,
+     17.18
+    ],
+    [
+     -333.97,
+     13.79
+    ],
+    [
+     -339.24,
+     19.45
+    ],
+    [
+     -330.97,
+     27.16
+    ],
+    [
+     -324.57,
+     20.29
+    ]
+   ],
+   "h": 0.5,
+   "r": [
+    -331.86,
+    19.81,
+    9.55,
+    11.3,
+    -47.1
+   ],
+   "rf": 0.91,
+   "tk": [
+    [
+     -331.77,
+     20.6,
+     8.5,
+     12.5,
+     -47.1
+    ],
+    [
+     -326.71,
+     18.83,
+     2.0,
+     7.5,
+     -47.1
+    ]
+   ],
+   "tak": [
+    128,
+    166,
+    112
+   ],
+   "vegg": [
+    150,
+    146,
+    138
+   ],
+   "navn": "Kruttmagasinet",
+   "type": "bunker",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": null,
+   "veggs": null,
+   "tegnet_h": 1.9,
+   "taks": null,
+   "tak2": null,
+   "gavl2": null,
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "flatt": true,
+   "arker": [],
+   "farge_kilde": "ortofoto 2024 (gress på vollen)"
+  }
+ }
+}

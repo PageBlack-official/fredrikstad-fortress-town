@@ -1,0 +1,637 @@
+{
+ "id": "bnr-193868347",
+ "navn": "Hovedbygning, Kirkegaten 28B",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-23",
+  "grunn": "PAG-1791: Går nå gjennom legg_paa_husark (tak fra skråfoto, møne 9,56 og takfot 5,7 fra DOM). Mangler: tre butikkvinduer og glassdør i første etasje (ingen form), gesimsbåndet, og elementenes z er målt over en fot som DTM motsier (må måles på nytt). Kontrollarket v6h er klippet av nærplanet (kameraet 3–9 m fra veggen, 55° skrått): modellen fra 4 m bak (godkj2-tmp/A-mod/bnr-193868347-bak4.png) viser fasaden.",
+  "gjelder": "PAG-1739: bare data; PAG-1738 fletter, kontrollerer (ark foto | modell, regel 52) og godkjenner"
+ },
+ "lest_av": "Studio 22.11 (fork, verktoy/husark_maal.py på v6)",
+ "dokumentasjon": {
+  "sefrakId": "0106-1105-117",
+  "objektnavn": "HOVEDBYGNING, KIRKEGT. 28 B",
+  "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+  "etasjetall": "1.5",
+  "lengde_m": 14.4,
+  "bredde_m": 10.4,
+  "skorsteiner": 3,
+  "takform": "11 Vanlig saltak",
+  "yttervegg": "13 Reisverk",
+  "fasade": "38 Vertikalt trepanel, høvlet, pløyd, med eller uten kantprofil",
+  "tidsangivelse": "184 Mellom årene 1875-1899",
+  "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+  "kjeller": "24 Ganghøyde. Rommet overdekket med murt massivhvelv",
+  "fredet": "nei (RA Freda bygninger)",
+  "kulturminneplan": "ingen egen oppføring (nærmeste: Kirkegaten 27, 6,7 m)",
+  "gamle_foto": "ingen funnet (foto-sok.json)"
+ },
+ "kilder": [
+  {
+   "del": "v6",
+   "fasade": "langsida mot Kirkegaten (SØ)",
+   "pano": "N5n_6fMzUma1tWs5BHnXRA",
+   "dato": "mai 2024",
+   "adresse": "29 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (55° fra normalen, 8,8 m; eneste panorama)"
+  }
+ ],
+ "maalt_mot": "Hjørne til hjørne i v6 11,1–11,6 m mot fotavtrykkets 12,8 m og SEFRAK lengde 14,4 m: venstre hjørne er trolig skjult bak naboen (Kirkegaten 27) i bildet, så målestokken er ikke kontrollert. Fot ca. 0,9 over kameraets bakke (0,7–1,1 i hjørnene, gata heller). Ingen skalering. | PAG-1791: DTM under kameraet (59.2034645, 10.9533523) er 7,71 moh, likt bakken ved SØ-veggen (7,71). Korreksjonen «fot 0,9 over kameraets bakke» stemmer ikke; takfoten er satt etter DOM og fotoet over kameraets bakke (5,7). Elementenes z er fortsatt målt med den gamle korreksjonen og må måles på nytt.",
+ "hus": {
+  "vegg": [
+   108,
+   115,
+   129
+  ],
+  "vegg_merknad": "grå-blågrønt malt stående panel, median v6 (500,250–540,330 og 480,400–520,500). Lyset er usikkert: SØ-sidene rundt Torvet står i skygge i samme opptaksserie (Torvgaten 59A), så dette kan være skyggefarge",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "listverk_merknad": "hvite karmer, hjørnebord og gesimsbånd (øyet)",
+  "takfot": 5.7,
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  },
+  "etasjer": 1.5,
+  "tak": [
+   136,
+   128,
+   116
+  ],
+  "tak_merknad": "brunt, forvitret teglak i skråfoto 2024 (Urbex 02.05.24, retning N, median over takflaten mot Kirkegaten); disen løfter tonene, ikke korrigert",
+  "mone": 9.56
+ },
+ "felt_kilde": {
+  "vegg": "Street View mai 2024 v6, median; kledning SEFRAK 0106-1105-117 fasade 38 Vertikalt trepanel",
+  "listverk": "Street View v6, øyet",
+  "takfot": "DOM: takflaten d 1–4 m forlenget til veggen (13,68) − 0,4 − foten 7,71 = 5,6; v6: 5,76–5,81 over kameraets bakke, og DTM under kameraet (7,71) = DTM ved foten (7,71), så foten ligger ikke 0,9 over kameraet. Satt 5,7",
+  "takform": "SEFRAK 0106-1105-117 takform 11 Vanlig saltak; takfoten langs gata i v6",
+  "etasjer": "SEFRAK etasjetall 1,5; lave vinduer under takfoten i v6",
+  "tak": "skråfoto Urbex 2024 N, median (450,60–620,200 i midtutsnittet)",
+  "mone": "DOM−DTM 1 m (tvers2.py k6, inn fra SØ-langsida): møne 17,27 moh − foten 7,71 = 9,56"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Kirkegaten",
+   "venstre": [
+    30.96,
+    73.73
+   ],
+   "hoyre": [
+    38.51,
+    84.09
+   ],
+   "bilde": "v6",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.34,
+     "z": 3.57,
+     "b": 0.87,
+     "h": 1.34,
+     "usikker": "v6 er 55° skrått og 4–14 m unna: Googles posisjon gir store feil nær kameraet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.88,
+     "z": 3.4,
+     "b": 0.98,
+     "h": 1.45,
+     "usikker": "v6 er 55° skrått og 4–14 m unna: Googles posisjon gir store feil nær kameraet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.96,
+     "z": 3.63,
+     "b": 1.08,
+     "h": 1.17,
+     "usikker": "v6 er 55° skrått og 4–14 m unna: Googles posisjon gir store feil nær kameraet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.3,
+     "z": 3.54,
+     "b": 1.07,
+     "h": 1.22,
+     "usikker": "v6 er 55° skrått og 4–14 m unna: Googles posisjon gir store feil nær kameraet"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 6.1,
+     "z": 0.3,
+     "b": 0.9,
+     "h": 2.2,
+     "merknad": "grønn dør med trapp (tre trinn) foran",
+     "usikker": "v6 er 55° skrått og 4–14 m unna: Googles posisjon gir store feil nær kameraet; dørens kanter 620–643 px"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "tre store butikkvinduer og glassdør i første etasje (u ca. 0,7–1,3, 3,4–4,5, 7,7–9,4)",
+   "hvorfor": "ingen vindustype for butikkvindu uten sprosser; målene for usikre nær kameraet"
+  },
+  {
+   "hva": "gesimsbåndet over første etasje og pipa ved vestre gavl",
+   "hvorfor": "bånd/pipe ikke målt"
+  },
+  {
+   "hva": "kjelleren med murt hvelv (SEFRAK kjeller 24)",
+   "hvorfor": "under bakken"
+  },
+  {
+   "hva": "elementenes z (vinduer og dør i v6) er regnet over en fot 0,9 m over kameraets bakke, som DTM motsier",
+   "hvorfor": "må måles på nytt i et rettere bilde; v6 er 55° skrått og 4–14 m unna, og det finnes ikke noe rettere panorama for SØ-langsida i sv_tid (nærmeste: 43° på 3,8 m)"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "sokkel",
+   "hvorfor": "lav steinsokkel ses delvis bak benker og trapp, ikke målt"
+  },
+  {
+   "felt": "gavlene og baksida",
+   "hvorfor": "ingen panorama ser dem"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana/NB 0 treff"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 7.7 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 2"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868347",
+   "p": [
+    [
+     20.67,
+     83.99
+    ],
+    [
+     21.25,
+     82.62
+    ],
+    [
+     24.7,
+     87.19
+    ],
+    [
+     26.09,
+     88.38
+    ],
+    [
+     26.69,
+     87.75
+    ],
+    [
+     28.11,
+     90.29
+    ],
+    [
+     38.51,
+     84.09
+    ],
+    [
+     30.96,
+     73.73
+    ],
+    [
+     22.45,
+     77.3
+    ],
+    [
+     17.82,
+     78.78
+    ]
+   ],
+   "h": 5.9,
+   "r": [
+    28.07,
+    81.49,
+    15.27,
+    15.16,
+    -30.8
+   ],
+   "rf": 0.78,
+   "tk": [
+    [
+     28.07,
+     81.49,
+     15.27,
+     15.16,
+     -30.8
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    254,
+    234,
+    174
+   ],
+   "navn": null,
+   "type": "retail",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 13.2,
+   "tak2": [
+    [
+     [
+      31.96,
+      87.99,
+      7.625
+     ],
+     [
+      24.93,
+      76.26,
+      7.625
+     ],
+     [
+      30.96,
+      73.73,
+      1.149
+     ],
+     [
+      38.51,
+      84.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      24.93,
+      76.26,
+      7.625
+     ],
+     [
+      31.96,
+      87.99,
+      7.625
+     ],
+     [
+      28.11,
+      90.29,
+      3.142
+     ],
+     [
+      26.69,
+      87.75,
+      3.23
+     ],
+     [
+      26.09,
+      88.38,
+      2.392
+     ],
+     [
+      24.7,
+      87.19,
+      1.811
+     ],
+     [
+      21.25,
+      82.62,
+      1.202
+     ],
+     [
+      20.67,
+      83.99,
+      0.0
+     ],
+     [
+      17.82,
+      78.78,
+      0.234
+     ],
+     [
+      22.45,
+      77.3,
+      4.966
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      20.67,
+      83.99,
+      0.0
+     ],
+     [
+      21.25,
+      82.62,
+      1.202
+     ]
+    ],
+    [
+     [
+      21.25,
+      82.62,
+      1.202
+     ],
+     [
+      24.7,
+      87.19,
+      1.811
+     ]
+    ],
+    [
+     [
+      24.7,
+      87.19,
+      1.811
+     ],
+     [
+      26.09,
+      88.38,
+      2.392
+     ]
+    ],
+    [
+     [
+      26.09,
+      88.38,
+      2.392
+     ],
+     [
+      26.69,
+      87.75,
+      3.23
+     ]
+    ],
+    [
+     [
+      26.69,
+      87.75,
+      3.23
+     ],
+     [
+      28.11,
+      90.29,
+      3.142
+     ]
+    ],
+    [
+     [
+      31.96,
+      87.99,
+      7.625
+     ],
+     [
+      38.51,
+      84.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      28.11,
+      90.29,
+      3.142
+     ],
+     [
+      31.96,
+      87.99,
+      7.625
+     ]
+    ],
+    [
+     [
+      38.51,
+      84.09,
+      0.0
+     ],
+     [
+      30.96,
+      73.73,
+      1.149
+     ]
+    ],
+    [
+     [
+      30.96,
+      73.73,
+      1.149
+     ],
+     [
+      24.93,
+      76.26,
+      7.625
+     ]
+    ],
+    [
+     [
+      24.93,
+      76.26,
+      7.625
+     ],
+     [
+      22.45,
+      77.3,
+      4.966
+     ]
+    ],
+    [
+     [
+      22.45,
+      77.3,
+      4.966
+     ],
+     [
+      17.82,
+      78.78,
+      0.234
+     ]
+    ],
+    [
+     [
+      17.82,
+      78.78,
+      0.234
+     ],
+     [
+      20.67,
+      83.99,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     27.99,
+     80.88,
+     9.15,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     34.38,
+     78.42,
+     1.6,
+     -0.589,
+     -0.8082,
+     0.8082,
+     -0.589,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     37.01,
+     82.03,
+     1.6,
+     -0.589,
+     -0.8082,
+     0.8082,
+     -0.589,
+     1.29,
+     1.4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "arker": [
+    [
+     36.43,
+     83.56,
+     6.57,
+     0.8208,
+     -0.5712,
+     1.25,
+     1.35
+    ],
+    [
+     30.87,
+     75.56,
+     6.85,
+     0.8208,
+     -0.5712,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    3
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868347,
+     "uuid": "7ae66c22-807a-543f-9b8e-676cb3fc6cf7",
+     "type": 322,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862541"
+     ],
+     "matrikkelenheter": [
+      "17520022",
+      "17520991"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.44,
+   "fasade_tegning": {
+    "6": {
+     "tegning": "kvartal7",
+     "rader": [
+      2
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "dor_farge": "#4f7a5a",
+   "karm_farge": "#e8ece8"
+  }
+ }
+}

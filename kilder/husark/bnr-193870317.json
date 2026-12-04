@@ -1,0 +1,733 @@
+{
+ "id": "bnr-193870317",
+ "takarker": "lest",
+ "takarker_merknad": "satt ved overgangen 22.11.2026 (PAG-1738): arket ble godkjent med modellens takarker tatt ut, og slik står det. Arkene er ikke målt i arket",
+ "navn": "Det grundmurede provianthus",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio",
+  "dato": "2026-11-21",
+  "gjelder": "PAG-1737: Vegar 21.11 «du dømmer og pusher selv». Fasit fra Fable: natursteinsvegg, svarte buede dører i rød teglbue; modellen hadde grå blokkvegg og en oransje flate foran. | PAG-1758 22.11: gavlen mot plattformen og kanonplattformen etter Vegars foto (fasit); husfot, takfot og møne fra DTM/DOM."
+ },
+ "lest_av": "Studio 21.11 (verktoy/husark_maal.py på c8 og b8); gavlen og plattformen: Studio 22.11 (PAG-1758) fra Vegars foto",
+ "kilder": [
+  {
+   "del": "c8",
+   "fasade": "langside mot Toldbodgaten",
+   "pano": "RHR_5CwGAFzoOSudxTy37A",
+   "dato": "aug. 2010",
+   "valgt_av": "verktoy/husark_bilde.py (eneste panorama med fri sikt; 2024-bildet rett foran, qaf9, ser Hovedvakten, ikke Provianthuset)"
+  },
+  {
+   "del": "b8",
+   "fasade": "langside, nordøstenden",
+   "pano": "g2Woxjugjf38LcGUfrGPEQ",
+   "dato": "mai 2024",
+   "adresse": "105 Toldbodgaten",
+   "valgt_av": "Studio (67° fra normalen, 36 m; kontroll av døra i nordøstenden og vegghøyden i 2024)"
+  },
+  {
+   "del": "vegar-gavl",
+   "fasade": "gavl mot plattformen",
+   "fil": "kilder/arkiv/bnr-193870317/proviant-gavl-plattform-vegar-22112026.jpg",
+   "dato": "22.11.2026",
+   "valgt_av": "Vegar (fasit)"
+  },
+  {
+   "del": "vegar-kanoner",
+   "fasade": "kanonene",
+   "fil": "kilder/arkiv/bnr-193870317/kanoner-side-vegar-22112026.jpg, kanon-bak-vegar-22112026.jpg, proviant-krone-monogram-vegar-22112026.png",
+   "dato": "22.11.2026",
+   "valgt_av": "Vegar (fasit)"
+  }
+ ],
+ "maalt_mot": "Vegghøyden: b8 (2024) gir 5,9 m fra bakken til takfoten ved nordøstenden; modellens takfot 6,0 (Kartverkets DOM) står, og taket er urørt (ingen takform i arket). Åpningene: u fra knekken 18,3 m fra sørvesthjørnet, lest i c8 (2010) og døra ved u 60 i b8 (2024). c8 er vidvinkel nær veggen: plassene langs veggen er usikre ±1,5 m, høydene er lest relativt til døra (2,25 m i b8). Husfoten (gatas høyeste punkt langs huset) står 1,35 m over bakken midt på langsida (lest i modellbildet fra u 22, 14 m ut: båndet under foten mot døras 2,3 m); åpningene står derfor med z målt fra bakken minus 1,35.",
+ "hus": {
+  "vegg": [
+   168,
+   164,
+   156
+  ],
+  "vegg_merknad": "hele veggen er naturstein; veggfargen (synes bare under husfoten og i kanten mot gårdsrommet) er satt til steintonen, en eksisterende veggfarge, i stedet for laks 252/188/144 som ga den oransje flaten",
+  "listverk": [
+   58,
+   54,
+   52
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "tak_merknad": "rød tegl, som før (ortofoto 2024)",
+  "takfot": 5.9,
+  "sokkel": {
+   "h": 6.0,
+   "type": "naturstein",
+   "farge": [
+    180,
+    166,
+    160
+   ],
+   "skygge": [
+    122,
+    112,
+    110
+   ],
+   "merknad": "natursteinsvegg i hele høyden, varmere grå med rosa og brune steiner (byens eksisterende natursteinstone, som Bullgården)"
+  },
+  "fot": 0.6,
+  "mone": 12.4,
+  "takform": {
+   "form": "sal"
+  },
+  "fot_merknad": "husfoten er gårdsplassens bakke (DTM 0,6 ved langsida); kartets gatefot ga 1,65 (laveste/høyeste bakke langs gavlen mot plattformen), og huset sto ca. 1 m for høyt mot DOM. Åpningene på langsida er flyttet +1,05 m så de står der de sto mot gårdsplassen.",
+  "plattform": {
+   "navn": "Kanonplattformen (Brannbatteriet) foran gavlen",
+   "p": [
+    [
+     -206.77,
+     -154.15
+    ],
+    [
+     -218.79,
+     -140.57
+    ],
+    [
+     -209.87,
+     -128.68
+    ],
+    [
+     -195.24,
+     -139.69
+    ]
+   ],
+   "z": 1.95,
+   "dekke": [
+    156,
+    152,
+    144
+   ],
+   "side": [
+    150,
+    146,
+    138
+   ],
+   "side_skygge": [
+    104,
+    100,
+    94
+   ],
+   "stripe": {
+    "langs": [
+     [
+      -206.77,
+      -154.15
+     ],
+     [
+      -218.79,
+      -140.57
+     ]
+    ],
+    "inn": [
+     0.7488,
+     0.6628
+    ],
+    "b": 3.8,
+    "z": 1.6,
+    "farge": [
+     98,
+     88,
+     76
+    ],
+    "merknad": "den senkede stripa langs sørvestkanten der kanonene står på planker (fotoet: trinn ned fra dekket, mørk grus)"
+   },
+   "brystning": {
+    "h": 0.08,
+    "b": 0.5,
+    "farge": [
+     138,
+     130,
+     116
+    ],
+    "skygge": [
+     96,
+     90,
+     78
+    ],
+    "pilar": {
+     "b": 0.45,
+     "h": 0.65,
+     "avstand": 2.6
+    },
+    "kjetting": [
+     34,
+     32,
+     32
+    ],
+    "kanter": [
+     {
+      "fra": [
+       -206.77,
+       -154.15
+      ],
+      "til": [
+       -218.79,
+       -140.57
+      ],
+      "h": 0.3
+     },
+     {
+      "fra": [
+       -218.79,
+       -140.57
+      ],
+      "til": [
+       -209.63,
+       -128.13
+      ],
+      "h": 0.55
+     },
+     {
+      "fra": [
+       -206.77,
+       -154.15
+      ],
+      "til": [
+       -194.57,
+       -140.24
+      ],
+      "aapning": [
+       11.2,
+       13.6
+      ]
+     }
+    ],
+    "heng": 0.12,
+    "maal": "Målt i Vegars foto 22.11 mot kanonhjulet (1,0 m) ved siden av den nærmeste pilaren: muren mot vollen (sørøst) ligger i dekkets høyde (0,08 over), pilarene står 0,65 m over muren (0,45 m brede), kjettingen henger ca. 0,12 m mellom dem. Muren mot vannet står ca. 0,55 m over dekket (innsiden ses fra vollen, like høy som pilarene over den); muren langs kanonene 0,3 m over dekket (0,65 over den senkede stripa), så hjulene og løpene ses over den. Fargen er murens skyggeside i fotoet (gråbrun naturstein, 81/72/53 i skygge, 120/104/78 på pilarene)."
+   },
+   "benk": [
+    {
+     "xy": [
+      -205.01,
+      -133.03
+     ],
+     "retning": 128.8,
+     "l": 1.9,
+     "farge": [
+      176,
+      58,
+      44
+     ],
+     "rygg": [
+      0.6013,
+      0.799
+     ]
+    }
+   ],
+   "kanoner": [
+    {
+     "xy": [
+      -214.2,
+      -140.73
+     ],
+     "retning": 229.6
+    },
+    {
+     "xy": [
+      -211.4,
+      -144.83
+     ],
+     "retning": 229.6
+    },
+    {
+     "xy": [
+      -207.3,
+      -148.83
+     ],
+     "retning": 229.6
+    }
+   ],
+   "kanon": {
+    "lop": 2.7,
+    "hjul": 1.0,
+    "lop_farge": [
+     40,
+     40,
+     42
+    ],
+    "lavett_farge": [
+     168,
+     70,
+     52
+    ],
+    "kant_farge": [
+     214,
+     170,
+     70
+    ],
+    "planke_farge": [
+     122,
+     114,
+     102
+    ]
+   },
+   "kilder": "Vegars foto 22.11 (gavlen fra vollen, kanonene fra siden og bakfra); omrisset er pb-1 (Brannbatteriet) med kanten mot gavlen lagt i veggen; dekket 1,95 (Kartverkets DOM og DTM over plattformen 1,9–2,0); kanonenes plass fra ortofoto 2024 (tre mørke lavetter på rekke ca. 3 m innenfor sørvestkanten), løpene mot nordvest som i fotoet; mål på kanonene anslått fra fotoene (løp 2,7 m, hjul 1,0 m)",
+   "kanoner_merknad": "Vegar 22.11 17:18: «Kanonene er vendt feil vei. De skal peke mot venstre» = ut over brystningen mot vannet. Retning = normalen på kanonrekka (139,6°) bort fra plattformens midte: 229,6° (Fable)."
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Toldbodgaten",
+   "venstre": [
+    -195.61,
+    -140.15
+   ],
+   "hoyre": [
+    -162.68,
+    -98.67
+   ],
+   "bilde": "c8 og b8",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 5.0,
+     "z": 0.3,
+     "b": 1.3,
+     "h": 1.3,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "stor svart jernluke i rød teglbue",
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 8.7,
+     "z": 0.3,
+     "b": 1.0,
+     "h": 1.3,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 12.6,
+     "z": 0.7,
+     "b": 0.6,
+     "h": 0.9,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "lite buet gittervindu, svart",
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 19.0,
+     "z": -0.3,
+     "b": 1.1,
+     "h": 2.3,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "svart buet dør i rød teglbue",
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 23.6,
+     "z": 0.7,
+     "b": 0.6,
+     "h": 0.9,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 27.7,
+     "z": 0.7,
+     "b": 0.6,
+     "h": 0.9,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 30.8,
+     "z": -0.3,
+     "b": 1.1,
+     "h": 2.2,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "usikker": "c8 er 2010-bildet, 14 m unna og 47° skrått; plassen langs veggen er usikker ±1,5 m"
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 41.7,
+     "z": 0.0,
+     "b": 1.3,
+     "h": 2.25,
+     "bue": "rund",
+     "omramming": "tegl",
+     "blad": "jern",
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "svart buet dør i rød teglbue med smijernsgitter foran (b8, mai 2024)"
+    }
+   ],
+   "merknad": "fasaden er den rette delen av langsida fra knekken (−195,61; −140,15) til nordøsthjørnet, 53,0 m; u er lest fra sørvesthjørnet i bildene og trukket fra 18,3 m (knekkens plass langs linja)"
+  },
+  {
+   "navn": "gavl mot plattformen",
+   "vender": "SV, mot kanonplattformen og elva",
+   "venstre": [
+    -209.87,
+    -128.68
+   ],
+   "hoyre": [
+    -195.24,
+    -139.69
+   ],
+   "bilde": "Vegars foto 22.11 (proviant-gavl-plattform-vegar-22112026.jpg, fra vollen) og utsnittet av monogrammet",
+   "elementer": [
+    {
+     "form": "felt",
+     "navn": "gavlen i gyllen, gråbrun tegl",
+     "gavl": true,
+     "z0": 5.45,
+     "farge": [
+      208,
+      188,
+      154
+     ],
+     "monster": "tegl",
+     "farge_kilde": "målt i Vegars foto 22.11 (median i solsida), hvitbalansert mot natursteinsveggen i skygge (R x0,92, B x1,16): rå 219/182/130 nederst, 232/194/139 midt"
+    },
+    {
+     "form": "felt",
+     "navn": "bredt bånd i tegl, litt rødere, over natursteinssokkelen",
+     "u0": 0.57,
+     "u1": 15.91,
+     "z0": 2.9,
+     "z1": 5.45,
+     "farge": [
+      208,
+      176,
+      144
+     ],
+     "monster": "tegl",
+     "farge_kilde": "målt i Vegars foto 22.11 (median i solsida), hvitbalansert mot natursteinsveggen i skygge (R x0,92, B x1,16): rå 227/178/125"
+    },
+    {
+     "form": "felt",
+     "navn": "gjenmurt vindu (tegl i gavlens farge)",
+     "u0": 5.45,
+     "u1": 6.75,
+     "z0": 6.0,
+     "z1": 7.7,
+     "farge": [
+      206,
+      180,
+      150
+     ],
+     "monster": "tegl",
+     "farge_kilde": "målt i Vegars foto 22.11 (median i solsida), hvitbalansert mot natursteinsveggen i skygge (R x0,92, B x1,16): rå 219/182/133 og 233/188/132"
+    },
+    {
+     "form": "felt",
+     "navn": "gjenmurt vindu (tegl i gavlens farge)",
+     "u0": 9.96,
+     "u1": 11.37,
+     "z0": 6.04,
+     "z1": 7.75,
+     "farge": [
+      206,
+      180,
+      150
+     ],
+     "monster": "tegl",
+     "farge_kilde": "målt i Vegars foto 22.11 (median i solsida), hvitbalansert mot natursteinsveggen i skygge (R x0,92, B x1,16): rå 219/182/133 og 233/188/132"
+    },
+    {
+     "form": "felt",
+     "navn": "mørk vindskie langs gavlen",
+     "vindskie": true,
+     "b": 0.3,
+     "farge": [
+      84,
+      74,
+      68
+     ]
+    },
+    {
+     "form": "tegn",
+     "tegn": "1",
+     "u0": 4.93,
+     "u1": 5.16,
+     "z0": 6.9,
+     "z1": 7.45,
+     "strek": 0.07,
+     "farge": [
+      48,
+      46,
+      46
+     ],
+     "merknad": "jernanker"
+    },
+    {
+     "form": "tegn",
+     "tegn": "6",
+     "u0": 6.96,
+     "u1": 7.44,
+     "z0": 6.9,
+     "z1": 7.45,
+     "strek": 0.07,
+     "farge": [
+      48,
+      46,
+      46
+     ]
+    },
+    {
+     "form": "tegn",
+     "tegn": "7",
+     "u0": 9.42,
+     "u1": 9.85,
+     "z0": 6.9,
+     "z1": 7.45,
+     "strek": 0.07,
+     "farge": [
+      48,
+      46,
+      46
+     ]
+    },
+    {
+     "form": "tegn",
+     "tegn": "4",
+     "u0": 11.84,
+     "u1": 12.27,
+     "z0": 6.95,
+     "z1": 7.45,
+     "strek": 0.07,
+     "farge": [
+      48,
+      46,
+      46
+     ]
+    },
+    {
+     "form": "tegn",
+     "tegn": "C5",
+     "u0": 8.15,
+     "u1": 8.9,
+     "z0": 7.75,
+     "z1": 8.45,
+     "strek": 0.07,
+     "farge": [
+      48,
+      46,
+      46
+     ],
+     "merknad": "monogrammet under krona; leses som en 6 med krok i fotoet. Lest som Christian 5. (konge 1670–99) er GJETTET, ikke sjekket mot RA-dokumentet"
+    },
+    {
+     "form": "tegn",
+     "tegn": "krone",
+     "u0": 8.05,
+     "u1": 9.0,
+     "z0": 8.5,
+     "z1": 9.0,
+     "strek": 0.06,
+     "farge": [
+      48,
+      46,
+      46
+     ]
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.14,
+     "z": 9.9,
+     "b": 1.3,
+     "h": 1.5,
+     "merknad": "det større vinduet øverst i gavlspissen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.83,
+     "z": 8.35,
+     "b": 1.0,
+     "h": 0.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.79,
+     "z": 8.5,
+     "b": 1.15,
+     "h": 1.1
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 11.32,
+     "z": 1.45,
+     "b": 0.9,
+     "h": 1.25,
+     "bue": "rund",
+     "blad": "jern",
+     "farge": [
+      62,
+      60,
+      58
+     ],
+     "merknad": "liten buet luke nede i sokkelen, rett i steinen"
+    }
+   ],
+   "merknad": "u fra nordvesthjørnet (venstre sett fra plattformen). Lest i Vegars foto med en homografi mellom dekket (z 1,35 over foten) og takfoten (5,9); over takfoten er høydene skalert til mønet fra DOM (12,4 over foten), fordi fotoet er tatt ovenfra. Plassene er usikre ±0,5 m. Gavlen er 18,3 m i omrisset (lest mot 19,3 m; u skalert)."
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "den sørvestre halvdelen av langsida (u 0–22) og nordvestsida",
+   "hvorfor": "ingen panorama ser dem med fri sikt (Hovedvakten og trærne står foran); elementene modellen hadde der, står (behold_ulest)"
+  },
+  {
+   "hva": "smijernsgitteret foran døra ved u 60",
+   "hvorfor": "under det kartet viser"
+  },
+  {
+   "hva": "steinene i muren (ujevne, runde)",
+   "hvorfor": "natursteinsmønsteret i modellen er ett mønster for hele byen; det leser som blokker på nært hold"
+  },
+  {
+   "hva": "natursteinen under husfoten (ca. 1,35 m midt på langsida)",
+   "hvorfor": "grunnmuren under foten tegnes i veggfargen uten steinmønster; veggfargen er satt til steingrått, så det leser som mur, ikke som en oransje flate"
+  },
+  {
+   "hva": "gavlen mot nordøst",
+   "hvorfor": "ikke sett i noe foto; står i veggfargen (lokalhistoriewiki sier tegl)"
+  },
+  {
+   "hva": "teglmønsteret og de små ankerjernene (rette stenger) spredt over gavlen",
+   "hvorfor": "teglen er flat farge; bare tallene og monogrammet er tegnet"
+  },
+  {
+   "hva": "lyktestolpen og trærne på vollen ved plattformen",
+   "hvorfor": "utenfor saken"
+  },
+  {
+   "hva": "monogrammets bokstaver",
+   "hvorfor": "tegnet som fotoet viser (C rundt en 5, leses som 6); hvilken konge er ikke sjekket i RA-dokumentet"
+  },
+  {
+   "hva": "pb-1 (Brannbatteriet) som eget bygg",
+   "hvorfor": "omrisset var et hus med tak og vinduer der plattformen står; skjult i rettelsene, plattformen tegnes fra dette arket"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "Askeladden 116956-2 (api.ra.no/kulturminner, lokalitet 116956; forskriftsfredet 11.12.2008)",
+   "sier": "1674–96 (sikker); stein, murte hvelv i 1. etasje, én etasje i gateplan over østre hvelv, ellers to etasjer og loft; «en av landets mest interessante profane barokkbygninger»"
+  },
+  {
+   "kilde": "lokalhistoriewiki.no/wiki/Det_grunnmurede_provianthus",
+   "sier": "murene hovedsakelig granitt, gavlveggene i teglstein; felles saltak med gavl i hver ende siden 1694; forlenget 1682, bombesikret 1696; monogram «1691» på sørveggen 1934"
+  },
+  {
+   "kilde": "Askeladden hovedpost 116956",
+   "sier": "takene i festningen er i hovedsak tekket med rød tegl"
+  },
+  {
+   "kilde": "Askeladden-fotavtrykket",
+   "sier": "ca. 81,6 × 19,2 m (regnet av omrisset)"
+  },
+  {
+   "kilde": "digitaltmuseum.no/021018209965, digitaltmuseum.org/011015126765",
+   "sier": "gamle foto fra elva og med Slaveriet; ikke brukt til mål"
+  }
+ ],
+ "felt_kilder": {
+  "konstruksjon": "lokalhistoriewiki.no/wiki/Det_grunnmurede_provianthus (granitt, gavler i tegl) og Askeladden 116956-2 (api.ra.no/kulturminner, lokalitet 116956; forskriftsfredet 11.12.2008)",
+  "takform": "lokalhistoriewiki (saltak med gavl i hver ende) = Vegars foto 22.11 (saltak, gavl mot plattformen)",
+  "tak": "Askeladden 116956 (rød tegl) = modellen (urørt)",
+  "vegg": "Street View c8 aug. 2010 / b8 mai 2024: natursteinsvegg (farge målt i fotoet)",
+  "aapninger": "Street View c8 aug. 2010, døra i nordøstenden kontrollert i b8 mai 2024; ikke beskrevet i dokumentasjonen",
+  "takfot": "Street View b8 mai 2024 (vegghøyden 5,9 m fra gårdsplassen) = DOM (takfoten ca. 6,5 over nullplanet)",
+  "mone": "Kartverkets DOM 1 m: mønet 12,9–13,1 over nullplanet ved sørvestgavlen, 12,4 over foten (0,6)",
+  "gavl": "Vegars foto 22.11 (fasit): gul tegl, rødt bånd, gjenmurte vinduer, 1674 og kronet monogram i jernankre, tre vinduer",
+  "plattform": "Vegars foto 22.11 (gavlen fra vollen, kanonene fra siden og bakfra); omrisset er pb-1 (Brannbatteriet) med kanten mot gavlen lagt i veggen; dekket 1,95 (Kartverkets DOM og DTM over plattformen 1,9–2,0); kanonenes plass fra ortofoto 2024 (tre mørke lavetter på rekke ca. 3 m innenfor sørvestkanten), løpene mot nordvest som i fotoet; mål på kanonene anslått fra fotoene (løp 2,7 m, hjul 1,0 m)"
+ },
+ "endringer": [
+  {
+   "dato": "2026-11-22",
+   "av": "Studio (PAG-1738)",
+   "hva": "takfot 6,0 -> 3,8 og møne 11,5 over husfoten (DOM−DTM); åpningene målt som andel av veggen i c8 (Fable 22.11 02:50: dørene for små)"
+  },
+  {
+   "dato": "2026-11-22",
+   "av": "Studio (PAG-1760)",
+   "hva": "flettet med proviant (cb1164f, live /rask): husfot 0,6, takfot 5,9, møne 12,4 og åpningene fra PAG-1758 (Vegars foto, Fables mottakskontroll) erstatter målene over (takfot 3,8, møne 11,5 og åpningene skalert til 5,15 m), som var lest mot den gamle husfoten"
+  }
+ ]
+}

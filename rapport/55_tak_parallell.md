@@ -1,0 +1,47 @@
+# 55_tak_parallell: FEIL
+
+485 hus med skrått tak: 441 følger hovedfasaden innenfor 1°, 44 gjør det ikke (krav: 0); 13 flate
+- bnr-13415919  (tegnet): taket står 6.0° fra hovedfasaden
+- bnr-13416060  (tegnet): taket står 1.3° fra hovedfasaden
+- bnr-13416451  (tegnet): taket står 1.6° fra hovedfasaden
+- bnr-16308102  (atrium): taket står 1.9° fra hovedfasaden
+- bnr-193820476  (tegnet): taket står 1.8° fra hovedfasaden
+- bnr-193820719  (tegnet): taket står 1.8° fra hovedfasaden
+- bnr-193820751  (tegnet): taket står 1.9° fra hovedfasaden
+- bnr-193867499 Kommandantgården (vinkel:sal+sal+sal+sal): taket står 4.1° fra hovedfasaden
+- bnr-193867537 Infanterikasernen (tegnet): taket står 7.9° fra hovedfasaden
+- bnr-193867545 Arnesgården (sal): taket står 2.5° fra hovedfasaden
+- bnr-193867715  (valm): taket står 3.9° fra hovedfasaden
+- bnr-193867758  (vinkel:sal+sal+sal): taket står 3.1° fra hovedfasaden
+- bnr-193867812  (sal): taket står 2.0° fra hovedfasaden
+- bnr-193867839  (sal): taket står 1.7° fra hovedfasaden
+- bnr-193868002  (vinkel:sal+sal): taket står 2.5° fra hovedfasaden
+- bnr-193868134  (vinkel:valm+valm): taket står 1.1° fra hovedfasaden
+- bnr-193868215  (vinkel:sal+sal+sal): taket står 1.6° fra hovedfasaden
+- bnr-193868290  (vinkel:sal+sal): taket står 5.1° fra hovedfasaden
+- bnr-193868320  (sal): taket står 1.1° fra hovedfasaden
+- bnr-193868339  (vinkel:sal+sal): taket står 7.6° fra hovedfasaden
+- bnr-193868398  (vinkel:sal+sal): taket står 2.9° fra hovedfasaden
+- bnr-193868436 Skolebygningen (vinkel:sal+sal+sal): taket står 2.3° fra hovedfasaden
+- bnr-193868452  (knekk): taket står 8.0° fra hovedfasaden
+- bnr-193868517  (vinkel:sal+pult): taket står 5.0° fra hovedfasaden
+- bnr-193868525  (vinkel:sal+sal): taket står 1.1° fra hovedfasaden
+- bnr-193868533  (vinkel:sal+pult): taket står 1.5° fra hovedfasaden
+- bnr-193868568 Brannstasjon - uthus til Infanterikasernen (valm): taket står 5.0° fra hovedfasaden
+- bnr-193868592  (vinkel:sal+pult): taket står 1.7° fra hovedfasaden
+- bnr-193868606  (vinkel:pult+sal+sal): taket står 3.9° fra hovedfasaden
+- bnr-193868711  (vinkel:sal+sal): taket står 6.3° fra hovedfasaden
+- bnr-193870228  (valm): taket står 5.5° fra hovedfasaden
+- bnr-193874398  (sal): taket står 1.4° fra hovedfasaden
+- bnr-193874428  (sal): taket står 2.9° fra hovedfasaden
+- bnr-193972101  (vinkel:sal+sal): taket står 4.1° fra hovedfasaden
+- bnr-193972160  (pult): taket står 16.0° fra hovedfasaden
+- bnr-193972772  (vinkel:sal+sal): taket står 2.3° fra hovedfasaden
+- bnr-193987370  (vinkel:sal+sal): taket står 1.9° fra hovedfasaden
+- bnr-193987680  (tegnet): taket står 1.7° fra hovedfasaden
+- bnr-24221342  (tegnet): taket står 1.1° fra hovedfasaden
+- bnr-300165413  (tegnet): taket står 2.8° fra hovedfasaden
+- bnr-6246753  (vinkel:sal+sal): taket står 4.5° fra hovedfasaden
+- bnr-6269281  (tegnet): taket står 1.4° fra hovedfasaden
+- bnr-6276709  (tegnet): taket står 7.5° fra hovedfasaden
+- pb-40 skrå plate (luke/rampe i tre) foran skuret ved Provianthusets gavl (sal): taket står 2.8° fra hovedfasaden

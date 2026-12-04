@@ -1,0 +1,718 @@
+{
+ "id": "bnr-193972373",
+ "navn": "Sidebygningen i Smedjegata 91 (SEFRAK: sidebygning, lager)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Studio, PAG-1960",
+  "grunn": "PAG-1960 (DEL B, skråfoto-kontroll, Fable 27.11): gatefasaden (NØ) stemmer i skråfoto 2024 mot W og S: 3 vinduer, port, to takarker (liten mot SØ, stor over porten), knekktak (ark 1–2). Rettet etter skråfotoet: taket grå-brunt (var tegnet oliven), ingen pipe på mønet. SØ-gavlen (128°) er lest fra b3/k2a/k2b mai 2024 og skråfoto mot N/W: hvit, ingen åpninger over gjerdet, ført som to fasader fordi omrisset knekker (ark 3). Bakveggen mot gården (SV) er usett i alle dører og står blank i veggfargen etter TEGN USETT-regelen. 44/48/52 grønne for huset i kopi, dom_sjekk OPPFYLT. Godkjent.",
+  "dato": "2026-11-27"
+ },
+ "lest_av": "Studio 22.11 (lesebildene k1, v1 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "k1",
+   "fasade": "langsida mot Smedjegata (NØ), nov. 2020",
+   "pano": "0qRKLDhsD0gQ7IzOd9VAbA",
+   "dato": "nov. 2020",
+   "adresse": "91 Smedjegaten",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 44° fra normalen, 4,7 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "langsida mot Smedjegata, aug. 2010: kontroll (samme port, vinduer og to arker); panoramaets posisjon stemmer ikke med omrisset, så det er ikke målt",
+   "pano": "yLjr-1srbaSsUbpf6nzr2w",
+   "dato": "aug. 2010",
+   "valgt_av": "verktoy/husark_bilde.py (25° fra normalen, 5,8 m, ikke hele bredden)"
+  },
+  {
+   "del": "skraa-W",
+   "fasade": "gateveggen og gavlen mot SØ ovenfra",
+   "pano": null,
+   "dato": "10.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning W (kameraet ser mot W); viseren gir ikke bilde-ID, bare dato"
+  },
+  {
+   "del": "skraa-N",
+   "fasade": "taket mot gården (oransje tegl, takvinduer)",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning N (kameraet ser mot N); viseren gir ikke bilde-ID, bare dato"
+  }
+ ],
+ "maalt_mot": "k1 (4,7 m, 44°): venstre hjørne ved bakken z −0,60, så alle høyder er løftet 0,6 (gata heller, bakken ligger lavere enn i modellen). Takrenna 2,83–2,94 før løftet, 3,4–3,5 etter. Portens venstre kant u 8,75. Breddene vokser med vinkelen; bare vinduet nærmest (u 7,0) er målt i bredden.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-260 (kilder/arkiv/bnr-193972373/sefrak.json)",
+   "sier": "SIDEBYGNING, SMEDJEGT. 91, 239 - Annen lagerbygning, Hus i 1 etasje, Mansardtak, Mur av slaggstein,betongstein (sementstein) e.l., Alle typer sement-/kalkpuss, Grunnmur. Betong, 1975-1999, 2.0 × 7.6 m"
+  },
+  {
+   "kilde": "kvartaltegningen Kvartal2BITMP i modellen",
+   "sier": "takfarge (rød tegl); veggfargen der (grå) er fra 2019-trykket og dømt"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "takfot ca. 11,6 moh, knekk 13,7 moh ca. 1,0 m inn, mønet 15,85 moh 4,75 m inn; mot gården knekk ca. 14,3 moh; bakken 8,1–8,5 moh"
+  },
+  {
+   "kilde": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning W og N, mai 2024",
+   "sier": "mansard mot gata med tre arker i den bratte delen, mørk tegl. Mot gården oransje tegl med fire takvinduer i én flate. Gavlen mot SØ er hvit puss uten vinduer (W, N)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   165,
+   112,
+   53
+  ],
+  "vegg_merknad": "okergul/oransjeoker stående panel (k1 overskyet 165/112/53, 140/87/42 i skygge). Modellen hadde 232/184/92",
+  "listverk": [
+   236,
+   236,
+   232
+  ],
+  "listverk_merknad": "hvite vinduskarmer med grå foring (k1); vindskiene og takrenna mørke",
+  "tak": [
+   121,
+   117,
+   111
+  ],
+  "tak_merknad": "svart glasert tegl, sterkt mosegrodd (k1 78/77/56), to arker med hvite vinduer. Modellen hadde 173/100/86 (rød tegl fra Kvartal2BITMP)",
+  "takfot": 3.45,
+  "takfot_merknad": "takrenna 3,4–3,5 over bakken (k1, to punkter, løftet 0,6). Modellen hadde h 5,1; SEFRAK sier mansardtak, og 5,1 kan være knekken",
+  "mone": 7.7,
+  "mone_merknad": "DOM 15,85 moh på mønet (4,5–5 m inn fra gateveggen) minus bakken ved gateveggen 8,15 (DTM-celle E611676,5 N6564461,5)",
+  "takform": {
+   "form": "knekk",
+   "mone_langs": "langside"
+  },
+  "knekk": {
+   "d": 1.0,
+   "z": 5.6,
+   "nedre_grader": 65,
+   "ovre_grader": 29,
+   "merknad": "mot gata: bratt fra takfoten til knekken ca. 1,0 m inn (DOM 13,73 moh = 5,6), slakere (ca. 29°) til mønet. Mot gården (SV) knekker taket ca. 1 m fra veggen ved 14,3 moh (6,1). Pikslene er 1 m: ±0,5 m inn og ±0,3 m i høyden"
+  },
+  "takarker": [
+   {
+    "fasade": "langside",
+    "u": 3.8,
+    "inn": 0.8,
+    "b": 1.1,
+    "h": 0.9,
+    "farge": [
+     165,
+     112,
+     53
+    ]
+   },
+   {
+    "fasade": "langside",
+    "u": 9.8,
+    "inn": 0.8,
+    "b": 1.9,
+    "h": 1.2,
+    "farge": [
+     165,
+     112,
+     53
+    ]
+   }
+  ],
+  "takarker_merknad": "REVISJON 7 (PAG-1890): to takarker mot Smedjegata. Skråfoto 02.05.2024 mot S: arkenes front ligger 1,9 og 8,1 m langs veggen fra vinduet ved u 2,04 (målestokk 59 px/m fra vindusaksene 2,04/4,59/7,0, høyde og innrykk som felles loddrett forskyvning), dvs. u ca. 3,9 og 10,1; Street View b1 (mai 2024) og b2/k1h (nov. 2020): den lille over vinduet ved u ca. 3–4, den store over portens venstre del (u ca. 9,5). Satt u 3,8 og 9,8. Bredde: den store ca. 1,9 (skråfoto), den lille omtrent halvparten (b2). Front i veggens oker med to vinduer i hvit karm i fotoet; kartet tegner fronten i arkens farge med mørkt glass. Modellens ene ark (u ca. 11,9, b 1,25) erstattes.",
+  "piper": []
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NØ, mot Smedjegata",
+   "venstre": [
+    167.72,
+    180.24
+   ],
+   "hoyre": [
+    159.36,
+    189.09
+   ],
+   "bilde": "k1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.04,
+     "z": 1.5,
+     "b": 1.0,
+     "h": 1.49,
+     "merknad": "lite tofløyet vindu, hvit karm med grå foring",
+     "usikker": "bredde: målt 1,94 i 50°+, satt 1,0"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.59,
+     "z": 1.58,
+     "b": 1.1,
+     "h": 1.53,
+     "usikker": "bredde: målt 1,41, satt 1,1"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.0,
+     "z": 1.58,
+     "b": 1.32,
+     "h": 1.6,
+     "merknad": "det nærmeste vinduet, bredden målt"
+    },
+    {
+     "form": "port",
+     "u": 10.5,
+     "z": 0.0,
+     "b": 3.45,
+     "h": 2.93,
+     "farge": [
+      36,
+      41,
+      62
+     ],
+     "merknad": "mørk blå tofløyet garasjeport med vannrette bord og et vindusbånd (7 ruter) over, husnummer 91",
+     "usikker": "høyre kant utenfor k1; bredden er fra venstre kant (u 8,75) til veggens ende"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 10.5,
+     "z": 2.93,
+     "b": 3.45,
+     "h": 0.52,
+     "merknad": "vindusbåndet over porten"
+    }
+   ]
+  },
+  {
+   "navn": "SØ-gavl vest",
+   "vender": "SØ",
+   "venstre": [
+    162.23,
+    173.14
+   ],
+   "hoyre": [
+    164.9,
+    176.38
+   ],
+   "lengde": 4.2,
+   "bilde": "b3",
+   "z_over": "bakken",
+   "elementer": [
+    {
+     "form": "felt",
+     "u0": 0.0,
+     "u1": 4.2,
+     "z0": 0.0,
+     "z1": 3.45,
+     "farge": [
+      236,
+      235,
+      229
+     ],
+     "merknad": "hvit/lys grå glatt gavl uten åpninger over plankegjerdet (b3, k2a, k2b mai 2024; skråfoto 2024 mot N 235/237/231 i sol). Nedre ca. 2 m står bak gjerdet og det røde naboskuret. Omrisset knekker 4° midt på gavlen, så gavlen er ført som to fasader."
+    },
+    {
+     "form": "felt",
+     "gavl": true,
+     "z0": 3.45,
+     "farge": [
+      236,
+      235,
+      229
+     ],
+     "merknad": "gavltrekanten, hvit uten åpninger (b3)"
+    }
+   ]
+  },
+  {
+   "navn": "SØ-gavl øst",
+   "vender": "SØ",
+   "venstre": [
+    164.9,
+    176.38
+   ],
+   "hoyre": [
+    167.72,
+    180.24
+   ],
+   "lengde": 4.78,
+   "bilde": "b3",
+   "z_over": "bakken",
+   "elementer": [
+    {
+     "form": "felt",
+     "u0": 0.0,
+     "u1": 4.78,
+     "z0": 0.0,
+     "z1": 3.45,
+     "farge": [
+      236,
+      235,
+      229
+     ],
+     "merknad": "hvit/lys grå glatt gavl uten åpninger over plankegjerdet (b3, k2a, k2b mai 2024; skråfoto 2024 mot N 235/237/231 i sol). Nedre ca. 2 m står bak gjerdet og det røde naboskuret. Omrisset knekker 4° midt på gavlen, så gavlen er ført som to fasader."
+    },
+    {
+     "form": "felt",
+     "gavl": true,
+     "z0": 3.45,
+     "farge": [
+      236,
+      235,
+      229
+     ],
+     "merknad": "gavltrekanten, hvit uten åpninger (b3)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View k1 nov. 2020",
+  "listverk": "Street View k1 nov. 2020",
+  "tak": "foto: skråfoto 10.05.2024 mot W og 02.05.2024 mot S: grå-brun, rå 115/113/106 i sol (dis 43/56/62). Modellens 78/77/56 (k1, mosegrodd i overskyet) ble tegnet oliven 65/64/39. Satt [121,117,111], mellom gatebildets mosegrodde mørke og skråfotoets rå verdi (prøvd [108,103,104] → 96/91/92). PAG-1960",
+  "takfot": "Street View k1 nov. 2020, målt",
+  "vinduer_dorer": "Street View k1 nov. 2020, kontrollert mot v1 aug. 2010",
+  "takform": "SEFRAK (mansardtak) = skråfoto 2024 (W, 10.05.2024): den hvite gavlen mot SØ viser bratt nedre del med tre arker og slakere øvre del; DOM gir knekken",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 15,85 − 8,15 moh",
+  "terreng": "DTM: gata er flat, 8,09–8,18 moh langs gateveggen og 8,13 under kameraet (celle E611677,5 N6564463,5). −0,6 i bildet er altså kamerahøyden, ikke terrenget. Takfoten 3,45 stemmer med DOM (takkanten ca. 11,6 moh)",
+  "takarker": "Skråfoto Blom/Terratec 02.05.2024 mot S (u og bredde) og Street View b1 mai 2024 / b2 nov. 2020 (antall, form), REVISJON 7",
+  "piper": "foto: skråfoto 2024 mot W og S: ingen pipe på mønet. Den hvite pipa i hjørnet mot det oransje taket og nabohuset står i skjæringen mellom tre tak og er ikke sikkert husets. PAG-1960",
+  "vegger_ikke_sett": "ikke sett: bakveggen mot gården (SV, 227°/221°, 11,75 m; regel 44 leser normalen som 45°). Prøvd: 97 panoramaer innen 60 m 2010–2024, ingen fri linje (gatehus og uthus i Kirkegata/Smedjegata foran); skråfoto 2024 mot N og E: det oransje teglaket på huset bak står helt inntil, veggen ses ikke; ortofoto 2024 det samme; kvartaltegning, SEFRAK, Askeladden, Vegars bilder og Dropbox har ikke veggen. PAG-1960",
+  "vegg_SØ-gavl vest": "foto: b3/k2a/k2b mai 2024 og skråfoto 02.05.2024 mot N: hvit (235/237/231 i sol), ingen åpninger over gjerdet. PAG-1960",
+  "vegg_SØ-gavl øst": "foto: b3/k2a/k2b mai 2024 og skråfoto 02.05.2024 mot N: hvit (235/237/231 i sol), ingen åpninger over gjerdet. PAG-1960"
+ },
+ "ukjent": [
+  "portens høyre kant og veggens ende (utenfor k1)",
+  "de andre veggene (ingen panorama)",
+  "arkene i taket er ikke målt",
+  "arkene i den bratte delen: tre sett i skråfoto W, ikke målt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "stående panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "den hvite/lysgrå gavlveggen mot SØ",
+   "hvorfor": "Street View mai 2024 (pano HePFlWzf1rALp2HnGv2TJg, kontrollark a2h, 23.11): gavlen er lys grå/hvit, langsida oker. Arket har én veggfarge, så gavlen tegnes oker. Krever farge per vegg (ny form)"
+  },
+  {
+   "hva": "kontrollbildet foto | modell",
+   "hvorfor": "nærplanet klipper modellbildet i k1h og v1h (kameraet 4,7 m fra veggen; kuttet flytter seg 3/6/10 m bak). Tre andre panoramaer fra mai 2024 (RtPz90b…, HePFlWzf…, 6puL-qKK…) ble prøvd 23.11: a2h viser gavlen og knekktaket, a3h klipper igjen, a1h ser huset bak gjerdet. Ingen gir hele gatefasaden uten klipp"
+  },
+  {
+   "hva": "ingen standpunkt ≥ 6 m fra gatefasaden mot Smedjegata",
+   "hvorfor": "Smedjegata er her en ca. 4 m bred grusvei med plankegjerde på motsatt side. pano.py (alle år 2010–2025, R 45 m) gir 2–3 m ut fra veggplanet for alle panoramaer som ser fasaden (Co9G mai 2024, 6puL mai 2024, T2CF mai 2024, 0qRK nov. 2020, rzDA nov. 2020, goxJ nov. 2020, aCft okt. 2019); de som står lenger unna (HePF, ZxHP, Buj6, DJBg) ser bare SØ-gavlen. Nærplanet klipper modellbildet på 3–5 m. Fasaden kan derfor ikke kontrolleres foto | modell etter mottakskravet. Ikke et datafelt"
+  },
+  {
+   "hva": "nedre ca. 2 m av SØ-gavlen",
+   "hvorfor": "står bak plankegjerdet og det røde naboskuret i alle bilder; tegnet blank i gavlfargen (PAG-1960)"
+  },
+  {
+   "hva": "bakveggen mot gården (SV)",
+   "hvorfor": "usett i alle dører (Street View alle år, skråfoto fire retninger, ortofoto); tegnet blank i veggfargen etter TEGN USETT-regelen (PAG-1960)"
+  }
+ ],
+ "bakke_dtm": "gateveggen 8,15 moh (8,09–8,18), endeveggen mot NV 8,28, mot SØ 8,30, mot gården 8,44. Kilde: Kartverket NHM DTM1",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 7.2 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "Street View 2024 (okergul/oransjeoker); tegningen har grå (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal2BITMP (IoU 0.48): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 3"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-193972373",
+   "p": [
+    [
+     153.85,
+     181.38
+    ],
+    [
+     159.36,
+     189.09
+    ],
+    [
+     167.72,
+     180.24
+    ],
+    [
+     164.9,
+     176.38
+    ],
+    [
+     162.23,
+     173.14
+    ],
+    [
+     158.27,
+     176.57
+    ]
+   ],
+   "h": 5.1,
+   "r": [
+    160.61,
+    180.94,
+    13.56,
+    9.39,
+    -46.7
+   ],
+   "rf": 0.88,
+   "tk": [
+    [
+     160.61,
+     180.94,
+     13.56,
+     9.39,
+     -46.7
+    ]
+   ],
+   "tak": [
+    173,
+    100,
+    86
+   ],
+   "vegg": [
+    232,
+    184,
+    92
+   ],
+   "navn": null,
+   "type": "warehouse",
+   "adr": null,
+   "cov": 0.9,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 12.4,
+   "tak2": [
+    [
+     [
+      165.36,
+      177.0,
+      5.037
+     ],
+     [
+      156.41,
+      184.97,
+      5.037
+     ],
+     [
+      153.85,
+      181.38,
+      0.653
+     ],
+     [
+      158.27,
+      176.57,
+      0.0
+     ],
+     [
+      162.23,
+      173.14,
+      0.072
+     ],
+     [
+      164.9,
+      176.38,
+      4.267
+     ]
+    ],
+    [
+     [
+      156.41,
+      184.97,
+      5.037
+     ],
+     [
+      165.36,
+      177.0,
+      5.037
+     ],
+     [
+      167.72,
+      180.24,
+      1.049
+     ],
+     [
+      159.36,
+      189.09,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      153.85,
+      181.38,
+      0.653
+     ],
+     [
+      156.41,
+      184.97,
+      5.038
+     ]
+    ],
+    [
+     [
+      156.41,
+      184.97,
+      5.038
+     ],
+     [
+      159.36,
+      189.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      159.36,
+      189.09,
+      0.0
+     ],
+     [
+      167.72,
+      180.24,
+      1.049
+     ]
+    ],
+    [
+     [
+      165.36,
+      177.0,
+      5.038
+     ],
+     [
+      164.9,
+      176.38,
+      4.267
+     ]
+    ],
+    [
+     [
+      167.72,
+      180.24,
+      1.049
+     ],
+     [
+      165.36,
+      177.0,
+      5.038
+     ]
+    ],
+    [
+     [
+      164.9,
+      176.38,
+      4.267
+     ],
+     [
+      162.23,
+      173.14,
+      0.072
+     ]
+    ],
+    [
+     [
+      162.23,
+      173.14,
+      0.072
+     ],
+     [
+      158.27,
+      176.57,
+      0.0
+     ]
+    ],
+    [
+     [
+      158.27,
+      176.57,
+      0.0
+     ],
+     [
+      153.85,
+      181.38,
+      0.653
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     159.98,
+     182.12,
+     7.4,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     163.54,
+     184.67,
+     1.25,
+     0.6867,
+     -0.7269,
+     0.7269,
+     0.6867,
+     2.4,
+     2.5,
+     1,
+     0,
+     1
+    ],
+    [
+     159.94,
+     188.47,
+     1.6,
+     0.6867,
+     -0.7269,
+     0.7269,
+     0.6867,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     167.14,
+     180.86,
+     1.6,
+     0.6867,
+     -0.7269,
+     0.7269,
+     0.6867,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972373,
+     "uuid": "c90c8732-c785-58f3-a4c2-66116127b5d0",
+     "type": 239,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391140"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: Street View 2024 (okergul/oransjeoker); tegningen har grå (2019-trykket (dømt)); tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal2BITMP (IoU 0.48): tegningens farge",
+   "arker": [
+    [
+     159.51,
+     188.06,
+     5.42,
+     0.7269,
+     0.6867,
+     1.25,
+     0.84
+    ]
+   ],
+   "takform": "sal",
+   "th": 0.48,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "høy",
+    "side": "NØ (gatefasade mot Smedjegaten)",
+    "vegg": [
+     163.54,
+     184.67
+    ],
+    "n": [
+     0.7269,
+     0.6867
+    ],
+    "kamera": [
+     163.1,
+     188.8
+    ],
+    "heading": 230.0,
+    "rader": [
+     2
+    ],
+    "dorer": 1
+   },
+   "vegg_kilde": "Street View 2024 (okergul/oransjeoker); tegningen har grå (2019-trykket (dømt))",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal2BITMP (IoU 0.48): tegningens farge",
+   "tak_aar": 2024
+  }
+ },
+ "takarker": "lest"
+}

@@ -1,0 +1,611 @@
+{
+ "id": "bnr-193972195",
+ "navn": "rødt uthus i gården til Gamlebyen Hotell bak plankeporten, Voldportgaten 72 (SEFRAK Uthus, Voldportgt. 72)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v8, v8c, v8k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v8",
+   "fasade": "mot S-veggen fra Voldportgata, mai 2024, 14°, 12 m: et hvitt plankegjerde med port står i gatelinja ca. 3 m foran veggen og dekker hele huset. Gjennom porten ses glassinngangen til hotellet (grå takplate, hvite poster), ikke uthusets vegg. Bare en stripe teglstein over gjerdet. Ikke lest",
+   "pano": "Q_avnsC98OQX8X7ASdGs1A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (2° fra normalen, 11,5 m)"
+  },
+  {
+   "del": "v8c",
+   "fasade": "samme vegg, nov. 2020: samme hvite gjerde, en stige står mot det. Huset er ikke synlig. Ikke lest",
+   "pano": "46Ed1juEGtyL2yHkesiZ5A",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (21° fra normalen, 9,8 m)"
+  },
+  {
+   "del": "v8k",
+   "fasade": "samme vegg, okt. 2019 (kalkylens valg), 0°, 12 m: samme gjerde med en rød benk foran. Ikke lest",
+   "pano": "Pl7LAXNlg8kdYx25QzJStA",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (0° fra normalen, 11,9 m)"
+  }
+ ],
+ "maalt_mot": "ingenting målt i Street View: gatefasaden står bak gjerdet. Høyder fra DOM (kilder/husregister/tak_dom.json: takfot 2,8, møne 3,5 over hele omrisset), farge fra skråfoto 2024.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-189 UTHUS, VOLDPORTGT. 72",
+  "kvartaltegning kvartal5",
+  {
+   "kilde": "SEFRAK 0106-1105-189 (kilder/arkiv/bnr-193972195/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, VOLDPORTGT. 72, 311 - Kontor- og administrasjonsbygning, rådhus, Hus i 1 etasje, Pulttak, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Annen type grunnmur, se merknad, 1975-1999"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.21 m, p90 3.37 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.0 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; kalibreringshus)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom: kilder/arkiv/_dropbox-indeks.json (986 filer: 147 foto fra Gamlebyen 2010–2015, 388 andre foto, 451 grafikk) med stedsbeskrivelsene i ~/sot-maskin/hus27-verktoy/foto-indeks.json. Ingen foto fra Gamlebyen har GPS. 0 av 986 filer viser huset. Ett foto fra Voldportgaten (0194, åpnet) viser porten i nr. 69 med skimt av en brostein-gang, ikke hotellgården. Flyfoto fra kommunen 14.06.2012 (skrått fra Ø) ser takene i byen, men er ikke kalibrert eller koblet til hus; skråfoto 2024 dekker samme blikk.",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning kvartal5 (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/kvartal5.ai (raster kvartal5.tif), Vegar Bakken 2015)",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet, identitet usikker. identitet: Kvartal 5 (H_BB, HUS 27). Det sammensatte omrisset faller på en lav kropp med skrå takflater mellom en lav flattaket kasse og hjørnehuset bnr-193868207; den øvre kanten av omrisset rir opp på veggen til 290424, så registreringen bommer 1–2 m. Naboskapet stemmer. takform: sammensatt (lave skrå takflater) (lav kropp med skrå takflater, delvis skjult av hjørnehuset 868207; forenlig med skråfotoets valmede hjørneflate og takkroppen bak. Ikke pult som én flate)",
+   "utsnitt": "hus27-verktoy/syn/A/t-972195.jpg, syn/A/t-972195z.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   161,
+   102,
+   99
+  ],
+  "vegg_merknad": "rød (falurød) trepanel: skråfoto 02.05.2024 (kamera mot N) 127/81/75 i sol, hvitbalansert mot de hvite vinduskarmene (189/190/181) til 161/102/99. Skråfotoet har dis; trolig mørkere i virkeligheten. Modellens kremhvite 214/206/190 er plankegjerdet foran, ikke huset",
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "listverk_merknad": "hvite vinduskarmer og hjørnebord (skråfoto 2024, kamera mot N)",
+  "tak": [
+   150,
+   143,
+   132
+  ],
+  "tak_merknad": "grå-brun teglstein: skråfoto 2024 mot N 128/123/111 (hvitbalansert 163/156/147), mot Ø 154/145/128 i sol. Modellens falmede tegl 170/108/92 fra ortofotoet stemmer ikke med skråfotoet",
+  "takfot": 2.8,
+  "takfot_merknad": "DOM (tak_dom.json, p20 i kantbåndet over hele omrisset); ikke lest i bilde",
+  "mone": 3.5
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 (kamera mot N), hvitbalansert",
+  "listverk": "skråfoto 2024 (kamera mot N)",
+  "tak": "skråfoto 2024 (mot N og Ø)",
+  "takfot": "DOM (tak_dom.json), ikke lest i bilde",
+  "mone": "DOM (tak_dom.json)",
+  "vinduer_dorer": "usett: veggene står bak gjerdet og i hotellgården, der Street View ikke går",
+  "takform": "ukjent",
+  "takform_merknad": "SEFRAK sier pulttak; skråfoto 2024 viser en takflate med avvalmet hjørne mot gården og en mørkere takkropp bak (sammensatt omriss), og Vegars kvartaltegning kvartal5 viser lave skrå takflater, delvis skjult. tak_dom kan ikke måle (72 % av rektangelet). Formen er ikke avgjort (PAG-1788) | GEOMETRI 8 (PAG-1982): omriss_dom 28.11: én kropp, form sal (planfit), takfot 2,7, møne 3,8; skråfoto mot N/W: valm mot Ø. Ikke ført i hus.takform: mønets retning og valmen er ikke målt.",
+  "vegger_ikke_sett": "GEOMETRI 8 (PAG-1982): Geometrigrunnen stod alt i arket (ikke_uttrykt: sammensatt omriss, 13 hjørner, kan dekke to bygg; takform ukjent). omriss_dom.py 28.11 (uten --skriv): ÉN kropp 65 m² (93 % inne), form sal, takfot 2,7, møne 3,8; N-veggen d −0,23 og S-veggen d −0,26 stemmer; de 11 korte veggene (trappetrinnene i Ø og V) kan ikke måles (taket fortsetter inn i naboene). DOM deler altså ikke omrisset i to; ingen geometri å rette med verktøyet. Skråfoto mot N og W: én grå-brun teglflate med valm mot Ø; den «mørkere takkroppen bak» er nordflaten. N k1 14° (9,4 m): dorer8.py (alle år, voll, gjerder, husets omriss): 103 panoramaer ≤ 60 m, 2 frie (okt. 2022 og aug. 2010 fra gården ved Færgeportgt. 82, 49–51 m). Begge åpnet (f6a, f6b): linja går under trappa til det hvite uthuset bnr-193971342 (projisert x 484–714) og mot en høy grå mur med villvin; uthuset (2,8–3,5 m) står bak, intet rødt panel ses. f6c mai 2024 (49 m, 0 fri) åpnet: samme. Skråfoto 2024 mot S (åpnet, forstørret): N-veggen ses i slagskygge under grå-brun teglkant: mørk grå (64/69/72) med tre lyse felt (114–125/118–126/109–112) ca. u 1,0–2,8, 3,9–5,6 og 6,8–7,8 fra Ø-enden (affint over veggens to ender, ± 0,4 m). Om feltene er vinduer, dører eller åpne porter, og høydene, kan ikke leses; veggfargen i skygge er ikke rød, så det er ikke avgjort at veggen er det røde panelet fra S-sida. Ikke ført som fasade. S k8 201° (4,2 m) og k10: 24 og 19 frie fra Voldportgata (11–14 m), men plankegjerdet med port står ca. 3 m foran (v8, v8c, v8k fra 22.11). Skråfoto mot N: rødt panel med hvite karmer mot gården, ikke målbart. Ø-trinnene k2–k7, V k0/k9/k11/k12: 0 frie av 113–168 (bnr-193868207, bnr-6251218, bnr-16290424, bnr-193987397). Gårdsrom: ingen panoramaer i hotellgården (sv_tid). Ortofoto og DOM−DTM: bare tak. Kvartaltegning kvartal5: lav sammensatt kropp, identitet usikker 1–2 m, ingen åpninger. SEFRAK 0106-1105-189: 1975–1999, pulttak, sammenbygd, ingen mål. Askeladden: askeladdenId null. Digitaltmuseum: 17 lokale bilder (rapport/geometri7/digitaltmuseum/LESMEG.md) gjennomgått på tittel; 021017997998 (åpnet): «Voldportgt 72 tv» er gatehuset i 1 etasje med tegltak og takark mot Voldportgaten, udatert; uthuset i gården ses ikke og er etter SEFRAK fra 1975–1999. Søkeord: rapport/geometri8/digitaltmuseum-sok-F6.md. Resultat: N delvis sett i skråfoto (ikke målt), resten usett. | GEOMETRI 9 (PAG-1986): digitaltmuseum:021018199514 (udatert, Voldportgt. 72 th) åpnet: viser hovedbygningen (hvitt panel, to etasjer, trapp) og den hvite plankeveggen med port mot gata; uthuset bak porten ses ikke. Ingen fasade lest."
+ },
+ "ukjent": [
+  "alle fasader usett: S-veggen står bak plankegjerdet i Voldportgata (alle tre år prøvd), de andre i den lukkede gården. Ingen panorama i gården (sv_tid: alle 72 innen 30 m står i gata)",
+  "takform: SEFRAK sier pulttak; skråfotoet viser en grå-brun takflate med en valmet hjørneflate mot gården og en mørkere takkropp bak (sammensatt omriss). Formen er ikke avgjort, og tak_dom kan ikke måle den (72 % av rektangelet)",
+  "vinduer og dører: skråfotoet viser hvite karmer på sørveggen mot gården, men de kan ikke måles",
+  "Dropbox-døra prøvd (PAG-1788): 0 foto viser huset; Vegars kvartaltegning kvartal5 viser trolig en lav sammensatt kropp (identitet usikker 1–2 m), ingen vegger eller åpninger"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "glassinngangen øst for huset (grå takplate og glass, sett gjennom porten i v8 og i skråfoto mot N og Ø)",
+   "hvorfor": "det er ikke avgjort om den ligger i dette omrisset eller hører til nabohuset bnr-193868207; ikke tegnet i arket"
+  },
+  {
+   "hva": "omrisset er sammensatt (13 hjørner, to takkropper i skråfoto mot Ø: grå-brun tegl foran og mørkere tegl bak)",
+   "hvorfor": "arket har én takfarge; omrisset kan dekke to bygg og må sjekkes før godkjenning | GEOMETRI 8 (PAG-1982): omriss_dom: DOM gir én kropp (sal, 2,7/3,8), N og S stemmer; to takfarger i skråfoto er sør- og nordflaten. Delingen er ikke vist i DOM."
+  },
+  {
+   "hva": "plankegjerdet med port i gatelinja foran huset",
+   "hvorfor": "mangler i modellen; det skjuler huset fra gata"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193972195/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (72%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 9.4,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 8,
+   "vender": "S",
+   "lengde": 4.2,
+   "beste": {
+    "pano": "Pl7LAXNlg8kdYx25QzJStA",
+    "dato": "10.2019",
+    "vinkel": 0,
+    "avstand": 11.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-28",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "Street View 2024 (kremhvit/lys beige); tegningen har grå (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 4"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193972195",
+   "p": [
+    [
+     106.48,
+     99.35
+    ],
+    [
+     107.88,
+     101.28
+    ],
+    [
+     117.04,
+     99.05
+    ],
+    [
+     116.37,
+     97.1
+    ],
+    [
+     115.65,
+     97.73
+    ],
+    [
+     114.98,
+     95.78
+    ],
+    [
+     114.26,
+     96.42
+    ],
+    [
+     113.59,
+     94.47
+    ],
+    [
+     110.85,
+     93.2
+    ],
+    [
+     106.96,
+     94.66
+    ],
+    [
+     107.73,
+     95.99
+    ],
+    [
+     106.38,
+     96.03
+    ],
+    [
+     107.81,
+     98.7
+    ]
+   ],
+   "h": 2.71,
+   "r": [
+    111.17,
+    96.8,
+    10.34,
+    7.15,
+    -13.7
+   ],
+   "rf": 0.72,
+   "tk": [
+    [
+     111.17,
+     96.8,
+     10.34,
+     7.15,
+     -13.7
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "office",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 15.6,
+   "tak2": [
+    [
+     [
+      114.14,
+      96.08,
+      3.573
+     ],
+     [
+      107.3,
+      97.75,
+      3.573
+     ],
+     [
+      106.38,
+      96.03,
+      1.691
+     ],
+     [
+      107.73,
+      95.99,
+      1.971
+     ],
+     [
+      106.96,
+      94.66,
+      0.498
+     ],
+     [
+      110.85,
+      93.2,
+      0.0
+     ],
+     [
+      113.59,
+      94.47,
+      1.88
+     ]
+    ],
+    [
+     [
+      114.83,
+      95.91,
+      3.573
+     ],
+     [
+      115.01,
+      95.87,
+      3.573
+     ],
+     [
+      115.65,
+      97.73,
+      1.611
+     ],
+     [
+      116.37,
+      97.1,
+      2.053
+     ],
+     [
+      117.04,
+      99.05,
+      0.0
+     ],
+     [
+      107.88,
+      101.28,
+      0.0
+     ],
+     [
+      106.48,
+      99.35,
+      2.206
+     ],
+     [
+      107.81,
+      98.7,
+      2.523
+     ],
+     [
+      107.3,
+      97.75,
+      3.573
+     ],
+     [
+      114.14,
+      96.08,
+      3.573
+     ],
+     [
+      114.26,
+      96.42,
+      3.213
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      106.48,
+      99.35,
+      2.206
+     ],
+     [
+      107.88,
+      101.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      117.04,
+      99.05,
+      0.0
+     ],
+     [
+      116.37,
+      97.1,
+      2.053
+     ]
+    ],
+    [
+     [
+      116.37,
+      97.1,
+      2.053
+     ],
+     [
+      115.65,
+      97.73,
+      1.611
+     ]
+    ],
+    [
+     [
+      115.65,
+      97.73,
+      1.611
+     ],
+     [
+      115.01,
+      95.87,
+      3.573
+     ]
+    ],
+    [
+     [
+      114.83,
+      95.91,
+      3.573
+     ],
+     [
+      114.26,
+      96.42,
+      3.213
+     ]
+    ],
+    [
+     [
+      114.14,
+      96.08,
+      3.573
+     ],
+     [
+      113.59,
+      94.47,
+      1.88
+     ]
+    ],
+    [
+     [
+      114.26,
+      96.42,
+      3.213
+     ],
+     [
+      114.14,
+      96.08,
+      3.573
+     ]
+    ],
+    [
+     [
+      113.59,
+      94.47,
+      1.88
+     ],
+     [
+      110.85,
+      93.2,
+      0.0
+     ]
+    ],
+    [
+     [
+      110.85,
+      93.2,
+      0.0
+     ],
+     [
+      106.96,
+      94.66,
+      0.498
+     ]
+    ],
+    [
+     [
+      106.96,
+      94.66,
+      0.498
+     ],
+     [
+      107.73,
+      95.99,
+      1.971
+     ]
+    ],
+    [
+     [
+      107.73,
+      95.99,
+      1.971
+     ],
+     [
+      106.38,
+      96.03,
+      1.691
+     ]
+    ],
+    [
+     [
+      106.38,
+      96.03,
+      1.691
+     ],
+     [
+      107.3,
+      97.75,
+      3.573
+     ]
+    ],
+    [
+     [
+      107.3,
+      97.75,
+      3.573
+     ],
+     [
+      107.81,
+      98.7,
+      2.523
+     ]
+    ],
+    [
+     [
+      107.81,
+      98.7,
+      2.523
+     ],
+     [
+      106.48,
+      99.35,
+      2.206
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     111.73,
+     96.7,
+     3.43,
+     0.0
+    ]
+   ],
+   "vind": [],
+   "tegnet_vegger": [
+    0
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193972195,
+     "uuid": "c3dbbd55-87e6-589d-b9bc-c59fc7cf6146",
+     "type": 311,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "486065222"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.216,
+   "vegg_kilde": "Street View 2024 (kremhvit/lys beige); tegningen har grå (2019-trykket (dømt))",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (kremhvit/lys beige); tegningen har grå (2019-trykket (dømt)); tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "register_ukjent": [
+    "vinduer (4 fylt inn av regel, ikke tegnet)"
+   ],
+   "takakse": 7.37
+  }
+ },
+ "felt": {
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "sammensatt (lave skrå takflater)",
+   "kilde": "Vegars kvartaltegning kvartal5 (2015), sikkerhet lav"
+  }
+ }
+}

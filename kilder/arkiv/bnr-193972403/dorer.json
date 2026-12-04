@@ -1,0 +1,45 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–sep. 2026, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json, idag og noen). Bildene ligger i rapport/hus/sv/ (gitignorert)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "kommunens Urbex/Blom, mai 2024, fire retninger (N, Ø, S, V) per hus med ~/sot-maskin/hus8b-verktoy/urbex.mjs; bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json) og takprofilet i kilder/husregister/tak_dom.json"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "SEFRAK (api.ra.no, 760 poster, kilder/arkiv/<bnr>/sefrak.json der bygningsnummeret har post), matrikkelens flagg, Askeladden (kilder/dok/askeladden.json), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json), kvartaltegningene (kilder/fasade-tegning)"
+  },
+  {
+   "dor": "adresse",
+   "hva": "Kartverket ws.geonorge.no/adresser/v1/punktsok fra omrissets midtpunkt (60 m), og kilder/adresser.json; huset er i tillegg kontrollert mot naboskapet i ortofoto og skråfoto"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no gir postkort av gatene, sjelden ett bestemt hus (HUS 8–10: ingen treff på enkelthus); DigitaltMuseum avviser automatiske oppslag (api.dimu.org 302, søkesiden blokkerer). Ingen gamle foto er brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "Visit Fredrikstad & Hvaler, Fredrikstad kommune, GamlebyenFolkefest: filene er «online only» (0 byte) og har ingen GPS i de lokale (sjekket i HUS 9–10, PAG-1745/1746); ingen fotografier av husene i kundemappene"
+  },
+  {
+   "dor": "adresse",
+   "hva": "Tøihusgaten 45 (302/49) 6–12 m; SEFRAK -010 «uthus I (sidebygning), Tøihusgt. 45», 16,8 × 5,2 m = omrisset 16,9 m. Skiltet «45» står på veggen ved porten (v3b)"
+  },
+  {
+   "dor": "DTM",
+   "hva": "bakken ved veggen 8,25 moh, under kameraene 8,09–8,21; ved gavlen 8,73, kameraet 8,53"
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "id": "pb-5",
+ "navn": "Lageret i gården innenfor teglmuren mot Kirkegata, kvartal 8 (uten matrikkelnummer)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "dato": "2026-11-23",
+  "gjelder": "PAG-1792",
+  "grunn": "OMRISS 2 (PAG-1893): ikke delt. Teglmuren mot Kirkegata finnes allerede i kartet som mur-delen til Rosinggården (bnr-193868282~2, OMRISS 1, godkjent av Fable 25.11): k4h og k4nh (omriss2-ark 1-k4h, 2-k4nh) viser nå muren der fotoet har den, rett foran kameraet. En egen mur-del i pb-5 ville tegnet muren to ganger, så den er ikke lagt inn. Porten i muren tegnes ikke (en mur-del har ingen åpninger), så modellen viser en tett mur der fotoet ser inn i gården. Huset selv ses bare gjennom porten (u 0–7,4) ca. 28 m unna, og ingen 2019+-bilde viser gatefasaden fritt; et hus som bare ses gjennom en port er ikke grunnlag for true (Fable 25.11). Forslag false. | REVISJON 7 (PAG-1890): ark k4h (nov. 2020) og k4nh (nov. 2018) viser teglmuren med port mot Kirkegata foran huset; modellen har ingen mur og viser gården åpen. Muren mangler fortsatt i modellen (de1e3dd), og det er ikke husarkdata. Forslag false til muren er tegnet (PAG-1738). | Før rev7: Etter-arkene k4h og k4nh: fotoet viser teglmuren med port mot Kirkegata foran huset, modellen har ingen mur og viser gården åpen, så gatefasaden kan ikke stemme med fotoet. Huset selv ses bare gjennom porten (u 0–7,4); vinduene ved u ca. 1 og 9 og nedre rad er ikke lest i Street View. Muren må inn i modellen (egen sak) før arket kan foreslås"
+ },
+ "lest_av": "Studio 22.11 (lesebildene k4, k4n fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "k4",
+   "fasade": "veggen mot NV, nov. 2020, sett 34 m unna gjennom porten i teglmuren mot Kirkegata",
+   "pano": "jmUw995fZg1D0d_JTMvNTw",
+   "dato": "nov. 2020",
+   "adresse": "28 Kirkegaten",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 2° fra normalen, 34,1 m)"
+  },
+  {
+   "del": "k4n",
+   "fasade": "samme vegg, nov. 2018: stillas foran, bekrefter rød tegl og to vindusrader",
+   "pano": "byDLUCfNr3X86M6w1lmPoQ",
+   "dato": "nov. 2018",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle noen: 2° fra normalen, 33,3 m)"
+  },
+  {
+   "del": "skraa-E",
+   "fasade": "gårdsveggen (NV) og taket ovenfra",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E (kameraet ser mot E); viseren gir ikke bilde-ID, bare dato"
+  }
+ ],
+ "maalt_mot": "k4 (34 m, 2°): gårdens bakken ved veggen z 0,93 (u 3,9), så høydene er trukket ned 0,9. Bare u ca. 2–8 ses gjennom porten; mursidene skjuler resten. Teglmuren mot Kirkegata mangler i modellen (kalkylen så fri sikt), som ved Kirkegata 28–29 i PAG-1740.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK (kilder/arkiv/sefrak-gamlebyen-22112026.json)",
+   "sier": "ingen post for bygningsnummeret"
+  },
+  {
+   "kilde": "Matrikkelen (modellen)",
+   "sier": "ingen bygningspunkt koblet; ikke SEFRAK"
+  },
+  {
+   "kilde": "kvartaltegningen Kvartal8BITMAP i modellen (vegg 0, 1, 2: ingen vinduer tegnet)",
+   "sier": "omriss og takfarge (rød); fotavtrykket koblet med IoU 0,36"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "pulttak fra ca. 13,55 moh (gården) til 16,1 moh (brannmuren); bakken i gården 8,2–8,6 moh"
+  },
+  {
+   "kilde": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E, 02.05.2024",
+   "sier": "gårdsveggen: upusset rød tegl i to etasjer, fire vinduer jevnt fordelt i øvre rad, nedre rad i skygge (3–4 åpninger skimtes); grå teglflate; lyse pussede murer i begge ender (E). Ikke målt: skråfotoet er ikke kalibrert"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   116,
+   64,
+   52
+  ],
+  "vegg_merknad": "upusset rød tegl, i skygge gjennom porten k4 nov. 2020 (108/65/61 mellom vinduene i andre rad); skråfoto mot Ø viser samme teglvegg. Modellen hadde 236/240/240 fra 2015-trykkfila (ikke dømt)",
+  "listverk": [
+   56,
+   57,
+   66
+  ],
+  "listverk_merknad": "mørk grå karmer (k4 56/57/66)",
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "tak_merknad": "grå tegl: skråfoto 02.05.2024 mot Ø 104/104/101 = modellens ortofotofarge",
+  "takfot": 5.3,
+  "takfot_merknad": "DOM: lav side mot gården ca. 13,55 moh ved veggen (13,81 0,5 m inn, 0,6 m/m) minus bakken ved veggen i gården 8,27 (DTM-celle E611590,5 N6564341,5). ±0,3. Modellens 5,4 sto før",
+  "mone": 7.8,
+  "mone_merknad": "høy side av pulttaket ved brannmuren mot SØ: DOM 16,1 moh minus 8,27",
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     81.6,
+     73.3
+    ],
+    "b": [
+     75.5,
+     61.0
+    ]
+   }
+  },
+  "takform_merknad": "pult, høy side mot SØ (brannmuren mot nabohuset), lav mot gården: DOM stiger 0,6 m/m, skråfoto 02.05.2024 mot Ø viser takfoten over gårdsveggen. hoy_side styrer retningen i husarkveien siden PAG-1738 22.11 (pb-5 snudd og prøvd der)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NV, mot gården",
+   "venstre": [
+    77.46,
+    75.25
+   ],
+   "hoyre": [
+    72.47,
+    65.41
+   ],
+   "bilde": "k4",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.12,
+     "z": 2.7,
+     "b": 1.2,
+     "h": 1.48,
+     "merknad": "vindu i andre rad, mørk grå/brun karm",
+     "usikker": "34 m gjennom porten; z trukket ned 0,9 (gårdens bakken ligger 0,9 over kameraets i bildet; DTM sier +0,44)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.14,
+     "z": 2.87,
+     "b": 1.2,
+     "h": 1.32,
+     "usikker": "34 m gjennom porten; z trukket ned 0,9 (gårdens bakken ligger 0,9 over kameraets i bildet; DTM sier +0,44)"
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 6.05,
+     "z": 0.0,
+     "b": 1.2,
+     "h": 1.92,
+     "merknad": "åpning i nederste rad bak et tre: dør eller høyt vindu",
+     "usikker": "bak treet; bredde målt 1,91, satt lik vinduene over"
+    }
+   ],
+   "lest_u": [
+    0.0,
+    7.4
+   ],
+   "merknad": "bare u 0–7,4 ses gjennom porten i teglmuren (k4 nov. 2020, av4 mai 2024 bak container, av4b aug. 2010); resten av veggen er modellens elementer. Skråfoto 02.05.2024 mot Ø: øvre rad har fire vinduer (u ca. 1, 3, 6 og 9); de to ved u 3 og 6 er målt her"
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View k4 nov. 2020 gjennom porten",
+  "listverk": "Street View k4 nov. 2020",
+  "tak": "skråfoto Urbex 02.05.2024 mot Ø (= ortofoto 2024)",
+  "takfot": "DOM/DTM (Kartverket NHM 1 m): 13,55 − 8,27 moh",
+  "vinduer_dorer": "Street View k4 nov. 2020 (u 2–8 gjennom porten); resten: modellens elementer (behold_ulest)",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 16,1 − 8,27 moh",
+  "takform": "pult",
+  "terreng": "DTM: bakken ved gårdsveggen 8,27 moh (8,10–8,40), under kameraet i Kirkegata 7,83 (celle E611560,5 N6564356,5): +0,44, mot +0,93 i bildet",
+  "takform_merknad": "DOM-planet stiger 0,6 m/m fra gårdsveggen til brannmuren; ortofoto og skråfoto 2024 (Ø og V): én takflate"
+ },
+ "ukjent": [
+  "de andre veggene (ingen panorama; inneklemt mellom nabohusene)",
+  "om nederste åpning ved u 6 er dør eller vindu (bak bil og tre i alle år)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "øvre rad: vinduene ved u ca. 1 og 9 (skråfoto 2024 mot Ø) og nedre rad",
+   "hvorfor": "ikke sett i Street View (muren skjuler dem i alle tre årene); står som modellens elementer utenfor lest_u"
+  },
+  {
+   "hva": "porten i teglmuren mot Kirkegata (mur-delen til Rosinggården) tegnes ikke; modellen viser tett mur der k4h/k4nh ser inn i gården",
+   "hvorfor": "en del av typen mur har ingen åpninger (datalag.husark_deler)"
+  },
+  {
+   "hva": "lav del i sørenden (ca. 2,5 m, x 72–76, y 61–64): DOM − DTM 2,9–4,7 mot 5,4–7,8 over resten av huset",
+   "hvorfor": "ikke delt i OMRISS 2: bare DOM, ikke sett i noe foto eller tydelig i skråfoto 2024; påvirker ikke forslaget"
+  }
+ ],
+ "bakke_dtm": "gårdsveggen (NV) 8,23 moh, endene 8,20–8,56, langs brannmuren 8,47. Kilde: Kartverket NHM DTM1",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 3.9 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2015-trykkfila (ikke dømt)",
+    "dato": "2015",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.36))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-5",
+   "p": [
+    [
+     81.65,
+     73.21
+    ],
+    [
+     80.03,
+     70.09
+    ],
+    [
+     79.18,
+     67.88
+    ],
+    [
+     75.69,
+     61.27
+    ],
+    [
+     75.49,
+     61.18
+    ],
+    [
+     73.94,
+     61.86
+    ],
+    [
+     72.35,
+     62.6
+    ],
+    [
+     73.74,
+     64.5
+    ],
+    [
+     73.68,
+     64.54
+    ],
+    [
+     72.47,
+     65.41
+    ],
+    [
+     77.46,
+     75.25
+    ]
+   ],
+   "h": 5.4,
+   "r": [
+    76.57,
+    68.12,
+    13.67,
+    4.87,
+    63.1
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     76.57,
+     68.12,
+     13.67,
+     4.87,
+     63.1
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "warehouse",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.7,
+   "tak2": [
+    [
+     [
+      79.67,
+      74.17,
+      2.458
+     ],
+     [
+      73.42,
+      62.1,
+      2.458
+     ],
+     [
+      73.94,
+      61.86,
+      1.886
+     ],
+     [
+      75.49,
+      61.18,
+      0.197
+     ],
+     [
+      75.69,
+      61.27,
+      0.06
+     ],
+     [
+      79.18,
+      67.88,
+      0.0
+     ],
+     [
+      80.03,
+      70.09,
+      0.261
+     ],
+     [
+      81.65,
+      73.21,
+      0.257
+     ]
+    ],
+    [
+     [
+      73.42,
+      62.1,
+      2.458
+     ],
+     [
+      79.67,
+      74.17,
+      2.458
+     ],
+     [
+      77.46,
+      75.25,
+      0.0
+     ],
+     [
+      72.47,
+      65.41,
+      0.093
+     ],
+     [
+      73.68,
+      64.54,
+      1.567
+     ],
+     [
+      73.74,
+      64.5,
+      1.639
+     ],
+     [
+      72.35,
+      62.6,
+      1.278
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      81.65,
+      73.21,
+      0.257
+     ],
+     [
+      80.03,
+      70.09,
+      0.261
+     ]
+    ],
+    [
+     [
+      80.03,
+      70.09,
+      0.261
+     ],
+     [
+      79.18,
+      67.88,
+      0.0
+     ]
+    ],
+    [
+     [
+      79.18,
+      67.88,
+      0.0
+     ],
+     [
+      75.69,
+      61.27,
+      0.06
+     ]
+    ],
+    [
+     [
+      75.69,
+      61.27,
+      0.06
+     ],
+     [
+      75.49,
+      61.18,
+      0.197
+     ]
+    ],
+    [
+     [
+      75.49,
+      61.18,
+      0.197
+     ],
+     [
+      73.94,
+      61.86,
+      1.886
+     ]
+    ],
+    [
+     [
+      73.94,
+      61.86,
+      1.886
+     ],
+     [
+      73.42,
+      62.1,
+      2.458
+     ]
+    ],
+    [
+     [
+      73.42,
+      62.1,
+      2.458
+     ],
+     [
+      72.35,
+      62.6,
+      1.278
+     ]
+    ],
+    [
+     [
+      72.35,
+      62.6,
+      1.278
+     ],
+     [
+      73.74,
+      64.5,
+      1.639
+     ]
+    ],
+    [
+     [
+      73.74,
+      64.5,
+      1.639
+     ],
+     [
+      73.68,
+      64.54,
+      1.567
+     ]
+    ],
+    [
+     [
+      73.68,
+      64.54,
+      1.567
+     ],
+     [
+      72.47,
+      65.41,
+      0.093
+     ]
+    ],
+    [
+     [
+      72.47,
+      65.41,
+      0.093
+     ],
+     [
+      77.46,
+      75.25,
+      0.0
+     ]
+    ],
+    [
+     [
+      79.67,
+      74.17,
+      2.458
+     ],
+     [
+      81.65,
+      73.21,
+      0.257
+     ]
+    ],
+    [
+     [
+      77.46,
+      75.25,
+      0.0
+     ],
+     [
+      79.67,
+      74.17,
+      2.458
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     74.82,
+     64.25,
+     6.52,
+     63.9
+    ],
+    [
+     76.58,
+     68.75,
+     6.53,
+     63.6
+    ]
+   ],
+   "vind": [],
+   "tegnet_vegger": [
+    3
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.51,
+   "fasade_tegning": {
+    "0": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.36))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2015-trykkfila (ikke dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2015-trykkfila (ikke dømt); tak: ortofoto 2024 (mørk grå); tegningen har rød (kvartaltegningen Kvartal8BITMAP (IoU 0.36))"
+  }
+ }
+}

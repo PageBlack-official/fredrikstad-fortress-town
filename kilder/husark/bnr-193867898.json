@@ -1,0 +1,1160 @@
+{
+ "id": "bnr-193867898",
+ "navn": "Voldgaten 8 (Gamlebyen modelljernbanesenter)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1753 (HUS 13): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2b, v2, v2c, v5k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2b",
+   "fasade": "langsida mot SØ (Voldgaten), okt. 2022, 6°, 13,6 m: hele fasaden rett forfra i sol, dueblå liggende panel, hvite karmer, rød dør med trapp, rødt tegltak med to piper; lest og målt",
+   "pano": "Dlt9yCwtRau5PKzjT4NZIQ",
+   "dato": "okt. 2022",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 13,6 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "samme, mai 2024, 5°, 22,7 m: samme fasade og farger; kontroll",
+   "pano": "xkFGhip85_DdmjTsaeDTYg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (5° fra normalen, 22,7 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme, apr. 2010, 4°, 17,2 m (løv av): samme åpninger, da mørkere blå; kontroll",
+   "pano": "CHuGrh0sI5mlfukjks3hcw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (4° fra normalen, 17,2 m)"
+  },
+  {
+   "del": "v5k",
+   "fasade": "gavlveggen mot NV, mai 2024, 71°, 20 m: ses ikke; bildet viser plankeporter og et hvitt nabohus",
+   "pano": "jdOuwwdgQonWxgaTtYs6tA",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (71° fra normalen, 20,3 m)"
+  }
+ ],
+ "maalt_mot": "v2b okt. 2022: venstre og høyre hjørne (u −0,2–14,7 = omrisset 15,1 m), bakken ved foten (0,40 over kameraets bakke, trukket fra) og takfoten (5,9 over foten = DOM 5,9).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-154 HOVEDBYGNING, VOLDGT. 8",
+  "kvartaltegning Kvartal9",
+  {
+   "kilde": "SEFRAK 0106-1105-154 (kilder/arkiv/bnr-193867898/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, VOLDGT. 8, 122 - Tomannsbolig, horisontaldelt, Hus i 2 etasjer, Vanlig saltak, Lafteverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1875-1899, 14.8 × 10.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 7.89 m, p90 8.73 m, sikkerhet høy"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   178,
+   196,
+   206
+  ],
+  "vegg_merknad": "dueblå liggende panel; Vegars farge 06.11 står. Prøve i v2b okt. 2022 (sol) 148/153/166, hvit karm 206/216/213",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite karmer, vindskier og hjørnebord (v2b)",
+  "tak": [
+   196,
+   92,
+   72
+  ],
+  "tak_merknad": "rød tegl (Vegar 06.11 og v2b)",
+  "takfot": 5.9,
+  "takfot_merknad": "5,88 over foten i v2b = DOM 5,9",
+  "mone": 8.7,
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Voldgaten",
+   "venstre": [
+    160.77,
+    7.14
+   ],
+   "hoyre": [
+    167.06,
+    20.86
+   ],
+   "bilde": "v2b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.46,
+     "z": 3.75,
+     "b": 1.42,
+     "h": 1.65,
+     "merknad": "2. etasje, seks ruter, hvit karm"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.35,
+     "z": 3.77,
+     "b": 1.4,
+     "h": 1.66,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 6.11,
+     "z": 3.81,
+     "b": 1.34,
+     "h": 1.7,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.98,
+     "z": 3.83,
+     "b": 1.4,
+     "h": 1.72,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 10.79,
+     "z": 3.86,
+     "b": 1.48,
+     "h": 1.76,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.89,
+     "z": 3.89,
+     "b": 1.58,
+     "h": 1.78,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.47,
+     "z": 1.29,
+     "b": 1.44,
+     "h": 1.62,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 3.37,
+     "z": 1.27,
+     "b": 1.37,
+     "h": 1.65,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "dor",
+     "u": 5.63,
+     "z": 0.55,
+     "b": 1.39,
+     "h": 2.41,
+     "merknad": "rød dør med overlys og steintrapp"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.99,
+     "z": 1.16,
+     "b": 1.42,
+     "h": 1.79,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 10.82,
+     "z": 1.22,
+     "b": 1.51,
+     "h": 1.74,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 12.88,
+     "z": 1.22,
+     "b": 1.64,
+     "h": 1.76,
+     "merknad": "1. etasje"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Vegar 06.11 (dueblå), kontrollert i v2b okt. 2022 og v2 mai 2024",
+  "listverk": "Street View v2b",
+  "tak": "Vegar 06.11 og Street View v2b",
+  "takfot": "Street View v2b okt. 2022, målt; = DOM",
+  "vinduer_dorer": "Street View v2b okt. 2022 (målt), kontrollert i v2 mai 2024 og v2c apr. 2010: samme åpninger. Kvartaltegningen Kvartal9 hadde 5 + 5 og én dør på veggen",
+  "sokkel": "grå natursteinsmur, 0,5 m over bakken (v2b)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 8.7 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 5.9 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.04, 0.18]; under 0,20 = gavl). Dokumentet: sal (SEFRAK 0106-1105-154: vanlig saltak; DOM: gavl i begge ender; v2b viser saltak)"
+ },
+ "ukjent": [
+  "gavlveggene mot SV og NV og langsida mot NV (gården): ingen lesbar panorama (v5k 71° viser nabohuset); modellens elementer og kvartaltegningens rader står"
+ ],
+ "ikke_uttrykt": [],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-154: vanlig saltak; DOM: gavl i begge ender; v2b viser saltak"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193867898/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 8.7,
+   "takfot": 5.9
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 15.1,
+   "beste": {
+    "pano": "Dlt9yCwtRau5PKzjT4NZIQ",
+    "dato": "10.2022",
+    "vinkel": 6,
+    "avstand": 13.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "NV",
+   "lengde": 3.9,
+   "beste": {
+    "pano": "jdOuwwdgQonWxgaTtYs6tA",
+    "dato": "05.2024",
+    "vinkel": 71,
+    "avstand": 20.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.7 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "duebla (Vegar 06.11 + Street View mai 2024; standpunkt voldgaten-trauet (2024-05))",
+    "dato": "2024-05",
+    "hvem": "Vegar"
+   },
+   "tak": {
+    "klasse": "dom",
+    "kilde": "rød tegl (Vegar 06.11 + Street View mai 2024; standpunkt voldgaten-trauet (2024-05))",
+    "dato": "2024-05",
+    "hvem": "Vegar"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Vegar"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 12, tegning 1"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193867898",
+   "p": [
+    [
+     153.22,
+     22.61
+    ],
+    [
+     154.68,
+     26.5
+    ],
+    [
+     157.22,
+     25.08
+    ],
+    [
+     167.06,
+     20.86
+    ],
+    [
+     160.77,
+     7.14
+    ],
+    [
+     160.03,
+     7.16
+    ],
+    [
+     158.69,
+     7.81
+    ],
+    [
+     151.54,
+     11.34
+    ],
+    [
+     153.6,
+     14.6
+    ],
+    [
+     153.66,
+     16.57
+    ],
+    [
+     151.71,
+     17.24
+    ],
+    [
+     153.16,
+     20.52
+    ],
+    [
+     155.09,
+     19.23
+    ],
+    [
+     156.5,
+     21.16
+    ]
+   ],
+   "h": 6.7,
+   "r": [
+    157.68,
+    16.68,
+    13.61,
+    15.38,
+    -24.5
+   ],
+   "rf": 0.82,
+   "tk": [
+    [
+     157.68,
+     16.68,
+     13.61,
+     15.38,
+     -24.5
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    178,
+    196,
+    206
+   ],
+   "navn": "Gamlebyen modelljernbanesenter",
+   "type": "house",
+   "adr": null,
+   "cov": 0.93,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 11.6,
+   "tak2": [
+    [
+     [
+      157.32,
+      15.94,
+      6.832
+     ],
+     [
+      153.58,
+      14.57,
+      4.018
+     ],
+     [
+      151.54,
+      11.34,
+      0.224
+     ],
+     [
+      158.69,
+      7.81,
+      0.027
+     ],
+     [
+      160.03,
+      7.16,
+      0.0
+     ],
+     [
+      160.55,
+      7.15,
+      0.205
+     ]
+    ],
+    [
+     [
+      158.04,
+      17.51,
+      6.832
+     ],
+     [
+      167.04,
+      20.81,
+      0.059
+     ],
+     [
+      167.06,
+      20.86,
+      0.0
+     ],
+     [
+      157.22,
+      25.08,
+      0.307
+     ],
+     [
+      154.76,
+      26.45,
+      0.093
+     ]
+    ],
+    [
+     [
+      157.32,
+      15.94,
+      6.832
+     ],
+     [
+      160.55,
+      7.15,
+      0.205
+     ],
+     [
+      160.77,
+      7.14,
+      0.0
+     ],
+     [
+      167.04,
+      20.81,
+      0.059
+     ],
+     [
+      158.04,
+      17.51,
+      6.832
+     ]
+    ],
+    [
+     [
+      158.04,
+      17.51,
+      6.832
+     ],
+     [
+      154.76,
+      26.45,
+      0.093
+     ],
+     [
+      154.68,
+      26.5,
+      0.0
+     ],
+     [
+      153.22,
+      22.61,
+      0.31
+     ],
+     [
+      156.5,
+      21.16,
+      3.896
+     ],
+     [
+      155.09,
+      19.23,
+      3.428
+     ],
+     [
+      153.16,
+      20.52,
+      1.134
+     ],
+     [
+      151.71,
+      17.24,
+      1.197
+     ],
+     [
+      153.66,
+      16.57,
+      3.248
+     ],
+     [
+      153.6,
+      14.6,
+      4.022
+     ],
+     [
+      153.58,
+      14.57,
+      4.018
+     ],
+     [
+      157.32,
+      15.94,
+      6.832
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      153.22,
+      22.61,
+      0.31
+     ],
+     [
+      154.68,
+      26.5,
+      0.0
+     ]
+    ],
+    [
+     [
+      154.76,
+      26.45,
+      0.093
+     ],
+     [
+      157.22,
+      25.08,
+      0.307
+     ]
+    ],
+    [
+     [
+      154.68,
+      26.5,
+      0.0
+     ],
+     [
+      154.76,
+      26.45,
+      0.093
+     ]
+    ],
+    [
+     [
+      157.22,
+      25.08,
+      0.307
+     ],
+     [
+      167.06,
+      20.86,
+      0.0
+     ]
+    ],
+    [
+     [
+      167.06,
+      20.86,
+      0.0
+     ],
+     [
+      167.04,
+      20.81,
+      0.06
+     ]
+    ],
+    [
+     [
+      167.04,
+      20.81,
+      0.059
+     ],
+     [
+      160.77,
+      7.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      160.55,
+      7.15,
+      0.205
+     ],
+     [
+      160.03,
+      7.16,
+      0.0
+     ]
+    ],
+    [
+     [
+      160.77,
+      7.14,
+      0.0
+     ],
+     [
+      160.55,
+      7.15,
+      0.205
+     ]
+    ],
+    [
+     [
+      160.03,
+      7.16,
+      0.0
+     ],
+     [
+      158.69,
+      7.81,
+      0.027
+     ]
+    ],
+    [
+     [
+      158.69,
+      7.81,
+      0.027
+     ],
+     [
+      151.54,
+      11.34,
+      0.224
+     ]
+    ],
+    [
+     [
+      151.54,
+      11.34,
+      0.224
+     ],
+     [
+      153.58,
+      14.57,
+      4.018
+     ]
+    ],
+    [
+     [
+      153.6,
+      14.6,
+      4.022
+     ],
+     [
+      153.66,
+      16.57,
+      3.248
+     ]
+    ],
+    [
+     [
+      153.66,
+      16.57,
+      3.248
+     ],
+     [
+      151.71,
+      17.24,
+      1.197
+     ]
+    ],
+    [
+     [
+      151.71,
+      17.24,
+      1.197
+     ],
+     [
+      153.16,
+      20.52,
+      1.134
+     ]
+    ],
+    [
+     [
+      153.16,
+      20.52,
+      1.134
+     ],
+     [
+      155.09,
+      19.23,
+      3.428
+     ]
+    ],
+    [
+     [
+      155.09,
+      19.23,
+      3.428
+     ],
+     [
+      156.5,
+      21.16,
+      3.896
+     ]
+    ],
+    [
+     [
+      156.5,
+      21.16,
+      3.896
+     ],
+     [
+      153.22,
+      22.61,
+      0.31
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     155.32,
+     15.17,
+     8.34,
+     -114.6
+    ],
+    [
+     160.37,
+     18.39,
+     8.27,
+     -114.6
+    ]
+   ],
+   "vind": [
+    [
+     155.41,
+     9.43,
+     1.6,
+     -0.8967,
+     0.4427,
+     -0.4427,
+     -0.8967,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     161.45,
+     8.62,
+     5.25,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.15,
+     1.7,
+     0,
+     0,
+     1
+    ],
+    [
+     162.28,
+     10.44,
+     5.31,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.35,
+     1.93,
+     0,
+     0,
+     1
+    ],
+    [
+     163.47,
+     13.04,
+     5.34,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.62,
+     1.92,
+     0,
+     0,
+     1
+    ],
+    [
+     164.3,
+     14.83,
+     5.38,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.33,
+     1.95,
+     0,
+     0,
+     1
+    ],
+    [
+     165.47,
+     17.39,
+     5.43,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.45,
+     2.05,
+     0,
+     0,
+     1
+    ],
+    [
+     166.33,
+     19.26,
+     5.43,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.5,
+     2.05,
+     0,
+     0,
+     1
+    ],
+    [
+     161.37,
+     8.46,
+     2.15,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.5,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     162.17,
+     10.19,
+     2.15,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.52,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     163.21,
+     12.46,
+     1.75,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.7,
+     3.3,
+     1,
+     0,
+     1
+    ],
+    [
+     164.3,
+     14.83,
+     2.25,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.28,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     165.48,
+     17.42,
+     2.15,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.48,
+     2.3,
+     0,
+     0,
+     1
+    ],
+    [
+     166.38,
+     19.37,
+     2.12,
+     -0.4167,
+     -0.909,
+     0.909,
+     -0.4167,
+     1.6,
+     2.35,
+     0,
+     0,
+     1
+    ]
+   ],
+   "nr": 46,
+   "tekst": "Skandinavias største i sitt slag – med mange små detaljer og masse humor! Her finnes også en miniatyrmodell av Gamlebyen. GAMLEBYEN Gamlebyen ble grunnlagt i 1567 av Kong Frederik II. Gamlebyen regnes i dag som Nordens best bevarte festnings by. Byen lå opprinnelig lenger nord i Glomma, nærmere bestemt i Sarpsborg. Da Sarpsborg ble brent ned samme året, i forbindelse med den Nordiske syvårskrig, ble det bestemt at byen skulle bygges opp igjen nærmere Glommas utløp. Kong Frederik mente at det ville bli lettere å forsvare byen, i tillegg til bedre levekår for byens borgere. På 1600-tallet ble det bestemt å oppgradere og forsterke Gamlebyens voller, under ledelse av den nederlandske generalkvartermester Willem Coucheron. Parallelt med utbredelsen i Fredrikstad, ble det som senere ble kjent som Fredriksten festning i Halden, bygget. Gamlebyen har blitt angrepet kun én gang, og det skjedde i 1814. Byen og festningen var i dårlig forfatning, og det tok kronprins Carl Bernadotte kun noen timers kamp før byen overga seg. DEN DEKKEDE VEI Denne veien er bygget på samme tid som Kongsten fort, for å koble fortet med festningsbyen. Jordvoller og en grøft på begge sider ga beskyttelse for fiender. ISEGRAN Isegran er en levende kystkulturpark og et senter for formidling av tradisjoner, historie og opplevelser. Båter blir restaurert i de samme bygningene de en gang ble bygget i, og Isegrans unike historie blir videreført i en grønn oase i skjæringspunktet mellom by og elv. Isegran er også en museumshavn med et vakkert skue av tradisjonsrike båter langs bryggene, de fleste i privat eie. Kafé Galeien tilbyr mat, underholdning, overnatting og vakker utsikt mot Gamlebyen og Vaterland i sør. Isegranhuset, også kalt “Det Gule Huset” og “Empirehuset” ble oppført i 1730, på tuftene av den gamle vaktstua på Isegran og anses for å være Østfolds eldste stående trebygning. Renessansehagen utenfor Isegranhuset ble påbegynt restaurert i 1985 og holdes vedlike hvert år takket være en fantastisk dugnadsinnsats. Isegran er det første stedet i Fredrikstad som er nevnt i historien. Jarlen av Borgarsyssel, Alv Erlingsson, også kalt Mindre Alv, hadde en liten festning på Isegran på slutten av 1200-tallet. Inntil 1680 var Isegran Norges eneste orlogshavn. Under den store nordiske krigen var øya flåtebase for Peter Wessel Tordenskiold. På slutten av 1800-tallet ble Isegran hovedbase for mineforsvaret av Svinesund og Glomma-munningen. KONGSTEN FORT Kongsten Fort er blant Fredrikstads mange unike kulturminner, og er en del av Fredrikstad festning - Gamlebyen. Fortet er kjent for sine kasematter (underjordiske ganger). Fra Kongsten er det en fantastisk utsikt over byen og distriktet, og det er et ypperlig mål for en utflukt med en piknikkurv i gangavstand fra Gamlebyen. Kongsten Fort er bygget etter det italienske prinsipp som er et eldre system hvor høye bastioner og dype graver skulle gi beskyttelse for en angripende fiende. Prinsippet med å utnytte slike høydepunkter i terrenget, hvor det anlegges murer og skanser, kjenner vi i Norge helt tilbake til 500-tallet. Fjellplatået øst for Fredrikstad Festning ble ansett for a ha stor militær betydning for forsvaret av byen. De militære strateger ble tidlig klar over at berget lett kunne besettes av fienden, som derved fikk beskyttelse for ild fra festningen og fikk plassert sitt skyts høyere i terrenget, slik at skuddlengden ble større og rikosjettvirkningen kraftigere. GUIDE GAMLEBYEN FREDRIKSTAD NORSK Profilhåndbok Ansvarlig: Informasjonsavdelingen Vedtatt: 00.00.2015 (Versjon 1)",
+   "tegnet_vegger": [
+    8,
+    9,
+    7
+   ],
+   "fasade_kilde": "gatevandring",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867898,
+     "uuid": "96fc7cd0-25c6-58b8-81cc-b7855f63ee08",
+     "type": 122,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876043"
+     ],
+     "matrikkelenheter": [
+      "17390398"
+     ]
+    }
+   ],
+   "takform": "valm",
+   "th": 0.31,
+   "vegg_kilde": "duebla (Vegar 06.11 + Street View mai 2024; standpunkt voldgaten-trauet (2024-05))",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "5": {
+     "tegning": "Kvartal9",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "6": {
+     "tegning": "Kvartal9",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "3": {
+     "tegning": "Kvartal9",
+     "rader": [
+      5,
+      5
+     ],
+     "dorer": 1,
+     "notat": []
+    }
+   },
+   "tak_kilde": "rød tegl (Vegar 06.11 + Street View mai 2024; standpunkt voldgaten-trauet (2024-05))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (lys duebla/gråblå) = 2019-trykket (dømt): tegningens farge; tak: ortofoto 2024 (rød tegl) = 2019-trykket (dømt): tegningens farge",
+   "sokkel": {
+    "h": 0.4,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "fasade_sv": {
+    "kilde": "Vegar 06.11 + Street View mai 2024; standpunkt voldgaten-trauet (2024-05)",
+    "vegg": [
+     163.92,
+     14.0
+    ],
+    "n": [
+     0.909,
+     -0.4167
+    ],
+    "rader": [
+     5,
+     6
+    ],
+    "dorer": 1
+   },
+   "arker": [],
+   "dor_farge": "#b04a3e",
+   "fasade_rett": [
+    2
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.04,
+   0.18
+  ],
+  "mone": 8.7,
+  "takfot": 5.9,
+  "ende_xy": [
+   [
+    160.87,
+    23.68
+   ],
+   [
+    154.51,
+    9.67
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "bnr-193870317",
+ "navn": "Det grundmurede provianthus",
+ "dato": "2026-11-22",
+ "grenser": {
+  "element_m": 0.5,
+  "takfot_m": 0.5,
+  "dE": 15.0,
+  "andel_elementer": 0.34
+ },
+ "kvalitet": {
+  "fov_maks": 75,
+  "pitch_maks": 3.0,
+  "registrering_m": 1.5,
+  "elementer_min": 3,
+  "L_min": 35
+ },
+ "fasader": [
+  {
+   "navn": "langside",
+   "bilde": "bnr-193870317-c8k.jpg",
+   "registrering": {
+    "dx": -12,
+    "dy": -19,
+    "skala": 0.95,
+    "m": 0.5
+   },
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 5.0,
+     "z": -0.75,
+     "sett": false,
+     "du": -0.7,
+     "dz": 0.1,
+     "avvik": 0.71,
+     "kontrast": 1.5
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 8.7,
+     "z": -0.75,
+     "sett": true,
+     "du": -0.8,
+     "dz": -0.3,
+     "avvik": 0.85,
+     "kontrast": 1.6
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 12.6,
+     "z": -0.35,
+     "sett": true,
+     "du": -0.0,
+     "dz": 0.3,
+     "avvik": 0.3,
+     "kontrast": 7.1
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 19.0,
+     "z": -1.35,
+     "sett": true,
+     "du": 0.1,
+     "dz": -0.2,
+     "avvik": 0.22,
+     "kontrast": 4.0
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 23.6,
+     "z": -0.35,
+     "sett": false,
+     "du": 0.2,
+     "dz": -0.2,
+     "avvik": 0.28,
+     "kontrast": 1.1
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 27.7,
+     "z": -0.35,
+     "sett": true,
+     "du": -0.2,
+     "dz": -0.4,
+     "avvik": 0.45,
+     "kontrast": 3.3
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 30.8,
+     "z": -1.35,
+     "sett": true,
+     "du": 0.1,
+     "dz": 0.8,
+     "avvik": 0.81,
+     "kontrast": 1.5
+    },
+    {
+     "form": "aapning",
+     "type": "dor",
+     "u": 41.7,
+     "z": -1.05,
+     "sett": false,
+     "du": -0.6,
+     "dz": -0.3,
+     "avvik": 0.67,
+     "kontrast": 1.3
+    }
+   ],
+   "sett": 0,
+   "median_avvik_m": null,
+   "takfot_avvik_m": null,
+   "kan_ikke_maales": [
+    "vidvinkel (fov 100)"
+   ],
+   "vegg_foto": [
+    161,
+    139,
+    141
+   ],
+   "vegg_ark": [
+    168,
+    164,
+    156
+   ],
+   "dE": null,
+   "dL": -7.6,
+   "rod": []
+  }
+ ],
+ "rod": false,
+ "grunn": [],
+ "kontrollert": 0,
+ "av": 1,
+ "alle_maalt": false,
+ "status": "ingen fasade kunne måles (foto mangler eller holder ikke: se kan_ikke_maales per fasade)"
+}

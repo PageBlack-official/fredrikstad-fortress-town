@@ -1,0 +1,983 @@
+{
+ "id": "bnr-16308102",
+ "navn": "Kasernegaten 53/54 (gårdsanlegg med glasstak over gården)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio, PAG-1960",
+  "dato": "2026-11-27",
+  "grunn": "PAG-1960 (hovedløpet): ikke godkjent. Gatefasaden stemmer i skråfoto 2024 mot S (5 + 6 vinduer, grønn port, tre takvinduer, brun tegl), men det som er sett ovenfra stemmer ikke: glasstaket fyller hele gården i skråfotoet (N og W), mens kartet tegner en liten pyramide, og gårdsveggene er kremhvit puss mot arkets ene grå veggfarge. Sørveggen og gårdsveggene er ikke sett fra bakken (alle dører prøvd, rapport/dorer3/dorer-bnr-16308102.json). PAG-1960 (DØRER 3): godkjent med skråfoto 2024 som kontroll (Kasernegaten har ingen standpunkt ≥ 6 m; samme mottaksregel som Fable satte for del B). Skråfoto mot S (ark 2): to etasjer, 5 vinduer + grønn port i 1. etg., 6 vinduer i 2. etg., tre takvinduer, halvvalm og brun tegl, som modellen. Nærbildet c6 mai 2024 (ark 1, kamera 7 m bak) viser samme akser, grønn fyllingsdør og granittsokkel. Taket var tegnet oransje; tallet er satt etter modellbildet. Sørveggen (4,3 m) og veggene mot gården er usett etter alle dører (82 panoramaer 2010–2024 uten fri linje, boden pb-7 og teglporten foran, skråfoto viser bare øvre del bak nabotakene) og tegnes blanke (TEGN USETT, behold_ulest false). Avvik som står: sokkelen synes lav i kartet, glasstaket og de kremhvite indre veggene (ikke_uttrykt). Tidligere grunn: Gatefasaden er lest bare i ett nærbilde (c6h, 3,3–4,5 m) med målestokk fra kamerahøyden; Kasernegaten har ingen panoramaer ≥ 6 m fra veggen under 57°. Toppen av vinduene i 2. etasje er utenfor bildet, og Googles posisjon kan ligge 1–1,5 m feil langs veggen. Veggen mot S er usett. Trenger kontroll i et skrått bilde med homografi (c2/c3) før forslag true.",
+  "gjelder": "PAG-1753 (HUS 13): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: ingen lest fasade i arket. | PAG-1796 (GODKJENN 5, Studio 23.11): gatefasaden mot Kasernegaten lest for første gang (c6h mai 2024, kontroll c5/c2 nov. 2020), farger hvitbalansert, takfot 8,9; forslag false."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0k, v2k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0k",
+   "fasade": "fasaden mot N (Kasernegaten), mai 2024, 2°, 3,3 m: to fag av fasaden rett forfra, hvit/lys grå liggende panel, hvite to-rams vinduer med profilerte overstykker og grå omramming, grønn tofløyet port; for nær til å måles",
+   "pano": "j8zXI0m-ZPJ1OR_kop3TgA",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (2° fra normalen, 3,3 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "veggen mot S fra Voldgaten 4, okt. 2019, 39°, 25 m: en teglport i forgrunnen og rød pusset mur bak; huset selv ikke sikkert lesbart",
+   "pano": "qbKFJ5Y9XR86rXLKITFWhw",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (39° fra normalen, 24,7 m)"
+  }
+ ],
+ "maalt_mot": "c6h: kamerahøyde 2,5 m gir 90 px/m (bakken y 575, horisont y 349); porten 1,75 m bred. Vannrett bilde mot en vinkelrett vegg, så målestokken er lik over hele bildet",
+ "dokumentasjon": [
+  "Askeladden 157978-1 Gamlebyen - gravplass",
+  "kvartaltegning Kvartal14",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 10.56 m, p90 11.62 m, sikkerhet middels (rest 0.8 m; kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   189,
+   190,
+   187
+  ],
+  "vegg_merknad": "lys grå liggende panel: c6h mai 2024 rå [161.0, 161.0, 161.0], hvitbalansert mot de hvite vindusrammene i samme bilde (lyseste 5 %, rå [204.0, 203.0, 203.0]) (PAG-1796)",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite rammer; overstykkene og omrammingen er grå/grågrønne (101/99/89)",
+  "tak": [
+   148,
+   118,
+   108
+  ],
+  "tak_merknad": "modellens (ortofoto 2024 falmet tegl); skråfotoet viser brun tegl med tre takvinduer mot gata og et glasstak (pyramide) over gården | PAG-1960: 170/108/92 ble tegnet oransje (174/96/74 i skråarket); [148,118,108] gir brun tegl 148/108/93 mot skråfotoets 109/107/100 med dis.",
+  "takfot": 8.9,
+  "takfot_merknad": "DOM ved nordkanten 8,0–8,7 + 0,4; c5/c2 (nov. 2020): takfoten ca. 1 m over vinduene i 2. etasje (topp ca. 7,7 i c6h). Var 9,6 (tak_dom)",
+  "mone": 11.4,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      83.86,
+      -64.5
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      74.79,
+      -87.42
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 10.5
+  },
+  "sokkel": {
+   "h": 0.83,
+   "type": "naturstein",
+   "farge": [
+    111,
+    99,
+    93
+   ],
+   "merknad": "rødlig granitt, 0,83 m over gata (c6h); rå 94/84/80, hvitbalansert"
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "gatefasade mot Kasernegaten",
+   "vender": "N",
+   "venstre": [
+    91.7,
+    -67.62
+   ],
+   "hoyre": [
+    77.35,
+    -61.92
+   ],
+   "lengde": 15.44,
+   "bilde": "c6",
+   "lest_u": [
+    0.6,
+    14.8
+   ],
+   "merknad": "lest i c6h (mai 2024, pano j8zXI0m-ZPJ1OR_kop3TgA, 3,3 m ifølge Google, vannrett), kontrollert mot c5 (nov. 2020, 4,8 m, 34°) og c2 (nov. 2020, 8,4 m, 62°). u = 7,7 + (x − 640)/90",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.7,
+     "z": 2.0,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.48,
+     "z": 2.0,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 6.19,
+     "z": 0.25,
+     "b": 1.75,
+     "h": 2.75,
+     "farge": [
+      75,
+      86,
+      72
+     ],
+     "merknad": "grønn tofløyet fyllingsport med overlys (c6h)",
+     "usikker": "se vinduene"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 6.19,
+     "z": 3.0,
+     "b": 1.6,
+     "h": 0.7,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "overlys over porten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.98,
+     "z": 2.0,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.87,
+     "z": 2.0,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.98,
+     "z": 2.0,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.42,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.42,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.81,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.98,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.87,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.98,
+     "z": 5.83,
+     "b": 1.15,
+     "h": 1.86,
+     "usikker": "målestokk fra kamerahøyden 2,5 m i c6h (90 px/m, vannrett bilde, vinkelrett vegg); Googles posisjon kan ligge 1–1,5 m feil langs veggen",
+     "merknad": "2. etasje (underkant i c6h, toppen utenfor bildet: høyden satt lik 1. etasje)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View c6h mai 2024, hvitbalansert mot rammene",
+  "listverk": "Street View v0k",
+  "tak": "skråfoto 2024 (mot S, N, W): brun tegl; tallet kalibrert mot modellbildet (PAG-1960)",
+  "takfot": "DOM + Street View c5/c2 nov. 2020 (PAG-1796)",
+  "vinduer_dorer": "Street View c6h mai 2024 (målt), c5 og c2 nov. 2020 (talt)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 11.4 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 9.6 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.25, 0.14]; under 0,20 = gavl). Dokumentet skiller ikke (ingen); halvvalm/helvalm etter DOM, som ikke er sikkert",
+  "sokkel": "Street View c6h mai 2024",
+  "vegger_ikke_sett": "ikke sett: alle vegger utenom gatefasaden mot Kasernegaten. Sørveggen (4,3 m) inne i kvartalet: Street View mai 2024 og nov. 2020 fra Voldgaten (qa, qb) viser boden pb-7 foran; v2k okt. 2019 viser teglporten; ingen panoramaer har fri linje (0 av 82 innen 60 m, alle år 2010–2024); skråfoto 2024 mot N viser kremhvit puss på de sørvendte veggene over nabotakene, ingen åpning kan leses. Tegnes blanke (TEGN USETT)."
+ },
+ "ukjent": [
+  "veggene mot S, Ø og V og inn mot gården: ingen panorama; skråfotoet viser gul puss i gården under glasstaket",
+  "takform: modellen sier atrium; DOM leste gavl og halvvalm; skråfotoet viser saltak rundt gården med glasspyramide i midten"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "glasstaket (pyramide) over gården",
+   "hvorfor": "lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format"
+  },
+  {
+   "hva": "tre takvinduer i takflaten mot Kasernegaten",
+   "hvorfor": "lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format"
+  },
+  {
+   "hva": "halvvalm eller helvalm",
+   "hvorfor": "høydemodellen skiller ikke sikkert, og dokumentet sier ikke"
+  },
+  {
+   "hva": "profilerte overstykker over vinduer og port, to etasjebånd",
+   "hvorfor": "kartet tegner ikke profilert listverk; båndene er ikke målt"
+  },
+  {
+   "hva": "glasstaket over gården",
+   "hvorfor": "sett i skråfoto 2024, ingen form i husarket"
+  },
+  {
+   "hva": "sørveggen (200°, 4,3 m) og veggene mot gården: usett etter alle dører (PAG-1960)",
+   "hvorfor": "82 panoramaer innen 60 m (2010–2024), ingen fri linje; mai 2024/nov. 2020 fra Voldgaten viser boden pb-7, okt. 2019 teglporten; skråfoto 2024 mot N viser bare øvre del av kremhvite pussvegger bak nabotakene; ingen kvartaltegning, Askeladden-oppføring eller Vegar-foto. Tegnes blanke i veggfargen."
+  },
+  {
+   "hva": "de indre veggene mot gården er kremhvit puss i skråfoto 2024, gatefasaden lys grå panel",
+   "hvorfor": "arket har én veggfarge; de indre veggene er ikke sett fra gata og tegnes i gatefasadens farge"
+  },
+  {
+   "hva": "glasstaket over gården fyller hele gården i skråfotoet, men tegnes som en liten pyramide",
+   "hvorfor": "takformen atrium er kartets; glasstaket er ikke uttrykt i arkets format"
+  },
+  {
+   "hva": "sokkelen (0,83 m) synes bare ca. 0,3 m i modellbildet (ark 1, kamera bak)",
+   "hvorfor": "kartets bakke ved veggen; ikke rettet i arket"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-16308102/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 11.4,
+   "takfot": 9.6
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 15.4,
+   "beste": {
+    "pano": "j8zXI0m-ZPJ1OR_kop3TgA",
+    "dato": "05.2024",
+    "vinkel": 2,
+    "avstand": 3.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 4.3,
+   "beste": {
+    "pano": "qbKFJ5Y9XR86rXLKITFWhw",
+    "dato": "10.2019",
+    "vinkel": 39,
+    "avstand": 24.7,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM lest for hånd (kilder/hoyde-unntak.json): atrium (kilder/atrier.json): tilpasningen i rapport/hoyder la ett flatt/saltak over hele omrisset m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "dom",
+    "kilde": "landemerker (verktoy/landemerker.py, 30.10): ring av tak rundt et innglasset gårdsrom (kilder/atrier.json)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.56))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 2"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-16308102",
+   "p": [
+    [
+     77.35,
+     -61.92
+    ],
+    [
+     91.7,
+     -67.62
+    ],
+    [
+     88.1,
+     -77.48
+    ],
+    [
+     86.65,
+     -80.76
+    ],
+    [
+     83.17,
+     -90.62
+    ],
+    [
+     79.15,
+     -89.15
+    ],
+    [
+     73.35,
+     -85.66
+    ],
+    [
+     66.77,
+     -83.5
+    ],
+    [
+     68.23,
+     -79.61
+    ],
+    [
+     68.83,
+     -80.24
+    ]
+   ],
+   "h": 9.46,
+   "r": [
+    79.34,
+    -75.96,
+    17.94,
+    24.64,
+    -21.7
+   ],
+   "rf": 0.9,
+   "tk": [
+    [
+     79.34,
+     -75.96,
+     17.94,
+     24.64,
+     -21.7
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 16.6,
+   "tak2": [
+    [
+     [
+      68.23,
+      -79.61,
+      3.069
+     ],
+     [
+      67.23,
+      -82.28,
+      3.049
+     ],
+     [
+      76.46,
+      -81.98,
+      0.0
+     ],
+     [
+      79.82,
+      -73.52,
+      0.0
+     ],
+     [
+      74.35,
+      -68.36,
+      2.514
+     ],
+     [
+      68.83,
+      -80.24,
+      2.784
+     ]
+    ],
+    [
+     [
+      67.23,
+      -82.28,
+      3.049
+     ],
+     [
+      66.77,
+      -83.5,
+      4.119
+     ],
+     [
+      73.35,
+      -85.66,
+      3.766
+     ],
+     [
+      79.15,
+      -89.15,
+      4.668
+     ],
+     [
+      83.17,
+      -90.62,
+      4.567
+     ],
+     [
+      84.95,
+      -85.58,
+      0.166
+     ],
+     [
+      84.54,
+      -85.2,
+      0.0
+     ],
+     [
+      76.46,
+      -81.98,
+      0.0
+     ],
+     [
+      76.46,
+      -81.98,
+      0.0
+     ]
+    ],
+    [
+     [
+      84.54,
+      -85.2,
+      0.0
+     ],
+     [
+      84.54,
+      -85.2,
+      0.0
+     ],
+     [
+      84.95,
+      -85.58,
+      0.166
+     ],
+     [
+      86.65,
+      -80.76,
+      0.103
+     ],
+     [
+      88.1,
+      -77.48,
+      0.147
+     ],
+     [
+      88.36,
+      -76.76,
+      0.14
+     ],
+     [
+      87.9,
+      -76.74,
+      0.0
+     ],
+     [
+      87.9,
+      -76.74,
+      0.0
+     ]
+    ],
+    [
+     [
+      74.35,
+      -68.36,
+      2.514
+     ],
+     [
+      79.82,
+      -73.52,
+      0.0
+     ],
+     [
+      79.82,
+      -73.52,
+      0.0
+     ],
+     [
+      87.9,
+      -76.74,
+      0.0
+     ],
+     [
+      88.36,
+      -76.76,
+      0.14
+     ],
+     [
+      90.09,
+      -72.04,
+      4.704
+     ],
+     [
+      75.37,
+      -66.18,
+      4.696
+     ]
+    ],
+    [
+     [
+      75.37,
+      -66.18,
+      4.696
+     ],
+     [
+      90.09,
+      -72.04,
+      4.704
+     ],
+     [
+      91.7,
+      -67.62,
+      0.0
+     ],
+     [
+      77.35,
+      -61.92,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      74.35,
+      -68.36,
+      2.514
+     ],
+     [
+      68.83,
+      -80.24,
+      2.784
+     ]
+    ],
+    [
+     [
+      75.37,
+      -66.18,
+      4.696
+     ],
+     [
+      74.35,
+      -68.36,
+      2.514
+     ]
+    ],
+    [
+     [
+      77.35,
+      -61.92,
+      0.0
+     ],
+     [
+      75.37,
+      -66.18,
+      4.696
+     ]
+    ],
+    [
+     [
+      68.83,
+      -80.24,
+      2.784
+     ],
+     [
+      68.23,
+      -79.61,
+      3.069
+     ]
+    ],
+    [
+     [
+      68.23,
+      -79.61,
+      3.069
+     ],
+     [
+      67.23,
+      -82.28,
+      3.049
+     ]
+    ],
+    [
+     [
+      67.23,
+      -82.28,
+      3.049
+     ],
+     [
+      66.77,
+      -83.5,
+      4.119
+     ]
+    ],
+    [
+     [
+      66.77,
+      -83.5,
+      4.119
+     ],
+     [
+      73.35,
+      -85.66,
+      3.766
+     ]
+    ],
+    [
+     [
+      73.35,
+      -85.66,
+      3.766
+     ],
+     [
+      79.15,
+      -89.15,
+      4.668
+     ]
+    ],
+    [
+     [
+      79.15,
+      -89.15,
+      4.668
+     ],
+     [
+      83.17,
+      -90.62,
+      4.567
+     ]
+    ],
+    [
+     [
+      83.17,
+      -90.62,
+      4.567
+     ],
+     [
+      84.95,
+      -85.58,
+      0.166
+     ]
+    ],
+    [
+     [
+      84.95,
+      -85.58,
+      0.166
+     ],
+     [
+      86.65,
+      -80.76,
+      0.103
+     ]
+    ],
+    [
+     [
+      86.65,
+      -80.76,
+      0.103
+     ],
+     [
+      88.1,
+      -77.48,
+      0.147
+     ]
+    ],
+    [
+     [
+      88.1,
+      -77.48,
+      0.147
+     ],
+     [
+      88.36,
+      -76.76,
+      0.14
+     ]
+    ],
+    [
+     [
+      88.36,
+      -76.76,
+      0.14
+     ],
+     [
+      90.09,
+      -72.04,
+      4.704
+     ]
+    ],
+    [
+     [
+      90.09,
+      -72.04,
+      4.704
+     ],
+     [
+      91.7,
+      -67.62,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "tegnet_vegger": [
+    2
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 16308102,
+     "uuid": "9a7c4d85-8243-5957-a28c-56780fac4988",
+     "type": 999,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17862515",
+      "17862516"
+     ],
+     "matrikkelenheter": [
+      "17391093",
+      "17391094"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.56))",
+   "sk": null,
+   "takform": "atrium",
+   "th": 0.55,
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (kvartaltegningen Kvartal14 (IoU 0.56))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "sokkel": {
+    "h": 0.5,
+    "farge": [
+     180,
+     166,
+     160
+    ],
+    "skygge": [
+     122,
+     112,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "atrium": {
+    "gaard": [
+     [
+      79.82,
+      -73.52
+     ],
+     [
+      76.46,
+      -81.98
+     ],
+     [
+      84.54,
+      -85.2
+     ],
+     [
+      87.9,
+      -76.74
+     ]
+    ],
+    "kant": 0.45,
+    "z": 9.46,
+    "topp": 11.71,
+    "glass": [
+     104,
+     122,
+     146
+    ],
+    "ramme": [
+     226,
+     226,
+     220
+    ]
+   },
+   "takvinduer": [
+    [
+     79.75,
+     -64.9,
+     0.9,
+     1.2
+    ],
+    [
+     82.5,
+     -66.0,
+     0.9,
+     1.2
+    ],
+    [
+     85.1,
+     -66.8,
+     0.9,
+     1.2
+    ]
+   ],
+   "dor_farge": "#2f4a3c",
+   "karm_farge": "#f2f2ee",
+   "register_ukjent": [
+    "vinduer (2 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.25,
+   0.14
+  ],
+  "mone": 11.4,
+  "takfot": 9.6,
+  "ende_xy": [
+   [
+    83.86,
+    -64.5
+   ],
+   [
+    74.79,
+    -87.42
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "takarker": "lest"
+}

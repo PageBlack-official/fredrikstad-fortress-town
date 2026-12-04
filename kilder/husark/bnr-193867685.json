@@ -1,0 +1,541 @@
+{
+ "id": "bnr-193867685",
+ "navn": "lite hvitt uthus med saltak på plenen ved Voldgaten 97 (SEFRAK Uthus, Voldgt. 97)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1764 (HUS 18): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3, v3b, v0k, v0, v0b, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3",
+   "fasade": "mai 2024, 44 m, fra Voldgaten ved nr. 6/97: hele huset over plenen. Langveggen mot N nesten rett forfra (vestgavlen 65° fra normalen til høyre): hvitt/lys grått stående panel, to brune tredører i østre del, lavt saltak med brun, mosegrodd takstein, gavl mot V. Rutenettet på vestgavlen treffer bakken, takfoten og gavltoppen. Langveggen målt med homografi fra hjørnene, høydene på gavlen",
+   "pano": "WiMMBUoKl4sDc4vDLmynPg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (65° fra normalen, 44,9 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme, nov. 2020, 62°: huset bak trestammer, samme farge, ikke målt",
+   "pano": "AUlIzPvXXEeInIOkWRaDoQ",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier hus; hindre i modellen ikke brukt, bildet avgjør] (62° fra normalen, 44,7 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "nov. 2020 (kalkylens valg), 18°, 43 m, gjennom porten: langveggen mot N bak porten og en trestamme, lys grå vegg, grått tak; for lite til å måle, bare fargekontroll",
+   "pano": "XeJjIWe2fMhjSvT-myxjuA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (18° fra normalen, 43,4 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "mai 2024, 42°, 42 m: veggen skjult av løv og porten, ikke brukt",
+   "pano": "aHqL9VkEm1JbIEH3j7W1pw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (42° fra normalen, 41,5 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "nov. 2020, 37°: samme, ikke brukt",
+   "pano": "3OMSMjG4TGLt67bZa3qycg",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (37° fra normalen, 43,2 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "nov. 2020, 61 m: huset er noen få piksler, ikke brukt",
+   "pano": "AHicp2yuwbslnA0o560NpQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (15° fra normalen, 60,7 m)"
+  }
+ ],
+ "maalt_mot": "v3: vestgavlen i rutenettet (bakken z 0, takfot z 2,12, gavltopp z 2,97; DOM p90 2,91). Langveggen mot N med homografi fra hjørnene (505,377 / 505,349 / 628,349 / 628,380), L 10,58 og takfot 2,1.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-281 UTHUS, VOLDGT. 97",
+  "kvartaltegning tell",
+  {
+   "kilde": "SEFRAK 0106-1105-281 (kilder/arkiv/bnr-193867685/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, VOLDGT. 97, 311 - Kontor- og administrasjonsbygning, rådhus, Hus i 1 etasje, Vanlig saltak, Bindingsverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Annen type grunnmur, se merknad, 1975-1999, 10.0 × 4.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.79 m, p90 2.91 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.5 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; tegnet_h 2.4 gir 1.4 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "skråfoto Blom/Terratec 02.05.2024 (N, Ø, S) og 10.05.2024 (V) (kommunekart Urbex, ikke committet)",
+   "klasse": "foto",
+   "sier": "hvitt lavt uthus med saltak i brun mosegrodd takstein, møne Ø–V; S-veggen med en rad små luker høyt oppe; V-gavlen med et mørkt felt nederst"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "Gått gjennom: kilder/arkiv/_dropbox-indeks.json (986 filer: 147 foto fra Gamlebyen 2010–2015, 388 andre foto, 451 grafikk) med stedsbeskrivelsene i ~/sot-maskin/hus27-verktoy/foto-indeks.json. Ingen foto fra Gamlebyen har GPS. 0 av 986 filer viser huset: ingen stedsbeskrivelse nevner Voldgaten 97 eller plenen der. Flyfoto fra kommunen 14.06.2012 (skrått fra Ø) ser takene i byen, men er ikke kalibrert eller koblet til hus; skråfoto 2024 dekker samme blikk.",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning iso (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/svart_ISOgmlbyen.tif (ISO-kartet, EXIF 2015-07-16))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "ikke tegnet. identitet: Ingen kvartaltegning dekker Voldgaten 97 (øst for Kvartal12). I ISO-kartet (H_F5_core) faller omrisset på et område der Vegar bare har tegnet trekroner; nabohuset bnr-193867677 er heller ikke tegnet. Registreringen bommer flere meter i ISO-kartet (kontroll på bnr-193868606), men hele utsnittet på 30 m er trær",
+   "utsnitt": "hus27-verktoy/syn/A/iso-bnr-193867685.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   228,
+   226,
+   218
+  ],
+  "vegg_merknad": "hvitt/lys grått stående panel: v3 i sol 162/157/149, v0k overskyet 124/127/130. Modellens 218/165/125 var kvartaltegningens farge; fotoet vinner",
+  "listverk": [
+   232,
+   230,
+   224
+  ],
+  "listverk_merknad": "hvite vindskier og hjørnebord (v3), samme som veggen",
+  "tak": [
+   128,
+   104,
+   72
+  ],
+  "tak_merknad": "brun, mosegrodd takstein: v3 118/96/56 i sol",
+  "takfot": 2.1,
+  "takfot_merknad": "målt i v3 på vestgavlen: 2,12",
+  "mone": 2.9,
+  "takform": {
+   "form": "saltak"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langvegg mot N",
+   "vender": "N, mot gårdsplassen og Voldgaten",
+   "venstre": [
+    168.51,
+    -91.11
+   ],
+   "hoyre": [
+    157.93,
+    -91.42
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 1.59,
+     "z": 0.33,
+     "b": 0.92,
+     "h": 1.7,
+     "farge": [
+      150,
+      128,
+      90
+     ],
+     "merknad": "brun tredør (målt i v3 mai 2024 med homografi, 44 m; u ±0,3)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 3.68,
+     "z": 0.36,
+     "b": 0.89,
+     "h": 1.67,
+     "farge": [
+      150,
+      128,
+      90
+     ],
+     "merknad": "brun tredør (v3 mai 2024, homografi)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024 og v0k nov. 2020",
+  "listverk": "Street View v3",
+  "tak": "Street View v3",
+  "takfot": "Street View v3, målt på vestgavlen",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 2.9 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 1.9 m; arket hadde 3.0 m",
+  "takform": "saltak",
+  "vinduer_dorer": "Street View v3 mai 2024 (homografi, 44 m); vestre del av langveggen har ingen åpninger",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (møne − takfot 0.9 m (flatt tak eller støy)). Dokumentet: sal (SEFRAK 0106-1105-281 (vanlig saltak, 10,0 × 4,0 m, 1 etasje); Street View v3 mai 2024 viser gavl mot V og møne langs huset)"
+ },
+ "ukjent": [
+  "langveggen mot S: ingen panorama (usett i Street View); skråfoto 02.05.2024 (mot N) viser hvit vegg med en rad på ca. 5 små mørke luker/ventiler høyt oppe, ikke målt",
+  "østgavlen: usett (ingen panorama, skråfoto mot V er dekket av trekroner)",
+  "vestgavlen: for skrå i v3 (65°); skråfoto mot Ø viser et mørkt felt nederst midt på gavlen (åpning eller skygge), ikke avgjort og ikke ført som fasade",
+  "omrisset ligger ca. 1 m sør for taket i ortofotoet 2024; ikke rettet",
+  "Dropbox-døra prøvd (PAG-1788): 0 foto viser huset; Vegars ISO-kart tegner bare trekroner der, ingen kvartaltegning dekker stedet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "dørenes plassering langs veggen",
+   "hvorfor": "målt fra 44 m med homografi; u kan bomme med ±0,3 m"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (møne − takfot 0.9 m (flatt tak eller støy)); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "saltak",
+   "kilde": "SEFRAK 0106-1105-281 (vanlig saltak, 10,0 × 4,0 m, 1 etasje); Street View v3 mai 2024 viser gavl mot V og møne langs huset"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193867685/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "mone": 2.9,
+   "takfot": 1.9,
+   "grunn": "møne − takfot 0.9 m (flatt tak eller støy)"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 10.6,
+   "beste": {
+    "pano": "XeJjIWe2fMhjSvT-myxjuA",
+    "dato": "11.2020",
+    "vinkel": 18,
+    "avstand": 43.4,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "Ø",
+   "lengde": 4.0,
+   "beste": null,
+   "stopper": "ingen pano"
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 11.2,
+   "beste": null,
+   "stopper": "ingen pano"
+  },
+  {
+   "vegg": 3,
+   "vender": "V",
+   "lengde": 3.9,
+   "beste": {
+    "pano": "AHicp2yuwbslnA0o560NpQ",
+    "dato": "11.2020",
+    "vinkel": 15,
+    "avstand": 60.7,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen tell (lys side, IoU 0.61)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.61))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193867685",
+   "p": [
+    [
+     157.93,
+     -91.42
+    ],
+    [
+     168.51,
+     -91.11
+    ],
+    [
+     169.01,
+     -95.06
+    ],
+    [
+     157.81,
+     -95.35
+    ]
+   ],
+   "h": 2.38,
+   "r": [
+    163.36,
+    -93.23,
+    11.2,
+    3.96,
+    1.5
+   ],
+   "rf": 0.97,
+   "tk": [
+    [
+     163.36,
+     -93.23,
+     11.2,
+     3.96,
+     1.5
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    218,
+    165,
+    125
+   ],
+   "navn": null,
+   "type": "office",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 2.4,
+   "tak2": [
+    [
+     [
+      168.76,
+      -93.07,
+      2.001
+     ],
+     [
+      157.87,
+      -93.42,
+      2.001
+     ],
+     [
+      157.81,
+      -95.35,
+      0.078
+     ],
+     [
+      169.01,
+      -95.06,
+      0.0
+     ]
+    ],
+    [
+     [
+      157.87,
+      -93.42,
+      2.001
+     ],
+     [
+      168.76,
+      -93.07,
+      2.001
+     ],
+     [
+      168.51,
+      -91.11,
+      0.038
+     ],
+     [
+      157.93,
+      -91.42,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      157.93,
+      -91.42,
+      0.0
+     ],
+     [
+      168.51,
+      -91.11,
+      0.038
+     ]
+    ],
+    [
+     [
+      168.76,
+      -93.07,
+      2.001
+     ],
+     [
+      169.01,
+      -95.06,
+      0.0
+     ]
+    ],
+    [
+     [
+      168.51,
+      -91.11,
+      0.038
+     ],
+     [
+      168.76,
+      -93.07,
+      2.001
+     ]
+    ],
+    [
+     [
+      169.01,
+      -95.06,
+      0.0
+     ],
+     [
+      157.81,
+      -95.35,
+      0.078
+     ]
+    ],
+    [
+     [
+      157.81,
+      -95.35,
+      0.078
+     ],
+     [
+      157.87,
+      -93.42,
+      2.001
+     ]
+    ],
+    [
+     [
+      157.87,
+      -93.42,
+      2.001
+     ],
+     [
+      157.93,
+      -91.42,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     165.19,
+     -92.93,
+     2.83,
+     -179.1
+    ],
+    [
+     159.58,
+     -93.25,
+     2.87,
+     -179.1
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "kvartaltegning",
+   "skjul": null,
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867685,
+     "uuid": "cfcc958c-2611-5fef-8c27-703cf84eaae5",
+     "type": 311,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17876048"
+     ],
+     "matrikkelenheter": [
+      "17391146"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.26,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "tell",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.61))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen tell (lys side, IoU 0.61)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen tell (lys side, IoU 0.61); tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.61))",
+   "karm_farge": "#3a3028",
+   "takform_lest": "sal"
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "møne − takfot 0.9 m (flatt tak eller støy)",
+  "mone": 2.9,
+  "takfot": 1.9,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

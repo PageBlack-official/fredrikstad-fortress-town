@@ -1,0 +1,98 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.946607892449382,59.20346503323552,10.947765639239677,59.20400516672635",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "kilder/arkiv/_sefrak-kodeliste.json (SOSI produktspesifikasjon 20160503)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": null,
+    "bredde": 670,
+    "bygningsendring": null,
+    "bygningsnummer": 193867464,
+    "bygningstype": "629",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "35",
+    "feltregistrert": "SARPSBORG 16/05-1994 HANS ARILD JAKSJØ",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "12",
+    "husløpenr": "096",
+    "registreringkretsnr": "0301",
+    "SEFRAKkommune": "0106",
+    "kjeller": "31",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1870,
+    "lokaltNavn": "KOMMANDANTBOLIGEN",
+    "objektnavn": "BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+    "opprinneligSosialtMiljø": "13",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-0301-096",
+    "takform": "22",
+    "taktekking": null,
+    "tidsangivelse": "162",
+    "underbyggingsKonstr": "12",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "15"
+   },
+   "lest": {
+    "sefrakId": "0106-0301-096",
+    "objektnavn": "BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+    "feltregistrert": "SARPSBORG 16/05-1994 HANS ARILD JAKSJØ",
+    "etasjetall": {
+     "kode": "2",
+     "betyr": "Hus i 2 etasjer"
+    },
+    "lengde_m": 18.7,
+    "bredde_m": 6.7,
+    "takform": {
+     "kode": "22",
+     "betyr": "Helvalmtak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "15",
+     "betyr": "Lafteverk"
+    },
+    "fasade": {
+     "kode": "35",
+     "betyr": "Vertikalt over-og underliggerpanel, med eller uten kantskjæring"
+    },
+    "tidsangivelse": {
+     "kode": "162",
+     "betyr": "Mellom årene 1625-1649"
+    },
+    "kjeller": {
+     "kode": "31",
+     "betyr": "Kryperom. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "12",
+     "betyr": "Grunnmur. Naturstein med bindemiddel og fuging"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "629"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 18.5,
+   "sefrakId": "0106-0301-097",
+   "objektnavn": "BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+   "bygningsnummer": 193867480
+  }
+ ]
+}

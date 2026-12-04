@@ -1,0 +1,478 @@
+{
+ "id": "bnr-193870287",
+ "navn": "Kommandanthagens paviljong / Münsterhuset (Laboratoriegata 102), lysthus i tegl med pyramidetak i hagemuren mot plassen ved Tøihuset",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2b, v2, v3, v3b, v3c, v1k, v1k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2b",
+   "fasade": "østfasaden mot plassen, apr. 2010, 1°, 9,4 m: hele fasaden i flukt med den hvite hagemuren; umalt tegl med lyse hjørnekvadre, gesims, pyramidetak i rød tegl med pipe på toppen; ingen åpninger, bare et lite mørkt skilt til høyre",
+   "pano": "yASb5vo_MZgF8cV3WsJMPA",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (1° fra normalen, 9,4 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "samme fasade, mai 2024, 2°, 20,6 m (nyeste): uendret, umalt tegl og pyramidetak; taket leses mørkere og gråere i motlys",
+   "pano": "PKCFZ7LgynIuKV1uhQqXHQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (2° fra normalen, 20,6 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "fra Laboratoriegata (S), mai 2024, 13°, 28,7 m: paviljongen bak hagemuren, bare taket og øvre del av muren over hagemuren",
+   "pano": "MTjtiNJXebd9j_zkaFe-7Q",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier mur; hindre i modellen ikke brukt, bildet avgjør] (13° fra normalen, 28,7 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "fra Laboratoriegata, juli 2017: samme som v3, løv",
+   "pano": "lJMpZjanlRgr-DWJdj8MLg",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier mur; hindre i modellen ikke brukt, bildet avgjør] (7° fra normalen, 39,0 m)"
+  },
+  {
+   "del": "v3c",
+   "fasade": "fra plassen mot S, apr. 2010: pyramidetaket over hagemuren, rød tegl",
+   "pano": "Knto79yj575MTBf7xh5yYA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier mur; hindre i modellen ikke brukt, bildet avgjør] (19° fra normalen, 16,7 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "fra Toldbodgaten 107 (N), mai 2024, 61°: paviljongen ses ikke (plankegjerde og trær)",
+   "pano": "woAGT-rlqz0hRnwS6Hqvuw",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (61° fra normalen, 75,7 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "fra Toldbodgaten 107, juli 2017: ses ikke",
+   "pano": "E75Mk8hPp52sqfbucai6Eg",
+   "dato": "juli 2017",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (62° fra normalen, 75,4 m)"
+  }
+ ],
+ "maalt_mot": "v2b (apr. 2010, 1°, 9,4 m): rutenettet treffer omrissets hjørner; murkroppen står fra u 0,33 til 4,7 (4,4 m, omrisset 5,3 m er takflaten i ortofotoet). Takfot fra underkant gesims (y 345) mot murfoten (y 548), 65 px/m: 3,1; gesimsens overkant 3,35. Møne fra DOM1 − DTM1 (dom_pkt.py: 5,4–5,6 over bakken i midten; pipa over).",
+ "dokumentasjon": [
+  "Askeladden 116956-9 Kommandanthagens paviljong",
+  "SEFRAK 0106-1105-272 LYSTHUS, LABORATORIEGT. 102 (MYNSTERHUSET)",
+  {
+   "kilde": "SEFRAK 0106-1105-272 (kilder/arkiv/bnr-193870287/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "LYSTHUS, LABORATORIEGT. 102 (MYNSTERHUSET), 239 - Annen lagerbygning, Hus i 1 etasje, Pyramidetak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1 piper, 1725-1749, 4.5 × 4.5 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.75 m, p90 5.39 m, sikkerhet lav (bare 11 piksler)"
+  },
+  {
+   "kilde": "Riksantikvaren, Askeladden 116956-9 (kilder/dok/askeladden.json)",
+   "klasse": "dokument",
+   "sier": "Kommandanthagens paviljong / Münsterhuset, lysthus-paviljong, forskriftsfredet 11.12.2008, teglstein, 1700-tallet første kvartal. «Liten, fint proporsjonert paviljong, oppført over en kvadratisk grunnplan og smykket med kvadrer i hjørnene utvendig. Inne er plafonden en regulær åttekant, ovn og skap i to av hjørnene» (Hals 1934: 248)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   190,
+   140,
+   105
+  ],
+  "vegg_merknad": "umalt tegl, lys rød/gulspraglet, i skygge (v2b 107/91/77 mot den hvite hagemuren 112/119/135; v2 mai 2024 131/116/104 mot muren 122/124/132). Hvitbalansert og tolket; Askeladden: hovedmateriale teglstein",
+  "listverk": [
+   205,
+   200,
+   188
+  ],
+  "listverk_merknad": "gesimsen og hjørnekvadrene leses lyse (pusset) i v2b; tolket",
+  "tak": [
+   176,
+   108,
+   86
+  ],
+  "tak_merknad": "rød tegl: v2b apr. 2010 klart rød; skråfoto 2024 V i sol lys laks (178/162/140, disig); v2 mai 2024 grålig i motlys (97/94/92). Falmet rød tegl, tolket",
+  "takfot": 3.1,
+  "takfot_merknad": "v2b: underkant gesims 3,1 over murfoten (DTM: bakken ved veggen = kameraets, −0,04); DOM 0–0,5 m inn 3,3 (takutstikket)",
+  "mone": 5.5,
+  "mone_merknad": "DOM1 − DTM1: 4,9 1,5–2 m inn, 5,6 i midten (kan være pipefoten); toppunkt for pyramiden",
+  "takform": {
+   "form": "valm",
+   "merknad": "pyramidetak over kvadratisk grunnplan (SEFRAK, skråfoto 2024 alle fire retninger); kjeden tegner helvalm, som på et nesten kvadratisk omriss gir et svært kort møne"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "østfasade mot plassen (i hagemuren)",
+   "vender": "Ø, mot plassen ved Tøihuset",
+   "venstre": [
+    -86.1,
+    -130.02
+   ],
+   "hoyre": [
+    -85.33,
+    -124.75
+   ],
+   "bilde": "v2b",
+   "elementer": []
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2b apr. 2010 og v2 mai 2024, hvitbalansert mot hagemuren; Askeladden (teglstein)",
+  "listverk": "Street View v2b apr. 2010",
+  "tak": "Street View v2b apr. 2010 og skråfoto 2024",
+  "takfot": "Street View v2b apr. 2010 (rutenett) og DOM1 − DTM1",
+  "mone": "DOM1 − DTM1 (dom_pkt.py)",
+  "takform": "pyramide",
+  "vinduer_dorer": "østfasaden v2b apr. 2010 og v2 mai 2024: ingen åpninger; de andre veggene usett"
+ },
+ "ukjent": [
+  "nord-, sør- og vestveggen (inne i Kommandanthagen): åpninger og dør ikke sett",
+  "pipas høyde og mål"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "hjørnekvadre i lys puss (Askeladden: «smykket med kvadrer i hjørnene utvendig»)",
+   "hvorfor": "kartet har ikke hjørnekvadre"
+  },
+  {
+   "hva": "lite mørkt skilt på østfasaden (u ca. 4,1, z ca. 2,0, ca. 0,35 × 0,12 m)",
+   "hvorfor": "ikke et vindu eller en dør"
+  },
+  {
+   "hva": "omrisset (5,3 × 4,6 m) er takflaten; murkroppen er ca. 4,4 m (v2b) og 4,5 × 4,5 m i SEFRAK",
+   "hvorfor": "kartet tegner veggen i omrisset"
+  },
+  {
+   "hva": "pipe på toppen av pyramiden",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "den hvite hagemuren med tegltak går inn i paviljongen fra begge sider",
+   "hvorfor": "muren er ikke en del av huset"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pyramidetak",
+   "kilde": "SEFRAK 0106-1105-272 (pyramidetak), bekreftet i skråfoto 2024 (Urbex N/Ø/S/V: fire like takflater mot en spiss med pipe) og Street View v2b apr. 2010",
+   "dato": "2024-05-02"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193870287/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "18 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "V",
+   "lengde": 4.6,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 1,
+   "vender": "N",
+   "lengde": 5.3,
+   "beste": {
+    "pano": "woAGT-rlqz0hRnwS6Hqvuw",
+    "dato": "05.2024",
+    "vinkel": 61,
+    "avstand": 75.7,
+    "tre": "bak løv",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "Ø",
+   "lengde": 5.3,
+   "beste": {
+    "pano": "PKCFZ7LgynIuKV1uhQqXHQ",
+    "dato": "05.2024",
+    "vinkel": 2,
+    "avstand": 20.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "S",
+   "lengde": 5.5,
+   "beste": null,
+   "stopper": "mur"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (rødbrun)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 9"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193870287",
+   "p": [
+    [
+     -91.34,
+     -128.52
+    ],
+    [
+     -90.6,
+     -123.99
+    ],
+    [
+     -85.33,
+     -124.75
+    ],
+    [
+     -86.1,
+     -130.02
+    ]
+   ],
+   "ph": [],
+   "h": 3.39,
+   "r": [
+    -88.39,
+    -127.0,
+    5.41,
+    5.32,
+    -8.3
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     -88.39,
+     -127.0,
+     5.41,
+     5.32,
+     -8.3
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    176,
+    74,
+    62
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      -87.86,
+      -124.38,
+      2.761
+     ],
+     [
+      -88.77,
+      -129.26,
+      2.761
+     ],
+     [
+      -86.1,
+      -130.02,
+      0.0
+     ],
+     [
+      -85.33,
+      -124.75,
+      0.202
+     ]
+    ],
+    [
+     [
+      -88.77,
+      -129.26,
+      2.761
+     ],
+     [
+      -87.86,
+      -124.38,
+      2.761
+     ],
+     [
+      -90.6,
+      -123.99,
+      0.0
+     ],
+     [
+      -91.34,
+      -128.52,
+      0.097
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -91.34,
+      -128.52,
+      0.097
+     ],
+     [
+      -90.6,
+      -123.99,
+      0.0
+     ]
+    ],
+    [
+     [
+      -87.87,
+      -124.38,
+      2.761
+     ],
+     [
+      -85.33,
+      -124.75,
+      0.202
+     ]
+    ],
+    [
+     [
+      -90.6,
+      -123.99,
+      0.0
+     ],
+     [
+      -87.86,
+      -124.38,
+      2.761
+     ]
+    ],
+    [
+     [
+      -85.33,
+      -124.75,
+      0.202
+     ],
+     [
+      -86.1,
+      -130.02,
+      0.0
+     ]
+    ],
+    [
+     [
+      -86.1,
+      -130.02,
+      0.0
+     ],
+     [
+      -88.77,
+      -129.26,
+      2.761
+     ]
+    ],
+    [
+     [
+      -88.77,
+      -129.26,
+      2.761
+     ],
+     [
+      -91.34,
+      -128.52,
+      0.097
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: Street View 2024 (rødbrun); tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870287,
+     "uuid": "7c5d93ce-f5ee-53dd-9117-4d496b7f7e41",
+     "type": 239,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17863376"
+     ],
+     "matrikkelenheter": [
+      "17391151"
+     ]
+    }
+   ],
+   "kilde": "kommunekart FKB 29.10 (kommunehus 306: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.56,
+   "vegg_kilde": "Street View 2024 (rødbrun)",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl))",
+   "tak_aar": 2024,
+   "register_ukjent": [
+    "vinduer (9 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

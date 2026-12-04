@@ -1,0 +1,63 @@
+{
+ "hentet": "2026-11-22",
+ "kilde": "Google Street View (bare id, dato og hva som ses; bildene ligger ikke i git)",
+ "provd": [
+  {
+   "del": "v1b",
+   "fasade": "fasaden mot Voldportgata (S), nov. 2020, 3°, 6,5 m, rett forfra: hvit liggende panel, brune karmer, 2 vinduer, 2 arker med brune sider, pipe, rød tegl, høy natursteinsmur under; lest og målt",
+   "pano": "a-yiOvGzYOWFrcGzqWHigw",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (3° fra normalen, 6,5 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "samme fasade, mai 2024, 21°, 6,6 m, i sol: samme; målt (kontroll)",
+   "pano": "b7Easjk4NsHEv_ifML7jIQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (21° fra normalen, 6,6 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "veggen mot N (gården), nov. 2020, 51°, 49 m (kalkylen): bak drivhus, gjerde og trær; ikke lest",
+   "pano": "uZhNQv3gMH9pClMw3B9KEw",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (51° fra normalen, 49,3 m)"
+  }
+ ],
+ "usett_fasader": [],
+ "godkj5_kontroll": [
+  {
+   "del_": "v1bh",
+   "pano": "a-yiOvGzYOWFrcGzqWHigw",
+   "dato": "nov. 2020",
+   "lat": 59.20383882626445,
+   "lon": 10.95331090618477,
+   "heading": 17.3,
+   "pitch": 88.5,
+   "fov": 92,
+   "brukt": "PAG-1796 kontrollark foto | modell"
+  },
+  {
+   "del_": "v1h",
+   "pano": "b7Easjk4NsHEv_ifML7jIQ",
+   "dato": "mai 2024",
+   "lat": 59.20385004527976,
+   "lon": 10.95326982401382,
+   "heading": 40.7,
+   "pitch": 88.5,
+   "fov": 95,
+   "brukt": "PAG-1796 kontrollark foto | modell"
+  },
+  {
+   "del_": "v3kh",
+   "pano": "uZhNQv3gMH9pClMw3B9KEw",
+   "dato": "nov. 2020",
+   "lat": 59.20410689799513,
+   "lon": 10.95422950968957,
+   "heading": 253,
+   "pitch": 88.5,
+   "fov": 60,
+   "brukt": "PAG-1796 kontrollark foto | modell"
+  }
+ ]
+}

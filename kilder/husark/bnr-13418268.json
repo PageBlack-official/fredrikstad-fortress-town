@@ -1,0 +1,1072 @@
+{
+ "id": "bnr-13418268",
+ "navn": "Garasjerekka i bakgården mellom Ferjestedsveien og Ridehusgata",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1960",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1740: lest og målt av Studio 22.11, ikke mottakskontrollert (ark foto | modell ikke laget i denne saken, bare data).",
+  "forslag": false,
+  "grunn": "PAG-1960 (DØRER 3): ikke godkjent. Vestgavlen er usett etter alle dører (felt_kilder.vegger_ikke_sett). Det som stopper huset er ikke gavlen: bare 7 av 34 m av nordveggen ses (gjennom portrommet, 19 m), resten står bak gatehus som mangler i modellen, og takfoten i arket (5,7) motsier DOM (3,2). Tidligere grunn: PAG-1884: garasjerekka ses bare gjennom portrommet ved Ferjestedsveien 13 (u 9–15,7 av nordveggen, mai 2024, 19 m). Resten står bak gatehusene Ferjestedsveien 13–18, Ridehusgata 7 og husene mot Bings gate i alle 2019+-bilder (k0, k2–k8, 18 bilder) og er usett. Gatehusene mangler i modellen, så modellbildet viser fri sikt der fotoet er sperret. Taket rettet til mørk grå etter skråfoto/ortofoto. Ikke grunnlag for true."
+ },
+ "lest_av": "Studio 22.11 (lesebildene v2, v0, v4, v7, v8 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "midtre nordvegg, sett gjennom portrommet mellom Ferjestedsveien 13 og nabohuset (bare u 9,0–15,7 er synlig)",
+   "pano": "kZyuIyFYrepSsHyIj-tMIQ",
+   "dato": "mai 2024",
+   "adresse": "13 Ferjestedsveien",
+   "valgt_av": "verktoy/husark_bilde.py (7° fra normalen, 19,4 m, hele bredden)"
+  },
+  {
+   "del": "v0",
+   "fasade": "skjult bak gatehuset Ferjestedsveien 15 (rød, to etasjer)",
+   "pano": "aiaYAaLJmzq4RIm-8_Pv_w",
+   "dato": "mai 2024",
+   "adresse": "15 Ferjestedsveien",
+   "valgt_av": "verktoy/husark_bilde.py (3° fra normalen, 20,9 m, hele bredden)"
+  },
+  {
+   "del": "v4",
+   "fasade": "skjult bak gatehuset Ferjestedsveien 14 (grå, med butikkvinduer)",
+   "pano": "u6kZM3AwrLvNAy98DgVeIw",
+   "dato": "mai 2024",
+   "adresse": "14 Ferjestedsveien",
+   "valgt_av": "verktoy/husark_bilde.py (7° fra normalen, 22,6 m, hele bredden)"
+  },
+  {
+   "del": "v7",
+   "fasade": "skjult bak et hvitt pusshus i Ridehusgata 7",
+   "pano": "VmPZ7FjuyvzFwQNCj13NHQ",
+   "dato": "mai 2024",
+   "adresse": "7 Ridehusgata",
+   "valgt_av": "verktoy/husark_bilde.py (5° fra normalen, 20,4 m, hele bredden)"
+  },
+  {
+   "del": "v8",
+   "fasade": "skjult bak gatehusene Ferjestedsveien 16–18",
+   "pano": "tjpn4-w9_ghbpDd9iDs4Qg",
+   "dato": "mai 2024",
+   "adresse": "18 Ferjestedsveien",
+   "valgt_av": "verktoy/husark_bilde.py (13° fra normalen, 19,8 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "v2 (19 m unna, 7° fra normalen): bakken (z 0,12–0,21) og overkanten av veggen (5,77 og 5,54) i begge sider av portrommet, u 9,0–15,7 av 16,1 m. Fire av fem lesebilder viser gatehusene foran garasjene: de husene er ikke med i modellen, så bildevalget så fri sikt.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK (kilder/arkiv/sefrak-gamlebyen-22112026.json)",
+   "sier": "ingen post for bygningsnummeret"
+  },
+  {
+   "kilde": "Matrikkelen (modellens data)",
+   "sier": "bygningstype 181 (garasje/uthus), ikke SEFRAK, ikke kulturminne"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   117,
+   106,
+   110
+  ],
+  "vegg_merknad": "grå-beige puss i skygge (v2 117/105/108 og 117/107/112). Modellen hadde 214/206/190 (lys beige) fra en tidligere lesing av samme portrom",
+  "listverk": [
+   117,
+   106,
+   110
+  ],
+  "tak": [
+   105,
+   108,
+   112
+  ],
+  "tak_merknad": "mørkt grått tak i skråfoto 2024 (N/Ø/S/V) og ortofoto 2024 (solflate 133/138/140, skyggeflate 75/80/92); modellen hadde oransje 244/120/104, som ingen kilde viser",
+  "takfot": 5.7,
+  "takfot_merknad": "veggens overkant 5,54–5,77 over bakken i midtpartiet (v2). Modellen hadde 3,7. Bare midtpartiet er sett; de andre delene av rekka kan være lavere"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "nordvegg_midt",
+   "vender": "N, gjennom portrommet ved Ferjestedsveien 13",
+   "venstre": [
+    -420.15,
+    445.42
+   ],
+   "hoyre": [
+    -436.06,
+    448.08
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "u": 10.96,
+     "z": 0.14,
+     "b": 2.72,
+     "h": 2.83,
+     "merknad": "åpen garasjeåpning uten port, biler inne"
+    },
+    {
+     "form": "aapning",
+     "type": "port",
+     "u": 14.06,
+     "z": 0.18,
+     "b": 3.2,
+     "h": 2.78,
+     "merknad": "åpen garasjeåpning uten port"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.03,
+     "z": 3.55,
+     "b": 0.72,
+     "h": 1.46,
+     "merknad": "smalt vindu i etasjen over garasjene"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v2 mai 2024 (skygge)",
+  "listverk": "Street View v2 mai 2024",
+  "tak": "skråfoto 2024 (Urbex N/Ø/S/V) og ortofoto 2024, lest 25.11 (PAG-1884)",
+  "takfot": "Street View v2 mai 2024, målt i midtpartiet",
+  "vinduer_dorer": "midtpartiet u 9–15,7: Street View v2 mai 2024; resten: modellens elementer (behold_ulest)",
+  "vegger_ikke_sett": "ikke sett: 280°. Vestgavlen (7,0 m): ni panoramaer 2019–2024 (mai 2024 ×2, sep. 2023 ×2, sep. 2022 ×2, nov. 2020 ×2, okt. 2019) fra Ridehusgata, Ferjestedsveien og Bings gate viser gatehusene Ridehusgata 7/12 og Ferjestedsveien 18/20 foran; ortofoto 2024 viser gavlen inntil et lavt bygg med mørkt tak som ikke står i modellen, og skråfoto 2024 mot E viser ingen fri gavl. Tegnes blank (TEGN USETT)."
+ },
+ "ukjent": [
+  "takfot for de andre fire delene av rekka (skjult)",
+  "nordveggen u 0–9 (skjult av gatehuset Ferjestedsveien 13)",
+  "takform (skråfoto viser mørke, slake takflater mellom gatehusene; formen kan ikke skilles)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gatehusene i Ferjestedsveien 13–18 og Ridehusgata 7",
+   "hvorfor": "de står ikke i modellen, men skjuler garasjerekka i fire av fem bilder; hører til en annen sak"
+  },
+  {
+   "hva": "takfoten: arket har 5,7 (veggens overkant i midtpartiet, v2), DOM-profilet i kalkylen sier takfot 3,2 og møne 5,6",
+   "hvorfor": "bare midtpartiet ses gjennom portrommet; de andre delene av rekka kan være lavere. Ikke rettet uten et bilde som viser resten"
+  },
+  {
+   "hva": "carporten under midtpartiet er åpen med to stolper og rett overkant (mai 2024, v2h); arket fører to åpninger (aapning/port), som kartet tegner med rund bue",
+   "hvorfor": "formen for åpen carport med stolper finnes ikke i husarket"
+  },
+  {
+   "hva": "vinduet over carporten er glassbyggestein (ca. 0,7 × 1,5 m), ført som sprosser",
+   "hvorfor": "VINDU_TYPE har ingen glassblokk"
+  },
+  {
+   "hva": "modellen tegner fire–fem røde piper på rekka; skråfoto 2024 og v2h viser bare én liten mørk pipe",
+   "hvorfor": "pipenes plass kan ikke måles fra portrommet; piper ikke rettet"
+  },
+  {
+   "hva": "vestgavlen (280°, 7,0 m): usett etter alle dører (PAG-1960)",
+   "hvorfor": "Street View alle år 2019–2024 sperret av gatehusene; ortofoto/skråfoto 2024: gavlen står inntil et lavt nabobygg uten omriss i modellen; ingen kvartaltegning, Askeladden-oppføring eller Vegar-foto; SEFRAK/Matrikkel sier ikke noe om gavlen"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit/lys beige)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 2"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)"
+  ],
+  "bygg": {
+   "id": "bnr-13418268",
+   "p": [
+    [
+     -443.49,
+     447.61
+    ],
+    [
+     -436.34,
+     446.41
+    ],
+    [
+     -436.06,
+     448.08
+    ],
+    [
+     -420.15,
+     445.42
+    ],
+    [
+     -420.63,
+     442.57
+    ],
+    [
+     -416.0,
+     441.8
+    ],
+    [
+     -416.72,
+     437.51
+    ],
+    [
+     -450.7,
+     443.19
+    ],
+    [
+     -449.55,
+     450.06
+    ],
+    [
+     -443.25,
+     449.0
+    ]
+   ],
+   "h": 3.7,
+   "r": [
+    -433.12,
+    444.04,
+    34.53,
+    7.48,
+    -9.5
+   ],
+   "rf": 0.84,
+   "tk": [
+    [
+     -428.16,
+     443.48,
+     17.5,
+     8.0,
+     -9.5
+    ],
+    [
+     -445.05,
+     445.54,
+     10.5,
+     6.5,
+     -9.5
+    ],
+    [
+     -417.76,
+     440.48,
+     5.0,
+     5.5,
+     -9.5
+    ],
+    [
+     -437.9,
+     444.35,
+     3.0,
+     6.5,
+     -9.5
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "garages",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": [
+    [
+     [
+      -443.46,
+      447.59,
+      0.0
+     ],
+     [
+      -446.52,
+      445.29,
+      2.76
+     ],
+     [
+      -433.94,
+      443.21,
+      2.78
+     ],
+     [
+      -436.31,
+      446.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      -443.27,
+      449.09,
+      0.0
+     ],
+     [
+      -446.88,
+      446.32,
+      3.25
+     ],
+     [
+      -446.95,
+      445.87,
+      3.26
+     ],
+     [
+      -446.52,
+      445.29,
+      2.76
+     ],
+     [
+      -443.46,
+      447.59,
+      0.0
+     ]
+    ],
+    [
+     [
+      -449.59,
+      449.98,
+      0.0
+     ],
+     [
+      -446.88,
+      446.32,
+      3.25
+     ],
+     [
+      -443.27,
+      449.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      -450.67,
+      443.19,
+      0.0
+     ],
+     [
+      -446.95,
+      445.87,
+      3.26
+     ],
+     [
+      -446.88,
+      446.32,
+      3.25
+     ],
+     [
+      -449.59,
+      449.98,
+      0.0
+     ]
+    ],
+    [
+     [
+      -416.71,
+      437.51,
+      0.0
+     ],
+     [
+      -418.5,
+      440.01,
+      2.17
+     ],
+     [
+      -423.23,
+      440.86,
+      2.23
+     ],
+     [
+      -424.35,
+      442.46,
+      3.62
+     ],
+     [
+      -433.0,
+      443.9,
+      3.62
+     ],
+     [
+      -433.94,
+      443.21,
+      2.78
+     ],
+     [
+      -446.52,
+      445.29,
+      2.76
+     ],
+     [
+      -446.95,
+      445.87,
+      3.26
+     ],
+     [
+      -450.67,
+      443.19,
+      0.0
+     ]
+    ],
+    [
+     [
+      -416.02,
+      441.74,
+      0.0
+     ],
+     [
+      -418.5,
+      440.01,
+      2.17
+     ],
+     [
+      -416.71,
+      437.51,
+      0.0
+     ]
+    ],
+    [
+     [
+      -420.64,
+      442.63,
+      0.0
+     ],
+     [
+      -423.23,
+      440.86,
+      2.23
+     ],
+     [
+      -418.5,
+      440.01,
+      2.17
+     ],
+     [
+      -416.02,
+      441.74,
+      0.0
+     ]
+    ],
+    [
+     [
+      -420.13,
+      445.42,
+      0.0
+     ],
+     [
+      -424.35,
+      442.46,
+      3.62
+     ],
+     [
+      -423.23,
+      440.86,
+      2.23
+     ],
+     [
+      -420.64,
+      442.63,
+      0.0
+     ]
+    ],
+    [
+     [
+      -436.08,
+      448.09,
+      0.0
+     ],
+     [
+      -433.0,
+      443.9,
+      3.62
+     ],
+     [
+      -424.35,
+      442.46,
+      3.62
+     ],
+     [
+      -420.13,
+      445.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      -436.31,
+      446.42,
+      0.0
+     ],
+     [
+      -433.94,
+      443.21,
+      2.78
+     ],
+     [
+      -433.0,
+      443.9,
+      3.62
+     ],
+     [
+      -436.08,
+      448.09,
+      0.0
+     ]
+    ]
+   ],
+   "tak2": [
+    [
+     [
+      -440.31,
+      441.88,
+      5.127
+     ],
+     [
+      -432.19,
+      440.6,
+      5.051
+     ],
+     [
+      -431.22,
+      441.3,
+      5.892
+     ],
+     [
+      -429.3,
+      441.0,
+      5.875
+     ],
+     [
+      -428.14,
+      439.42,
+      4.483
+     ],
+     [
+      -440.78,
+      441.54,
+      4.723
+     ]
+    ],
+    [
+     [
+      -429.3,
+      441.0,
+      5.875
+     ],
+     [
+      -426.73,
+      442.86,
+      3.62
+     ],
+     [
+      -423.71,
+      438.68,
+      0.0
+     ],
+     [
+      -428.14,
+      439.42,
+      4.488
+     ]
+    ],
+    [
+     [
+      -416.72,
+      437.51,
+      0.0
+     ],
+     [
+      -423.71,
+      438.68,
+      0.0
+     ],
+     [
+      -426.73,
+      442.86,
+      3.62
+     ],
+     [
+      -424.32,
+      442.45,
+      3.62
+     ],
+     [
+      -423.13,
+      440.79,
+      2.172
+     ],
+     [
+      -416.36,
+      439.65,
+      2.172
+     ]
+    ],
+    [
+     [
+      -420.63,
+      442.57,
+      0.0
+     ],
+     [
+      -416.0,
+      441.8,
+      0.0
+     ],
+     [
+      -416.36,
+      439.65,
+      2.172
+     ],
+     [
+      -423.13,
+      440.79,
+      2.172
+     ]
+    ],
+    [
+     [
+      -420.15,
+      445.43,
+      0.0
+     ],
+     [
+      -420.63,
+      442.57,
+      0.0
+     ],
+     [
+      -423.13,
+      440.79,
+      2.172
+     ],
+     [
+      -424.32,
+      442.45,
+      3.62
+     ]
+    ],
+    [
+     [
+      -436.06,
+      448.08,
+      0.0
+     ],
+     [
+      -420.15,
+      445.43,
+      0.0
+     ],
+     [
+      -424.32,
+      442.45,
+      3.62
+     ],
+     [
+      -426.73,
+      442.86,
+      3.62
+     ],
+     [
+      -429.3,
+      441.0,
+      5.875
+     ],
+     [
+      -431.22,
+      441.3,
+      5.892
+     ]
+    ],
+    [
+     [
+      -436.34,
+      446.41,
+      0.0
+     ],
+     [
+      -436.06,
+      448.08,
+      0.0
+     ],
+     [
+      -431.22,
+      441.3,
+      5.892
+     ],
+     [
+      -432.19,
+      440.6,
+      5.051
+     ]
+    ],
+    [
+     [
+      -443.49,
+      447.61,
+      0.0
+     ],
+     [
+      -436.34,
+      446.41,
+      0.0
+     ],
+     [
+      -432.19,
+      440.6,
+      5.051
+     ],
+     [
+      -440.31,
+      441.88,
+      5.127
+     ],
+     [
+      -442.26,
+      444.59,
+      2.771
+     ],
+     [
+      -446.68,
+      445.33,
+      2.771
+     ]
+    ],
+    [
+     [
+      -443.25,
+      449.0,
+      0.0
+     ],
+     [
+      -443.49,
+      447.61,
+      0.0
+     ],
+     [
+      -446.68,
+      445.33,
+      2.771
+     ],
+     [
+      -447.02,
+      445.81,
+      3.191
+     ],
+     [
+      -446.4,
+      449.53,
+      3.191
+     ]
+    ],
+    [
+     [
+      -450.7,
+      443.19,
+      0.0
+     ],
+     [
+      -449.55,
+      450.06,
+      0.0
+     ],
+     [
+      -446.4,
+      449.53,
+      3.191
+     ],
+     [
+      -447.02,
+      445.81,
+      3.191
+     ]
+    ],
+    [
+     [
+      -445.43,
+      442.31,
+      0.0
+     ],
+     [
+      -450.7,
+      443.19,
+      0.0
+     ],
+     [
+      -447.02,
+      445.81,
+      3.191
+     ],
+     [
+      -446.68,
+      445.33,
+      2.771
+     ],
+     [
+      -442.26,
+      444.59,
+      2.771
+     ]
+    ],
+    [
+     [
+      -442.26,
+      444.59,
+      2.771
+     ],
+     [
+      -440.31,
+      441.88,
+      5.127
+     ],
+     [
+      -440.78,
+      441.54,
+      4.717
+     ],
+     [
+      -445.43,
+      442.31,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -416.0,
+      441.8,
+      0.0
+     ],
+     [
+      -416.36,
+      439.65,
+      2.172
+     ]
+    ],
+    [
+     [
+      -416.36,
+      439.65,
+      2.172
+     ],
+     [
+      -416.72,
+      437.51,
+      0.0
+     ]
+    ],
+    [
+     [
+      -449.55,
+      450.06,
+      0.0
+     ],
+     [
+      -446.4,
+      449.53,
+      3.191
+     ]
+    ],
+    [
+     [
+      -446.4,
+      449.53,
+      3.191
+     ],
+     [
+      -443.25,
+      449.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      -428.14,
+      439.42,
+      4.483
+     ],
+     [
+      -440.78,
+      441.54,
+      4.723
+     ]
+    ],
+    [
+     [
+      -423.71,
+      438.68,
+      0.0
+     ],
+     [
+      -428.14,
+      439.42,
+      4.488
+     ]
+    ],
+    [
+     [
+      -440.78,
+      441.54,
+      4.717
+     ],
+     [
+      -445.43,
+      442.31,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "piper": [
+    [
+     -419.58,
+     440.45,
+     4.28,
+     -9.6
+    ],
+    [
+     -444.6,
+     445.07,
+     4.51,
+     170.5
+    ],
+    [
+     -446.94,
+     447.79,
+     4.58,
+     80.5
+    ]
+   ],
+   "vind": [
+    [
+     -421.68,
+     445.68,
+     1.25,
+     0.9863,
+     -0.1649,
+     0.1649,
+     0.9863,
+     2.4,
+     2.5,
+     1,
+     0,
+     1
+    ],
+    [
+     -434.53,
+     447.82,
+     1.25,
+     0.9863,
+     -0.1649,
+     0.1649,
+     0.9863,
+     2.4,
+     2.5,
+     1,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 13418268,
+     "uuid": "520f1fde-6979-5548-ad80-c0b8a2b4178d",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17925540"
+     ],
+     "matrikkelenheter": [
+      "17386795"
+     ]
+    }
+   ],
+   "th": 0.3,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "middels",
+    "side": "N (innerst i portrommet, ~19 m)",
+    "vegg": [
+     -428.11,
+     446.75
+    ],
+    "n": [
+     0.1649,
+     0.9863
+    ],
+    "kamera": [
+     -427.3,
+     466.1
+    ],
+    "heading": 188.0,
+    "rader": [
+     0
+    ],
+    "dorer": 2
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (hvit/lys beige)",
+   "vegg_aar": 2024
+  }
+ }
+}

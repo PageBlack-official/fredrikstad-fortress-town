@@ -1,0 +1,75 @@
+{
+ "tegning": "kirke",
+ "par": {
+  "az": -13.77,
+  "el": 45.46,
+  "s": 5.5397,
+  "K": 3.473,
+  "kz": 0.894,
+  "K_kilde": "median av de andre tegningene"
+ },
+ "A": [
+  [
+   5.265129691424793,
+   1.2901802877733923,
+   0.0,
+   266.59386665551654
+  ],
+  [
+   1.7195954090559602,
+   -3.7330940754908797,
+   -3.473034456823627,
+   105.88845441113371
+  ]
+ ],
+ "forskyvning": {
+  "bnr-193867529": [
+   3.9,
+   2.51
+  ]
+ },
+ "blokker": [
+  {
+   "ids": [
+    "bnr-193867529"
+   ],
+   "d": [
+    3.9,
+    2.51
+   ],
+   "kant_for": 4.63,
+   "kant_etter": 4.49
+  }
+ ],
+ "maal": {
+  "bunn": 3.0,
+  "topp": 32.0,
+  "iou": 0.2999876283558085,
+  "bare": 54,
+  "kant": 4.30499005317688,
+  "omriss": 47.49111501279251
+ },
+ "bygg": [
+  "bnr-193867529"
+ ],
+ "utenfor_tegningen": [],
+ "enhet": "PDF-punkt (tegningens side), y ned; [x, y, z, 1] modellmeter -> punkt; forskyvning i pt per bygg",
+ "hus_forskyvning": {
+  "bnr-193867529": {
+   "median_pt": 4.37,
+   "median_px": 13.1,
+   "andel_innen_2pt": 0.29,
+   "beste_forskyvning_pt": [
+    0.0,
+    0.0
+   ],
+   "median_etter_pt": 4.37
+  }
+ },
+ "registrering": {
+  "median_pt": 4.37,
+  "median_px": 13.1,
+  "andel_under_3pt": 0.0,
+  "R": 3.0
+ }
+}

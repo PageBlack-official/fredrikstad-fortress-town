@@ -1,0 +1,781 @@
+{
+ "id": "pb-57",
+ "navn": "Torvgaten 68, gatefasaden (rosa/beige panelt toetasjes hus med port; omrisset er en stripe langs fasaden, huset bak er bnr-193867758)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1755 (HUS 15): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: omrisset er en kile langs fasaden (kuttet for bnr-193867758 går langs fasaden, ikke på tvers) og må deles på nytt. | PAG-1772 (Studio 22.11): id-en er utgått, delingen er tatt bort. Fasaden hører til bnr-193867758."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3c, v3, v3b, v2, v2k, v2c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3c",
+   "fasade": "gatefasaden mot N (Torvgaten), nov. 2020, 1°, 5,0 m: hele fasaden fra hjørnet mot Voldgaten (venstre) til nabohuset Torvgaten 66 (høyre, nedløpet); 5 vinduer i 2. etasje, 2 + port + 2 i 1. etasje, granittsokkel. Rutenettet heller og bommer på hjørnene; målt med homografi fra de fire hjørnene (hom.py), takfot 7,5 fra DOM",
+   "pano": "cwOO1-f8EaanP0-tTqJGOw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (1° fra normalen, 5,0 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "samme fasade, mai 2024, 10°, 5,5 m (nyeste): malt om til lys rosa/beige med grå vinduskarmer og listverk (2020: gråbeige med brune karmer), porten i ubehandlet/slitt tre med krans; samme vindusplassering",
+   "pano": "yt0zRPimMPpzNZFFJxdN4A",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (10° fra normalen, 5,5 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme fasade, juli 2017, 7°: gråbeige med brune karmer som 2020",
+   "pano": "-w3kcdGWFYkM7WrgNjzrIA",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (7° fra normalen, 5,5 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "hjørnet Torvgaten/Voldgaten, mai 2024, 4°, 10,6 m: samme rosa panel og grå listverk rundt hjørnet; fasaden fortsetter langs Voldgaten (bnr-193867758)",
+   "pano": "9U8FAB8yNxWqeJygK4q3GA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (4° fra normalen, 10,6 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "hjørnet fra Voldgaten, mai 2024: som v2",
+   "pano": "RlvPRWuC-SLNtMbrr6SrCA",
+   "dato": "mai 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (6° fra normalen, 15,2 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "hjørnet fra Torsnesveien, nov. 2018, 26,6 m: rødt teglstak over hjørnehuset, gråbeige panel",
+   "pano": "-JDkef7I_DBiMkmeC031bA",
+   "dato": "nov. 2018",
+   "valgt_av": "løv av (nov.–apr.) (4° fra normalen, 26,6 m)"
+  }
+ ],
+ "maalt_mot": "v3c: de fire hjørnene av veggflaten (venstre hjørne x 195/120, høyre hjørne ved nedløpet x 1085/1166; underkant takutstikk y 155/150 = takfot 7,5, bakken y 613/606 = 0) med homografi (hus15-verktoy/hom.py). Kontroll: sokkeloverkant leses z 0,92–1,04 langs hele veggen, takfoten midt på z 7,59.",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal12",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 8.3 m, p90 8.73 m, sikkerhet middels (17 piksler; krympet bare 0.5 m; kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   214,
+   190,
+   178
+  ],
+  "vegg_merknad": "lys rosa/beige panel, mai 2024 (v3 i sol 155/143/137 med motlysdis, v2 lys rosa); grå vinduskarmer som referanse (143/139/135). Nov. 2020 var veggen gråbeige 164/161/156 med brune karmer; nyeste foto gjelder",
+  "listverk": [
+   150,
+   148,
+   142
+  ],
+  "listverk_merknad": "grå vinduskarmer, gesims og etasjebånd (v3 mai 2024)",
+  "tak": [
+   196,
+   116,
+   94
+  ],
+  "tak_merknad": "falmet rød tegl: ortofoto 2024 225/187/157 i sol og 148/115/102 i skygge, rødt i v2c nov. 2018; takkanten leses mørk i v3c fra under (våt)",
+  "takfot": 7.5,
+  "takfot_merknad": "DOM ved veggen 6,6 over bakken (leser ca. 0,4 lavt ved kanten); takflaten fra d 1–4 m forlenget til veggen gir 7,9; bildet (v3c, midtre kolonne, kamera 2,5 m) gir 8,0. 7,5 brukt, usikker ±0,4"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatefasade",
+   "vender": "N, mot Torvgaten",
+   "venstre": [
+    150.91,
+    -10.41
+   ],
+   "hoyre": [
+    136.54,
+    -5.45
+   ],
+   "bilde": "v3c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.69,
+     "z": 5.38,
+     "b": 1.5,
+     "h": 1.88,
+     "merknad": "2. etasje, tofløyet, 3 ruter per fløy"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.73,
+     "z": 5.36,
+     "b": 1.35,
+     "h": 1.9,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.63,
+     "z": 5.31,
+     "b": 1.25,
+     "h": 1.85,
+     "merknad": "2. etasje, over porten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.84,
+     "z": 5.2,
+     "b": 1.4,
+     "h": 1.88,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.19,
+     "z": 5.19,
+     "b": 1.5,
+     "h": 1.84,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.54,
+     "z": 2.0,
+     "b": 1.55,
+     "h": 2.0,
+     "merknad": "1. etasje, tofløyet med småruter øverst"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.65,
+     "z": 1.98,
+     "b": 1.43,
+     "h": 1.99,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 7.63,
+     "z": 0.1,
+     "b": 2.6,
+     "h": 2.84,
+     "farge": [
+      160,
+      135,
+      105
+     ],
+     "merknad": "tofløyet port i tre (ubehandlet/slitt 2024, brun 2020), gjennomgang til gården"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 7.65,
+     "z": 3.22,
+     "b": 2.45,
+     "h": 0.65,
+     "merknad": "overlys over porten, 6 ruter"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 10.97,
+     "z": 1.79,
+     "b": 1.5,
+     "h": 2.0,
+     "merknad": "1. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.39,
+     "z": 1.77,
+     "b": 1.6,
+     "h": 1.95,
+     "merknad": "1. etasje"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024 (nyeste) og v2 mai 2024",
+  "listverk": "Street View v3 mai 2024",
+  "tak": "ortofoto 2024 og Street View v2c nov. 2018",
+  "takfot": "DOM − DTM (tvers.py på bnr-193867758 kant 1) og v3c",
+  "vinduer_dorer": "Street View v3c nov. 2020, målt med homografi; v3 mai 2024 og v3b juli 2017 samme plassering",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (sammensatt fotavtrykk (69%), ingen fløy kan måles). Dokumentet: ingen form "
+ },
+ "ukjent": [
+  "mønet (DOM: ca. 10,1 m over bakken 4 m inn fra fasaden, men mønet ligger på bnr-193867758, ikke i stripa)",
+  "enden mot Voldgaten (3,6 m av Voldgaten-fasaden): sett i v2 mai 2024 (samme panel), ikke målt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "omrisset pb-57 er en kile 0,3–3,6 m dyp langs gatefasaden: kuttet i husdeling.json (bnr-193867758, «to hus i tegningen») går parallelt med fasaden, ikke på tvers. Taket over stripa er takutstikket og nedre del av takflaten til hovedhuset bnr-193867758",
+   "hvorfor": "omrisset må deles på nytt (kuttet på tvers mellom Torvgaten 68 og Voldgaten 7, eller pb-57 slås sammen med bnr-193867758) før godkjenning; fasaden her hører til huset bak"
+  },
+  {
+   "hva": "granittsokkel 0,9–1,0 m",
+   "hvorfor": "ikke eget felt"
+  },
+  {
+   "hva": "lykt på arm til høyre for porten",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (sammensatt fotavtrykk (69%), ingen fløy kan måles); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/pb-57/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "sammensatt fotavtrykk (69%), ingen fløy kan måles"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 2,
+   "vender": "Ø",
+   "lengde": 3.6,
+   "beste": {
+    "pano": "RlvPRWuC-SLNtMbrr6SrCA",
+    "dato": "05.2024",
+    "vinkel": 6,
+    "avstand": 15.2,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "N",
+   "lengde": 15.2,
+   "beste": {
+    "pano": "cwOO1-f8EaanP0-tTqJGOw",
+    "dato": "11.2020",
+    "vinkel": 1,
+    "avstand": 5.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "husdeling etter tegningen: tegningen viser to hus der kommunekartet har ett omriss (høyre ende av Kvartal12, kontrolløren 30.10); Kartverkets DOM har sprang på ",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 6.6 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen Kvartal12 (lys side, IoU 0.58) (arvet ved husdeling etter tegningen: tegningen vis)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "dom",
+    "kilde": "merknad på huset (kilder/bygg-merknader.json): Fable 16.11.2026 (Vegar: «Takspørsmålet: Du bestemmer.»): takfargen fra husdelingen (tegningen) beholdes: ortofot",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 12"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "pb-57",
+   "p": [
+    [
+     135.99,
+     -6.56
+    ],
+    [
+     152.01,
+     -14.07
+    ],
+    [
+     152.17,
+     -13.77
+    ],
+    [
+     150.91,
+     -10.41
+    ],
+    [
+     136.54,
+     -5.45
+    ]
+   ],
+   "h": 7.7,
+   "r": [
+    144.61,
+    -9.03,
+    17.71,
+    2.85,
+    -25.1
+   ],
+   "rf": 0.69,
+   "tk": [
+    [
+     144.61,
+     -9.03,
+     17.71,
+     2.85,
+     -25.1
+    ]
+   ],
+   "tak": [
+    237,
+    119,
+    102
+   ],
+   "vegg": [
+    250,
+    229,
+    212
+   ],
+   "type": "house",
+   "cov": 0.99,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.8,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal12 (IoU 0.58): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen Kvartal12 (lys side, IoU 0.58)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen Kvartal12 (lys side, IoU 0.58); tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal12 (IoU 0.58): tegningens farge",
+   "karm_farge": "#6b4a2e",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [
+    [
+     151.51,
+     -12.01,
+     2.94,
+     0.3511,
+     -0.9363,
+     0.9363,
+     0.3511,
+     1.36,
+     2.0,
+     0,
+     0,
+     1
+    ],
+    [
+     151.55,
+     -12.1,
+     6.12,
+     0.3511,
+     -0.9363,
+     0.9363,
+     0.3511,
+     1.4,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     149.66,
+     -9.98,
+     2.8,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.45,
+     2.3,
+     0,
+     0,
+     1
+    ],
+    [
+     146.7,
+     -8.96,
+     2.76,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.5,
+     2.32,
+     0,
+     0,
+     1
+    ],
+    [
+     144.03,
+     -8.04,
+     2.23,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     2.75,
+     3.25,
+     1,
+     0,
+     1
+    ],
+    [
+     140.84,
+     -6.94,
+     2.58,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.4,
+     2.25,
+     0,
+     0,
+     1
+    ],
+    [
+     138.6,
+     -6.16,
+     2.58,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.45,
+     2.25,
+     0,
+     0,
+     1
+    ],
+    [
+     149.55,
+     -9.94,
+     6.26,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.48,
+     2.28,
+     0,
+     0,
+     1
+    ],
+    [
+     146.61,
+     -8.93,
+     6.3,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.46,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     143.88,
+     -7.98,
+     6.3,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.43,
+     2.2,
+     0,
+     0,
+     1
+    ],
+    [
+     140.76,
+     -6.91,
+     6.16,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.43,
+     2.28,
+     0,
+     0,
+     1
+    ],
+    [
+     138.5,
+     -6.13,
+     6.16,
+     0.9453,
+     -0.3263,
+     0.3263,
+     0.9453,
+     1.45,
+     2.28,
+     0,
+     0,
+     1
+    ]
+   ],
+   "piper": [],
+   "arker": [],
+   "fasade_fra": "bnr-193867758",
+   "tak2": [
+    [
+     [
+      151.62,
+      -12.31,
+      1.485
+     ],
+     [
+      136.26,
+      -6.01,
+      1.485
+     ],
+     [
+      135.99,
+      -6.56,
+      0.873
+     ],
+     [
+      152.01,
+      -14.07,
+      0.0
+     ],
+     [
+      152.17,
+      -13.77,
+      0.338
+     ]
+    ],
+    [
+     [
+      136.26,
+      -6.01,
+      1.485
+     ],
+     [
+      151.62,
+      -12.31,
+      1.485
+     ],
+     [
+      150.91,
+      -10.41,
+      0.0
+     ],
+     [
+      136.54,
+      -5.45,
+      0.86
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      135.99,
+      -6.56,
+      0.873
+     ],
+     [
+      136.26,
+      -6.01,
+      1.485
+     ]
+    ],
+    [
+     [
+      136.26,
+      -6.01,
+      1.485
+     ],
+     [
+      136.54,
+      -5.45,
+      0.86
+     ]
+    ],
+    [
+     [
+      136.54,
+      -5.45,
+      0.86
+     ],
+     [
+      150.91,
+      -10.41,
+      0.0
+     ]
+    ],
+    [
+     [
+      151.62,
+      -12.31,
+      1.485
+     ],
+     [
+      152.17,
+      -13.77,
+      0.338
+     ]
+    ],
+    [
+     [
+      150.91,
+      -10.41,
+      0.0
+     ],
+     [
+      151.62,
+      -12.31,
+      1.485
+     ]
+    ],
+    [
+     [
+      152.17,
+      -13.77,
+      0.338
+     ],
+     [
+      152.01,
+      -14.07,
+      0.0
+     ]
+    ],
+    [
+     [
+      152.01,
+      -14.07,
+      0.0
+     ],
+     [
+      135.99,
+      -6.56,
+      0.873
+     ]
+    ]
+   ],
+   "sk": null,
+   "fasade_tegning": {
+    "1": {
+     "tegning": "Kvartal12",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "fasade_rett": [
+    2,
+    3
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "sammensatt fotavtrykk (69%), ingen fløy kan måles",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "utgaatt": {
+  "til": "bnr-193867758",
+  "sak": "PAG-1772",
+  "dato": "2026-11-22",
+  "grunn": "delingen i kilder/husdeling.json er tatt bort (kuttet gikk langs fasaden, ikke på tvers; se «angret» der). Omrisset finnes ikke lenger i kartet. Fasaden som er lest her, hører til bnr-193867758; skuddene og bildene står under denne id-en."
+ }
+}

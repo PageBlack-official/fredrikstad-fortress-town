@@ -1,0 +1,870 @@
+{
+ "id": "bnr-193868045",
+ "navn": "Den gamle spisesal – Artillerigårdens kjøkkenbygning (Smedjegata 88)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1743 (HUS 7): lest av Studio 22.11, bare data. Ikke mottakskontrollert; godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1743): fredningsdokument → SEFRAK/kulturminneplan/kvartaltegning → gamle foto → Street View (lesebildene fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "fredet",
+   "arkiv": "kilder/arkiv/bnr-193868045/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren), kulturminneplanen, kvartaltegningen",
+   "resultat": "1 SEFRAK-post(er); kvartaltegningene Kvartal3 og kvartal6",
+   "arkiv": [
+    "kilder/arkiv/bnr-193868045/ra-sefrak.json",
+    "kilder/arkiv/bnr-193868045/kulturminneplan.json",
+    "kilder/arkiv/bnr-193868045/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons, Vegars Dropbox)",
+   "resultat": "0 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193868045/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "fasade": "langsida mot SV (44,9 m), 26° fra normalen, 6,6 m; u 17–44 er i bildet",
+   "pano": "XbDXIAieJcstFiBjjn4HAg",
+   "dato": "mai 2024",
+   "adresse": "83 Færgeportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (26° fra normalen, 6,6 m, ikke hele bredden)",
+   "del": "v3"
+  },
+  {
+   "rang": 4,
+   "fasade": "SØ-gavlen (7,2 m), murdelen: blank tegl uten åpninger, valm over (bare aug. 2010)",
+   "pano": "2QXyrqdWiB7FW7UMzm7z3g",
+   "dato": "aug. 2010",
+   "adresse": null,
+   "valgt_av": "verktoy/husark_bilde.py (24° fra normalen, 6,4 m, hele bredden)",
+   "del": "v2"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "RA 116956-24 Den gamle spisesal - Artillerigårdens kjøkkenbygning (FOR KML § 22a (Fredning av byggverk og anlegg i statens eie), 2008-12-11)",
+   "klasse": "dokument",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-24",
+   "datering": "1845",
+   "sier": "Inventar nr 0026 Opprinnelig Smie for slaveriets arbeidsanstalt, i dag kontorer for vernepliktsverket med flere. En etasje. Fin representant for den klassiserende trearkitekturen i Gamlebyen. Egentlig en underlig konstellasjon av murt smie under samme tak som en trebygning, tilsynelatende en tilsidesettelse av de brannvernhensyn som Forsvaret selv instituerte. Østre del bærende teglmur, vestre del bærende bindingsverkskonstruksjon.",
+   "arkiv": "kilder/arkiv/bnr-193868045/ra-freda.json"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-286 HOVEDBYGNING, SMEDJEGT. 88 (DEN GAMLE SPISES AL)",
+   "klasse": "dokument",
+   "sier": "Hus i 1 etasje, 44.0 × 6.2 m, Helvalmtak, Bindingsverk, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 skorsteiner, Mellom årene 1675-1699",
+   "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+   "arkiv": "kilder/arkiv/bnr-193868045/ra-sefrak.json"
+  }
+ ],
+ "foto": [],
+ "maalt_mot": "v3 (mai 2024, 26°): bakken z 0,21 (u 20,8) og −0,21 (u 34,5), takrenna 4,28 (u 20,7) og 4,59 (u 27,4); u 17–22 og 24–29 er blank vegg. v2 (aug. 2010): bakken z 0,01, takfoten 5,26 og 4,85 over SØ-gavlen.",
+ "hus": {
+  "vegg": [
+   231,
+   162,
+   151
+  ],
+  "vegg_merknad": "laksrød liggende panel i sol (v3 231/162/151) på trefløyen mot SV. Murdelen i øst er rød blank tegl (v2 2010 112/86/79 i skygge). Modellen hadde 236/240/240 (hvit)",
+  "listverk": [
+   225,
+   225,
+   225
+  ],
+  "listverk_merknad": "hvite karmer og omramming (v3 211/211/213 i sol)",
+  "tak": [
+   213,
+   165,
+   142
+  ],
+  "tak_merknad": "rød tegl (v3 213/165/142 og 228/171/143 i sol); over murdelen mørk tegl i 2010 (v2 104/108/114). Modellen hadde 246/122/106",
+  "takfot": 4.4,
+  "takfot_merknad": "takrenna 4,3–4,6 over bakken på langsida (v3); 4,9–5,3 over SØ-gavlen (v2 2010). Modellen hadde 3,6",
+  "mone": 6.5,
+  "takform": {
+   "form": "valm",
+   "ender": [
+    {
+     "xy": [
+      213.6,
+      116.76
+     ],
+     "form": "valm"
+    },
+    {
+     "xy": [
+      173.21,
+      136.37
+     ],
+     "form": "valm"
+    }
+   ]
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside_sv",
+   "vender": "SV, mot Færgeportgata",
+   "venstre": [
+    171.65,
+    133.14
+   ],
+   "hoyre": [
+    212.04,
+    113.53
+   ],
+   "bilde": "v3",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 22.85,
+     "z": 1.18,
+     "b": 1.5,
+     "h": 2.16,
+     "merknad": "hvitt vindu, to rammer med fire ruter og to småruter over, hvit omramming"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 30.23,
+     "z": 1.19,
+     "b": 1.5,
+     "h": 2.08,
+     "usikker": "bredde: målt 2,0 (skrått); satt som det nærmeste"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 37.53,
+     "z": 1.24,
+     "b": 1.5,
+     "h": 1.99,
+     "usikker": "bredde: målt 2,6 (skrått, 15 m)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 41.28,
+     "z": 1.3,
+     "b": 1.5,
+     "h": 1.88,
+     "usikker": "plassering ±0,8 m (18 m, skrått)"
+    }
+   ]
+  },
+  {
+   "navn": "gavl_so",
+   "vender": "SØ",
+   "venstre": [
+    212.04,
+    113.53
+   ],
+   "hoyre": [
+    214.94,
+    120.09
+   ],
+   "bilde": "v2",
+   "elementer": []
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-1105-286: 44.0 × 6.2 m; modellen 44.7 × 7.0 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.6 m",
+   "dato": "2026-10-30"
+  },
+  "takform": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "helvalm",
+   "kilde": "SEFRAK 0106-1105-286: «Helvalmtak»; v2 (aug. 2010) viser valm over SØ-gavlen",
+   "dato": "1995",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "dokument",
+   "rang": 1,
+   "verdi": "østre del bærende teglmur (smia), vestre del tre (liggende panel)",
+   "kilde": "RA 116956-24: «Østre del bærende teglmur, vestre del …»; SEFRAK: bindingsverk; Street View v3 2024 (laksrødt panel) og v2 2010 (tegl i SØ-gavlen)",
+   "dato": "RA / 2024",
+   "registeret_hadde": "registeret: Street View 2024 (laksrosa/dempet rød panel) = kvartaltegningen Kvartal3 (lys side, IoU 0.71): tegningens farge"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "registeret: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal3 (IoU 0.71): tegningens farge",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": "naturstein, tørrmur",
+   "kilde": "SEFRAK 0106-1105-286",
+   "dato": "1995"
+  },
+  "piper": {
+   "klasse": "dokument",
+   "rang": 2,
+   "verdi": 2,
+   "kilde": "SEFRAK 0106-1105-286: antallSkorsteiner 2",
+   "dato": "1995",
+   "registeret_hadde": "registeret: piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "kilde": "SV-langsida u 17–44 (v3 2024) og SØ-gavlen (v2 2010, blank); resten: modellens elementer (behold_ulest)",
+   "dato": "2024",
+   "registeret_hadde": "registeret: foto 6, tegning 1"
+  }
+ },
+ "felt_kilder": {
+  "vegg": "Street View v3 mai 2024 (sol)",
+  "listverk": "Street View v3 mai 2024",
+  "tak": "Street View v3 mai 2024",
+  "takfot": "Street View v3 mai 2024, målt (v2 2010 til kontroll)",
+  "vinduer_dorer": "SV-langsida u 17–44 (v3 2024) og SØ-gavlen (v2 2010, blank); resten: modellens elementer (behold_ulest)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.5 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.3 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: helvalm (endefall [0.63, 0.91]; under 0,20 = gavl). Endene uten gavl har dokumentets form (valm: SEFRAK 0106-1105-286: «Helvalmtak»; v2 (aug. 2010) viser valm over SØ-gavlen)"
+ },
+ "ukjent": [
+  "SV-langsida u 0–17 og u > 43 (utenfor bildet)",
+  "mønehøyde (derfor ingen hus.takform)",
+  "fargeskillet mellom tegldelen og trefløyen på langsida (ikke i bildet)"
+ ],
+ "usett": [
+  "NØ-langsida: kalkylen fant bare et hus foran (43 m); ingen panorama ser hele høyden",
+  "NV-gavlen: 10.2022, 35°, 25 m i kalkylen (løvtid); ikke i husark_bilde.py-utvalget"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "liggende panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "to veggfarger (tegl i øst, laksrødt panel i vest)",
+   "hvorfor": "arket har én veggfarge; satt panelets, som dekker det meste av gatefasaden"
+  },
+  {
+   "hva": "takformen: kildene sier helvalm, kartet tegner gavler (opptil 3,5 m)",
+   "hvorfor": "mønehøyden er ikke målt"
+  }
+ ],
+ "modell": {
+  "takform_ord": "saltak (gavler i modellen)",
+  "tegnet_takform": [
+   "gavler",
+   3.52
+  ],
+  "fotavtrykk_m": [
+   44.7,
+   7.0
+  ],
+  "h": 3.6,
+  "vegg": [
+   236,
+   240,
+   240
+  ],
+  "tak": [
+   246,
+   122,
+   106
+  ],
+  "vinduer_dorer": 26,
+  "kilde": "data/bygg.json og ut/server/data/by.json i hus-2011 cc39f8b; tegnet takform med husregister/datalag.tegnet_takform"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "helvalm",
+  "ender": [
+   "valm",
+   "valm"
+  ],
+  "endefall": [
+   0.63,
+   0.91
+  ],
+  "mone": 6.5,
+  "takfot": 4.3,
+  "ende_xy": [
+   [
+    213.6,
+    116.76
+   ],
+   [
+    173.21,
+    136.37
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 3.6 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (laksrosa/dempet rød panel) = kvartaltegningen Kvartal3 (lys side, IoU 0.71): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal3 (IoU 0.71): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 6, tegning 1"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-193868045",
+   "p": [
+    [
+     171.65,
+     133.14
+    ],
+    [
+     175.74,
+     138.44
+    ],
+    [
+     214.94,
+     120.09
+    ],
+    [
+     212.04,
+     113.53
+    ]
+   ],
+   "h": 4.0,
+   "r": [
+    193.41,
+    126.56,
+    44.9,
+    7.16,
+    -25.9
+   ],
+   "rf": 0.94,
+   "tk": [
+    [
+     193.41,
+     126.56,
+     44.9,
+     7.16,
+     -25.9
+    ]
+   ],
+   "tak": [
+    173,
+    100,
+    86
+   ],
+   "vegg": [
+    217,
+    110,
+    94
+   ],
+   "navn": "Den gamle spisesal",
+   "type": "school",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.2,
+   "tak2": [
+    [
+     [
+      211.9,
+      113.6,
+      0.16
+     ],
+     [
+      210.29,
+      118.29,
+      3.664
+     ],
+     [
+      176.55,
+      134.82,
+      3.664
+     ],
+     [
+      171.65,
+      133.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      176.55,
+      134.82,
+      3.664
+     ],
+     [
+      210.29,
+      118.29,
+      3.664
+     ],
+     [
+      214.83,
+      119.84,
+      0.271
+     ],
+     [
+      214.94,
+      120.09,
+      0.0
+     ],
+     [
+      175.74,
+      138.44,
+      0.768
+     ],
+     [
+      175.44,
+      138.06,
+      1.244
+     ]
+    ],
+    [
+     [
+      210.29,
+      118.29,
+      3.664
+     ],
+     [
+      211.9,
+      113.6,
+      0.16
+     ],
+     [
+      212.04,
+      113.53,
+      0.0
+     ],
+     [
+      214.83,
+      119.84,
+      0.271
+     ]
+    ],
+    [
+     [
+      176.55,
+      134.82,
+      3.664
+     ],
+     [
+      175.44,
+      138.06,
+      1.244
+     ],
+     [
+      171.65,
+      133.14,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      175.44,
+      138.06,
+      1.244
+     ],
+     [
+      175.74,
+      138.44,
+      0.768
+     ]
+    ],
+    [
+     [
+      171.65,
+      133.14,
+      0.0
+     ],
+     [
+      175.44,
+      138.06,
+      1.244
+     ]
+    ],
+    [
+     [
+      175.74,
+      138.44,
+      0.768
+     ],
+     [
+      214.94,
+      120.09,
+      0.0
+     ]
+    ],
+    [
+     [
+      214.94,
+      120.09,
+      0.0
+     ],
+     [
+      214.83,
+      119.84,
+      0.271
+     ]
+    ],
+    [
+     [
+      214.83,
+      119.84,
+      0.271
+     ],
+     [
+      212.04,
+      113.53,
+      0.0
+     ]
+    ],
+    [
+     [
+      211.9,
+      113.6,
+      0.16
+     ],
+     [
+      171.65,
+      133.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      212.04,
+      113.53,
+      0.0
+     ],
+     [
+      211.9,
+      113.6,
+      0.16
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     183.22,
+     131.27,
+     6.56,
+     -25.5
+    ],
+    [
+     186.65,
+     129.86,
+     6.74,
+     -25.5
+    ],
+    [
+     194.81,
+     125.59,
+     6.56,
+     -25.5
+    ],
+    [
+     203.32,
+     121.59,
+     6.67,
+     -25.5
+    ],
+    [
+     211.21,
+     117.56,
+     6.56,
+     -25.5
+    ]
+   ],
+   "vind": [
+    [
+     212.72,
+     115.06,
+     1.6,
+     -0.4043,
+     -0.9146,
+     0.9146,
+     -0.4043,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     184.57,
+     126.87,
+     2.35,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     2.45,
+     1.35,
+     0,
+     0,
+     1
+    ],
+    [
+     192.82,
+     122.86,
+     2.29,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     1.57,
+     1.51,
+     0,
+     0,
+     1
+    ],
+    [
+     198.7,
+     120.01,
+     2.35,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     1.38,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     203.37,
+     117.74,
+     2.36,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     0.99,
+     1.17,
+     0,
+     0,
+     1
+    ],
+    [
+     207.11,
+     115.92,
+     2.38,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     0.71,
+     1.04,
+     0,
+     0,
+     1
+    ],
+    [
+     208.91,
+     115.05,
+     2.44,
+     -0.8996,
+     0.4368,
+     -0.4368,
+     -0.8996,
+     0.57,
+     0.91,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    3
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868045,
+     "uuid": "c7cbd88f-00f4-5545-a469-9fac0fd8dbd8",
+     "type": 669,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391137"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "valm",
+   "th": 0.75,
+   "vegg_kilde": "Street View 2024 (laksrosa/dempet rød panel) = kvartaltegningen Kvartal3 (lys side, IoU 0.71): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal3",
+     "rader": [
+      7
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "2": {
+     "tegning": "Kvartal3",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal3 (IoU 0.71): tegningens farge",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (laksrosa/dempet rød panel) = kvartaltegningen Kvartal3 (lys side, IoU 0.71): tegningens farge; tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal3 (IoU 0.71): tegningens farge",
+   "fasadesegmenter": [
+    {
+     "a": [
+      212.04,
+      113.53
+     ],
+     "b": [
+      171.65,
+      133.14
+     ],
+     "segmenter": [
+      {
+       "fra_m": 0.0,
+       "til_m": 6.24,
+       "vegg": [
+        218,
+        165,
+        125
+       ],
+       "kilde": "kvartaltegningen Kvartal3",
+       "aar": 2015
+      },
+      {
+       "fra_m": 6.24,
+       "til_m": 44.9,
+       "vegg": [
+        217,
+        110,
+        94
+       ],
+       "kilde": "kvartaltegningen Kvartal3",
+       "aar": 2015
+      }
+     ]
+    }
+   ],
+   "fasade_sv": {
+    "kilde": "Street View mai 2024, lest 07.11; standpunkt sv-bnr-193868045-0 (mai 2024)",
+    "vegg": [
+     191.84,
+     123.33
+    ],
+    "n": [
+     -0.4368,
+     -0.8996
+    ],
+    "rader": [],
+    "dorer": 0
+   },
+   "karm_farge": "#f2f0ea",
+   "takform_lest": "sal",
+   "takform_kilde": "SEFRAK 0106-1105-286: «Helvalmtak»; v2 (aug. 2010) viser valm over SØ-gavlen | DOM − DTM: helvalm, ingen fri gavl"
+  }
+ }
+}

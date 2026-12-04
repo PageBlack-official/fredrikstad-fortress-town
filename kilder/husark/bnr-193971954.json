@@ -1,0 +1,712 @@
+{
+ "id": "bnr-193971954",
+ "navn": "Uthuset i Voldportgata 70 (SEFRAK: uthus, butikk)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1744: lest av Studio 22.11, ikke mottakskontrollert (ark foto | modell ikke laget i denne saken, bare data)."
+ },
+ "lest_av": "Studio 22.11 (lesebildene k3, v3 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py); tak og bakke fra DOM/DTM og skråfoto 2024 lest av Studio 22.11 (PAG-1747)",
+ "kilder": [
+  {
+   "del": "k3",
+   "fasade": "veggen mot Voldportgata (S), okt. 2019",
+   "pano": "LC7H6XgSq2WG6u3QIiCDdw",
+   "dato": "okt. 2019",
+   "adresse": "70 Voldportgaten",
+   "valgt_av": "rapport/hus2/kalkyle.json (kalkyle idag: 16° fra normalen, 7,3 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "samme vegg, aug. 2010: da med hvit glassdør til venstre og tre butikkvinduer med markise; byttet til tre vinduer før okt. 2019",
+   "pano": "UhCND9HRg6xa1-DuoRLd0g",
+   "dato": "aug. 2010",
+   "valgt_av": "verktoy/husark_bilde.py (10° fra normalen, 5,3 m, hele bredden)"
+  },
+  {
+   "del": "skraa-N",
+   "fasade": "taket og gateenden ovenfra",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning N (kameraet ser mot N); viseren gir ikke bilde-ID, bare dato"
+  },
+  {
+   "del": "skraa-E",
+   "fasade": "veggen mot gården (V)",
+   "pano": null,
+   "dato": "02.05.2024",
+   "valgt_av": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E (kameraet ser mot E); viseren gir ikke bilde-ID, bare dato"
+  }
+ ],
+ "maalt_mot": "k3 (7,3 m, 16°): sokkelens fot z 0,26, så alle høyder er trukket ned 0,26. Hjørnet mot øst u 8,32 (omrisset 8,3). Takkanten 3,69 ved vestre hjørne og 5,71 ved østre: pulttaket stiger mot øst, med en kort tegltekket topp over østre del.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-180 (kilder/arkiv/bnr-193971954/sefrak.json)",
+   "sier": "UTHUS, VOLDPORTGT. 70, 322 - Butikkbygning, Hus i 2 etasjer, Pulttak, Lafteverk, Flate plater av metall (stål, aluminium, sink, kobber o.l.), Grunnmur. Betong, 1800-1899, 24.0 × 7.2 m"
+  },
+  {
+   "kilde": "kvartaltegningen Kvartal4BITMP i modellen",
+   "sier": "farge (rød) og tak (rød tegl); vegg 4 har elementer fra Street View mai 2024 i modellen"
+  },
+  {
+   "kilde": "Kartverket NHM DOM1/DTM1 1 m (wcs.geonorge.no, CC BY 4.0; rapport/hoyder/kilder), lest av Studio 22.11 (PAG-1747)",
+   "sier": "pulttak: lav side 10,2–10,6 moh (vest), høy side 14,4–14,7 moh (øst); i sørenden topp 13,6 moh 1,5–2 m inn fra øst"
+  },
+  {
+   "kilde": "Blom/Terratec skråbilde (Urbex) i Fredrikstad kommunes kommunekart, 2024, retning E, 02.05.2024",
+   "sier": "veggen mot gården (V): rød panel, 5–6 vinduer med hvite karmer og en dør, glassdør/åpning mot hagen (E). Ikke målt: skråfotoet er ikke kalibrert"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   243,
+   102,
+   82
+  ],
+  "vegg_merknad": "rød liggende panel nede og stående panel oppe, falmet til lys rosa i sol i øvre del (k3 243/102/82 nede, 248/219/214 oppe). Modellen hadde 244/123/106",
+  "listverk": [
+   249,
+   243,
+   239
+  ],
+  "listverk_merknad": "hvite karmer og vindskier (k3)",
+  "tak": [
+   173,
+   100,
+   86
+  ],
+  "tak_merknad": "bare takkanten ses fra gata; modellens farge (ortofoto 2024, rød tegl) står",
+  "takfot": 3.7,
+  "takfot_merknad": "lav side mot vest 3,69, høy side mot øst 5,71 (k3). Modellen hadde h 5,5",
+  "sokkel": {
+   "h": 0.67,
+   "type": "naturstein",
+   "farge": [
+    82,
+    78,
+    79
+   ]
+  },
+  "sokkel_merknad": "grå natursteinsokkel, overkant 0,67 (k3)",
+  "mone": 7.7,
+  "mone_merknad": "høy side av pulttaket ved østveggen: DOM 14,4–14,7 moh (2,5–10 m fra gata) minus bakken ved gateveggen 6,71 (DTM-celle E611536,5 N6564392,5)",
+  "takform": {
+   "form": "pult",
+   "usikker": "høy side mot øst, lav mot vest (gården). I sørenden (de første ca. 2 m) ligger toppen 1,5–2 m inn fra østveggen (13,6 moh = 6,9) og faller kort mot øst (takkanten 5,7 i Street View). Retningen: FEIL VEI i dag: tak_enkel gjør vestveggen høy og østveggen lav (testet 22.11 med legg_paa_husark). Må rettes i koden (PAG-1738) før arket godkjennes",
+   "hoy_side": {
+    "a": [
+     38.1,
+     142.7
+    ],
+    "b": [
+     27.6,
+     120.7
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gatevegg",
+   "vender": "S, mot Voldportgata",
+   "venstre": [
+    19.85,
+    123.62
+   ],
+   "hoyre": [
+    27.64,
+    120.81
+   ],
+   "bilde": "k3",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.8,
+     "z": 1.29,
+     "b": 1.23,
+     "h": 1.46,
+     "merknad": "tofløyet, 2 × 3 ruter, hvit karm med profilert overstykke"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.42,
+     "z": 1.3,
+     "b": 1.19,
+     "h": 1.43
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.99,
+     "z": 1.3,
+     "b": 1.26,
+     "h": 1.44
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.54,
+     "z": 3.37,
+     "b": 1.85,
+     "h": 1.83,
+     "merknad": "stort vindu i andre etasje, 3 × 4 ruter, hvit karm",
+     "usikker": "bredde (målt 1,85)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View k3 okt. 2019",
+  "listverk": "Street View k3 okt. 2019",
+  "tak": "ortofoto 2024 (modellen); formen: SEFRAK pulttak, takkanten stiger mot øst i k3 og v3",
+  "takfot": "Street View k3 okt. 2019, målt",
+  "sokkel": "Street View k3 okt. 2019, målt",
+  "vinduer_dorer": "Street View k3 okt. 2019 (gateveggen); øvrige vegger: modellens elementer (behold_ulest)",
+  "mone": "DOM/DTM (Kartverket NHM 1 m): 14,4 − 6,71 moh",
+  "takform": "SEFRAK (pulttak) = DOM (planet stiger 0,45–0,5 m/m fra vest mot øst) = skråfoto 2024 (N, 02.05.2024): én takflate mot gården; en kort, oransje topp mot øst i sørenden",
+  "terreng": "DTM: bakken ved gateveggen 6,71 moh (6,54–6,80, celle E611536,5 N6564392,5), under kameraet 6,63 (celle E611538,5 N6564385,5): +0,08, mot +0,26 i bildet. Bakken stiger mot nord til 7,8–8,2 i gården"
+ },
+ "ukjent": [
+  "veggene mot gården (NV, NØ): ingen panorama; vestveggen bare sett i skråfoto E, ikke målt",
+  "SEFRAK sier metallplater som fasade; bildet viser trepanel"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "liggende panel nede og stående oppe",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "profilerte overstykker over vinduene",
+   "hvorfor": "kartet tegner ikke ornament"
+  }
+ ],
+ "bakke_dtm": "gateveggen (S) 6,71 moh, vestveggene 7,03–7,32, østveggen 7,68 (6,76–8,30, stiger mot nord). Kilde: Kartverket NHM DTM1",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 7.6 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (rød (lys tradisjonell rød)) = kvartaltegningen Kvartal4BITMP (skygge side, IoU 0.54): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal4BITMP (IoU 0.54): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 5"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-193971954",
+   "p": [
+    [
+     38.24,
+     143.01
+    ],
+    [
+     34.04,
+     133.91
+    ],
+    [
+     33.25,
+     131.84
+    ],
+    [
+     32.65,
+     132.59
+    ],
+    [
+     27.64,
+     120.81
+    ],
+    [
+     19.85,
+     123.62
+    ],
+    [
+     21.97,
+     128.97
+    ],
+    [
+     23.92,
+     128.17
+    ],
+    [
+     26.69,
+     134.73
+    ],
+    [
+     26.76,
+     137.31
+    ],
+    [
+     27.48,
+     136.68
+    ],
+    [
+     32.29,
+     145.77
+    ]
+   ],
+   "h": 5.5,
+   "r": [
+    29.08,
+    133.3,
+    25.62,
+    8.75,
+    63.1
+   ],
+   "rf": 0.79,
+   "tk": [
+    [
+     29.08,
+     133.3,
+     25.62,
+     8.75,
+     63.1
+    ]
+   ],
+   "tak": [
+    173,
+    100,
+    86
+   ],
+   "vegg": [
+    244,
+    123,
+    106
+   ],
+   "navn": null,
+   "type": "retail",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 13.1,
+   "tak2": [
+    [
+     [
+      23.86,
+      128.2,
+      0.0
+     ],
+     [
+      29.7,
+      125.66,
+      0.0
+     ],
+     [
+      32.65,
+      132.59,
+      0.0
+     ],
+     [
+      33.25,
+      131.84,
+      0.0
+     ],
+     [
+      34.04,
+      133.91,
+      0.0
+     ],
+     [
+      38.24,
+      143.01,
+      0.0
+     ],
+     [
+      32.29,
+      145.77,
+      0.0
+     ],
+     [
+      27.48,
+      136.68,
+      0.0
+     ],
+     [
+      26.76,
+      137.31,
+      0.0
+     ],
+     [
+      26.69,
+      134.73,
+      0.0
+     ],
+     [
+      23.92,
+      128.17,
+      0.0
+     ]
+    ],
+    [
+     [
+      28.57,
+      123.0,
+      2.896
+     ],
+     [
+      20.92,
+      126.31,
+      2.896
+     ],
+     [
+      19.85,
+      123.62,
+      0.0
+     ],
+     [
+      27.64,
+      120.81,
+      0.52
+     ]
+    ],
+    [
+     [
+      29.7,
+      125.66,
+      0.0
+     ],
+     [
+      23.86,
+      128.2,
+      0.0
+     ],
+     [
+      21.97,
+      128.97,
+      0.04
+     ],
+     [
+      20.92,
+      126.31,
+      2.896
+     ],
+     [
+      28.57,
+      123.0,
+      2.896
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      28.57,
+      123.0,
+      2.896
+     ],
+     [
+      27.64,
+      120.81,
+      0.52
+     ]
+    ],
+    [
+     [
+      29.7,
+      125.66,
+      0.0
+     ],
+     [
+      28.57,
+      123.0,
+      2.896
+     ]
+    ],
+    [
+     [
+      27.64,
+      120.81,
+      0.52
+     ],
+     [
+      19.85,
+      123.62,
+      0.0
+     ]
+    ],
+    [
+     [
+      19.85,
+      123.62,
+      0.0
+     ],
+     [
+      20.92,
+      126.31,
+      2.896
+     ]
+    ],
+    [
+     [
+      20.92,
+      126.31,
+      2.896
+     ],
+     [
+      21.97,
+      128.97,
+      0.04
+     ]
+    ],
+    [
+     [
+      21.97,
+      128.97,
+      0.04
+     ],
+     [
+      23.86,
+      128.19,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     30.54,
+     134.92,
+     5.5,
+     -115.9
+    ],
+    [
+     27.8,
+     129.09,
+     5.5,
+     -115.8
+    ]
+   ],
+   "vind": [
+    [
+     25.99,
+     121.41,
+     4.19,
+     -0.9407,
+     0.3393,
+     -0.3393,
+     -0.9407,
+     1.74,
+     1.8,
+     0,
+     0,
+     1
+    ],
+    [
+     23.34,
+     122.36,
+     1.61,
+     -0.9407,
+     0.3393,
+     -0.3393,
+     -0.9407,
+     1.48,
+     1.87,
+     0,
+     0,
+     1
+    ],
+    [
+     24.88,
+     121.8,
+     1.57,
+     -0.9407,
+     0.3393,
+     -0.3393,
+     -0.9407,
+     1.44,
+     1.81,
+     0,
+     0,
+     1
+    ],
+    [
+     26.35,
+     121.27,
+     1.55,
+     -0.9407,
+     0.3393,
+     -0.3393,
+     -0.9407,
+     1.44,
+     1.72,
+     0,
+     0,
+     1
+    ],
+    [
+     20.99,
+     123.21,
+     1.33,
+     -0.9407,
+     0.3393,
+     -0.3393,
+     -0.9407,
+     1.35,
+     2.66,
+     1,
+     0,
+     1
+    ]
+   ],
+   "arker": [
+    [
+     24.17,
+     123.53,
+     6.33,
+     -0.3353,
+     -0.9421,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    5
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971954,
+     "uuid": "702d4c2d-321d-5de2-bec0-fc32200afffd",
+     "type": 322,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17925028"
+     ],
+     "matrikkelenheter": [
+      "17391115"
+     ]
+    }
+   ],
+   "takform": "vinkel:flatt+sal",
+   "th": 0.51,
+   "vegg_kilde": "Street View 2024 (rød (lys tradisjonell rød)) = kvartaltegningen Kvartal4BITMP (skygge side, IoU 0.54): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal4BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    },
+    "4": {
+     "tegning": "Street View",
+     "rader": [
+      3,
+      1
+     ],
+     "dorer": 0,
+     "notat": [
+      "Street View mai 2024"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal4BITMP (IoU 0.54): tegningens farge",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (rød (lys tradisjonell rød)) = kvartaltegningen Kvartal4BITMP (skygge side, IoU 0.54): tegningens farge; tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal4BITMP (IoU 0.54): tegningens farge",
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     192,
+     184,
+     166
+    ],
+    "skygge": [
+     130,
+     124,
+     112
+    ],
+    "type": "naturstein"
+   },
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010, lest 07.11; standpunkt sv-bnr-193971954-0 (aug. 2010)",
+    "vegg": [
+     23.75,
+     122.22
+    ],
+    "n": [
+     -0.3393,
+     -0.9407
+    ],
+    "rader": [],
+    "dorer": 1
+   },
+   "dor_farge": "#f2f2ee",
+   "karm_farge": "#f2f2ee"
+  }
+ }
+}

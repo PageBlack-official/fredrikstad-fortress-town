@@ -1,0 +1,77 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "ikke tilgjengelig i maskinen (ingen nedlastet kilde; rapport/hus2/RAPPORT.md: «skråfoto er ikke hentet»)"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox",
+   "hva": "642 jpg/heic i GamlebyenFolkefest, Visit Fredrikstad & Hvaler, Flytte til gamlebyen og Galleri Gamlebyen: filene er «online only» (0 byte på disk) og lar seg ikke lese fra maskinen; ingen GPS i de 235 som var lokale. Filnavnsøk på adressene: ingen treff på husene"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "NB «Torvet i Gamlebyen» bilde 030/031 og 2422 «Gamlebyen. Torvet» viser hus rundt Torvet; Torvgata 61 er ikke sikkert identifisert, ikke brukt"
+  }
+ ],
+ "pag1795": {
+  "dato": "2026-11-23",
+  "av": "Studio",
+  "dorer": [
+   {
+    "dor": "Street View, alle år 2019+",
+    "hva": "PAG-1795: alle panoramaer i kilder/gate/sv_tid.json + sv_lager* (minus sv_borte) fra 2019, 6–40 m fra veggens midte, ≤ 50° fra normalen, fri sikt i modellen (godkj4-verktoy/kk4.py), pluss kalkylens «idag»; hentet vannrett (pitch 88,5) og lest som ark foto | modell med arket godkjent i kopi"
+   },
+   {
+    "dor": "skråfoto",
+    "hva": "Fredrikstad kommunes skråbilder (Blom/Terratec Urbex) 02.05.2024, fire retninger (N, Ø, S, V), hentet 23.11 med hus8b-verktoy/urbex.mjs; brukt til takfarge, takform og identitet. Committes ikke (lisens ikke avklart)"
+   },
+   {
+    "dor": "DOM/DTM",
+    "hva": "Kartverket DOM1 − DTM1, 1 m-ruter over omrisset (godkj4-verktoy/B_domkart.py) og rapport/hoyder/hoyder.json"
+   },
+   {
+    "dor": "Dropbox",
+    "hva": "kilder/arkiv/_dropbox-indeks.json (986 filer, PAG-1786): filnavn og stedfesting søkt på gatenavnet; ingen foto er stedfestet til dette huset"
+   },
+   {
+    "dor": "SEFRAK",
+    "hva": "kilder/arkiv/<id>/sefrak.json (api.ra.no)"
+   },
+   {
+    "dor": "kvartaltegning",
+    "hva": "kilder/fasade-tegning/Kvartal8BITMAP.json: vegg 4 (8 elementer) og vegg 1 (7 elementer), normalisert u, stilisert; fotoet vinner"
+   },
+   {
+    "dor": "panoramaer brukt",
+    "hva": "g5a mai 2024 (7°, 22,5 m), g5b nov. 2020 (12°, 21,6 m, overskyet, hvitbalansert mot karmene), g5c/g5d, g4a nov. 2020 (gavlen, 6,7 m), v4b/v4bh aug. 2010 (gavlen, mansardprofilen), g3b mai 2024 og g1b (SØ, bak plankegjerdet)"
+   }
+  ]
+ },
+ "proevd": [
+  "Rev5 (PAG-1798, 23.11): alle panoramaer innen 45 m, alle år (rev5-verktoy/pano.py): fasaden mot Torvet best i g5b nov. 2020 og m3HWU3jN mai 2024 (22 m, 7°); gavlen mot Torvgata har ingen standpunkt ≥ 6 m under 34° (JF7hEz nov. 2020: 6 m/34°, nærplanet klipper modellen; ikke brukt som ark)",
+  "DOM − DTM 1 m, profiler tvers inn fra fasaden og langs gavlen (rev5-verktoy/B/prof.py): hovedkroppen 11,5–11,8 m dyp, lavt tilbygg 3,1–4,0 m i fremspringet k3 (1,35 × 6,6 m)",
+  "Skråfoto Urbex 02.05.2024, fire retninger (godkj4-verktoy/skraa, åpnet på nytt): tilbygget med eget lavt teglak mot SØ (N og W)",
+  "Dropbox-indeksen: 3 treff på «Torvgat» (Cruise Port, TA_cruise_Torvgaten.JPG 2015); fila ga tidsavbrudd etter 60 s i CloudStorage, ikke åpnet"
+ ]
+}

@@ -1,0 +1,686 @@
+{
+ "id": "bnr-16313173",
+ "navn": "Bakgårdshuset mellom Torvgaten 61/62 og Rådhusgaten (kvartal 8), rødt panelt hus med pulttak og utvendig trapp mot gården",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1766 (HUS 20): USETT. bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v6k, v6k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v6k",
+   "fasade": "S-siden fra Torvgaten, nov. 2020, 8°, 32 m: skjult bak porthuset med brune tofløyede porter (bygget etter 2010)",
+   "pano": "z0-9okScjgFBSyIcM13axg",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (8° fra normalen, 32,2 m)"
+  },
+  {
+   "del": "v6k2",
+   "fasade": "S-veggen fra Torvgaten, apr. 2010, 6°, 31 m: hvit vegg som fyller rutenettet z 0–6 (den sørlige lave fløyen), taket faller mot høyre (Ø); nederste ca. 1 m skjult bak plankegjerdet, trær foran høyre halvdel. For langt unna til å måle elementer",
+   "pano": "9HgWl7IVqt91PpyCtd0aQw",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (6° fra normalen, 31,1 m)"
+  }
+ ],
+ "maalt_mot": "Ingen fasade målt. Høyder fra DOM − DTM i 1 m-ruter over omrisset: hovedkroppen faller fra 7,6–7,8 m ved vestveggen (inntil pb-5) til 5,5–5,9 ved østveggen mot gården; den sørlige fløyen 3,0–5,4.",
+ "dokumentasjon": [
+  "kvartaltegning Kvartal8BITMAP",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.86 m, p90 7.04 m, sikkerhet middels (rest 1.2 m; kalibreringshus)"
+  },
+  {
+   "kilde": "Vegars bilder i Dropbox (Page Black Dropbox/Page Black Business/…), indeks kilder/arkiv/_dropbox-indeks.json",
+   "klasse": "foto",
+   "dato": "2010–2015",
+   "sier": "0 av 986 filer viser dette huset. Gått gjennom: hele indeksen (147 foto fra Gamlebyen 2010–2015, ingen med GPS), og disse åpnet fordi gate eller sted kunne passe: Torvgaten 61/62 og Rådhusgaten: ingen foto i indeksen er stedfestet dit. Flyfoto fra kommunen 14.06.2012 er ikke kalibrert og ikke koblet til hus",
+   "lest_av": "Studio PAG-1788"
+  },
+  {
+   "kilde": "Vegars kvartaltegning Kvartal8BITMAP (Dropbox 00 Kunder/Visit Fredrikstad & Hvaler/Gamlebyen kart tegning/strektegninger/Kvartal8BITMAP.tif (2015))",
+   "klasse": "tegning",
+   "dato": "2015",
+   "sier": "tegnet. identitet: H_BD legger omrisset på den høye kassen vest i gården, med 279164 som liten kasse foran og 972152/972144 til høyre (samme lesing som HUS 27 for naboene). sett: tak, de to veggene mot tegneren (S/SØ og SV). takform: ett takplan (pult eller flatt) (høy kasse med én takflate; ikke saltak).",
+   "utsnitt": "hus27-verktoy/syn/B-t-bnr-16313173.jpg, syn/f2-BD.jpg",
+   "lest_av": "Studio PAG-1788"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   116,
+   72,
+   80
+  ],
+  "vegg_merknad": "rødt panel (falurød) på østveggen mot gården: skråfoto V 2024 116/72/80 og 125/92/94 i sol; hvite vinduer. Modellen hadde 236/240/240 fra 2019-trykket (dømt)",
+  "tak": [
+   133,
+   132,
+   121
+  ],
+  "tak_merknad": "grå tekking med lyse vindskier: skråfoto V 2024 133/132/121, S 137/132/119; ortofoto lys grå. Modellen hadde rød tegl (kvartaltegningen) — gjelder trolig den sørlige fløyen (oransje i ortofoto)",
+  "listverk": [
+   183,
+   179,
+   170
+  ],
+  "listverk_merknad": "hvite vinduskarmer og vindskier (skråfoto V 183/179/170 i sol)",
+  "takfot": 5.5,
+  "takfot_merknad": "lav side (Ø, mot gården): DOM − DTM 5,9 en rute inn, minus ca. 0,4 ved kanten",
+  "mone": 7.7,
+  "mone_merknad": "høy side (V, inntil pb-5): DOM − DTM 7,6–7,8"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto V 2024",
+  "tak": "skråfoto V og S 2024",
+  "listverk": "skråfoto V 2024",
+  "takfot": "DOM − DTM",
+  "mone": "DOM − DTM",
+  "takform": "pult",
+  "takform_merknad": "DOM-tverrprofilet (tak_dom.json, fløy 1) stiger jevnt fra 4,2 til 7,5 over bredden, uten topp midt (tak_dom kaller det saltak, som pulttakene i HUS 14). Høy side mot V (inntil pb-5), som hus.mone_merknad. Kvartaltegningen (Kvartal8BITMAP) viser én takflate. hus.takform og hoy_side er ikke satt (PAG-1788)",
+  "vinduer_dorer": "usett: ingen panorama når veggene (Torvgaten 2010 og 2020 prøvd); skråfoto V 2024 viser hvite vinduer på østveggen, ikke målt; kvartaltegningen viser ingen åpninger på S/SØ- og SV-veggen"
+ },
+ "ukjent": [
+  "alle fasadeelementer: ingen fasade kan måles fra noe panorama (Torvgaten 2010 og 2020 prøvd; huset står inne i kvartalet)",
+  "fargen på S-veggen i dag (hvit i 2010, skjult av porthuset fra 2020)",
+  "østveggen mot gården (hvite vinduer i skråfoto V 2024) og den utvendige trappa: Dropbox: vender bort fra tegneren eller er ikke tegnet (PAG-1788)",
+  "Dropbox-døra prøvd (PAG-1788): 0 bilder viser dette huset; Vegars kvartaltegning: Kvartal8BITMAP, tegnet: tak, de to veggene mot tegneren (S/SØ og SV)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "utvendig hvit trapp langs østveggen opp til en inngang med lite tak i 2. etasje; to vinduer i 1. og to små i 2. etasje mot gården (skråfoto V)",
+   "hvorfor": "bare sett ovenfra, ikke målt"
+  },
+  {
+   "hva": "sørfløyen: hvit vegg (Street View apr. 2010) og oransje/rødt tak (ortofoto 2024), lavere enn hovedkroppen",
+   "hvorfor": "arket har én veggfarge og ett tak"
+  },
+  {
+   "hva": "matrikkeltypen er 181 (garasje/uthus), men bygget har to etasjer, vinduer og utvendig trapp til en inngang i 2. etasje",
+   "hvorfor": "brukstypen er ikke kontrollert; bnr-identiteten følger omrisset og kvartaltegningen Kvartal8BITMAP"
+  },
+  {
+   "hva": "pulttaket med høy side mot V",
+   "hvorfor": "ikke satt i hus.takform (se takform_merknad)"
+  }
+ ],
+ "usett": true,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-16313173/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "fløyer: saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 7.3,
+   "takfot": 4.1
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 8.7,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 2,
+   "vender": "NØ",
+   "lengde": 3.9,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 6,
+   "vender": "S",
+   "lengde": 5.6,
+   "beste": {
+    "pano": "z0-9okScjgFBSyIcM13axg",
+    "dato": "11.2020",
+    "vinkel": 8,
+    "avstand": 32.2,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 8.3 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal8BITMAP (IoU 0.56): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-16313173",
+   "p": [
+    [
+     84.39,
+     66.9
+    ],
+    [
+     84.98,
+     66.27
+    ],
+    [
+     81.43,
+     58.38
+    ],
+    [
+     84.7,
+     56.31
+    ],
+    [
+     84.04,
+     54.98
+    ],
+    [
+     80.04,
+     57.06
+    ],
+    [
+     77.98,
+     53.8
+    ],
+    [
+     72.75,
+     55.92
+    ],
+    [
+     75.61,
+     61.13
+    ],
+    [
+     79.77,
+     69.0
+    ]
+   ],
+   "h": 4.2,
+   "r": [
+    80.92,
+    60.15,
+    15.17,
+    10.39,
+    61.8
+   ],
+   "rf": 0.61,
+   "tk": [
+    [
+     80.92,
+     60.15,
+     15.17,
+     10.39,
+     61.8
+    ]
+   ],
+   "tak": [
+    244,
+    123,
+    106
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.3,
+   "tak2": [
+    [
+     [
+      81.47,
+      58.35,
+      0.0
+     ],
+     [
+      81.47,
+      58.35,
+      0.0
+     ],
+     [
+      81.43,
+      58.38,
+      0.049
+     ],
+     [
+      84.98,
+      66.27,
+      0.492
+     ],
+     [
+      84.39,
+      66.9,
+      1.304
+     ],
+     [
+      79.77,
+      69.0,
+      6.373
+     ],
+     [
+      75.71,
+      61.31,
+      6.48
+     ],
+     [
+      74.23,
+      58.43,
+      6.48
+     ],
+     [
+      77.41,
+      56.8,
+      2.907
+     ],
+     [
+      77.33,
+      57.02,
+      3.073
+     ],
+     [
+      77.33,
+      57.02,
+      3.073
+     ]
+    ],
+    [
+     [
+      74.3,
+      58.58,
+      3.073
+     ],
+     [
+      74.23,
+      58.62,
+      3.073
+     ],
+     [
+      72.75,
+      55.92,
+      0.0
+     ],
+     [
+      77.98,
+      53.8,
+      0.501
+     ],
+     [
+      79.36,
+      55.98,
+      3.073
+     ],
+     [
+      77.33,
+      57.02,
+      3.073
+     ],
+     [
+      77.41,
+      56.8,
+      2.907
+     ],
+     [
+      74.23,
+      58.43,
+      2.907
+     ]
+    ],
+    [
+     [
+      74.3,
+      58.58,
+      3.073
+     ],
+     [
+      75.71,
+      61.31,
+      0.0
+     ],
+     [
+      75.61,
+      61.13,
+      0.206
+     ],
+     [
+      74.23,
+      58.62,
+      3.073
+     ]
+    ],
+    [
+     [
+      77.33,
+      57.02,
+      3.073
+     ],
+     [
+      79.36,
+      55.98,
+      3.073
+     ],
+     [
+      80.04,
+      57.06,
+      1.805
+     ],
+     [
+      84.04,
+      54.98,
+      1.829
+     ],
+     [
+      84.7,
+      56.31,
+      0.345
+     ],
+     [
+      81.47,
+      58.35,
+      0.0
+     ],
+     [
+      81.47,
+      58.35,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      84.39,
+      66.9,
+      1.304
+     ],
+     [
+      84.98,
+      66.27,
+      0.492
+     ]
+    ],
+    [
+     [
+      84.98,
+      66.27,
+      0.492
+     ],
+     [
+      81.43,
+      58.38,
+      0.049
+     ]
+    ],
+    [
+     [
+      81.47,
+      58.35,
+      0.0
+     ],
+     [
+      84.7,
+      56.31,
+      0.345
+     ]
+    ],
+    [
+     [
+      84.7,
+      56.31,
+      0.345
+     ],
+     [
+      84.04,
+      54.98,
+      1.829
+     ]
+    ],
+    [
+     [
+      84.04,
+      54.98,
+      1.829
+     ],
+     [
+      80.04,
+      57.06,
+      1.805
+     ]
+    ],
+    [
+     [
+      79.36,
+      55.98,
+      3.073
+     ],
+     [
+      77.98,
+      53.8,
+      0.501
+     ]
+    ],
+    [
+     [
+      80.04,
+      57.06,
+      1.805
+     ],
+     [
+      79.36,
+      55.98,
+      3.073
+     ]
+    ],
+    [
+     [
+      77.98,
+      53.8,
+      0.501
+     ],
+     [
+      72.75,
+      55.92,
+      0.0
+     ]
+    ],
+    [
+     [
+      72.75,
+      55.92,
+      0.0
+     ],
+     [
+      74.23,
+      58.62,
+      3.073
+     ]
+    ],
+    [
+     [
+      74.23,
+      58.62,
+      3.073
+     ],
+     [
+      75.61,
+      61.13,
+      0.206
+     ]
+    ],
+    [
+     [
+      75.7,
+      61.3,
+      6.48
+     ],
+     [
+      79.77,
+      69.0,
+      6.373
+     ]
+    ],
+    [
+     [
+      75.61,
+      61.13,
+      0.206
+     ],
+     [
+      75.71,
+      61.31,
+      0.0
+     ]
+    ],
+    [
+     [
+      79.77,
+      69.0,
+      6.373
+     ],
+     [
+      84.39,
+      66.9,
+      1.304
+     ]
+    ],
+    [
+     [
+      77.41,
+      56.8,
+      2.907
+     ],
+     [
+      74.23,
+      58.43,
+      6.48
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     74.81,
+     59.01,
+     6.69,
+     63.4
+    ],
+    [
+     78.22,
+     65.53,
+     6.67,
+     63.3
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 16313173,
+     "uuid": "9a2e6bf4-ec0e-56c9-92ae-e3119942f221",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17931227"
+     ],
+     "matrikkelenheter": [
+      "6250895777",
+      "6250895778"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal8BITMAP (IoU 0.56): tegningens farge",
+   "takform": "vinkel:pult+sal",
+   "th": 0.4,
+   "fasade_tegning": {
+    "6": {
+     "tegning": "Kvartal8BITMAP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (rød tegl) = kvartaltegningen Kvartal8BITMAP (IoU 0.56): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "karm_farge": "#8a8789"
+  }
+ },
+ "takform_merknad": "DOM viser et tak som faller jevnt fra vest (7,7) mot øst (5,5) over hele hovedkroppen, altså pult med høy side mot pb-5; modellen har vinkel:pult+sal. Den sørlige fløyen er lavere (3–5,4) og har rødt/oransje tak i ortofotoet. Takformen er ikke ført inn i hus.takform fordi én pultform over hele omrisset ville tatt bort den lave sørfløyen.",
+ "felt": {
+  "takform_tegning": {
+   "klasse": "tegning",
+   "verdi": "ett takplan (pult eller flatt)",
+   "kilde": "Vegars kvartaltegning Kvartal8BITMAP, 2015 (Dropbox)",
+   "dato": "2015",
+   "sikkerhet": null,
+   "merknad": "høy kasse med én takflate; ikke saltak"
+  }
+ }
+}

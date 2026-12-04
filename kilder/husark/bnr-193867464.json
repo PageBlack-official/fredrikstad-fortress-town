@@ -1,0 +1,981 @@
+{
+ "id": "bnr-193867464",
+ "navn": "Isegranhuset",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "Bare data (PAG-1742). Ingen fasade er lest fra bilde med mål. Godkjenning og fletting: PAG-1738."
+ },
+ "lest_av": "Studio 22.11 (PAG-1742): dokumentene i rekkefølge fredningsdokument → SEFRAK/kulturminneplan → gamle foto → Street View",
+ "kilder": [
+  {
+   "rang": 1,
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "resultat": "ikke fredet",
+   "arkiv": "kilder/arkiv/bnr-193867464/ra-freda.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 2,
+   "dokument": "SEFRAK (Riksantikvaren) og kulturminneplanen",
+   "resultat": "1 SEFRAK-post(er)",
+   "arkiv": [
+    "kilder/arkiv/bnr-193867464/ra-sefrak.json",
+    "kilder/arkiv/bnr-193867464/kulturminneplan.json",
+    "kilder/arkiv/bnr-193867464/ra-lokaliteter.json"
+   ],
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 3,
+   "dokument": "gamle foto (NB, Wikimedia Commons)",
+   "resultat": "1 bilde(r) sikkert dette huset",
+   "arkiv": "kilder/arkiv/bnr-193867464/foto.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "rang": 4,
+   "dokument": "Street View",
+   "resultat": "ingen brukbar gatefasade (kalkylen)",
+   "arkiv": "kilder/arkiv/bnr-193867464/street-view.json"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-0301-096 BOLIGHUS, FREDRIKSTAD MUSEUM, ISEGRAN",
+   "sier": "Hus i 2 etasjer, 18.7 × 6.7 m, Helvalmtak, Lafteverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Naturstein med bindemiddel og fuging, 2 skorsteiner, Mellom årene 1625-1649",
+   "feltregistrert": "SARPSBORG 16/05-1994 HANS ARILD JAKSJØ",
+   "arkiv": "kilder/arkiv/bnr-193867464/ra-sefrak.json"
+  }
+ ],
+ "foto": [
+  {
+   "fil": "foto-commons-Isegranhagen2.jpg",
+   "kilde": "Wikimedia Commons",
+   "tittel": "File:Isegranhagen2.JPG",
+   "lenke": "https://commons.wikimedia.org/wiki/File:Isegranhagen2.JPG",
+   "datert": "30.08.2006",
+   "fotograf": "John Erlandsen",
+   "lisens": "Public domain",
+   "sett": "Langsida mot Isegranhagen, rett forfra: to etasjer, stående panel med lister (over-/underligger), okergul; helvalmtak i rød tegl med mose; to piper; lyse (hvite/lysegrå) sprossevinduer, 5 i hver etasje, i aksene venstre, nr. 2, et par til høyre for midten, og ytterst til høyre; ingen dør på denne sida (en plate midt på veggen). Taknedløp i høyre hjørne."
+  }
+ ],
+ "maalt_mot": "Ingenting målt i bilde. Feltverdiene er dokumentenes ord; mål i meter står bare der registeret har målt (FKB, DOM).",
+ "hus": {
+  "vegg": [
+   252,
+   228,
+   156
+  ],
+  "tak": [
+   244,
+   120,
+   104
+  ],
+  "takfot": 6.0,
+  "merknad": "modellens verdier, uendret; se felt for hva kildene sier"
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "registeret: kommunekart FKB 29.10",
+   "dato": "2026-10-29",
+   "kontroll": "SEFRAK 0106-0301-096: 18.7 × 6.7 m; modellen 19.3 × 7.2 m"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "registeret: Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+   "dato": "2026-10-29"
+  },
+  "takform": {
+   "klasse": "foto",
+   "rang": 2,
+   "verdi": "helvalm",
+   "kilde": "SEFRAK 0106-0301-096: «Helvalmtak», 2 etasjer, 18,7 × 6,7 m; foto 2006 (087) viser valm",
+   "dato": "SEFRAK / 2006",
+   "registeret_hadde": "registeret: Gatevandring (gatekamera + Street View med dato)"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "rang": 3,
+   "verdi": "laft med stående over-/underliggerpanel, okergul",
+   "kilde": "SEFRAK 0106-0301-096: «Lafteverk», «Vertikalt over- og underliggerpanel»; foto 2006 (087): okergul. Modellens farge [252,228,156] stemmer i tone",
+   "dato": "2006",
+   "registeret_hadde": "registeret: Street View 2010 (okergul/sandgul); eldre enn tegningen, men tegningen har ikke huset"
+  },
+  "tak": {
+   "klasse": "foto",
+   "rang": 3,
+   "verdi": "rød tegl",
+   "kilde": "foto 2006 (087)",
+   "dato": "2006",
+   "registeret_hadde": "registeret: ortofoto 2024 (rød tegl)"
+  },
+  "sokkel": {
+   "klasse": "tegning",
+   "rang": 2,
+   "verdi": "naturstein med fuging",
+   "kilde": "SEFRAK 0106-0301-096",
+   "dato": "SEFRAK"
+  },
+  "piper": {
+   "klasse": "foto",
+   "rang": 2,
+   "verdi": 2,
+   "kilde": "SEFRAK: 2 skorsteiner; foto 2006: 2 piper",
+   "dato": "2006",
+   "registeret_hadde": "registeret: Street View-fasader (Vegars Chrome 29.10.2026)"
+  },
+  "vinduer": {
+   "klasse": "foto",
+   "rang": 3,
+   "verdi": "langsida mot hagen: 5 + 5 sprossevinduer, ingen dør",
+   "kilde": "foto 2006 (087). Plass i meter ikke målt (ingen kalibrering)",
+   "dato": "2006",
+   "registeret_hadde": "registeret: foto 10"
+  }
+ },
+ "ukjent": [],
+ "ikke_lest": [
+  "vinduer i meter og på de tre andre sidene: ikke lest",
+  "hvilken langside i modellen som vender mot hagen er ikke fastslått i arket",
+  "NB-bildet «Fredrikstad festning, Isegran [bilde 094]» (udatert) viser et hvitt hus i to etasjer med valm; ikke sikkert dette huset, ikke brukt"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "takform: SEFRAK og foto 2006 viser helvalm, modellen har saltak",
+   "hvorfor": "PAG-1738 avgjør"
+  },
+  {
+   "hva": "datering 1625–1649 i SEFRAK",
+   "hvorfor": "bare dokumentasjon"
+  }
+ ],
+ "modell": {
+  "takform": "saltak (gavler i modellen)",
+  "fotavtrykk_m": [
+   19.3,
+   7.2
+  ],
+  "h": 6.0,
+  "vinduer_dorer": 23,
+  "kilde": "data/bygg.json (fotavtrykk, h) og ut/server/data/by.json (vinduer/dører) i hus-2011 2b47869"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "tak"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "foto",
+    "kilde": "Isegranhuset v4 (Fable 17.11): proporsjon fra Vegars fasadefoto + ortofoto 2024",
+    "dato": "2024",
+    "hvem": "Fable"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Isegranhuset v4 (Fable 17.11): proporsjon fra Vegars fasadefoto + ortofoto 2024",
+    "dato": "2024",
+    "hvem": "Fable"
+   },
+   "vegg": {
+    "klasse": "dom",
+    "kilde": "Vegar 16.11 (#c58c59)",
+    "dato": "2026-11-16",
+    "hvem": "Vegar"
+   },
+   "tak": {
+    "klasse": "ukjent",
+    "kilde": "takfarge målt i Vegars to fotoer + flyfoto 17.11 (lys teglrød)",
+    "dato": "2026-11-17",
+    "hvem": "Fable"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Isegranhuset v4 (Fable 17.11): proporsjon fra Vegars fasadefoto + ortofoto 2024",
+    "dato": "2024",
+    "hvem": "Fable"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 26"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Isegranhuset v4 (Fable 17.11): proporsjon fra Vegars fasadefoto + ortofoto 2024"
+  ],
+  "bygg": {
+   "id": "bnr-193867464",
+   "p": [
+    [
+     -328.33,
+     98.59
+    ],
+    [
+     -310.84,
+     108.05
+    ],
+    [
+     -307.71,
+     101.32
+    ],
+    [
+     -324.59,
+     91.84
+    ]
+   ],
+   "h": 6.0,
+   "r": [
+    -317.76,
+    100.04,
+    7.72,
+    19.88,
+    -61.0
+   ],
+   "rf": 0.97,
+   "tk": [
+    [
+     -317.76,
+     100.04,
+     7.72,
+     19.88,
+     -61.0
+    ]
+   ],
+   "tak": [
+    214,
+    112,
+    72
+   ],
+   "vegg": [
+    197,
+    140,
+    89
+   ],
+   "navn": "Isegranhuset",
+   "type": "university",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 1.6,
+   "tak2": [
+    [
+     [
+      -328.33,
+      98.59,
+      0
+     ],
+     [
+      -310.84,
+      108.05,
+      0
+     ],
+     [
+      -312.59,
+      102.86,
+      3.785
+     ],
+     [
+      -323.15,
+      97.04,
+      3.785
+     ]
+    ],
+    [
+     [
+      -307.71,
+      101.32,
+      0
+     ],
+     [
+      -324.59,
+      91.84,
+      0
+     ],
+     [
+      -323.15,
+      97.04,
+      3.785
+     ],
+     [
+      -312.59,
+      102.86,
+      3.785
+     ]
+    ],
+    [
+     [
+      -310.84,
+      108.05,
+      0
+     ],
+     [
+      -307.71,
+      101.32,
+      0
+     ],
+     [
+      -312.59,
+      102.86,
+      3.785
+     ]
+    ],
+    [
+     [
+      -324.59,
+      91.84,
+      0
+     ],
+     [
+      -328.33,
+      98.59,
+      0
+     ],
+     [
+      -323.15,
+      97.04,
+      3.785
+     ]
+    ]
+   ],
+   "gavl2": [],
+   "ph": [],
+   "piper": [
+    [
+     -320.82,
+     98.31,
+     9.79,
+     -150.7,
+     [
+      128,
+      128,
+      124
+     ]
+    ],
+    [
+     -315.08,
+     101.26,
+     9.57,
+     -150.7,
+     [
+      128,
+      128,
+      124
+     ]
+    ]
+   ],
+   "vind": [
+    [
+     -310.48,
+     107.28,
+     1.55,
+     0.4217,
+     -0.9067,
+     0.9067,
+     0.4217,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -309.27,
+     104.69,
+     1.55,
+     0.4217,
+     -0.9067,
+     0.9067,
+     0.4217,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -308.07,
+     102.09,
+     1.55,
+     0.4217,
+     -0.9067,
+     0.9067,
+     0.4217,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -325.0,
+     92.58,
+     1.55,
+     -0.4847,
+     0.8747,
+     -0.8747,
+     -0.4847,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -326.46,
+     95.22,
+     1.55,
+     -0.4847,
+     0.8747,
+     -0.8747,
+     -0.4847,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -327.92,
+     97.85,
+     1.55,
+     -0.4847,
+     0.8747,
+     -0.8747,
+     -0.4847,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -312.64,
+     107.08,
+     1.55,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -312.64,
+     107.08,
+     4.57,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -317.69,
+     104.34,
+     1.55,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -317.69,
+     104.34,
+     4.57,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -322.42,
+     101.79,
+     1.55,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -322.42,
+     101.79,
+     4.57,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -323.64,
+     101.12,
+     1.55,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -323.64,
+     101.12,
+     4.57,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -326.63,
+     99.5,
+     1.55,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -326.63,
+     99.5,
+     4.57,
+     0.8796,
+     0.4757,
+     -0.4757,
+     0.8796,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -321.85,
+     93.37,
+     4.57,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -318.12,
+     95.47,
+     4.57,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -315.95,
+     96.69,
+     4.57,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -313.68,
+     97.96,
+     4.57,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -309.23,
+     100.46,
+     4.57,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.5,
+     0,
+     0,
+     44
+    ],
+    [
+     -318.12,
+     95.47,
+     1.55,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -313.68,
+     97.96,
+     1.55,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -309.23,
+     100.46,
+     1.55,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.25,
+     1.65,
+     0,
+     0,
+     45
+    ],
+    [
+     -321.86,
+     93.38,
+     1.1,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.15,
+     2.2,
+     1,
+     0,
+     5
+    ],
+    [
+     -315.95,
+     96.7,
+     1.1,
+     -0.8719,
+     -0.4897,
+     0.4897,
+     -0.8719,
+     1.15,
+     2.2,
+     1,
+     0,
+     5
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867464,
+     "uuid": "a9f0d0d7-d6b9-5274-b1ff-7efd598793b7",
+     "type": 629,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17866044"
+     ],
+     "matrikkelenheter": [
+      "17390388"
+     ]
+    }
+   ],
+   "takform": "valm",
+   "takform_lest": "valm",
+   "sk": null,
+   "th": 1.0,
+   "fasade_sv": {
+    "kilde": "Street View apr. 2010",
+    "sikkerhet": "høy",
+    "side": "SØ (hovedfasade) + SV-gavl, ~16 m",
+    "vegg": [
+     -316.15,
+     96.58
+    ],
+    "n": [
+     0.4897,
+     -0.8719
+    ],
+    "kamera": [
+     -320.6,
+     80.3
+    ],
+    "heading": 348.0,
+    "rader": [
+     4,
+     4
+    ],
+    "dorer": 2
+   },
+   "arker": [],
+   "tak_kilde": "rød takstein NCS S 4050-Y60R ≈ #9E4E2C (Vegar 16.11)",
+   "tak_aar": 2024,
+   "vegg_kilde": "Vegar 16.11 (#c58c59)",
+   "vegg_aar": 2010,
+   "farge_kilde": "vegg #c58c59 (Vegar 16.11); tak NCS S 4050-Y60R ≈ #9E4E2C (Vegar 16.11)",
+   "dor_farge": "#9fb2c4",
+   "karm_farge": "#d9e0e6",
+   "veggfelt": [
+    [
+     -315.89,
+     105.32,
+     -316.28,
+     105.11,
+     212,
+     158,
+     106
+    ],
+    [
+     -319.0,
+     103.64,
+     -319.4,
+     103.42,
+     212,
+     158,
+     106
+    ],
+    [
+     -320.66,
+     102.74,
+     -321.06,
+     102.52,
+     212,
+     158,
+     106
+    ],
+    [
+     -324.95,
+     100.42,
+     -325.34,
+     100.2,
+     212,
+     158,
+     106
+    ],
+    [
+     -319.87,
+     94.49,
+     -319.48,
+     94.71,
+     212,
+     158,
+     106
+    ],
+    [
+     -317.04,
+     96.08,
+     -316.65,
+     96.3,
+     212,
+     158,
+     106
+    ],
+    [
+     -315.18,
+     97.12,
+     -314.79,
+     97.34,
+     212,
+     158,
+     106
+    ],
+    [
+     -312.5,
+     98.63,
+     -312.11,
+     98.85,
+     212,
+     158,
+     106
+    ]
+   ]
+  }
+ }
+}

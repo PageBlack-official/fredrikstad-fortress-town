@@ -1,0 +1,390 @@
+{
+ "id": "bnr-6276016",
+ "navn": "General Ohmes vei 30 (Kartverket punktsøk; rødt bolighus i to etasjer, Street View-adressen «30 General Ohmes vei»)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "PAG-1889 (revisjon 6, 25.11): Uendret: huset er i Vegars dom 09.11 (del_a_frys.json), så kartet tegner dommen uansett arket (k6a mai 2024 viser dommens hus med modelltreet foran). Om arket skal erstatte dommen, avgjør Vegar.",
+  "forrige": "PAG-1791: huset er ett av de fire i Vegars dom 09.11 (verktoy/rett/del_a_frys.json, «Korrekt», legg_paa_dom), så kartet tegner dommen uansett hva arket sier; godkjenning endrer ingenting i kartet. Kontrollarkene v1h, v4h, v4ch, v5h viser dommens hus: brattere gavl (ca. 2,2 m reis mot ca. 1,1–1,3 i v4ch nov. 2020), gavlen ca. 1,2 × fotoets bredde, vinduene på NV-gavlen flyttet ca. 1 m mot høyre, ingen terrasse/tilbygg. Arkets versjon (tegnet med dommen tatt ut, bare i prøven: *-utendom.png) har riktig vindusplan og farge, men lav gavl (møne 7,0 DOM) og samme for lange omriss (9,4 mot 7,7 m). Om arket skal erstatte dommen, avgjør Vegar."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v4b, v4c, v4k, v5, v5b, v5k, v1, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v4b",
+   "fasade": "langsida/gavlen mot NV (General Ohmes vei), jul. 2017, 1°, 13,3 m: hele veggen med lav gavltrekant i rød kledning, 2 + 2 vinduer; lest og målt",
+   "pano": "AoVeD4ZEWCe_utlP1IMY3A",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (1° fra normalen, 13,3 m)"
+  },
+  {
+   "del": "v4c",
+   "fasade": "samme vegg, nov. 2020, 10°, 14,6 m: samme, bladløs hekk; målt (kontroll av v4b)",
+   "pano": "hEO3Fije1vSDCpa-5B3knw",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (10° fra normalen, 14,6 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "samme vegg, okt. 2022: samme, container og bil foran; brukt til farge og telling",
+   "pano": "94V9mTYhqnmzEn7ClrDeqw",
+   "dato": "okt. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (9° fra normalen, 14,6 m)"
+  },
+  {
+   "del": "v5",
+   "fasade": "fasaden mot NØ (inngangen), mai 2024, 5°, 11,5 m: 4 smale vinduer oppe, vindu og dør med trapp nede; u 6–9 bak tre; målt",
+   "pano": "1rSni9QFd6_cyNAZt-l4Nw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (5° fra normalen, 11,5 m)"
+  },
+  {
+   "del": "v5b",
+   "fasade": "samme fasade, apr. 2010, 4°: samme, mer skjult av trær; kontroll",
+   "pano": "LG1zMmSaJuYMpkrnrB8Uqw",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (4° fra normalen, 11,3 m)"
+  },
+  {
+   "del": "v5k",
+   "fasade": "kalkylens panorama nov. 2020, 49°: hele NØ-fasaden og NV-gavlen fra hjørnet; ingen vinduer i 1. etasje til høyre for døra, lavt hvitt uthus/garasje inntil venstre ende",
+   "pano": "q-96hnRnTzdU9B1ibrc-5w",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (49° fra normalen, 14,8 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "veggen mot SV fra Heibergs gate, okt. 2019, 63°, 29 m: huset bak hekk og grønt nabohus; ikke lesbar",
+   "pano": "-5rzfVqwehuEcMq5J8d5gQ",
+   "dato": "okt. 2019",
+   "valgt_av": "nyeste (63° fra normalen, 29,1 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "veggen mot SV, apr. 2024, 39°, 71 m: huset bak hekk, bare taket ses; ikke lesbar",
+   "pano": "yx-oWZ-ndnfMJBXtXIMhJg",
+   "dato": "apr. 2024",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (39° fra normalen, 70,8 m)"
+  }
+ ],
+ "maalt_mot": "v4b/v4c: hjørnene ved takfoten (u 1,13 og 8,80, z 6,45–6,54 over hekkfoten) og toppen av gavlen (u 5,03, z 7,6). v5: takfoten 6,1 over trappefoten. Veggen mot NV er 7,7 m mellom hjørnene i begge bildene (2017 og 2020), modellens 9,4. NØ-fasaden: godkjent måling kilder/gate/rett-runde4.json (bnr-6276016-5) for u og bredder; z og h fra v5 mai 2024, fordi rett-runde4 er skalert til modellens høyde 5,0 og takfoten er 6,1 (v5) / 5,6 + 0,4 (DOM).",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.68 m, p90 6.95 m, sikkerhet middels (rest 0.8 m)"
+  },
+  {
+   "kilde": "Skråfoto Blom/Terratec Urbex 2024 (kommunekartet, opptak 02.05.24), retning N, Ø, S og V (skraa/k-<id>.jpg lokalt, ikke committet)",
+   "klasse": "foto",
+   "sier": "takform: gavltrekanter med hvite vindskier mot N/NV og Ø/SØ (rød kledning). DOM leste valm i begge ender og motsies av skråfotoet"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   139,
+   81,
+   81
+  ],
+  "vegg_merknad": "oksiderød liggende kledning; arvet fra kilder/gate/farger-rett.json (rettet fasade 07.11, vegg 4, apr. 2024, overskyet 139/81/81; vegg 5 121/68/71). Stemmer med v5 mai 2024 og v5k nov. 2020",
+  "listverk": [
+   238,
+   236,
+   230
+  ],
+  "listverk_merknad": "hvite karmer, vindskier og hjørnebord (v4b, v5, v5k); modellens karm #ece6d2 er nær",
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, mørk grå); vindskier og takkant grå i v4b",
+  "takfot": 6.1,
+  "takfot_merknad": "v5 mai 2024: 6,1 over trappefoten; DOM (tak_dom) 5,6, som leser ca. 0,4 lavt ved takkanten. v4b/v4c gir 6,5 over hekkfoten (bakken ved NV-veggen er ikke sett)",
+  "mone": 7.0,
+  "mone_merknad": "DOM (tak_dom.json) 7,0; gavltoppen i v4b er 1,1 m over takfoten (7,2–7,6 i bildet)",
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavlvegg",
+   "vender": "NV, mot General Ohmes vei",
+   "venstre": [
+    303.65,
+    -177.65
+   ],
+   "hoyre": [
+    297.42,
+    -184.73
+   ],
+   "bilde": "v4c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.45,
+     "z": 4.67,
+     "b": 1.32,
+     "h": 1.05,
+     "merknad": "2. etasje, hvit karm; snitt av v4b og v4c, z skalert med 6,1/6,5 (takfoten i v5)"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.57,
+     "z": 4.7,
+     "b": 1.34,
+     "h": 1.03,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.46,
+     "z": 2.04,
+     "b": 1.44,
+     "h": 1.25,
+     "merknad": "1. etasje, bredere vindu med hvit omramming"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 8.09,
+     "z": 2.08,
+     "b": 1.26,
+     "h": 1.11,
+     "merknad": "1. etasje ved hjørnet mot SV"
+    }
+   ],
+   "lest_u": [
+    1.1,
+    9.4
+   ]
+  },
+  {
+   "navn": "inngangsfasade",
+   "vender": "NØ",
+   "venstre": [
+    310.11,
+    -183.87
+   ],
+   "hoyre": [
+    303.65,
+    -177.65
+   ],
+   "bilde": "v5",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.3,
+     "z": 4.56,
+     "b": 0.6,
+     "h": 1.08,
+     "merknad": "smalt vindu, 2. etasje; u og b fra rett-runde4 (godkjent), z/h v5"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.29,
+     "z": 4.56,
+     "b": 0.67,
+     "h": 1.08
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.35,
+     "z": 4.56,
+     "b": 0.66,
+     "h": 1.1
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.44,
+     "z": 4.56,
+     "b": 0.72,
+     "h": 1.1
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.31,
+     "z": 2.23,
+     "b": 1.18,
+     "h": 0.89,
+     "merknad": "1. etasje venstre for døra"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 3.27,
+     "z": 1.33,
+     "b": 1.1,
+     "h": 1.89,
+     "farge": [
+      120,
+      130,
+      135
+     ],
+     "merknad": "gråblå dør i hvit omramming, lite skjermtak over, steintrapp med ca. 6 trinn"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "kilder/gate/farger-rett.json (rettet fasade 07.11, apr. 2024), kontrollert i v5 mai 2024",
+  "listverk": "Street View v4b jul. 2017, v5 mai 2024",
+  "tak": "ortofoto 2024 (modellens, ikke lest)",
+  "takfot": "Street View v5 mai 2024, målt; DOM 5,6 (+0,4)",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 7.0 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 5.6 m",
+  "takform": "saltak med lav takvinkel: Street View v4b jul. 2017 og v5k nov. 2020 viser gavltrekant i rød kledning mot NV. SØ-enden er ikke sett. DOM (tak_dom.json) leser ingen gavl i noen ende; motsigelse, se ikke_uttrykt",
+  "vinduer_dorer": "NV: Street View v4b jul. 2017 og v4c nov. 2020. NØ: kilder/gate/rett-runde4.json (godkjent) for u og bredde, v5 mai 2024 for høyder, v5k nov. 2020 for at 1. etasje til høyre for døra er uten vinduer",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: helvalm (endefall [0.61, 0.61]; under 0,20 = gavl). Motsier dokumentet (saltak: Skråfoto Blom/Terratec Urbex 2024 (kommunekartet, opptak 02.05.24), retning N, Ø, S og V (skraa/k-<id>.jpg lokalt, ikke committet): gavltrekanter med hvite vind)",
+  "takform_merknad": "PAG-1760 (CEO 13:06 pkt. 3): skråfotoet 02.05.2024 avgjør, saltak. DOM-lesningen forkastet."
+ },
+ "ukjent": [
+  "veggen mot SV (v1 okt. 2019, 63°, og v3k apr. 2024, 39°, 71 m: bak hekk og nabohus): usett",
+  "veggen mot SØ: ingen panorama i noe år (husark_bilde/skudd_alle), usett; det lave hvite uthuset står inntil (v5k)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "DOM (tak_dom.json) sier ingen gavl i begge ender, men bildene v4b og v5k viser en lav gavl med rød kledning mot NV",
+   "hvorfor": "lav takvinkel (gavlhøyde ca. 1,1 m) skilles ikke i DOM 1 m; takformen må settes før godkjenning"
+  },
+  {
+   "hva": "veggen mot NV er 7,7 m mellom hjørnene i v4b (2017) og v4c (2020), modellens 9,4; NØ-fasaden ca. 7,9–8,5 m mot modellens 9,0",
+   "hvorfor": "omrisset er ikke rettet i denne saken; ortofotoet heller, så det avgjør ikke"
+  },
+  {
+   "hva": "lav terrasse/tilbygg med rekkverk ved SV-hjørnet (v4b, v5k) og lavt hvitt uthus inntil SØ-enden (v5k)",
+   "hvorfor": "ikke målt; uthuset kan være naboomrisset i ortofotoet"
+  },
+  {
+   "hva": "rett-runde4 (godkjent) har z 3,4–4,5 for vinduene i 2. etasje mot NØ; v5 og v5b gir 4,2–5,6",
+   "hvorfor": "rett-runde4 er skalert til modellens høyde 5,0; høydene her følger takfoten 6,1"
+  },
+  {
+   "hva": "Vegars dom 09.11 (Del A, del_a_frys.json) går foran arket i legg_paa_dom; kontrollarket mot foto (v4ch nov. 2020) viser dommens hus med for bratt gavl, for bred NV-gavl og vinduene forskjøvet",
+   "hvorfor": "dommen kan bare oppheves av Vegar; ingen kode eller frys endret i PAG-1791"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "rang": 3,
+   "verdi": "saltak",
+   "kilde": "Skråfoto Blom/Terratec Urbex 2024 (kommunekartet, opptak 02.05.24), retning N, Ø, S og V (skraa/k-<id>.jpg lokalt, ikke committet): gavltrekanter med hvite vindskier mot N/NV og Ø/SØ (rød kledning). DOM leste valm i begge ender og motsies av skråfotoet",
+   "dato": "2024-05-02"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-6276016/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "helvalm",
+   "ender": [
+    "valm",
+    "valm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 7.0,
+   "takfot": 5.6
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SV",
+   "lengde": 4.3,
+   "beste": {
+    "pano": "-5rzfVqwehuEcMq5J8d5gQ",
+    "dato": "10.2019",
+    "vinkel": 63,
+    "avstand": 29.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 4.9,
+   "beste": {
+    "pano": "yx-oWZ-ndnfMJBXtXIMhJg",
+    "dato": "04.2024",
+    "vinkel": 39,
+    "avstand": 70.8,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NV",
+   "lengde": 9.4,
+   "beste": {
+    "pano": "94V9mTYhqnmzEn7ClrDeqw",
+    "dato": "10.2022",
+    "vinkel": 9,
+    "avstand": 14.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "NØ",
+   "lengde": 9.0,
+   "beste": {
+    "pano": "q-96hnRnTzdU9B1ibrc-5w",
+    "dato": "11.2020",
+    "vinkel": 49,
+    "avstand": 14.8,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tak_dom": {
+  "status": "målt",
+  "form": "helvalm",
+  "ender": [
+   "valm",
+   "valm"
+  ],
+  "endefall": [
+   0.61,
+   0.61
+  ],
+  "mone": 7.0,
+  "takfot": 5.6,
+  "ende_xy": [
+   [
+    306.99,
+    -180.64
+   ],
+   [
+    299.92,
+    -188.55
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

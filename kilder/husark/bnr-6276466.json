@@ -1,0 +1,1307 @@
+{
+ "id": "bnr-6276466",
+ "navn": "Heibergs gate 29 (enebolig, pusset, frontispis mot gata)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "forslag": true,
+  "av": "Fable",
+  "dato": "2026-11-25",
+  "grunn": "OMRISS 2 (PAG-1893): omrisset er delt. deler[] 1 = karnappen (risalitten 3,66 × 1,7 m) som egen kropp i én etasje med flatt tak på 3,8 (v7h, skråfoto 2024 W/S/E, DOM 3,3–3,7). Frontispisen står nå i hovedveggens plan (ny fasade «frontispis» på linja 179,25/−369,36–181,75/−366,67, ark-element b 3,5, vegg til 5,8, gavltopp ca. 8,8, gavl i veggens puss) med 2. etasjes to vinduer og ovalvinduet; den gamle fasaden heter nå «karnapp» og har det store vinduet. Hovedkroppen har mansarden (takfot 4,4, knekk 2,4/7,8, møne 10,1) over begge flankene. hus.piper: én pipe på mønet bak frontispisen (modellens pipe i frontveggen på 4,8 m og pipa på mønet 3 m til høyre er tatt ut). Ark 1 k9a og ark 2 v7h (sep. 2026, OYE 2,8): form, høyder, åpninger og farger stemmer med fotoet; ark 3 skråfoto + Fable mottak 25.11 23:40: ark 1 lest | modell viser karnappen lav foran frontispisen. Forslag true. Prøv regel 52 i flettingen (PAG-1890: behold_ulest ga 21 utfyllingselementer på dette huset). | REVISJON 7 (PAG-1890): ark v7h/k9a/k4a (sep. 2026, øye 2,8 fordi Heibergs gate ligger under kartets nullplan) viser samme avvik som før: kartet legger ett tak over hele omrisset med risalitten, så flankene og frontispisen mot gata får feil form og høyde mot fotoet (mansard med frontispis i veggplanet, karnapp i én etasje). Omrisset må deles (PAG-1738); husdeling.json har ingen deling for huset i de1e3dd. Ikke data i arket, forslag false. | Før rev7: PAG-1791: gatefasaden mot Heibergs gate (v7h/v9h/v5h sep. 2026, v9bh 2017) stemmer i antall og plassering av åpninger, farge og takfarge, men ikke i form: husarkveien legger ett tak over hele omrisset inkludert risalitten, så flankene tegnes som høye vegger og frontispisen lavere enn i fotoet, der flankene har takfot over 1. etasje og mansardens bratte takflate over. Karnappen med terrasse og frontispisen i veggplanet krever omrissdeling. NV/NØ usett. Rettet: hus.takform knekk (mone_langs) + hus.knekk {d 2,4, z 7,8} etter skråfoto og DOM (var ikke satt), veggfarge 150/136/109 → 166/148/124.",
+  "gjelder": "PAG-1751 (HUS 11): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: takformen er ikke satt: skråfotoet viser gavler og tverrgavl, DOM leste pyramide, og saltak eller knekktak er ikke skilt."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v9, v9b, v7b, v5c, v5b, v7c, v1, v1k2, v4b, v4k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v9",
+   "fasade": "venstre del av gatefasaden mot SØ (Heibergs gate), sep. 2026, 2°, 20 m: hele huset forfra i overskyet lys; farge",
+   "pano": "B8dgN9FJI0Y4NFvOwvPXxA",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (2° fra normalen, 20,0 m)"
+  },
+  {
+   "del": "v9b",
+   "fasade": "venstre flanke (u 0–3,5) mot SØ, jul. 2017, 3°, 14,6 m: hele flanken med ett vindu og takfoten; lest og målt",
+   "pano": "2a2f8g79_szwgQyFjqqBaQ",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (3° fra normalen, 14,6 m)"
+  },
+  {
+   "del": "v7b",
+   "fasade": "frontispisen mot SØ, okt. 2022, 5°, 13,3 m: hele frontispisen med stort sprossevindu, to vinduer i 2. etasje og rundt vindu i gavlen; lest og målt",
+   "pano": "wEdaVO4otsepBJp2GSB7YQ",
+   "dato": "okt. 2022",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 13,3 m)"
+  },
+  {
+   "del": "v5c",
+   "fasade": "høyre flanke mot SØ, nov. 2020, 4°, 20,6 m: løv av, ett vindu bak en naken stamme; målt",
+   "pano": "aR9C-EzV8BZ5J8-_uUht-w",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (4° fra normalen, 20,6 m)"
+  },
+  {
+   "del": "v5b",
+   "fasade": "høyre flanke, sep. 2023: dekket av et løvtre",
+   "pano": "T_tOOngBirsY8MQv0wqqlw",
+   "dato": "sep. 2023",
+   "valgt_av": "mest vinkelrett, alle år (5° fra normalen, 14,4 m)"
+  },
+  {
+   "del": "v7c",
+   "fasade": "frontispisen, apr. 2010: taket var rød tegl da, i dag svart/mørkgrå (2017–2026)",
+   "pano": "IohtL7RYF8g4JLTBZGDotg",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (12° fra normalen, 13,6 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "NV fra Lammers gate, apr. 2024, 60°, 42 m: huset ses ikke; det hvite huset i bildet er naboen (Heibergs gate 31 / Lammers gate 4)",
+   "pano": "Aulg7e_j8utXdEHnSoMDXA",
+   "dato": "apr. 2024",
+   "valgt_av": "nyeste (60° fra normalen, 42,5 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "NV, apr. 2010: samme, huset ikke synlig bak naboen",
+   "pano": "lWLYW55wTW6F19x1Uh6SNg",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (64° fra normalen, 41,5 m)"
+  },
+  {
+   "del": "v4b",
+   "fasade": "NØ mot hagen, apr. 2010: hekk og hage, veggen ses ikke",
+   "pano": "5AHZ9xykw7gp3voJrDS3dw",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (4° fra normalen, 33,7 m)"
+  },
+  {
+   "del": "v4k",
+   "fasade": "NØ, okt. 2022: løvtrær, veggen ses ikke",
+   "pano": "dMbQdK2zPtnCyKfsSibUJA",
+   "dato": "okt. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (0° fra normalen, 33,9 m)"
+  }
+ ],
+ "maalt_mot": "v7b: frontispisens hjørner (rutenettet treffer begge kanter, 3,6 m), foten 0,76 over kameraets bakke. v9b: flankens venstre hjørne og hjørnet mot frontispisen, foten 0,58, takfoten 4,96 over kameraets bakke. v5c: foten 0,78, takfoten 4,96. Alle z i arket er trukket ned til veggens fot.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 8.83 m, p90 10.04 m, sikkerhet høy (tegnet_h 3.5 gir 2.0 m (umulig): målingen avgjør)"
+  },
+  {
+   "kilde": "Skråfoto Blom/Terratec Urbex 2024 (kommunekartet, opptak 02.05.24), retning N, Ø, S og V (skraa/k-<id>.jpg lokalt, ikke committet)",
+   "klasse": "foto",
+   "sier": "takform: høye gavler i endene og tverrgavl/frontispis mot gata, mørkt tak; ikke pyramide (DOM). Om takflatene har knekk kan ikke skilles i utsnittet, så formen er ikke satt"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   166,
+   148,
+   124
+  ],
+  "vegg_merknad": "gråbeige puss: overskyet sep. 2026 (v9) 149/135/108 og 150/136/109; i sol okt. 2022 bleket til 242/236/223. Modellen hadde 214/206/190. PAG-1791: hevet fra 150/136/109 til 166/148/124 så modellbildet fra v7h (sep. 2026, samme ståsted) leser fotoets rå piksler: foto 138–149/126–135/101–109, modell før 127/120/91 (for mørk og gul)",
+  "listverk": [
+   240,
+   238,
+   232
+  ],
+  "listverk_merknad": "hvite karmer og sprosser (v7b, v9b, v9)",
+  "tak": [
+   76,
+   79,
+   91
+  ],
+  "tak_merknad": "svart/mørkgrå takstein i sol okt. 2022 (v7b) 76/79/91, overskyet 2026 95/103/115 (himmelrefleks). Rød tegl i apr. 2010 (v7c), lagt om før jul. 2017. Modellen hadde rød 244/120/104",
+  "takfot": 4.4,
+  "takfot_merknad": "4,38 over veggens fot på venstre flanke (v9b) og 4,18 på høyre (v5c); foten ligger 0,6–0,8 over gata. DOM − DTM gir takfot 5,4 over terrenget (registerarket, tak_dom)",
+  "mone": 10.1,
+  "mone_merknad": "DOM − DTM (registerarkets tak_dom, p90 10,04). Frontispisens gavltopp 8,7 over foten (v7b)",
+  "takform": {
+   "form": "knekk",
+   "mone_langs": "venstre flanke"
+  },
+  "knekk": {
+   "d": 2.4,
+   "z": 7.8
+  },
+  "piper": [
+   {
+    "fasade": "frontispis",
+    "u": 1.64,
+    "inn": 4.4,
+    "farge": [
+     88,
+     86,
+     84
+    ],
+    "merknad": "OMRISS 2 (PAG-1893): én mørk pusset pipe på mønet rett bak frontispisens topp, litt til venstre (v7h, k9a sep. 2026). Modellen hadde to piper: én på 4,8 m i frontveggen bak karnappen (sto foran frontispisen i arket) og én på mønet 3 m til høyre for frontispisen, som fotoene ikke viser"
+   }
+  ]
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "venstre flanke",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    176.86,
+    -371.89
+   ],
+   "hoyre": [
+    179.25,
+    -369.36
+   ],
+   "bilde": "v9b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.62,
+     "z": 1.47,
+     "b": 1.17,
+     "h": 1.42,
+     "merknad": "1. etasje, hvit karm, sprosser i overrammen"
+    }
+   ]
+  },
+  {
+   "navn": "karnapp",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    180.48,
+    -370.52
+   ],
+   "hoyre": [
+    183.0,
+    -367.86
+   ],
+   "bilde": "v7b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "tredelt",
+     "u": 1.98,
+     "z": 1.26,
+     "b": 2.63,
+     "h": 1.52,
+     "merknad": "stort vindu i 1. etasje, sprosser i overrammen"
+    }
+   ],
+   "merknad": "OMRISS 2 (PAG-1893): karnappens front (risalitten 1,7 m ut, deler[] 1). Vinduene i 2. etasje og gavlvinduet er flyttet til fasaden «frontispis» i hovedveggens plan"
+  },
+  {
+   "navn": "frontispis",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    179.25,
+    -369.36
+   ],
+   "hoyre": [
+    181.75,
+    -366.67
+   ],
+   "bilde": "v7h",
+   "merknad": "OMRISS 2 (PAG-1893): frontispisen står i hovedveggens plan bak karnappen (skråfoto 2024 W/S: terrassen på karnappen foran 2. etasjes vinduer). Front 3,5 m (v7h 115 px ved 33 px/m)",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.07,
+     "z": 4.13,
+     "b": 0.75,
+     "h": 1.11,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.56,
+     "z": 4.16,
+     "b": 0.78,
+     "h": 1.12,
+     "merknad": "2. etasje"
+    },
+    {
+     "form": "vindu",
+     "type": "oval_gitter",
+     "u": 1.81,
+     "z": 6.29,
+     "b": 0.41,
+     "h": 0.61,
+     "merknad": "rundt/ovalt vindu med kryss i gavlen"
+    },
+    {
+     "form": "ark",
+     "u": 1.83,
+     "z": 4.4,
+     "b": 3.5,
+     "vegg_h": 1.4,
+     "reis": 3.0,
+     "dyp": 3.2,
+     "merknad": "frontispis i veggplanet (v7h sep. 2026): frontveggen fra takfoten 4,4 til 5,8 og gavltrekanten til ca. 8,8 over foten (arkets mone_merknad 8,7, v7b); saltak 3,2 m inn i mansarden; gavltrekanten i veggens puss (v7h, k9a), ikke hvit",
+     "gavl": [
+      166,
+      148,
+      124
+     ]
+    }
+   ]
+  },
+  {
+   "navn": "høyre flanke",
+   "vender": "SØ, mot Heibergs gate",
+   "venstre": [
+    181.75,
+    -366.67
+   ],
+   "hoyre": [
+    184.18,
+    -364.1
+   ],
+   "bilde": "v5c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 1.41,
+     "z": 1.22,
+     "b": 0.8,
+     "h": 1.54,
+     "merknad": "bak en naken stamme; bredden kan være for liten (venstre flanke har 1,17)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v9 sep. 2026 (overskyet, farge), v7b okt. 2022",
+  "listverk": "Street View v7b, v9b",
+  "tak": "Street View v7b okt. 2022 (farge i dag); ortofoto 2024 viser mørkt tak",
+  "takfot": "Street View v9b jul. 2017 og v5c nov. 2020, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 10.1 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 5.4 m",
+  "takform": "knekk",
+  "vinduer_dorer": "Street View v9b, v7b, v5c",
+  "knekk": "Kartverket DOM 1 m − DTM 1 m, profil tvers fra SØ-veggen (kant 5), PAG-1791",
+  "takform_merknad_gammel": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: pyramide (endefall [0.7, 0.51]; under 0,20 = gavl). Dokumentet: valm",
+  "piper": "Street View v7h og k9a sep. 2026 (PAG-1893)"
+ },
+ "ukjent": [
+  "veggene mot NV og NØ (v1, v3, v4, v11): usett i panoramaene som er prøvd (v1 apr. 2024 og v1b okt. 2019 fra Lammers gate, v1k2 apr. 2010, v3k sep. 2023, v4/v4b/v4k sep. 2026, apr. 2010 og okt. 2022): naboens hus, hekk og løvtrær",
+  "inngangsdøra: ikke på gatefasaden, ikke sett",
+  "kjellervinduene bak stakittet"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "frontispisen mot gata (gavl over takfoten med to vinduer og rundt vindu)",
+   "hvorfor": "arket har ingen takark; modellens takark beholdes til takarker er lest"
+  },
+  {
+   "hva": "takvindu på høyre takflate (v5b, v5c) og pipe",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "foten ligger 0,6–0,8 m over gata",
+   "hvorfor": "hus.fot ikke satt; z er målt fra veggens fot"
+  },
+  {
+   "hva": "tverrgavl og inngangsparti mot NV",
+   "hvorfor": "usett fra gata (hekk, nabohus); bare skråfoto. Ikke uttrykt (PAG-1791)"
+  },
+  {
+   "hva": "modellens pipe foran frontispisen",
+   "hvorfor": "Street View sep. 2026 (v7h) viser ingen pipe der, bare et takvindu til høyre for gavlen; pipene er modellens og står (PAG-1791)"
+  },
+  {
+   "hva": "godkjent i prøvebygging (rev7, PAG-1890) gir regel 52 rødt: «godkjent, men tegner 21 elementer utfylling-v39»",
+   "hvorfor": "arket har behold_ulest, og modellens elementer på de uleste veggene (NV, tverrgavlen) er utfylling-v39-vektorer; de beholdes ved godkjenning. Kode/utfyllingslaget (PAG-1738), ikke husarkdata. Med de 14 andre arkene godkjent i kopien er regel 52 grønn"
+  },
+  {
+   "hva": "takvinduet i høyre takflate og frontispisens mørke vindskier",
+   "hvorfor": "ikke lagt inn i denne runden (OMRISS 2, PAG-1893)"
+  },
+  {
+   "hva": "rekkverket på karnappens terrasse",
+   "hvorfor": "deler[] har ingen rekkverk; karnappen er en flat kropp (OMRISS 2, PAG-1893)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-6276466/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "pyramide",
+   "ender": [
+    "valm",
+    "halvvalm"
+   ],
+   "gavl": [
+    false,
+    false
+   ],
+   "mone": 10.1,
+   "takfot": 5.4
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "NV",
+   "lengde": 3.9,
+   "beste": {
+    "pano": "vyTEARtCuPJ7IMYAzjwc0Q",
+    "dato": "04.2024",
+    "vinkel": 62,
+    "avstand": 42.0,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 3.1,
+   "beste": {
+    "pano": "KFN-KW-aCqYQE8fEnEBwtQ",
+    "dato": "09.2023",
+    "vinkel": 51,
+    "avstand": 41.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 4,
+   "vender": "NØ",
+   "lengde": 8.7,
+   "beste": {
+    "pano": "dMbQdK2zPtnCyKfsSibUJA",
+    "dato": "10.2022",
+    "vinkel": 0,
+    "avstand": 33.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 5,
+   "vender": "SØ",
+   "lengde": 3.5,
+   "beste": {
+    "pano": "T_tOOngBirsY8MQv0wqqlw",
+    "dato": "09.2023",
+    "vinkel": 5,
+    "avstand": 14.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 7,
+   "vender": "SØ",
+   "lengde": 3.7,
+   "beste": {
+    "pano": "wEdaVO4otsepBJp2GSB7YQ",
+    "dato": "10.2022",
+    "vinkel": 5,
+    "avstand": 13.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 9,
+   "vender": "SØ",
+   "lengde": 3.5,
+   "beste": {
+    "pano": "J3S0DGdjY_VlvLXIcNaKJA",
+    "dato": "09.2023",
+    "vinkel": 7,
+    "avstand": 14.8,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 11,
+   "vender": "NV",
+   "lengde": 3.1,
+   "beste": {
+    "pano": "iXXWeffd7IkDQXuB2u6Q3w",
+    "dato": "10.2019",
+    "vinkel": 67,
+    "avstand": 46.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tak_dom": {
+  "status": "målt",
+  "form": "pyramide",
+  "ender": [
+   "valm",
+   "halvvalm"
+  ],
+  "endefall": [
+   0.7,
+   0.51
+  ],
+  "mone": 10.1,
+  "takfot": 5.4,
+  "ende_xy": [
+   [
+    181.76,
+    -369.17
+   ],
+   [
+    172.78,
+    -360.66
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-24",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (gråbeige/sandgrå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 28"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-6276466",
+   "p": [
+    [
+     172.37,
+     -363.44
+    ],
+    [
+     171.44,
+     -362.08
+    ],
+    [
+     174.15,
+     -359.22
+    ],
+    [
+     175.7,
+     -360.38
+    ],
+    [
+     177.85,
+     -358.11
+    ],
+    [
+     184.18,
+     -364.1
+    ],
+    [
+     181.75,
+     -366.67
+    ],
+    [
+     183.0,
+     -367.86
+    ],
+    [
+     180.48,
+     -370.52
+    ],
+    [
+     179.25,
+     -369.36
+    ],
+    [
+     176.86,
+     -371.89
+    ],
+    [
+     170.51,
+     -365.87
+    ]
+   ],
+   "h": 6.5,
+   "r": [
+    177.27,
+    -364.92,
+    12.37,
+    10.69,
+    -43.4
+   ],
+   "rf": 0.81,
+   "tk": [
+    [
+     177.96,
+     -365.02,
+     9.5,
+     11.5,
+     -43.4
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    214,
+    206,
+    190
+   ],
+   "navn": null,
+   "type": "house",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "sk": [
+    [
+     [
+      172.37,
+      -363.44,
+      0.0
+     ],
+     [
+      175.57,
+      -363.53,
+      2.6
+     ],
+     [
+      174.41,
+      -362.32,
+      2.32
+     ],
+     [
+      171.44,
+      -362.08,
+      0.0
+     ]
+    ],
+    [
+     [
+      170.51,
+      -365.87,
+      0.0
+     ],
+     [
+      175.84,
+      -365.45,
+      3.97
+     ],
+     [
+      175.57,
+      -363.53,
+      2.6
+     ],
+     [
+      172.37,
+      -363.44,
+      0.0
+     ]
+    ],
+    [
+     [
+      176.86,
+      -371.89,
+      0.0
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      176.16,
+      -365.71,
+      4.0
+     ],
+     [
+      175.84,
+      -365.45,
+      3.97
+     ],
+     [
+      170.51,
+      -365.87,
+      0.0
+     ]
+    ],
+    [
+     [
+      179.25,
+      -369.36,
+      0.0
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ],
+     [
+      176.86,
+      -371.89,
+      0.0
+     ]
+    ],
+    [
+     [
+      180.48,
+      -370.52,
+      0.0
+     ],
+     [
+      180.41,
+      -367.93,
+      1.84
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ],
+     [
+      179.25,
+      -369.36,
+      0.0
+     ]
+    ],
+    [
+     [
+      183.0,
+      -367.86,
+      0.0
+     ],
+     [
+      180.41,
+      -367.93,
+      1.84
+     ],
+     [
+      180.48,
+      -370.52,
+      0.0
+     ]
+    ],
+    [
+     [
+      181.75,
+      -366.67,
+      0.0
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ],
+     [
+      180.41,
+      -367.93,
+      1.84
+     ],
+     [
+      183.0,
+      -367.86,
+      0.0
+     ]
+    ],
+    [
+     [
+      184.18,
+      -364.1,
+      0.0
+     ],
+     [
+      178.02,
+      -364.27,
+      4.36
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ],
+     [
+      181.75,
+      -366.67,
+      0.0
+     ]
+    ],
+    [
+     [
+      177.85,
+      -358.11,
+      0.0
+     ],
+     [
+      178.02,
+      -364.27,
+      4.36
+     ],
+     [
+      184.18,
+      -364.1,
+      0.0
+     ]
+    ],
+    [
+     [
+      175.7,
+      -360.38,
+      0.0
+     ],
+     [
+      176.16,
+      -365.71,
+      4.0
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      178.02,
+      -364.27,
+      4.36
+     ],
+     [
+      177.85,
+      -358.11,
+      0.0
+     ]
+    ],
+    [
+     [
+      174.15,
+      -359.22,
+      0.0
+     ],
+     [
+      174.41,
+      -362.32,
+      2.32
+     ],
+     [
+      175.57,
+      -363.53,
+      2.6
+     ],
+     [
+      175.84,
+      -365.45,
+      3.97
+     ],
+     [
+      176.16,
+      -365.71,
+      4.0
+     ],
+     [
+      175.7,
+      -360.38,
+      0.0
+     ]
+    ],
+    [
+     [
+      171.44,
+      -362.08,
+      0.0
+     ],
+     [
+      174.41,
+      -362.32,
+      2.32
+     ],
+     [
+      174.15,
+      -359.22,
+      0.0
+     ]
+    ]
+   ],
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": null,
+   "tegnet_h": 3.5,
+   "tak2": [
+    [
+     [
+      172.37,
+      -363.44,
+      0.0
+     ],
+     [
+      171.44,
+      -362.08,
+      0.0
+     ],
+     [
+      172.73,
+      -360.72,
+      1.942
+     ],
+     [
+      175.57,
+      -363.53,
+      2.595
+     ]
+    ],
+    [
+     [
+      170.51,
+      -365.87,
+      0.0
+     ],
+     [
+      172.37,
+      -363.44,
+      0.0
+     ],
+     [
+      175.57,
+      -363.53,
+      2.595
+     ],
+     [
+      175.84,
+      -365.45,
+      3.973
+     ]
+    ],
+    [
+     [
+      176.86,
+      -371.89,
+      0.0
+     ],
+     [
+      170.51,
+      -365.87,
+      0.0
+     ],
+     [
+      175.84,
+      -365.45,
+      3.973
+     ],
+     [
+      176.16,
+      -365.71,
+      3.997
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ]
+    ],
+    [
+     [
+      179.25,
+      -369.36,
+      0.0
+     ],
+     [
+      176.86,
+      -371.89,
+      0.0
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ]
+    ],
+    [
+     [
+      180.48,
+      -370.52,
+      0.0
+     ],
+     [
+      179.25,
+      -369.36,
+      0.0
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ],
+     [
+      181.74,
+      -369.19,
+      1.832
+     ]
+    ],
+    [
+     [
+      181.75,
+      -366.67,
+      0.0
+     ],
+     [
+      183.0,
+      -367.86,
+      0.0
+     ],
+     [
+      181.74,
+      -369.19,
+      1.832
+     ],
+     [
+      179.18,
+      -366.76,
+      1.84
+     ],
+     [
+      176.72,
+      -366.82,
+      3.58
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ]
+    ],
+    [
+     [
+      184.18,
+      -364.1,
+      0.0
+     ],
+     [
+      181.75,
+      -366.67,
+      0.0
+     ],
+     [
+      176.7,
+      -366.8,
+      3.58
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      181.01,
+      -361.1,
+      4.357
+     ]
+    ],
+    [
+     [
+      175.7,
+      -360.38,
+      0.0
+     ],
+     [
+      177.85,
+      -358.11,
+      0.0
+     ],
+     [
+      181.01,
+      -361.1,
+      4.357
+     ],
+     [
+      176.67,
+      -365.7,
+      4.36
+     ],
+     [
+      176.16,
+      -365.71,
+      3.997
+     ]
+    ],
+    [
+     [
+      174.15,
+      -359.22,
+      0.0
+     ],
+     [
+      175.7,
+      -360.38,
+      0.0
+     ],
+     [
+      176.16,
+      -365.71,
+      3.997
+     ],
+     [
+      175.84,
+      -365.45,
+      3.973
+     ],
+     [
+      175.57,
+      -363.53,
+      2.595
+     ],
+     [
+      172.73,
+      -360.72,
+      1.942
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      183.0,
+      -367.86,
+      0.0
+     ],
+     [
+      181.74,
+      -369.19,
+      1.832
+     ]
+    ],
+    [
+     [
+      181.74,
+      -369.19,
+      1.832
+     ],
+     [
+      180.48,
+      -370.52,
+      0.0
+     ]
+    ],
+    [
+     [
+      177.85,
+      -358.11,
+      0.0
+     ],
+     [
+      181.01,
+      -361.1,
+      4.357
+     ]
+    ],
+    [
+     [
+      181.01,
+      -361.1,
+      4.357
+     ],
+     [
+      184.18,
+      -364.1,
+      0.0
+     ]
+    ],
+    [
+     [
+      171.44,
+      -362.08,
+      0.0
+     ],
+     [
+      172.73,
+      -360.72,
+      1.942
+     ]
+    ],
+    [
+     [
+      172.73,
+      -360.72,
+      1.942
+     ],
+     [
+      174.15,
+      -359.22,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     180.18,
+     -367.99,
+     7.95,
+     -43.5
+    ],
+    [
+     179.17,
+     -362.69,
+     10.16,
+     46.7
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 6276466,
+     "uuid": "a5c8bfac-74c5-588d-aff5-15e04a37f130",
+     "type": 111,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17860328"
+     ],
+     "matrikkelenheter": [
+      "17392806"
+     ]
+    }
+   ],
+   "th": 0.89,
+   "vegg_kilde": "Street View 2024 (gråbeige/sandgrå)",
+   "vegg_aar": 2024,
+   "register_ukjent": [
+    "vinduer (28 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "takform_merknad": "PAG-1791 (Studio 23.11): mansard (knekktak) med gavler i NØ- og SV-enden etter skråfoto 2024 (Urbex N/Ø/S/V, åpnet i denne kjøringen: brutt takprofil og mansardgavler med vinduer i to høyder i begge ender, tverrgavl/frontispis mot SØ og NV). Knekken fra DOM − DTM tvers inn fra SØ-veggen (hus17-verktoy/tvers2.py, kant 5, høyre flanke): 1,5–1,8 m/m de første 2 m (z 4,4 → ca. 7,7), deretter 0,6–0,9 m/m til mønet ca. 10,0 ved d 4,7. Profilet: z 6,7 ved d 1,5, 7,7 ved d 2,0, 7,8 ved d 2,5, 8,6 ved d 3,0; knekken ligger mellom d 2,0 og 2,5. Satt d 2,4, z 7,8 (±0,4: n 1–2 piksler per bin). Observert i kontrollarket v7h: med d 2,0 (59°) så flankene ut som vegg helt opp til knekken; med d 2,6 kom den bratte takflaten fram i takfarge. Årsaken er ikke undersøkt (ingen kode i denne saken). DOM leste «pyramide» fordi tverrgavlene fyller endene i profilet. Mønet går NØ–SV, parallelt med gatefasadene (mone_langs «venstre flanke»); uten den la husarkveien gavlene mot gata.",
+ "deler": [
+  {
+   "navn": "karnapp mot Heibergs gate",
+   "type": "hus",
+   "omriss": [
+    [
+     179.25,
+     -369.36
+    ],
+    [
+     180.48,
+     -370.52
+    ],
+    [
+     183.0,
+     -367.86
+    ],
+    [
+     181.75,
+     -366.67
+    ]
+   ],
+   "takfot": 3.8,
+   "mone": 3.8,
+   "takform": {
+    "form": "flatt"
+   },
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset: risalitten (hjørnene 179,25/−369,36, 180,48/−370,52, 183,0/−367,86, 181,75/−366,67), 1,7 m ut fra hovedveggen; kanten mot hovedkroppen ligger på hovedveggens linje",
+    "takfot": "Street View v7h sep. 2026: karnappens gesims ca. 4,0 over foten (vindustoppen 2,78 + 42 px ved 32 px/m); DOM − DTM 0,5 m-ruter over karnappen 3,3–3,7",
+    "mone": "flatt tak = takfot",
+    "takform": "skråfoto 2024 W (10.05.24): karnapp i én etasje med flat terrasse og rekkverk foran frontispisen; S og E viser det samme",
+    "vegg": "hovedkroppens puss (v7h)",
+    "tak": "hovedkroppens (terrassen er mørk i skråfotoet)"
+   }
+  }
+ ]
+}

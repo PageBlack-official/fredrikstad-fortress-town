@@ -1,0 +1,705 @@
+{
+ "id": "bnr-193868576",
+ "navn": "Sprøytehuset ved Østre Fredrikstad kirke, Tøihusgata (SEFRAK: lagerbygning; nærmeste adresser Tøihusgaten 42 og Kirkegaten 25)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1751 (HUS 11): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0c, v0, v0b, v0k, v3, v3b, v3k2, v1, v1b, v1c, v1k, v1k2, v2, v2b, v2k, v2k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0c",
+   "fasade": "langsida mot S (Tøihusgata), apr. 2010, 33°, 6,8 m: hele veggen, rundbuet tofløyet plankeport, to små halvrunde åpninger, lampe; lest og målt",
+   "pano": "PyIENEW7t1-xYDOCR_0lqw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (33° fra normalen, 6,8 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "samme langside, mai 2024, 41°: samme port og åpninger, uendret; kontroll",
+   "pano": "1jIbbnHYuJHp2_A27-Mq_Q",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (41° fra normalen, 7,4 m)"
+  },
+  {
+   "del": "v0b",
+   "fasade": "samme langside, jul. 2017, 37°: samme",
+   "pano": "YakRNFdlb-9qOpOuVvqNQg",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år (37° fra normalen, 8,5 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "fra kalkylens panorama okt. 2019 (Laboratoriegata): huset i bakgrunnen bak et annet teglhus med rundbuevindu; ikke brukt",
+   "pano": "-ZZaaQ0yCf9lfj22Bi1NuQ",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (29° fra normalen, 18,9 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "gavlen mot Ø (mot Rådhusgata), mai 2024, 17°, 9,4 m: hele gavlen i tegl med luftluke øverst og kappet gavltopp; lest og målt",
+   "pano": "ds3HN_H2jukTNUf1K2HUDg",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (17° fra normalen, 9,4 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "samme gavl, nov. 2020, 19°: samme, uten løv",
+   "pano": "rZo0PXZsi7LrzEsh5-j3Yw",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (19° fra normalen, 10,3 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme gavl fra kalkylens panorama aug. 2010: bak løvet tre",
+   "pano": "iI4-C39jctVfFvgQ3JTXPQ",
+   "dato": "aug. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (18° fra normalen, 12,4 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "gavlen mot V, mai 2024, 36 m: bak trær ved kirken; ikke lesbar",
+   "pano": "Ew8AzuXY6zHwslpYcyzOkQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (11° fra normalen, 35,9 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "gavlen mot V, aug. 2010: bilen dekker; ikke lesbar",
+   "pano": "ySz_7nJny-2xq3mdc57N8w",
+   "dato": "aug. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (18° fra normalen, 24,8 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "gavlen mot V, nov. 2020: bak trestammer, langt unna; ikke lesbar",
+   "pano": "_cvkdf3y4-hSbI41vcy6Ow",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier tre; hindre i modellen ikke brukt, bildet avgjør] (17° fra normalen, 25,9 m)"
+  },
+  {
+   "del": "v1k",
+   "fasade": "gavlen mot V fra kalkylens panorama nov. 2020 (Kirkegata 24), 56 m: bak trestamme; ikke lesbar",
+   "pano": "2sh8WPFC2Ii58XFNG9MOsQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (1° fra normalen, 56,2 m)"
+  },
+  {
+   "del": "v1k2",
+   "fasade": "samme, apr. 2010: bak trær; ikke lesbar",
+   "pano": "jBqiFqfQ20-zRJieOsD64A",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (4° fra normalen, 52,9 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "langsida mot N, mai 2024, 58°: bare Ø-gavlen synes, langsida er bak den; rutenettet treffer ikke huset",
+   "pano": "CRQvbYXQgB1nLucRvIP51g",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (58° fra normalen, 21,8 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "langsida mot N, nov. 2020, 62°: samme",
+   "pano": "ntuqCdnBn7TUimfYWtH2BA",
+   "dato": "nov. 2020",
+   "valgt_av": "mest vinkelrett, alle år (62° fra normalen, 20,6 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "langsida mot N fra kalkylens panorama nov. 2020 (Kasernegata 47), 55 m: bak plen og trær, for langt og skrått",
+   "pano": "xCRyOQzQkf4wQw815u8fVA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (23° fra normalen, 55,1 m)"
+  },
+  {
+   "del": "v2k2",
+   "fasade": "samme, apr. 2010: samme",
+   "pano": "gfAMV_jceAcun4CxLnR3bQ",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (37° fra normalen, 51,0 m)"
+  }
+ ],
+ "maalt_mot": "v0c: bakken ved veggens fot leses z ≈ 0 (0,04–0,06), og takfoten ved venstre hjørne 3,64. v3: gavlhjørnene ved takfoten 4,0 og 4,1 over bakken (z 0,0 ved foten). Breddene i v0c (33°) er tatt nær midten; porten 2,75 m.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-313 LAGERBYGNING, TØIHUSGT. VED KIRKEN",
+  "kulturminneplan Sprøitehus ved Ø. Fredrikstad kirke",
+  {
+   "kilde": "SEFRAK 0106-1105-313 (kilder/arkiv/bnr-193868576/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "LAGERBYGNING, TØIHUSGT. VED KIRKEN, 239 - Annen lagerbygning, Hus i 1 etasje, Halvvalmtak, Mur av teglstein, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1900-1999, 9.0 × 6.5 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.58 m, p90 6.14 m, sikkerhet middels (35 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   184,
+   98,
+   78
+  ],
+  "vegg_merknad": "umalt rød tegl: modellens (Street View 2024). Prøver: v0c apr. 2010 i sol 143/116/99, v3 mai 2024 i løvskygge 117/88/83 og 108/84/77; farger-rett 07.11 (v0, sol mai 2024) 203/159/138, bleket i sol",
+  "listverk": [
+   80,
+   82,
+   74
+  ],
+  "listverk_merknad": "porten er gråbrun ubehandlet treverk (80/82/74, v0c); ingen malte karmer sett",
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, brungrå). Taket er rød/brun tegl (v0c, v3); i skygge 91/78/83, ikke endret",
+  "takfot": 3.8,
+  "takfot_merknad": "langsida 3,6 ved venstre hjørne (v0c), gavlhjørnene 4,0–4,1 (v3). DOM takfot 2,4 (leser lavt ved kanten). Modellen hadde 4,3 (h)",
+  "mone": 6.1,
+  "mone_merknad": "DOM (tak_dom.py) 6,1, p90 6,14; v3 viser toppen av gavlen ved ca. 5,9 under den kappede toppen",
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      -8.14,
+      -85.27
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      1.18,
+      -87.53
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 5.02
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "S, mot Tøihusgata",
+   "venstre": [
+    -8.77,
+    -88.59
+   ],
+   "hoyre": [
+    0.39,
+    -90.82
+   ],
+   "bilde": "v0c",
+   "elementer": [
+    {
+     "form": "port",
+     "type": "port",
+     "u": 5.0,
+     "z": 0.0,
+     "b": 2.75,
+     "h": 2.61,
+     "merknad": "tofløyet plankeport med rundbue og murt teglbue over, gråbrunt treverk"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 1.97,
+     "z": 1.78,
+     "b": 0.42,
+     "h": 0.2,
+     "merknad": "liten halvrund åpning i teglen"
+    },
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 7.9,
+     "z": 1.89,
+     "b": 0.34,
+     "h": 0.19,
+     "merknad": "liten halvrund åpning med teglbue; bredden er usikker (bildekanten, 33°)"
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "Ø, mot Rådhusgata",
+   "venstre": [
+    0.39,
+    -90.82
+   ],
+   "hoyre": [
+    1.93,
+    -84.22
+   ],
+   "bilde": "v3",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "luke",
+     "u": 3.49,
+     "z": 4.27,
+     "b": 0.52,
+     "h": 0.7,
+     "merknad": "luftluke med spiler øverst i gavlen"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "modellens (umalt tegl), bekreftet i v0c apr. 2010 og v3 mai 2024; SEFRAK -313: mur av teglstein, ingen kledning (stemmer)",
+  "listverk": "Street View v0c apr. 2010 (porten)",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "Street View v0c apr. 2010 og v3 mai 2024, målt",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.1 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 2.4 m",
+  "takform": "halvvalm: SEFRAK -313 halvvalmtak; DOM gavl i den ene enden og halvvalm i den andre; v3 mai 2024 viser kappet gavltopp mot Ø",
+  "vinduer_dorer": "Street View v0c apr. 2010 (kontroll v0 mai 2024) og v3 mai 2024",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.22, 0.07]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: husarket: halvvalm: SEFRAK -313 halvvalmtak; DOM gavl i den ene enden og halvvalm i den andre; v3 mai 2024 viser kappet gavltopp mot Ø)"
+ },
+ "ukjent": [
+  "gavlen mot V (v1): usett i v1 mai 2024, v1b aug. 2010, v1c nov. 2020, v1k nov. 2020 og v1k2 apr. 2010 (trær, bil, 36–56 m)",
+  "langsida mot N (v2): usett i v2 mai 2024, v2b nov. 2020 (bak Ø-gavlen, 58–62°), v2k nov. 2020 og v2k2 apr. 2010 (55 m bak trær)",
+  "hvilken ende DOM leser som gavl: Ø-enden ses med kappet topp i v3, V-enden er usett"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "halvvalm (SEFRAK og DOM) mot modellens sal",
+   "hvorfor": "hus.takform er ikke satt i arket; kjør tak_til_ark.py før godkjenning"
+  },
+  {
+   "hva": "teglbuen over porten og de halvrunde åpningene",
+   "hvorfor": "kartet tegner rektangulære åpninger"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193868576/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "gavl+halvvalm",
+   "ender": [
+    "halvvalm",
+    "gavl"
+   ],
+   "gavl": [
+    false,
+    true
+   ],
+   "mone": 6.1,
+   "takfot": 2.4
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "S",
+   "lengde": 9.4,
+   "beste": {
+    "pano": "-ZZaaQ0yCf9lfj22Bi1NuQ",
+    "dato": "10.2019",
+    "vinkel": 29,
+    "avstand": 18.9,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "V",
+   "lengde": 6.8,
+   "beste": {
+    "pano": "2sh8WPFC2Ii58XFNG9MOsQ",
+    "dato": "11.2020",
+    "vinkel": 1,
+    "avstand": 56.2,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "N",
+   "lengde": 9.5,
+   "beste": {
+    "pano": "xCRyOQzQkf4wQw815u8fVA",
+    "dato": "11.2020",
+    "vinkel": 23,
+    "avstand": 55.1,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "Ø",
+   "lengde": 6.8,
+   "beste": {
+    "pano": "rZo0PXZsi7LrzEsh5-j3Yw",
+    "dato": "11.2020",
+    "vinkel": 19,
+    "avstand": 10.3,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.22,
+   0.07
+  ],
+  "mone": 6.1,
+  "takfot": 2.4,
+  "ende_xy": [
+   [
+    -8.14,
+    -85.27
+   ],
+   [
+    1.18,
+    -87.53
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 4.2 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (umalt tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå; mellombånd: Street View 2024 (mørk grå/svart tegl))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 1"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868576",
+   "p": [
+    [
+     0.39,
+     -90.82
+    ],
+    [
+     -8.77,
+     -88.59
+    ],
+    [
+     -7.35,
+     -81.98
+    ],
+    [
+     1.93,
+     -84.22
+    ]
+   ],
+   "ph": [],
+   "h": 4.3,
+   "r": [
+    -3.48,
+    -86.4,
+    9.59,
+    6.78,
+    -13.5
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     -3.48,
+     -86.4,
+     9.59,
+     6.78,
+     -13.5
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    184,
+    98,
+    78
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      1.17,
+      -87.49,
+      3.419
+     ],
+     [
+      -8.07,
+      -85.32,
+      3.419
+     ],
+     [
+      -8.77,
+      -88.59,
+      0.078
+     ],
+     [
+      0.39,
+      -90.82,
+      0.0
+     ]
+    ],
+    [
+     [
+      -8.07,
+      -85.32,
+      3.419
+     ],
+     [
+      1.17,
+      -87.49,
+      3.419
+     ],
+     [
+      1.93,
+      -84.22,
+      0.06
+     ],
+     [
+      -7.35,
+      -81.98,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      0.39,
+      -90.82,
+      0.0
+     ],
+     [
+      -8.77,
+      -88.59,
+      0.078
+     ]
+    ],
+    [
+     [
+      -8.77,
+      -88.59,
+      0.078
+     ],
+     [
+      -8.07,
+      -85.32,
+      3.419
+     ]
+    ],
+    [
+     [
+      -8.07,
+      -85.32,
+      3.419
+     ],
+     [
+      -7.35,
+      -81.98,
+      0.0
+     ]
+    ],
+    [
+     [
+      -7.35,
+      -81.98,
+      0.0
+     ],
+     [
+      1.93,
+      -84.22,
+      0.06
+     ]
+    ],
+    [
+     [
+      1.17,
+      -87.49,
+      3.419
+     ],
+     [
+      0.39,
+      -90.82,
+      0.0
+     ]
+    ],
+    [
+     [
+      1.93,
+      -84.22,
+      0.06
+     ],
+     [
+      1.17,
+      -87.49,
+      3.419
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [
+    [
+     -4.48,
+     -89.63,
+     1.62,
+     -0.9716,
+     0.2365,
+     -0.2365,
+     -0.9716,
+     2.77,
+     3.25,
+     2,
+     1,
+     1,
+     "#6b4a2e"
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "farge_kilde": "vegg: Street View 2024 (umalt tegl); tak: ortofoto 2024 (brungrå; mellombånd: Street View 2024 (mørk grå/svart tegl))",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868576,
+     "uuid": "251d7fe4-c28c-5fd7-be3a-3d4500bb3d9b",
+     "type": 239,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391061"
+     ]
+    }
+   ],
+   "kilde": "kommunekart FKB 29.10 (kommunehus 288: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.51,
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010",
+    "sikkerhet": "høy",
+    "side": "S (gavl/kortvegg mot Tøihusgaten) + V-hjørne",
+    "vegg": [
+     -4.19,
+     -89.7
+    ],
+    "n": [
+     -0.2365,
+     -0.9716
+    ],
+    "kamera": [
+     -10.0,
+     -93.2
+    ],
+    "heading": 14.0,
+    "rader": [
+     0
+    ],
+    "dorer": 1
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (umalt tegl)",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (brungrå; mellombånd: Street View 2024 (mørk grå/svart tegl))",
+   "tak_aar": 2024,
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "fasade_rett": [
+    0,
+    3
+   ]
+  }
+ }
+}

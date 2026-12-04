@@ -1,0 +1,95 @@
+{
+ "id": "bnr-193918239",
+ "takarker": "lest",
+ "takarker_merknad": "satt ved overgangen 22.11.2026 (PAG-1738): arket ble godkjent med modellens takarker tatt ut, og slik står det. Arkene er ikke målt i arket",
+ "navn": "Bullgården",
+ "format": 1,
+ "godkjent": {"ja": true, "av": "Vegar", "dato": "2026-11-20", "gjelder": "innholdet (hva som står på fasadene), lest av Fable fra Street View mai 2024. Målene under er lest av Studio 21.11 og kontrolleres av Fable på arket foto | modell."},
+ "lest_av": "Fable 20.11 (åpen lesing av to Street View-bilder), mål: Studio 21.11 (verktoy/husark_maal.py + rutenett på lesebildene)",
+ "kilder": [
+  {"del": "v9", "fasade": "langside", "pano": "SLQV2w1J9uSkDDWq3hGpBw", "dato": "mai 2024", "adresse": "Toldbodgaten 37", "valgt_av": "verktoy/husark_bilde.py (27° fra normalen, 4,9 m)"},
+  {"del": "v0", "fasade": "gavl", "pano": "4q6rxp1umD3upYxwZzMjVw", "dato": "mai 2024", "adresse": "13 Toldbodgaten / Voldportgaten", "valgt_av": "verktoy/husark_bilde.py (36° fra normalen, 23,1 m)"},
+  {"del": "d-sydende", "fasade": "langside (døra og trappa)", "pano": "2J-C2vhXb4x5KxS0JOxPVQ", "dato": "mai 2024", "adresse": "Toldbodgaten 37"}
+ ],
+ "maalt_mot": "Bredde: veggenes lengde i fotavtrykket (langside 19,8 m, gavl 10,0 m); strålen fra kameraet gjennom pikselen skåret med veggplanet, så skalert til hjørnene (gavl: hjørnene ga 10,6 m, alt ganget med 0,943). Høyde: over husfoten (kartets fot = høyeste gatepunkt langs huset, ca. 0,3 m over gata midt på gavlen), lest i gavlbildet v0 (23 m, lite fortegnet) med 0,037 m per piksel; langsida lest relativt til vindusraden. Mønet: Kartverkets DOM (9,4 m over foten, som før). Langsidebildet v9 er vidvinkel nær veggen: brukbart for fagdelingen nede, ikke for høyder over 5 m.",
+ "hus": {
+  "vegg": [206, 216, 228],
+  "vegg_merknad": "liggende panel, lyseblå (Vegar: «mer lyseblå enn grå»); i sol i bildet ca. 222/227/232. Egen farge (ingen eksisterende veggfarge er lyseblå)",
+  "listverk": [244, 244, 244],
+  "tak": [104, 104, 102],
+  "tak_merknad": "teglstein, gråbrun i bildet (111/105/98 i sol); tegnet med byens eksisterende takfarge 104/104/102 (32 hus), nærmest fotoprøven, så taket ikke koster et nytt tegnekall",
+  "fot": -1.27,
+  "fot_merknad": "PAG-1778 (Vegar 22.11: «tre steg på trappen»): bakken foran langsida mot Toldbodgaten (median langs veggen i kartets terreng, 0,94–1,10 under gatefoten). Kartets gatefot (−0,29) kom fra en sti bak huset, 1 m over gata; arkets høyder er lest over gata (maalt_mot), så hele huset sto 1 m for høyt. Kontroll i p1 (mai 2024, 4 m fra veggen, ca. 102 px/m): vindusbunnen 1,75–1,93 over gata (arket 1,9), dørterskelen 0,45–0,5. Takfot og møne står over den nye foten",
+  "takfot": 5.7,
+  "mone": 9.4,
+  "takform": {"form": "halvvalm", "ende": "gavl", "gavl_til": 7.0, "andre_ende": "sal", "usikker": "halvvalm: Fable var usikker; Studio leser det samme i v0 og d-gavltopp (gavlveggen går opp til ca. 7,0 m, valm over)"},
+  "sokkel": {"h": 1.15, "type": "naturstein", "farge": [180, 166, 160], "skygge": [122, 112, 110], "merknad": "høy natursteinsmur, rød tegl rundt åpningene; høyere mot Glomma fordi gata faller (kartets grunnmur fyller ned til bakken)"},
+  "baand": {"z": 4.02, "h": 0.22, "farge": [244, 244, 244], "merknad": "profilert bånd mellom hovedetasjen og halvetasjen, rundt huset"}
+ },
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NV, mot Toldbodgaten og Glomma",
+   "venstre": [-13.13, 127.27],
+   "hoyre": [-26.23, 112.4],
+   "bilde": "v9",
+   "elementer": [
+    {"form": "vindu", "type": "krysspost", "u": 1.5, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 4.1, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 6.7, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 9.3, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 11.9, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 14.5, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "vindu", "type": "krysspost", "u": 17.1, "z": 1.9, "b": 1.2, "h": 2.0},
+    {"form": "dor", "type": "tofloyet_overlys", "u": 18.75, "z": 0.5, "b": 1.4, "h": 3.05, "farge": [104, 84, 66], "merknad": "brun tofløyet fyllingsdør, overlys med kryssprosser", "usikker": "dørens underkant (trappas topp) lest fra d-sydende, ±0,2 m"},
+    {"form": "trapp", "u": 18.75, "z": 0.5, "b": 1.9, "dyp": 1.4, "trinn": 3, "trinn_kilde": "talt i d-sydende og p1 (mai 2024) og i apr. 2010: tre steintrinn; terskelen 0,45–0,5 over gata i p1 (PAG-1778, var 0,85 og 5 trinn)", "farge": "sokkel", "rekkverk": [32, 32, 34], "merknad": "steintrapp opp til døra, jernrekkverk på begge sider"},
+    {"form": "vindu", "type": "liggende", "u": 1.5, "z": 4.5, "b": 1.1, "h": 0.6, "merknad": "halvetasje, 2 til venstre for arken"},
+    {"form": "vindu", "type": "liggende", "u": 4.1, "z": 4.5, "b": 1.1, "h": 0.6},
+    {"form": "vindu", "type": "liggende", "u": 14.5, "z": 4.5, "b": 1.1, "h": 0.6, "merknad": "halvetasje, 3 til høyre for arken"},
+    {"form": "vindu", "type": "liggende", "u": 16.6, "z": 4.5, "b": 1.1, "h": 0.6},
+    {"form": "vindu", "type": "liggende", "u": 18.7, "z": 4.5, "b": 1.1, "h": 0.6, "usikker": "den tredje til høyre: plass lest fra d-sydende"},
+    {"form": "ark", "u": 9.9, "b": 6.6, "vegg_h": 1.7, "reis": 1.95, "dyp": 5.4, "gavl": [244, 244, 244], "merknad": "bred ark (ca. 3 fag) som bryter taklinja; hvit gavltrekant med profiler"},
+    {"form": "vindu", "type": "tredelt", "u": 9.9, "z": 5.85, "b": 2.6, "h": 1.4, "i": "ark", "merknad": "tredelt, småruter øverst"},
+    {"form": "vindu", "type": "oval_gitter", "u": 9.9, "z": 8.05, "b": 0.85, "h": 0.55, "i": "ark", "merknad": "ovalt gittervindu i gavlspissen"},
+    {"form": "aapning", "type": "dor", "u": 10.6, "z": -0.5, "b": 1.3, "h": 1.75, "bue": "rund", "omramming": "tegl", "blad": "jern", "farge": [30, 30, 32], "trapp_ned": true, "merknad": "stor svart jerndør i teglbue, trapp ned"},
+    {"form": "aapning", "type": "luke", "u": 5.9, "z": -0.35, "b": 0.55, "h": 0.8, "bue": "rund", "omramming": "tegl", "blad": "jern", "farge": [30, 30, 32]},
+    {"form": "aapning", "type": "luke", "u": 15.3, "z": -0.35, "b": 0.55, "h": 0.8, "bue": "rund", "omramming": "tegl", "blad": "jern", "farge": [30, 30, 32]}
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot Voldportgaten",
+   "venstre": [-4.03, 123.07],
+   "hoyre": [-13.13, 127.27],
+   "bilde": "v0",
+   "elementer": [
+    {"form": "vindu", "type": "krysspost", "u": 2.05, "z": 1.9, "b": 1.25, "h": 1.95},
+    {"form": "vindu", "type": "krysspost", "u": 4.98, "z": 1.9, "b": 1.25, "h": 1.95},
+    {"form": "vindu", "type": "krysspost", "u": 7.99, "z": 1.9, "b": 1.25, "h": 1.95},
+    {"form": "vindu", "type": "krysspost", "u": 3.76, "z": 5.25, "b": 1.0, "h": 1.0, "merknad": "2 mindre over båndet, i gavlen over takfoten"},
+    {"form": "vindu", "type": "krysspost", "u": 6.18, "z": 5.25, "b": 1.0, "h": 1.0}
+   ]
+  },
+  {
+   "navn": "port",
+   "z_over": "bakken",
+   "lest_u": [19.0, 21.5],
+   "z_merknad": "PAG-1778: porten står på bakken i Voldportgaten foran porten (lest_u rundt porten), ikke på Bullgårdens fot",
+   "vender": "NØ, mot Voldportgaten (i enden av den okergule nabofløyen bnr-193868525)",
+   "venstre": [16.3, 114.5],
+   "hoyre": [-3.4, 123.1],
+   "bilde": "v0 og d-port",
+   "eier": "bnr-193918239",
+   "merknad": "Porten står i veggen til nabobygget, men hører til Bullgården (Vegar: de to adressene deler hage bak porten). Den tegnes som Bullgårdens element.",
+   "elementer": [
+    {"form": "port", "type": "tofloyet_planker", "u": 20.25, "z": 0.0, "b": 2.2, "h": 3.0, "farge": [140, 140, 146], "gangdor": "hoyre", "overkant": "rett, profilert list", "merknad": "grå tofløyet plankeport, liten gangdør i høyre fløy"}
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {"hva": "trapp ned til kjellerdøra (sjakt i gata foran midtdøra)", "hvorfor": "bakken er ett sammenhengende terrengnett; et hull i gata er ikke en form modellen har. Døra står ned til gatenivå, trappa ned synes ikke"},
+  {"hva": "svart lyktearm over porten", "hvorfor": "mindre enn det kartet viser på nærmeste zoom (gatelykter er heller ikke med)"},
+  {"hva": "hvit renne og nedløp i begge ender", "hvorfor": "takrenner og nedløp finnes ikke på noe hus i modellen; under det kartet viser"},
+  {"hva": "fyllingene i dørbladet og profilene i gavltrekanten", "hvorfor": "tegnes som flate (dørbladet med midtlinje, gavltrekanten hvit med list nederst); profilene er under det kartet viser"}
+ ]
+}

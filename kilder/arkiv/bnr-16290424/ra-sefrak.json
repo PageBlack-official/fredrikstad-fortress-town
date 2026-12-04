@@ -1,0 +1,117 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner - SEFRAK-bygninger (lisens NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.954016531962283,59.20344724702058,10.955036548870092,59.20394623886692",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer (Matrikkelen) = bygg-id",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 1,
+    "askeladdenId": null,
+    "bredde": 570,
+    "bygningsendring": null,
+    "bygningsnummer": 16290424,
+    "bygningstype": "239",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "forholdAndreHus": "AS",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "188",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "15",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1000,
+    "lokaltNavn": "BAKGÅRN",
+    "objektnavn": "SIDEBYGNING, VOLDPORTGT. 72",
+    "opprinneligSosialtMiljø": "24",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 1,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-188",
+    "takform": "31",
+    "taktekking": null,
+    "tidsangivelse": "194",
+    "underbyggingsKonstr": "19",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "15"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-188",
+    "objektnavn": "SIDEBYGNING, VOLDPORTGT. 72",
+    "lokalt_navn": "BAKGÅRN",
+    "feltregistrert": "SARPSBORG, 18/12-95  EDITH SAND MELUMSVIK",
+    "etasjetall": "2",
+    "lengde_m": 10.0,
+    "bredde_m": 5.7,
+    "takform": {
+     "kode": "31",
+     "betyr": "Pulttak"
+    },
+    "yttervegg": {
+     "kode": "15",
+     "betyr": "Lafteverk"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "194",
+     "betyr": "Mellom årene 1975-1999"
+    },
+    "kjeller": {
+     "kode": "15",
+     "betyr": "Støpt golv direkte på grunnen"
+    },
+    "underbygning": {
+     "kode": "19",
+     "betyr": "Annen type grunnmur, se merknad"
+    },
+    "skorsteiner": 1,
+    "forhold_andre_hus": {
+     "kode": "AS",
+     "betyr": "Bygning som er en del av et anlegg, og er sammenbygd med andre"
+    },
+    "bygningstype": "239"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 2.0,
+   "sefrakId": "0106-1105-189",
+   "objektnavn": "UTHUS, VOLDPORTGT. 72",
+   "bygningsnummer": 193972195
+  },
+  {
+   "avstand_m": 3.4,
+   "sefrakId": "0106-1105-194",
+   "objektnavn": "HOVEDHUS, VOLDPORTGT. 72A",
+   "bygningsnummer": 193972187
+  },
+  {
+   "avstand_m": 11.0,
+   "sefrakId": "0106-1105-193",
+   "objektnavn": "UTHUS II, KIRKEGT. 30",
+   "bygningsnummer": 193972225
+  },
+  {
+   "avstand_m": 15.5,
+   "sefrakId": "0106-1105-123",
+   "objektnavn": "UTHUS I, VOLDPORTGT. 71",
+   "bygningsnummer": 193971288
+  },
+  {
+   "avstand_m": 15.9,
+   "sefrakId": "0106-1105-187",
+   "objektnavn": "HOVEDBYGNING, VOLDPORTGT. 72",
+   "bygningsnummer": 193868207
+  }
+ ]
+}

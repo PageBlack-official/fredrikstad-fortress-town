@@ -1,0 +1,728 @@
+{
+ "id": "bnr-193971946",
+ "navn": "Sidebygning, Kirkegt. 28 A, langs Voldportgaten (Google: Voldportgaten 70)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1741 (HUS 5): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0, v0c, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0",
+   "fasade": "langsida mot N (Voldportgaten), mai 2024, 4°, 4,4 m: veggen fra u 0 til ca. 13 med port, dør og tre vinduer, lest og målt (vidvinkel tett på, rutenettet treffer takfoten og foten)",
+   "pano": "xD1OOgYUj5ujN8uZOV9bxw",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (4° fra normalen, 4,4 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "samme langside, apr. 2010, 35°: samme port, dør og vinduer; veggen var hvit også da, vinduene brune",
+   "pano": "ZGnqhYdtGNQeHg1v_vA-AA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (35° fra normalen, 5,5 m)"
+  }
+ ],
+ "maalt_mot": "v0: takfoten (z 3,9 over kameraets bakke ved u 8) og bakken ved veggen (z 0,4 ved u 4,8 og u 8,1; gata stiger mot venstre, ca. 1,0 ved porten). Alle z i arket er trukket 0,4 (porten 1,0).",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-114 SIDEBYGNING, KIRKEGT. 28 A",
+  "kvartaltegning Kvartal4BITMP, kvartal7",
+  {
+   "kilde": "SEFRAK 0106-1105-114 (kilder/arkiv/bnr-193971946/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, KIRKEGT. 28 A, 621 - Universitet, høgskole m/auditorie,lesesal mv., Hus i 1 etasje, Vanlig saltak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1 piper, 1825-1849, 15.0 × 6.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 6.04 m, p90 6.63 m, sikkerhet høy"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   238,
+   238,
+   234
+  ],
+  "vegg_merknad": "hvit puss: i skygge mai 2024 165/164/186 (blåstikk fra himmelen), samme tone som de hvite omrammingene; SEFRAK: kalkpuss på teglmur",
+  "listverk": [
+   70,
+   56,
+   54
+  ],
+  "listverk_merknad": "mørk brune vinduskarmer og dør (v0 63/56/57)",
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "modellens (ortofoto 2024, brungrå); i v0 i skygge gammel tegl 69/65/70",
+  "takfot": 3.5,
+  "takfot_merknad": "takrenna, z 3,9 over kameraets bakke minus 0,4 (v0). DOM-kanten 4,5 (DOM leser også naboens vegg), DOM-mønet 6,5",
+  "sokkel": {
+   "h": 0.4,
+   "type": "puss",
+   "farge": [
+    150,
+    146,
+    140
+   ]
+  },
+  "mone": 6.5,
+  "takform": {
+   "form": "sal"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "N, mot Voldportgaten",
+   "venstre": [
+    30.0,
+    108.81
+   ],
+   "hoyre": [
+    16.26,
+    114.49
+   ],
+   "bilde": "v0",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "u": 1.75,
+     "z": 0.0,
+     "b": 2.55,
+     "h": 2.32,
+     "farge": [
+      33,
+      31,
+      37
+     ],
+     "merknad": "rundbuet portrom med mørk tofløyet port i en beige pusset del av veggen; bakken stiger her (z over gata ved porten)"
+    },
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 4.38,
+     "z": 0.58,
+     "b": 0.97,
+     "h": 2.06,
+     "farge": [
+      63,
+      56,
+      57
+     ],
+     "merknad": "mørkebrun dør med steintrinn"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.79,
+     "z": 1.12,
+     "b": 1.25,
+     "h": 1.56,
+     "merknad": "brun karm, smijernsgitter foran"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.44,
+     "z": 1.06,
+     "b": 1.54,
+     "h": 1.6,
+     "merknad": "brun karm, smijernsgitter"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.79,
+     "z": 1.04,
+     "b": 1.74,
+     "h": 1.57,
+     "merknad": "brun karm, smijernsgitter"
+    }
+   ],
+   "lest_u": [
+    0,
+    13.0
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024; SEFRAK -114: teglmur, kalkpuss (stemmer)",
+  "listverk": "Street View v0",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "Street View v0, målt",
+  "sokkel": "Street View v0 (grå sokkelband ca. 0,4 m)",
+  "takform": "SEFRAK -114: vanlig saltak; v0 viser én takflate mot gata (stemmer)",
+  "vinduer_dorer": "Street View v0 mai 2024, målt; v0c apr. 2010 samme",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.5 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 4.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: saltak (endefall [0.05, 0.15]; under 0,20 = gavl). Dokumentet: sal (husarket: SEFRAK -114: vanlig saltak; v0 viser én takflate mot gata (stemmer))"
+ },
+ "ukjent": [
+  "veggen u 13–14,9 (utenfor bildet)",
+  "gavlen mot S og veggen mot gården: inntil nabohus, ingen panorama",
+  "mønet (DOM 6,5)",
+  "om den beige delen med porten er samme bygg (SEFRAK 15,0 m, modellen 14,9) eller naboens"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "smijernsgitter foran vinduene",
+   "hvorfor": "kartet har ikke gitter"
+  },
+  {
+   "hva": "skilt og postkasser ved døra",
+   "hvorfor": "kartet har ikke skilt"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193971946/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 6.5,
+   "takfot": 4.5
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 14.9,
+   "beste": {
+    "pano": "xD1OOgYUj5ujN8uZOV9bxw",
+    "dato": "05.2024",
+    "vinkel": 4,
+    "avstand": 4.4,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 3.5,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.3 m",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "Street View 2024 (hvit puss) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.61))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 5"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Gatevandring (gatekamera + Street View med dato)"
+  ],
+  "bygg": {
+   "id": "bnr-193971946",
+   "p": [
+    [
+     16.26,
+     114.49
+    ],
+    [
+     30.0,
+     108.81
+    ],
+    [
+     27.13,
+     102.99
+    ],
+    [
+     23.84,
+     104.31
+    ],
+    [
+     22.52,
+     101.15
+    ],
+    [
+     19.85,
+     102.46
+    ],
+    [
+     18.5,
+     102.5
+    ],
+    [
+     12.0,
+     107.36
+    ]
+   ],
+   "h": 4.8,
+   "r": [
+    20.62,
+    107.16,
+    16.08,
+    10.23,
+    -22.5
+   ],
+   "rf": 0.81,
+   "tk": [
+    [
+     20.62,
+     107.16,
+     16.08,
+     10.23,
+     -22.5
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    236,
+    240,
+    240
+   ],
+   "navn": null,
+   "type": "university",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.8,
+   "tak2": [
+    [
+     [
+      27.62,
+      103.97,
+      5.392
+     ],
+     [
+      14.03,
+      110.76,
+      5.392
+     ],
+     [
+      12.0,
+      107.36,
+      1.443
+     ],
+     [
+      18.5,
+      102.5,
+      0.0
+     ],
+     [
+      19.85,
+      102.46,
+      0.567
+     ],
+     [
+      22.52,
+      101.15,
+      0.589
+     ],
+     [
+      23.84,
+      104.31,
+      4.006
+     ],
+     [
+      27.13,
+      102.99,
+      4.295
+     ]
+    ],
+    [
+     [
+      14.03,
+      110.76,
+      5.392
+     ],
+     [
+      27.62,
+      103.97,
+      5.392
+     ],
+     [
+      30.0,
+      108.81,
+      0.0
+     ],
+     [
+      16.26,
+      114.49,
+      1.059
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      16.26,
+      114.49,
+      1.059
+     ],
+     [
+      30.0,
+      108.81,
+      0.0
+     ]
+    ],
+    [
+     [
+      27.62,
+      103.97,
+      5.392
+     ],
+     [
+      27.13,
+      102.99,
+      4.295
+     ]
+    ],
+    [
+     [
+      30.0,
+      108.81,
+      0.0
+     ],
+     [
+      27.62,
+      103.97,
+      5.392
+     ]
+    ],
+    [
+     [
+      27.13,
+      102.99,
+      4.295
+     ],
+     [
+      23.84,
+      104.31,
+      4.006
+     ]
+    ],
+    [
+     [
+      23.84,
+      104.31,
+      4.006
+     ],
+     [
+      22.52,
+      101.15,
+      0.589
+     ]
+    ],
+    [
+     [
+      22.52,
+      101.15,
+      0.589
+     ],
+     [
+      19.85,
+      102.46,
+      0.567
+     ]
+    ],
+    [
+     [
+      19.85,
+      102.46,
+      0.567
+     ],
+     [
+      18.5,
+      102.5,
+      0.0
+     ]
+    ],
+    [
+     [
+      18.5,
+      102.5,
+      0.0
+     ],
+     [
+      12.0,
+      107.36,
+      1.443
+     ]
+    ],
+    [
+     [
+      12.0,
+      107.36,
+      1.443
+     ],
+     [
+      14.03,
+      110.76,
+      5.392
+     ]
+    ],
+    [
+     [
+      14.03,
+      110.76,
+      5.392
+     ],
+     [
+      16.26,
+      114.49,
+      1.059
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     23.74,
+     106.19,
+     6.6,
+     158.5
+    ]
+   ],
+   "vind": [
+    [
+     28.24,
+     109.54,
+     1.23,
+     0.9241,
+     -0.382,
+     0.382,
+     0.9241,
+     2.67,
+     2.46,
+     2,
+     0,
+     1,
+     "#4a3226"
+    ],
+    [
+     25.56,
+     110.65,
+     1.07,
+     0.9241,
+     -0.382,
+     0.382,
+     0.9241,
+     0.65,
+     2.14,
+     1,
+     0,
+     1
+    ],
+    [
+     24.31,
+     111.16,
+     1.44,
+     0.9241,
+     -0.382,
+     0.382,
+     0.9241,
+     1.09,
+     1.5,
+     0,
+     0,
+     1
+    ],
+    [
+     22.04,
+     112.1,
+     1.48,
+     0.9241,
+     -0.382,
+     0.382,
+     0.9241,
+     1.33,
+     1.48,
+     0,
+     0,
+     1
+    ],
+    [
+     19.45,
+     113.17,
+     1.53,
+     0.9241,
+     -0.382,
+     0.382,
+     0.9241,
+     1.25,
+     1.45,
+     0,
+     0,
+     1
+    ]
+   ],
+   "tegnet_vegger": [
+    1
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971946,
+     "uuid": "48aec67f-6ef9-554b-a3fc-1f4e383387ff",
+     "type": 621,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391063"
+     ]
+    }
+   ],
+   "takform": "sal",
+   "th": 0.35,
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010, lest 07.11; standpunkt sv-bnr-193971946-0 (aug. 2010)",
+    "vegg": [
+     23.13,
+     111.65
+    ],
+    "n": [
+     0.382,
+     0.9241
+    ],
+    "rader": [],
+    "dorer": 2
+   },
+   "arker": [
+    [
+     20.87,
+     111.93,
+     5.25,
+     0.382,
+     0.9241,
+     0.8,
+     0.81
+    ]
+   ],
+   "vegg_kilde": "Street View 2024 (hvit puss) = 2019-trykket (dømt): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "kvartal7",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.61))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvit puss) = 2019-trykket (dømt): tegningens farge; tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.61))",
+   "dor_farge": "#5a3a2c",
+   "karm_farge": "#4a2e24",
+   "takform_lest": "sal"
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "saltak",
+  "ender": [
+   "gavl",
+   "gavl"
+  ],
+  "endefall": [
+   0.05,
+   0.15
+  ],
+  "mone": 6.5,
+  "takfot": 4.5,
+  "ende_xy": [
+   [
+    13.18,
+    110.23
+   ],
+   [
+    28.05,
+    104.08
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

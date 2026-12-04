@@ -1,0 +1,1066 @@
+{
+ "id": "bnr-193868002",
+ "navn": "Færgeportgata 83, hjørnet mot Rådhusgata (SEFRAK: hovedbygning og sidebygning)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "forslag": false,
+  "av": "Studio",
+  "grunn": "OMRISS 2 (PAG-1893): vinkelen er delt med deler[] langs diagonalen fra ytterhjørnet (166,14/125,43) til innerhjørnet (169,15/114,76): hovedkroppen (armen langs Rådhusgata) og fløya langs Færgeportgata har hver sitt saltak (takfot 3,5, møne 7,2) som møtes i diagonalen. Det gir grat på ytterhjørnet og kilrenne inne, som i skråfoto 2024 mot S (ark 4) og a1 (ark 1): gavltrekanten i NV-veggen ved hjørnet er borte. hus.takform satt til sal langs langsida. Forslag false fordi NØ-veggen mot Færgeportgata fortsatt bare ses fra 4 m eller bak nabohuset (k8a/k8b, ark 3). | REVISJON 7 (PAG-1890), forslag false. Rettet etter Fables funn 23.11 07:26: taket var 88/76/82 (B > G, leses fiolettbrunt) og er satt til varm brun 132/116/106 etter k7a mai 2024 i sol (145/124/108, 1 : 0,85 : 0,74); vindusrekka på langsida (NV) er målt på nytt i a1 okt. 2022, der hele veggen ses fritt fra 10,9 m (2 vinduer, dør, 4 vinduer; den bakre rekka flyttet til 9,4/11,7/14,25/16,45). Forslag false fordi ytterhjørnet mot Rådhusgata/Færgeportgata er valmet i fotoet (a1, k7a, skråfoto 2024), mens kartet tegner en gavltrekant der: vinkeltak med valmet ytterhjørne finnes ikke i husarkveien (kode, PAG-1738). NØ-veggen mot Færgeportgata ses i tillegg bare fra 4 m eller bak nabohuset (k8a/k8b), så den kan ikke kontrolleres fritt ≥ 6 m."
+ },
+ "lest_av": "Studio 22.11 (lesebildene v6, v7 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v6",
+   "fasade": "langsida mot Rådhusgata (NV)",
+   "pano": "EmSo6Tw-Dk4nHU3lU3H6Lg",
+   "dato": "mai 2024",
+   "adresse": "23 Raadhusgaten",
+   "valgt_av": "verktoy/husark_bilde.py (44° fra normalen, 5,1 m, ikke hele bredden)"
+  },
+  {
+   "del": "v7",
+   "fasade": "veggen mot Færgeportgata (NØ)",
+   "pano": "xrynVP8iThwe-E6-Hz27Jg",
+   "dato": "mai 2024",
+   "adresse": "83 Færgeportgaten",
+   "valgt_av": "verktoy/husark_bilde.py (46° fra normalen, 5,8 m, ikke hele bredden)"
+  },
+  {
+   "del": "a1",
+   "fasade": "langsida mot Rådhusgata (NV)",
+   "pano": "BQKLbtxORxAmdxNVry5law",
+   "dato": "okt. 2022",
+   "valgt_av": "REVISJON 7 (pano.py: 10,9 m ut fra veggen, ingen omriss i siktlinja)"
+  }
+ ],
+ "maalt_mot": "v6: høyre hjørne ved bakken (u 17,73 av 17,9 m), takrenna (z 3,57 ved u 8,1 og 3,50 ved u 13,3). Vinduene ytterst blir bredere med avstanden, så veggplanet ligger trolig litt feil i modellen. v7: hjørnet ved Rådhusgata (u 13,2) og porten.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-230 (kilder/arkiv/bnr-193868002/sefrak.json)",
+   "sier": "HOVEDBYGNING, FÆRGEPORTG. 83, 136 - Andre småhus med 3 boliger eller flere, Hus i 1 etasje, Mansardtak, Lafteverk, Horisontalt trepanel med høvlet kantprofil, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1825-1849, 16.8 × 6.8 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-231 (kilder/arkiv/bnr-193868002/sefrak.json)",
+   "sier": "SIDEBYGNING, FÆRGEPORTGT. 83, 136 - Andre småhus med 3 boliger eller flere, Hus i 1 etasje, Mansardtak, Lafteverk, Ingen kledning utenpå konstruksjonen, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1825-1849, 5.6 × 6.8 m"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   192,
+   160,
+   110
+  ],
+  "vegg_merknad": "okergul liggende panel. g6b mai 2024 i sol 215/185/141; g7a mai 2024 i skygge 134/110/92, hvitbalansert mot det hvite nabohuset pb-6 (156/146/148) gir ca. 197/173/143. Arket hadde 198/166/108 (for mettet). Satt til 210/182/150 etter prøvebygging: med 204/174/128 tegnet modellen 206/168/106 i g6b, mot fotoets rå 215/185/141 (renderen legger på varm sol).",
+  "listverk": [
+   152,
+   105,
+   62
+  ],
+  "listverk_merknad": "brune karmer og vindskier (v6 152/105/62)",
+  "tak": [
+   132,
+   116,
+   106
+  ],
+  "tak_merknad": "mørk gråbrun tegl. Rå piksler: g7a mai 2024, NØ-takflaten i skygge, 71/63/69; g6a okt. 2019 87/73/77; v6h mai 2024 i sol 129/111/95; g6b mai 2024 i lav sol 143/120/102. Skråfoto 2024 S og E: 110/109/103 og 113/110/106, hvitbalansert mot hvit vegg i samme bilde (211/206/188) ca. 110/111/115, altså grå med dis. Arket hadde 146/125/108, og modellen tegnet da 131/110/88 i g7a, lyst og varmt. Satt mørkt så g7a og g6a leses innen ca. 10; i solbildene g6b/v6h blir modellen mørkere enn fotoet. | REVISJON 7 (PAG-1890, Fables funn 23.11 07:26: fiolettbrunt mot brunrød tegl): 88/76/82 har B > G og leses fiolett. I sol (k7a mai 2024, samme panorama som g6b) er taket 145/124/108 og 144/125/110 (R:G:B 1 : 0,85 : 0,74, varm brun); i skygge (a1 okt. 2022) 81/73/72, der himmellyset gjør tonen blåaktig (veggen i samme bilde 1 : 0,82 : 0,63 mot 1 : 0,86 : 0,67 i sol, så skyggen trekker ikke rødt ut av veggen, bare av taket). Prøvebygging 1 med 116/96/86 tegnet 114/87/72 i k7a (renderen ganger ca. 0,98/0,91/0,84 på denne flaten), mørkere og mer mettet enn fotoet; satt til 132/116/106, som gir ca. 129/106/89 i k7a, mellom solbildet (145/124/108) og skyggebildet a1 (81/73/72).",
+  "takfot": 3.5,
+  "takfot_merknad": "takrenna mot Rådhusgata 3,50–3,57 m (v6, to punkter); ved hjørnet mot Færgeportgata 3,9 (v7, 10 m unna). Modellen hadde 4,5",
+  "mone": 7.2,
+  "sokkel": {
+   "h": 0.45,
+   "type": "naturstein",
+   "farge": [
+    160,
+    154,
+    145
+   ]
+  },
+  "sokkel_merknad": "grå natursteinssokkel 0,4–0,5 m (g6b sol 197/189/173, g7a skygge 102/92/100)",
+  "takvinduer": [
+   {
+    "fasade": "langside",
+    "u": 4.0,
+    "inn": 1.2,
+    "b": 0.6,
+    "h": 0.8
+   },
+   {
+    "fasade": "langside",
+    "u": 11.0,
+    "inn": 1.2,
+    "b": 0.6,
+    "h": 0.8
+   }
+  ],
+  "piper": [
+   {
+    "fasade": "langside",
+    "u": 5.9,
+    "inn": 3.4,
+    "farge": [
+     92,
+     60,
+     52
+    ]
+   },
+   {
+    "fasade": "langside",
+    "u": 13.5,
+    "inn": 3.4,
+    "farge": [
+     92,
+     60,
+     52
+    ]
+   }
+  ],
+  "takform": {
+   "form": "sal",
+   "mone_langs": "langside"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NV, mot Rådhusgata",
+   "venstre": [
+    166.14,
+    125.43
+   ],
+   "hoyre": [
+    156.36,
+    110.46
+   ],
+   "bilde": "v6",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 1.9,
+     "z": 1.45,
+     "b": 1.25,
+     "h": 1.65,
+     "merknad": "vindu nr. 1 fra hjørnet mot Færgeportgata, manglet i arket (g6a okt. 2019, g6b mai 2024)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.5,
+     "z": 1.45,
+     "b": 1.3,
+     "h": 1.65
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_overlys",
+     "u": 7.0,
+     "z": 0.8,
+     "b": 1.3,
+     "h": 2.35,
+     "farge": [
+      99,
+      75,
+      62
+     ],
+     "merknad": "mørkebrun tofløyet fyllingsdør med utskåret overlys, brun karm; terskelen ca. 0,8 over gata (g6b), tre steintrinn"
+    },
+    {
+     "form": "trapp",
+     "u": 7.0,
+     "z": 0.8,
+     "b": 1.9,
+     "dyp": 1.2,
+     "trinn": 3,
+     "trinn_kilde": "talt i g6b mai 2024 og v6h: tre steintrinn",
+     "farge": "sokkel",
+     "merknad": "steintrapp uten rekkverk"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.4,
+     "z": 1.45,
+     "b": 1.2,
+     "h": 1.65
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 11.7,
+     "z": 1.45,
+     "b": 1.2,
+     "h": 1.65
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 14.25,
+     "z": 1.45,
+     "b": 1.2,
+     "h": 1.65
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 16.45,
+     "z": 1.45,
+     "b": 1.2,
+     "h": 1.65,
+     "merknad": "delvis bak huset i forgrunnen i g6b; plassering fra v6h"
+    }
+   ],
+   "maalt": "g6b mai 2024 (18,7 m, 40°) og g6a okt. 2019: rutenettet treffer hjørnet mot Færgeportgata ved u 0,65, og målestokken er satt så døra står der v6h (5 m) har den (7,0). Høydene fra g6b, der bakken langs veggen er flat (0,15–0,2 over kameraets bakke). | REVISJON 7 (PAG-1890): a1 okt. 2022 (BQKLbtxORxAmdxNVry5law, 10,9 m ut fra veggen, hele veggen fri fra hjørnet mot Færgeportgata til natursteinsmuren ved nabohuset): kameraet tilpasset til hjørnet (u 0), døra (7,0) og veggens ende (17,9); vinduskantene gir sentrene 1,9 / 4,5 | dør 7,0 | 9,4 / 11,7 / 14,25 / 16,45 (fire vinduer etter døra, som før, men den bakre rekka 0,2–0,35 m flyttet). Breddene i den fjerne enden vokser med avstanden (GAMLEBYEN), så 1,2 er beholdt der."
+  },
+  {
+   "navn": "gatevegg",
+   "vender": "NØ, mot Færgeportgata",
+   "venstre": [
+    178.5,
+    119.05
+   ],
+   "hoyre": [
+    166.14,
+    125.43
+   ],
+   "bilde": "v7",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 2.95,
+     "z": 1.65,
+     "b": 0.9,
+     "h": 0.35,
+     "merknad": "lavt liggende vindu i den stående panelte delen"
+    },
+    {
+     "form": "port",
+     "u": 5.3,
+     "z": 0.15,
+     "b": 2.1,
+     "h": 2.35,
+     "farge": [
+      72,
+      55,
+      64
+     ],
+     "merknad": "mørkebrun tofløyet port med vannrette fyllinger; høyre fløy står åpen i g7a"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.0,
+     "z": 1.67,
+     "b": 1.1,
+     "h": 1.6
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.25,
+     "z": 1.67,
+     "b": 0.95,
+     "h": 1.55,
+     "merknad": "ca. 1 m fra hjørnet mot Rådhusgata"
+    }
+   ],
+   "maalt": "g7a mai 2024 (4,3 m, 10°, rutenett): begge hjørnene står 0,6 m til venstre for rutenettet (venstre ved −0,6, høyre ved 13,1 av 13,9), så alle u er flyttet +0,6. Det gamle arket (v7, 46°, 5,8 m) la vinduene 0,6–1,8 m for langt mot venstre."
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Hvitbalansert på nytt i rev5 23.11 (PAG-1798, Fables funn: oker/gyllen brun, ikke blek beige). Solsida (NV, g6b mai 2024): veggen 175/154/125, hvit nabogavl i samme bilde 145/150/168 → faktor R ×1,06 G ×1,03 B ×0,92 → 186/159/115 (1 : 0,85 : 0,62). Overskyet (NØ, g7b nov. 2020): veggen 129/107/67 og 128/100/55, hvitt hus i samme bilde 106/105/100 → 129/108/71 (1 : 0,84 : 0,55). Skyggen (NØ, g7a mai 2024): 129/103/84 og 123/104/87, blåstikk fra himmelen. Satt til 192/160/110 (1 : 0,83 : 0,57, oker). Var 210/182/150 (1 : 0,87 : 0,71), som tegnes blek beige. Modellbildet i ark 1 leser 197/155/87 mot fotoets 213/183/140 i sol (renderen metter oker)",
+  "listverk": "Street View v6 mai 2024",
+  "tak": "Street View k7a mai 2024 (sol, 145/124/108) og a1 okt. 2022 (skygge), REVISJON 7; tidligere g7a, g6a, g6b, v6h og skråfoto 2024 (hvitbalansert)",
+  "takfot": "Street View v6 mai 2024, målt",
+  "vinduer_dorer": "Street View g6b/g6a (NV) og g7a (NØ) mai 2024 og okt. 2019, rutenett; v6h for døra; REVISJON 7: langsida (NV) målt på nytt i a1 okt. 2022 (10,9 m, kamera tilpasset til hjørne, dør og veggende)",
+  "mone": "DOM − DTM (kalkylen: møne 7,2 m), tak_dom",
+  "sokkel": "Street View g6b og g7a mai 2024",
+  "takarker": "lest: ingen takarker på gatesidene i g6b, g6a, v6h og g7a; modellens tre «arker» står der fotoet viser to takvinduer (NV) og ingenting (NØ)",
+  "takvinduer": "g6b mai 2024 (to takvinduer i takflaten mot Rådhusgata, u fra rutenettet + 1,0 for dybden i 40° skrått bilde)",
+  "piper": "ortofoto 2024 (to piper på mønet over fløya mot Rådhusgata, u 5,9 og 13,5); farge mørk tegl fra g6b",
+  "takform": "OMRISS 2 (PAG-1893): hovedkroppen (armen langs Rådhusgata) har saltak med mønet langs langsida (DOM − DTM 7,1–7,6 midt i armen); sørenden står mot nabohuset. Ytterhjørnet: se deler[0]"
+ },
+ "ukjent": [
+  "takform (SEFRAK sier mansardtak, modellen har vinkel saltak + saltak; fotoet avgjør det ikke)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "liggende panel",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "takvindu i taket mot Rådhusgata",
+   "hvorfor": "ikke målt"
+  },
+  {
+   "hva": "utskåret overlys over døra",
+   "hvorfor": "døra tegnes som tofløyet med overlys, uten ornament"
+  },
+  {
+   "hva": "stående panel i NØ-veggen u 0–3,5 (liggende panel ellers) og lufteluke ved u 1,4",
+   "hvorfor": "kartet tegner ikke kledning"
+  },
+  {
+   "hva": "mansardtak etter SEFRAK",
+   "hvorfor": "g6b og g7a viser rett takflate fra takfot til møne (saltak); modellens vinkel sal+sal er beholdt"
+  },
+  {
+   "hva": "karmen og overlyset over døra mot Rådhusgata er brune i fotoet",
+   "hvorfor": "døra tegnes med kartets lyse overlys; ingen form for brunt overlys med ornament"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 10.1 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (okergul) = kvartaltegningen kvartal6 (lys side, IoU 0.66): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl)); tegningen har rød (kvartaltegningen kvartal6 (IoU 0.66))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 6"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868002",
+   "p": [
+    [
+     178.5,
+     119.05
+    ],
+    [
+     176.4,
+     114.56
+    ],
+    [
+     175.0,
+     112.63
+    ],
+    [
+     174.98,
+     111.89
+    ],
+    [
+     169.15,
+     114.76
+    ],
+    [
+     165.68,
+     109.58
+    ],
+    [
+     163.62,
+     106.31
+    ],
+    [
+     156.36,
+     110.46
+    ],
+    [
+     166.14,
+     125.43
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    167.64,
+    114.63,
+    15.45,
+    18.43,
+    -29.7
+   ],
+   "rf": 0.7,
+   "tk": [
+    [
+     167.64,
+     114.63,
+     15.45,
+     18.43,
+     -29.7
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    247,
+    150,
+    82
+   ],
+   "navn": null,
+   "type": "apartments",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.5,
+   "tak2": [
+    [
+     [
+      176.71,
+      115.23,
+      4.199
+     ],
+     [
+      167.62,
+      120.5,
+      4.199
+     ],
+     [
+      169.15,
+      114.76,
+      0.0
+     ],
+     [
+      169.15,
+      114.76,
+      0.0
+     ],
+     [
+      169.15,
+      114.76,
+      0.001
+     ],
+     [
+      174.98,
+      111.89,
+      0.438
+     ],
+     [
+      175.0,
+      112.63,
+      1.089
+     ],
+     [
+      176.4,
+      114.56,
+      3.461
+     ]
+    ],
+    [
+     [
+      167.17,
+      120.76,
+      4.199
+     ],
+     [
+      164.21,
+      122.47,
+      4.199
+     ],
+     [
+      162.22,
+      119.44,
+      0.577
+     ]
+    ],
+    [
+     [
+      167.62,
+      120.5,
+      4.199
+     ],
+     [
+      176.71,
+      115.23,
+      4.199
+     ],
+     [
+      178.5,
+      119.05,
+      0.0
+     ],
+     [
+      166.14,
+      125.43,
+      0.672
+     ],
+     [
+      164.21,
+      122.47,
+      4.199
+     ],
+     [
+      167.17,
+      120.76,
+      4.199
+     ],
+     [
+      167.08,
+      121.11,
+      3.942
+     ],
+     [
+      167.53,
+      120.85,
+      3.942
+     ],
+     [
+      167.97,
+      120.59,
+      3.942
+     ]
+    ],
+    [
+     [
+      169.15,
+      114.76,
+      0.0
+     ],
+     [
+      167.62,
+      120.5,
+      4.199
+     ],
+     [
+      167.62,
+      120.5,
+      4.199
+     ],
+     [
+      167.97,
+      120.59,
+      3.942
+     ],
+     [
+      167.53,
+      120.85,
+      4.457
+     ],
+     [
+      160.23,
+      108.25,
+      4.457
+     ],
+     [
+      163.62,
+      106.31,
+      0.552
+     ],
+     [
+      165.68,
+      109.58,
+      0.407
+     ],
+     [
+      169.15,
+      114.76,
+      0.0
+     ]
+    ],
+    [
+     [
+      167.17,
+      120.76,
+      4.199
+     ],
+     [
+      162.22,
+      119.44,
+      0.577
+     ],
+     [
+      156.36,
+      110.46,
+      0.0
+     ],
+     [
+      160.23,
+      108.25,
+      4.457
+     ],
+     [
+      167.53,
+      120.85,
+      4.457
+     ],
+     [
+      167.08,
+      121.11,
+      3.942
+     ],
+     [
+      167.17,
+      120.76,
+      4.199
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      176.71,
+      115.23,
+      4.199
+     ],
+     [
+      176.4,
+      114.56,
+      3.461
+     ]
+    ],
+    [
+     [
+      178.5,
+      119.05,
+      0.0
+     ],
+     [
+      176.71,
+      115.23,
+      4.199
+     ]
+    ],
+    [
+     [
+      176.4,
+      114.56,
+      3.461
+     ],
+     [
+      175.0,
+      112.63,
+      1.089
+     ]
+    ],
+    [
+     [
+      175.0,
+      112.63,
+      1.089
+     ],
+     [
+      174.98,
+      111.89,
+      0.438
+     ]
+    ],
+    [
+     [
+      174.98,
+      111.89,
+      0.438
+     ],
+     [
+      169.15,
+      114.76,
+      0.001
+     ]
+    ],
+    [
+     [
+      169.15,
+      114.76,
+      0.0
+     ],
+     [
+      165.68,
+      109.58,
+      0.407
+     ]
+    ],
+    [
+     [
+      165.68,
+      109.58,
+      0.407
+     ],
+     [
+      163.62,
+      106.31,
+      0.552
+     ]
+    ],
+    [
+     [
+      163.62,
+      106.31,
+      0.552
+     ],
+     [
+      160.23,
+      108.25,
+      4.457
+     ]
+    ],
+    [
+     [
+      160.23,
+      108.25,
+      4.457
+     ],
+     [
+      156.36,
+      110.46,
+      0.0
+     ]
+    ],
+    [
+     [
+      162.22,
+      119.44,
+      0.577
+     ],
+     [
+      164.21,
+      122.47,
+      4.199
+     ]
+    ],
+    [
+     [
+      164.21,
+      122.47,
+      4.199
+     ],
+     [
+      166.14,
+      125.43,
+      0.672
+     ]
+    ],
+    [
+     [
+      156.36,
+      110.46,
+      0.0
+     ],
+     [
+      162.22,
+      119.44,
+      0.577
+     ]
+    ],
+    [
+     [
+      166.14,
+      125.43,
+      0.672
+     ],
+     [
+      178.5,
+      119.05,
+      0.0
+     ]
+    ],
+    [
+     [
+      167.53,
+      120.85,
+      4.457
+     ],
+     [
+      167.97,
+      120.59,
+      3.942
+     ]
+    ],
+    [
+     [
+      167.08,
+      121.11,
+      3.942
+     ],
+     [
+      167.53,
+      120.85,
+      4.457
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     171.82,
+     117.78,
+     7.03,
+     -25.8
+    ]
+   ],
+   "vind": [
+    [
+     160.36,
+     116.59,
+     1.1,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     156.82,
+     111.17,
+     1.6,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     158.59,
+     113.88,
+     1.6,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     162.14,
+     119.3,
+     1.6,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     163.91,
+     122.01,
+     1.6,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     165.68,
+     124.72,
+     1.6,
+     0.5469,
+     0.8372,
+     -0.8372,
+     0.5469,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868002,
+     "uuid": "7139773f-a0de-5f73-917d-b931c6053d88",
+     "type": 136,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17858430"
+     ],
+     "matrikkelenheter": [
+      "17391130"
+     ]
+    }
+   ],
+   "arker": [
+    [
+     170.35,
+     122.85,
+     5.01,
+     0.4587,
+     0.8886,
+     0.8,
+     0.9
+    ],
+    [
+     159.28,
+     113.44,
+     5.16,
+     -0.8372,
+     0.5469,
+     0.8,
+     0.9
+    ],
+    [
+     164.59,
+     121.56,
+     6.8,
+     -0.8372,
+     0.5469,
+     0.8,
+     0.9
+    ]
+   ],
+   "takform": "vinkel:sal+sal",
+   "th": 0.64,
+   "vegg_kilde": "Street View 2024 (okergul) = kvartaltegningen kvartal6 (lys side, IoU 0.66): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "kvartal6",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    },
+    "7": {
+     "tegning": "Street View",
+     "rader": [
+      5
+     ],
+     "dorer": 1,
+     "notat": [
+      "Street View mai 2024"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl)); tegningen har rød (kvartaltegningen kvartal6 (IoU 0.66))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (okergul) = kvartaltegningen kvartal6 (lys side, IoU 0.66): tegningens farge; tak: ortofoto 2024 (falmet tegl; mellombånd: Street View 2024 (rød tegl)); tegningen har rød (kvartaltegningen kvartal6 (IoU 0.66))",
+   "karm_farge": "#9a9a88"
+  }
+ },
+ "takarker": "lest",
+ "deler": [
+  {
+   "navn": "fløya langs Færgeportgata (østarmen av vinkelen), skåret mot hovedkroppen langs diagonalen ytterhjørne–innerhjørne",
+   "type": "hus",
+   "omriss": [
+    [
+     176.4,
+     114.56
+    ],
+    [
+     175.0,
+     112.63
+    ],
+    [
+     174.98,
+     111.89
+    ],
+    [
+     169.15,
+     114.76
+    ],
+    [
+     166.14,
+     125.43
+    ],
+    [
+     178.5,
+     119.05
+    ]
+   ],
+   "takfot": 3.5,
+   "mone": 7.2,
+   "takform": {
+    "form": "sal",
+    "mone_langs_xy": [
+     [
+      166.14,
+      125.43
+     ],
+     [
+      178.5,
+      119.05
+     ]
+    ]
+   },
+   "felt_kilder": {
+    "omriss": "matrikkel/FKB-omrisset delt langs diagonalen fra ytterhjørnet (166,14/125,43) til innerhjørnet (169,15/114,76): der møtes de to takene i grat (ute) og kilrenne (inne), skråfoto 02.05.2024 mot S",
+    "takfot": "husets (3,5, v6; 3,9 ved hjørnet i v7)",
+    "mone": "DOM − DTM (domkart 1 m): 7,1–7,7 langs mønet i østarmen, samme som hovedkroppen",
+    "takform": "skråfoto 2024 mot S: taket går rundt ytterhjørnet med grat; østenden står mot nabohuset (gavl). Snittet i diagonalen gir valmet ytterhjørne når begge kroppene har sal mot diagonalen",
+    "vegger": "gateveggen mot Færgeportgata ses bare fra 4 m eller bak nabohuset (k8a/k8b) og i skråfoto 2024 mot S. Ikke sett: innerveggen mot gården (ca. 6,5 m). Ingen kilde viser veggen; den står blank i kartet og er ukjent, ikke feil.",
+    "vegg": "husets",
+    "tak": "husets"
+   }
+  }
+ ]
+}

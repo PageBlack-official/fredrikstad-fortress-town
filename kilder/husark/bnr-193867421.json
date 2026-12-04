@@ -1,0 +1,704 @@
+{
+ "id": "bnr-193867421",
+ "navn": "Kabelmagasinet på Isegran: lavt pusset murhus med rødt teglsaltak, nedgravd bak vollmuren, gavler mot NV (over muren) og SØ",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio etter TEGN USETT 2-regelen (PAG-1942, bestilt av Fable/døgnvakta)",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1780 (HUS 21): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter.",
+  "forslag": true,
+  "grunn": "USETT-TEGNET: (lest: SØ-gavlen 155° (v2 apr. 2010 + skråfoto 2024 mot N, u flyttet +0,84 etter 2024, restavvik ≤ 0,35 m), NV-gavlen 335° (k0n apr. 2010, kontrollert i Commons «Isegran.JPG» 29.08.2006 innen 0,34 m og skråfoto 2024 mot S innen 0,30 m), tak, takform sal og takfarge (skråfoto 2024 fire retninger, ortofoto, DOM), pipa (skråfoto 2024 N); usett: langveggene 65° og 245° (jordvollen), blanke i veggfargen; dører: dorer1+dorer2). TEGN USETT 2 (PAG-1942): 44, 48, 52 OK og dom_sjekk OPPFYLT med arket godkjent | MÅL USETT 2 (PAG-1898): begge gavlene er lest. SØ-gavlen er målt i v2 apr. 2010 (26 m), NV-gavlen i k0n apr. 2010 (55 m), og begge er kontrollert mot skråfoto 2024 (samme åpninger). Veggfarge og tak er fra skråfoto 2024. Forslaget er false av tre grunner: NV-gavlen er målt 55 m unna (± 0,4); jordvollen opp til takfoten langs langveggene kan ikke tegnes (kartet viser blanke pussvegger der); og pipa i SØ-gavlen er ikke en form. Isegran har ingen Street View etter 2010."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v2, v0, v0k2, v1, v3, v3k2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "SØ-gavlen fra Mindre-alvs vei, apr. 2010, 21°, 26 m: grå pusset gavl i skygge, to vinduer oppe, to små rundbuede vinduer nede, pipe i gavlen over mønet; rutenettet treffer hjørnene og bakken",
+   "pano": "59W01J171-P31_8b5r0FTA",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (21° fra normalen, 26,2 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "NV-gavlen fra plassen ved flaggstengene, apr. 2010, 37°, 40 m: gavlen står over vollmuren, for langt unna til å måle",
+   "pano": "1ZPX0YN6fgBfpbFwa4GUFA",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (37° fra normalen, 40,2 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "samme, apr. 2010, 56 m: for langt unna",
+   "pano": "_WKtqk4beTVDM-WZJ7ZZNw",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (18° fra normalen, 56,8 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "NØ-langveggen fra vollen, apr. 2010, 2°, 24 m: bare gressvollen og taket; veggen er dekket av jord",
+   "pano": "Wha1E6FjqVn_BVs3opPWcg",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (2° fra normalen, 24,3 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "SV-langveggen fra Mindre-alvs vei, apr. 2010, 45°, 28 m: vollmuren foran, bare teglsaltaket med en luftehatt over muren; NV-gavlen ses skrått til venstre: lys grå puss, dør og to vinduer nede, to vinduer oppe",
+   "pano": "sy7QNcuN4ZzYmW11SQoVEg",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste (45° fra normalen, 27,7 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme, apr. 2010, 59 m: for langt unna",
+   "pano": "i3KRb3l-jIMPElVCXXnsxA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (36° fra normalen, 59,2 m)"
+  }
+ ],
+ "maalt_mot": "SØ-gavlen målt i v2 (rutenettet treffer begge hjørnene og bakken). Takfot 2,7 og møne 6,0 over bakken foran SØ-gavlen; DOM − DTM 5,2–5,5 langs mønet (DTM følger jordvollen rundt huset).",
+ "dokumentasjon": [
+  "Askeladden 213446-1 Halvbastion Isegran",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.79 m, p90 5.24 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 0.4 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; rest 0.9 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   186,
+   176,
+   158
+  ],
+  "vegg_merknad": "lys grå/beige puss (kalket mur): skråfoto N 2024, SØ-gavlen i sol 186/176/158; v3 apr. 2010 NV-gavlen i sol 165/125/96 (lav sol). Modellen hadde 242/240/232 fra Street View 2010",
+  "tak": [
+   182,
+   132,
+   105
+  ],
+  "tak_merknad": "rød tegl: skråfoto N 2024 182/132/105 i sol (dis); ortofoto 2024 oransjerød. Modellen hadde 196/92/72",
+  "listverk": [
+   140,
+   146,
+   133
+  ],
+  "listverk_merknad": "grå vindskier/avdekning på gavlene (skråfoto Ø 2024 140/146/133)",
+  "takfot": 2.7,
+  "takfot_merknad": "v2: takfoten ved begge hjørnene av SØ-gavlen 2,6–2,7 over bakken foran gavlen (boks.py). Langs langveggene ligger jordvollen opp mot takfoten (v1)",
+  "mone": 6.0,
+  "mone_merknad": "v2: gavltoppen 5,97 over bakken foran SØ-gavlen; DOM − DTM 5,2–5,5 langs mønet (DTM ligger i vollen)",
+  "takform": {
+   "form": "sal"
+  },
+  "piper": [
+   {
+    "fasade": "SØ-gavlen",
+    "u": 6.15,
+    "inn": 0.4,
+    "farge": [
+     178,
+     170,
+     156
+    ]
+   }
+  ]
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "SØ-gavlen",
+   "vender": "SØ, mot vollen innenfor",
+   "venstre": [
+    -371.66,
+    20.51
+   ],
+   "hoyre": [
+    -360.94,
+    25.49
+   ],
+   "bilde": "v2 apr. 2010 (høyder, form) + skråfoto 2024 mot N (u: affin modell fra takfothjørnene og gavlspissen, ark 2-skraaN)",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 4.96,
+     "z": 2.91,
+     "b": 0.85,
+     "h": 1.08,
+     "merknad": "venstre vindu oppe (v2, boks.py); rammetypen ikke lest på 26 m"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 7.34,
+     "z": 2.85,
+     "b": 0.89,
+     "h": 1.16,
+     "merknad": "høyre vindu oppe (v2); rammetypen ikke lest"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 3.49,
+     "z": 0.61,
+     "b": 0.99,
+     "h": 0.99,
+     "merknad": "lite vindu med rundbue nede til venstre, hvit ramme (v2); rundbuen er ikke uttrykt"
+    },
+    {
+     "form": "vindu",
+     "type": "liggende",
+     "u": 9.04,
+     "z": 0.67,
+     "b": 1.22,
+     "h": 0.89,
+     "merknad": "lite vindu med rundbue nede til høyre (v2); rødt lokk/benk står foran"
+    }
+   ],
+   "merknad": "TEGN USETT 2 (PAG-1942): de fire åpningene i v2 apr. 2010 står i skråfoto 02.05.2024 mot N med samme rekkefølge og innbyrdes avstand (2,42 mot 2,38 m oppe, 5,11 mot 5,55 nede), men hele raden 0,84 m lenger mot NØ (2010-hjørnet til venstre står i vollen). u er flyttet +0,84 etter 2024; restavvik 0,10–0,35 m. Høydene står fra v2 (nesten rett på); skråfotoet gir ± 0,7 i høyden og brukes ikke til z."
+  },
+  {
+   "navn": "NV-gavlen",
+   "vender": "NV, i flukt med vollmuren over Mindre-Alvs vei",
+   "venstre": [
+    -367.07,
+    38.83
+   ],
+   "hoyre": [
+    -377.92,
+    33.85
+   ],
+   "lengde": 11.94,
+   "bilde": "k0n (apr. 2010, 55 m, nesten rett på) + skråfoto 2024 mot S (samme åpninger)",
+   "merknad": "MÅL USETT 2 (PAG-1898): grå puss, dør midt i, ett vindu på hver side nede, to vinduer i gavlen over. u fra hjørnene i k0n (x 564 og 702, 11,6 px/m), kontrollert i skråfoto 2024 mot S (døra u 5,4–6,5, gavlvinduene u 4,2–4,8 og 6,8–7,6, nedre vinduer u ca. 3,0 og 8,8). Høydene: takfot → gavltopp (325 → 281 px) er 3,3 m (arkets møne − takfot), så 13,3 px/m; bakken foran gavlen ligger 0,85 m under bakken foran SØ-gavlen (DTM −4,45 mot −3,6), så takfoten står 3,55 over bakken her og bakken i bildet ved y 372 | TEGN USETT 2 (PAG-1942): kontrollert i Commons «Isegran.JPG» 29.08.2006 (nesten rett på, 18 px/m langs, 47 px/m i høyden): vinduene nede u 3,08 og 8,86, døra 5,94, gavlvinduene 4,51 og 7,03 (arket 2,74/8,97/5,88/4,65/7,11, alle innen 0,34 m); og i skråfoto 2024 mot S (affin): gavlvinduene 4,67 og 6,90, vinduet nede V 3,04 (innen 0,30 m). Merk: «Isegran.JPG» viser NV-gavlen, ikke SØ-gavlen som DØRER 2 skrev.",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 5.88,
+     "z": 0.0,
+     "b": 1.2,
+     "h": 2.3,
+     "farge": [
+      70,
+      62,
+      58
+     ],
+     "merknad": "mørk dør (x 625–639)",
+     "usikker": "± 0,3 m; foten skjult bak søppeldunkene"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.74,
+     "z": 1.2,
+     "b": 0.95,
+     "h": 1.13,
+     "merknad": "x 590–601, hvit ramme",
+     "usikker": "± 0,4 m (55 m unna)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.97,
+     "z": 1.2,
+     "b": 1.3,
+     "h": 1.13,
+     "merknad": "x 659–676, hvit ramme",
+     "usikker": "± 0,4 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.65,
+     "z": 3.5,
+     "b": 1.1,
+     "h": 1.08,
+     "merknad": "gavlvindu (x 611–624), 2 × 3 ruter",
+     "usikker": "± 0,4 m"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.11,
+     "z": 3.5,
+     "b": 1.1,
+     "h": 1.08,
+     "merknad": "gavlvindu (x 640–652)",
+     "usikker": "± 0,4 m"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "skråfoto N 2024",
+  "tak": "skråfoto N 2024 + ortofoto 2024",
+  "listverk": "skråfoto Ø 2024",
+  "takfot": "Street View apr. 2010 v2 (målt)",
+  "mone": "Street View apr. 2010 v2 (målt), DOM − DTM",
+  "takform": "saltak",
+  "vegger_ikke_sett": "TEGN USETT 2 (PAG-1942) / MÅL USETT 2 (PAG-1898): ikke sett, tegnet blanke: langveggene 65° (14,7 m) og 245° (14,7 m); jordvollen ligger opp mot takfoten langs begge (Street View apr. 2010 k1n/u0, skråfoto 2024 N/E/W)",
+  "vinduer_dorer": "SØ-gavlen: v2 apr. 2010 (høyder) + skråfoto 2024 mot N (u, +0,84); NV-gavlen: k0n apr. 2010, kontrollert i Commons «Isegran.JPG» 2006 og skråfoto 2024 mot S; TEGN USETT 2 (PAG-1942)"
+ },
+ "ukjent": [
+  "NV-gavlens mål (dør og fire vinduer sett i v3/v0 og skråfoto S, men bare 28–56 m og skrått): modellens tre elementer står",
+  "fargen i dag fra bakken (nyeste panorama apr. 2010)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "jordvollen ligger opp mot takfoten langs begge langveggene, og NV-gavlen står i flukt med vollmuren",
+   "hvorfor": "terrenget tegnes fra DTM, ikke fra arket"
+  },
+  {
+   "hva": "to små takhatter/lufter på SV-takflaten og en på NØ (skråfoto)",
+   "hvorfor": "ikke en form i arket"
+  },
+  {
+   "hva": "nedløpsrøret ved u ca. 3,8 på NV-gavlen",
+   "hvorfor": "ingen form ført (k0n x 607–610)"
+  },
+  {
+   "hva": "pipa i SØ-gavlen som en pilaster fra bakken til 1,2 m over mønet",
+   "hvorfor": "TEGN USETT 2 (PAG-1942): pipa over mønet er ført i hus.piper (u 6,15, skråfoto 2024 mot N); pilasteren ned gavlen er ikke en form (veggfarge)"
+  },
+  {
+   "hva": "langveggene 65° (14,7 m) og 245° (14,7 m): USETT, tegnet blanke i husets veggfarge",
+   "hvorfor": "TEGN USETT 2 (PAG-1942): jordvollen ligger opp mot takfoten på begge (Street View apr. 2010, skråfoto 2024 N/E/W); ingen åpninger gjettet (behold_ulest false). dører prøvd: rapport/dorer1/usett.csv (PAG-1917) og rapport/dorer2/usett.csv (PAG-1922)"
+  },
+  {
+   "hva": "lykt på armen til venstre for døra i NV-gavlen",
+   "hvorfor": "TEGN USETT 2 (PAG-1942): sett i Commons 2006 og k0n 2010, ikke en form"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "skråfoto (Blom/Terratec Urbex) 02.05.2024, fire retninger: saltak med møne NV–SØ, gavl mot NV og SØ; Street View apr. 2010 v2 (SØ-gavlen)",
+   "dato": "02.05.2024"
+  }
+ },
+ "usett": false,
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193867421/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "saltak",
+   "ender": [
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true
+   ],
+   "mone": 5.1,
+   "takfot": 0.3
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 11.9,
+   "beste": {
+    "pano": "_WKtqk4beTVDM-WZJ7ZZNw",
+    "dato": "04.2010",
+    "vinkel": 18,
+    "avstand": 56.8,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 14.7,
+   "beste": {
+    "pano": "Wha1E6FjqVn_BVs3opPWcg",
+    "dato": "04.2010",
+    "vinkel": 2,
+    "avstand": 24.3,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 11.8,
+   "beste": {
+    "pano": "59W01J171-P31_8b5r0FTA",
+    "dato": "04.2010",
+    "vinkel": 21,
+    "avstand": 26.2,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 14.7,
+   "beste": {
+    "pano": "i3KRb3l-jIMPElVCXXnsxA",
+    "dato": "04.2010",
+    "vinkel": 36,
+    "avstand": 59.2,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2010 (hvitkalket tegl, slitt, med rød murstein som skinner gjennom); eldre enn tegningen, men tegningen har ikke huset",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 3"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193867421",
+   "p": [
+    [
+     -377.92,
+     33.85
+    ],
+    [
+     -367.07,
+     38.83
+    ],
+    [
+     -360.94,
+     25.49
+    ],
+    [
+     -371.66,
+     20.51
+    ]
+   ],
+   "h": 2.64,
+   "r": [
+    -369.42,
+    29.65,
+    14.73,
+    11.93,
+    -65.3
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     -369.42,
+     29.65,
+     14.73,
+     11.93,
+     -65.3
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "navn": "Kabelmagasinet",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tak2": [
+    [
+     [
+      -366.31,
+      22.99,
+      5.969
+     ],
+     [
+      -372.5,
+      36.34,
+      5.969
+     ],
+     [
+      -377.92,
+      33.85,
+      0.0
+     ],
+     [
+      -371.66,
+      20.51,
+      0.073
+     ]
+    ],
+    [
+     [
+      -372.5,
+      36.34,
+      5.969
+     ],
+     [
+      -366.31,
+      22.99,
+      5.969
+     ],
+     [
+      -360.94,
+      25.49,
+      0.045
+     ],
+     [
+      -367.07,
+      38.83,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -377.92,
+      33.85,
+      0.0
+     ],
+     [
+      -372.49,
+      36.34,
+      5.969
+     ]
+    ],
+    [
+     [
+      -372.5,
+      36.34,
+      5.969
+     ],
+     [
+      -367.07,
+      38.83,
+      0.0
+     ]
+    ],
+    [
+     [
+      -367.07,
+      38.83,
+      0.0
+     ],
+     [
+      -360.94,
+      25.49,
+      0.045
+     ]
+    ],
+    [
+     [
+      -366.31,
+      22.99,
+      5.969
+     ],
+     [
+      -371.66,
+      20.51,
+      0.073
+     ]
+    ],
+    [
+     [
+      -360.94,
+      25.49,
+      0.045
+     ],
+     [
+      -366.31,
+      22.99,
+      5.969
+     ]
+    ],
+    [
+     [
+      -371.66,
+      20.51,
+      0.073
+     ],
+     [
+      -377.92,
+      33.85,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [
+    [
+     -370.0,
+     37.49,
+     1.52,
+     0.9088,
+     0.4171,
+     -0.4171,
+     0.9088,
+     1.3,
+     0.96,
+     0,
+     0,
+     1
+    ],
+    [
+     -372.51,
+     36.33,
+     1.05,
+     0.9088,
+     0.4171,
+     -0.4171,
+     0.9088,
+     1.23,
+     2.03,
+     1,
+     0,
+     1
+    ],
+    [
+     -375.26,
+     35.07,
+     1.56,
+     0.9088,
+     0.4171,
+     -0.4171,
+     0.9088,
+     1.33,
+     1.05,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867421,
+     "uuid": "875f3376-738c-5cff-91fa-abd208f09719",
+     "type": 529,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [
+      "17866045"
+     ],
+     "matrikkelenheter": [
+      "17390388"
+     ]
+    }
+   ],
+   "sk": null,
+   "takform": "sal",
+   "fasade_sv": {
+    "kilde": "Street View apr. 2010",
+    "sikkerhet": "høy",
+    "side": "N (fasaden som vender mot panoramaet; kamera så mot 169°)",
+    "vegg": [
+     -372.5,
+     36.34
+    ],
+    "n": [
+     -0.4171,
+     0.9088
+    ],
+    "kamera": [
+     -370.8,
+     41.7
+    ],
+    "heading": 169.0,
+    "rader": [
+     2
+    ],
+    "dorer": 1
+   },
+   "arker": [],
+   "piper": [],
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "Street View 2010 (hvitkalket tegl, slitt, med rød murstein som skinner gjennom); eldre enn tegningen, men tegningen har ikke huset",
+   "vegg_aar": 2010,
+   "farge_kilde": "vegg: Street View 2010 (hvitkalket tegl, slitt, med rød murstein som skinner gjennom); eldre enn tegningen, men tegningen har ikke huset; tak: ortofoto 2024 (rød tegl)",
+   "dor_farge": "#4a3a30",
+   "karm_farge": "#f0eee8",
+   "takform_lest": "sal",
+   "fasade_rett": [
+    0
+   ],
+   "register_ukjent": [
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

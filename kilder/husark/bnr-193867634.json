@@ -1,0 +1,726 @@
+{
+ "id": "bnr-193867634",
+ "navn": "Vollmesterboligen",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio etter TEGN USETT 1-regelen (PAG-1914, bestilt av Fable/døgnvakta)",
+  "dato": "2026-11-26",
+  "gjelder": "Bare data (PAG-1741). Godkjenning og fletting: PAG-1738 (Fable/Vegar).",
+  "forslag": true,
+  "grunn": "TEGN USETT 1 (PAG-1914): godkjent etter den nye utvalgsregelen (døgnvakta 26.11). Lest: NV-langveggen mot Voldgaten (Street View u1 apr. 2010, kontroll u0 mai 2024; sju vinduer, ca. 3,0 m mellom aksene; ark 1-u1), takform halvvalm SV / gavl NØ (skråfoto 2024 mot W og E, DOM). Usett: SØ-langveggen 123° (dør med trapp og ca. sju vinduer bare ovenfra i skråfoto, ikke målt), SV-gavlen 214° og NØ-gavlen 37° (bare 25–34 m unna); tegnet blanke i husets veggfarge (behold_ulest false, ark 4-usett). Takvinduet står som i Vegars dom nr 8. Med arket godkjent: 44, 48 og 52 OK, dom_sjekk OPPFYLT. | MÅL USETT 3 (PAG-1903): NV-langveggen mot Voldgaten er lest på nytt i u1 apr. 2010 (12 m, nesten vinkelrett) og kontrollert i u0 mai 2024: sju vinduer med ca. 3,0 m avstand. Den gamle lesingen hadde 2,55 m. Forslaget er false fordi SØ-langveggen 123° mot gården bare ses i skråfoto 2024 mot W (dør med trapp og ca. sju vinduer, ikke målt), og gavlene 214° og 37° bare ses 25–34 m unna. Takformen er modellens sal, ikke avgjort mot skråfoto."
+ },
+ "lest_av": "Studio 22.11 (verktoy/husark_maal.py, kalibrert per bilde mot hjørne og DOM-høyde)",
+ "kilder": [
+  {
+   "dokument": "Riksantikvaren, fredete bygninger",
+   "id": "116956-14",
+   "navn": "Vollmesterboligen",
+   "askeladden": "https://askeladden.ra.no/askeladden/?kid=116956-14",
+   "kulturminnesok": "https://kulturminnesok.no/ra/lokalitet/116956",
+   "datering": "1869",
+   "hovedmateriale": "Murstein",
+   "vern": "FOR KML 22a (Fredning av byggverk og anlegg i statens eie) (2008-12-11)",
+   "arkiv": "kilder/arkiv/bnr-193867634/ra-freda-bygning.json",
+   "hentet": "2026-11-22"
+  },
+  {
+   "dokument": "SEFRAK (Riksantikvaren)",
+   "arkiv": "kilder/arkiv/bnr-193867634/ra-sefrak.json",
+   "hentet": "2026-11-22",
+   "bruk": "kontroll av lengde/bredde (cm), etasjetall og skorsteiner"
+  },
+  {
+   "del": "v2",
+   "fasade": "langside mot Voldgaten",
+   "pano": "8z0q3vzwM9Ff1Qp7v9hWXA",
+   "dato": "mai 2024",
+   "valgt_av": "verktoy/husark_bilde.py"
+  }
+ ],
+ "maalt_mot": "Hvert bilde er kalibrert: u=0 i hjørnet og husfot→takfot skalert til takfoten Kartverkets DOM gir (modellens h). Googles posisjon kan ligge 1–3 m feil; plassene langs veggen er usikre ±0,5 m.",
+ "hus": {
+  "vegg": [
+   230,
+   231,
+   232
+  ],
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "listverk": [
+   58,
+   54,
+   52
+  ],
+  "takfot": 3.7,
+  "listverk_merknad": "olivenbrune og mørkebrune karmer; nærmeste eksisterende mørke listverkfarge",
+  "vegg_merknad": "hvitkalket tegl (RA 04 murstein); modellens hvite står",
+  "tak_merknad": "rød tegl, mosegrodd mot høyre (v2 mai 2024)",
+  "mone": 6.8,
+  "takform": {
+   "form": "halvvalm",
+   "ender": [
+    {
+     "xy": [
+      130.93,
+      -95.56
+     ],
+     "form": "halvvalm"
+    },
+    {
+     "xy": [
+      144.66,
+      -75.45
+     ],
+     "form": "sal"
+    }
+   ],
+   "gavl_til": 4.79
+  }
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "langside mot Voldgaten",
+   "vender": "NV, mot Voldgaten",
+   "venstre": [
+    141.23,
+    -73.1
+   ],
+   "hoyre": [
+    127.37,
+    -93.12
+   ],
+   "bilde": "u1",
+   "maalt_mot": "hjørnet (venstre) u=0 og høyden husfot→takfot = 3.7 m (Kartverket DOM, modellens h) i samme bilde; skala 0.90",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 2.1,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 5.0,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 8.0,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 10.95,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 13.9,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 17.05,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 20.3,
+     "z": 1.15,
+     "b": 1.05,
+     "h": 1.75,
+     "merknad": "seks ruter (to rammer à tre), mørke olivenbrune karmer"
+    }
+   ],
+   "merknad": "MÅL USETT 3 (PAG-1903): lest på nytt i u1 apr. 2010 (pano PZ0d41bmqpeywJ-l96Z4RQ, 12 m, nesten vinkelrett: retning 121,7 mot veggnormalen 125). Hjørnene x 65 og 1255 (1190 px for 24,35 m, ca. 49 px/m), foten y 357 og takfoten y 172 (3,7 m, ca. 50 px/m). Sju vinduer med sentre x 168/308/458/601/747/900/1060. Kontroll u0 mai 2024: de samme sju. Den gamle lesingen (skala 0,90, u < 19,5) hadde vindusaksene 2,55 m fra hverandre; fotoet gir ca. 3,0 m. ± 0,3 i u og høyde",
+   "lengde": 24.35,
+   "lest_u": [
+    0,
+    24.35
+   ]
+  }
+ ],
+ "felt": {
+  "omriss": {
+   "klasse": "maalt",
+   "kilde": "kommunekart FKB 29.10",
+   "dato": "2026-10-29"
+  },
+  "hoyde": {
+   "klasse": "maalt",
+   "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+   "dato": "2026-10-30"
+  },
+  "takform": {
+   "klasse": "foto",
+   "verdi": "halvvalm",
+   "kilde": "skråfoto 2024 mot W (10.05.2024) og mot E (02.05.2024): SV-enden halvvalm, NØ-enden gavl; DOM (tak_dom) leser det samme",
+   "dato": "2024"
+  },
+  "vegg": {
+   "klasse": "foto",
+   "kilde": "Street View 2024 (hvit (kalket tegl)) = kvartaltegningen tell (skygge side, IoU 0.57): tegningens farge",
+   "dato": "2024"
+  },
+  "tak": {
+   "klasse": "foto",
+   "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.57))",
+   "dato": "2024"
+  },
+  "sokkel": {
+   "klasse": "foto",
+   "kilde": "v2 mai 2024: ingen sokkel synlig, kalket tegl ned til gresset",
+   "dato": "2024"
+  },
+  "piper": {
+   "klasse": "tegning",
+   "kilde": "SEFRAK «HOVEDBYGNING, VOLDGT. 97 (VOLLMESTERBOLIG)»: 3 skorsteiner; v2 mai 2024 viser 3 (modellen 2)",
+   "dato": "1993/2024"
+  },
+  "vinduer": {
+   "klasse": "husark",
+   "kilde": "lest i v2 (fasadene i arket); fasader uten bilde: modellens elementer står (behold_ulest)",
+   "dato": "2024"
+  }
+ },
+ "ukjent": [],
+ "ikke_uttrykt": [
+  {
+   "hva": "6-rute vinduer",
+   "hvorfor": "tegnes som krysspost, nærmeste vindustype"
+  },
+  {
+   "hva": "tredje pipe",
+   "hvorfor": "husarket eier ikke pipene; avviket står i felt.piper"
+  },
+  {
+   "hva": "SØ-langveggen 123° (24,1 m) mot gården: USETT, tegnet blank i husets veggfarge",
+   "hvorfor": "TEGN USETT 1 (PAG-1914): skråfoto 2024 mot W viser en dør med trapp og ca. sju vinduer ovenfra (ca. 40 px/m), men de er ikke målt, så ingen åpninger er tegnet (behold_ulest false; modellens ene vindu på veggen er tatt ut). Prøvde dører: Street View alle år innen 60 m (u0–u2 + k-skudd: ingen panorama mot gården), skråfoto 2024 fire retninger, ortofoto, registerarkets dokumentasjon og SEFRAK"
+  },
+  {
+   "hva": "SV-gavlen 214° (8,6 m) og NØ-gavlen 37° (8,0 m): USETT, tegnet blanke i husets veggfarge",
+   "hvorfor": "TEGN USETT 1 (PAG-1914): SV-gavlen ses bare 34 m unna (k1i nov. 2020), NØ-gavlen bare 25 m unna (k3i nov. 2020) og bak trær i 2010; ikke lest, ingen åpninger gjettet. Takformen (halvvalm SV, gavl NØ) er lest i skråfoto 2024 og DOM"
+  },
+  {
+   "hva": "takvinduet",
+   "hvorfor": "står som i Vegars dom nr 8 (ett takvindu); ikke sett i skråfoto 2024, men domen går foran (dom_sjekk)"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 6.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "foto",
+    "kilde": "Street View 2024 (hvit (kalket tegl)) = kvartaltegningen tell (skygge side, IoU 0.57): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.57))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 8"
+   }
+  },
+  "elementer": [
+   [
+    "foto",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "Street View-fasader (Vegars Chrome 29.10.2026)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193867634",
+   "p": [
+    [
+     147.62,
+     -77.84
+    ],
+    [
+     134.49,
+     -98.0
+    ],
+    [
+     127.37,
+     -93.12
+    ],
+    [
+     141.23,
+     -73.1
+    ]
+   ],
+   "h": 3.7,
+   "r": [
+    137.82,
+    -85.52,
+    8.63,
+    24.35,
+    -34.4
+   ],
+   "rf": 0.95,
+   "tk": [
+    [
+     137.82,
+     -85.52,
+     8.63,
+     24.35,
+     -34.4
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    230,
+    231,
+    232
+   ],
+   "navn": "Vollmesterboligen",
+   "type": "office",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 2.0,
+   "tak2": [
+    [
+     [
+      144.56,
+      -75.57,
+      4.316
+     ],
+     [
+      130.93,
+      -95.56,
+      4.316
+     ],
+     [
+      134.49,
+      -98.0,
+      0.0
+     ],
+     [
+      147.62,
+      -77.84,
+      0.509
+     ]
+    ],
+    [
+     [
+      130.93,
+      -95.56,
+      4.316
+     ],
+     [
+      144.56,
+      -75.57,
+      4.316
+     ],
+     [
+      141.23,
+      -73.1,
+      0.173
+     ],
+     [
+      127.37,
+      -93.12,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      147.62,
+      -77.84,
+      0.509
+     ],
+     [
+      134.49,
+      -98.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      134.49,
+      -98.0,
+      0.0
+     ],
+     [
+      130.93,
+      -95.56,
+      4.316
+     ]
+    ],
+    [
+     [
+      130.93,
+      -95.56,
+      4.316
+     ],
+     [
+      127.37,
+      -93.12,
+      0.0
+     ]
+    ],
+    [
+     [
+      127.37,
+      -93.12,
+      0.0
+     ],
+     [
+      141.23,
+      -73.1,
+      0.173
+     ]
+    ],
+    [
+     [
+      144.56,
+      -75.57,
+      4.316
+     ],
+     [
+      147.62,
+      -77.84,
+      0.509
+     ]
+    ],
+    [
+     [
+      141.23,
+      -73.1,
+      0.173
+     ],
+     [
+      144.56,
+      -75.57,
+      4.316
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     140.15,
+     -82.22,
+     7.07,
+     55.3
+    ],
+    [
+     135.53,
+     -88.89,
+     7.12,
+     55.3
+    ]
+   ],
+   "vind": [
+    [
+     146.56,
+     -79.47,
+     1.6,
+     -0.5457,
+     -0.8379,
+     0.8379,
+     -0.5457,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     140.43,
+     -74.26,
+     2.29,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     0.83,
+     1.57,
+     0,
+     0,
+     1
+    ],
+    [
+     139.05,
+     -76.25,
+     2.25,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     0.97,
+     1.62,
+     0,
+     0,
+     1
+    ],
+    [
+     137.54,
+     -78.44,
+     2.2,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     0.96,
+     1.69,
+     0,
+     0,
+     1
+    ],
+    [
+     135.95,
+     -80.73,
+     2.15,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     1.1,
+     1.78,
+     0,
+     0,
+     1
+    ],
+    [
+     134.2,
+     -83.25,
+     2.11,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     1.17,
+     1.79,
+     0,
+     0,
+     1
+    ],
+    [
+     132.31,
+     -85.99,
+     2.02,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     1.35,
+     1.91,
+     0,
+     0,
+     1
+    ],
+    [
+     130.28,
+     -88.92,
+     1.98,
+     0.5692,
+     0.8222,
+     -0.8222,
+     0.5692,
+     1.48,
+     1.95,
+     0,
+     0,
+     1
+    ]
+   ],
+   "fasade_kilde": "gatevandring-maalt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193867634,
+     "uuid": "6ab48169-d76e-5f18-9eeb-e203c0313837",
+     "type": 311,
+     "kulturminne": true,
+     "sefrak": true,
+     "adresser": [
+      "17876048"
+     ],
+     "matrikkelenheter": [
+      "17391146"
+     ]
+    }
+   ],
+   "takvinduer": [
+    [
+     142.5,
+     -78.5,
+     0.9,
+     0.9
+    ]
+   ],
+   "sk": null,
+   "takform": "sal",
+   "th": 0.8,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024, lest 07.11; standpunkt sv-bnr-193867634-1 (mai 2024)",
+    "vegg": [
+     134.3,
+     -83.11
+    ],
+    "n": [
+     -0.8222,
+     0.5692
+    ],
+    "rader": [],
+    "dorer": 0
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (hvit (kalket tegl)) = kvartaltegningen tell (skygge side, IoU 0.57): tegningens farge",
+   "vegg_aar": 2024,
+   "fasade_tegning": {
+    "0": {
+     "tegning": "tell",
+     "rader": [
+      1
+     ],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.57))",
+   "tak_aar": 2024,
+   "farge_kilde": "vegg: Street View 2024 (hvit (kalket tegl)) = kvartaltegningen tell (skygge side, IoU 0.57): tegningens farge; tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen tell (IoU 0.57))",
+   "karm_farge": "#7d6e40",
+   "takform_lest": "valm",
+   "fasade_rett": [
+    2
+   ]
+  }
+ },
+ "felt_kilder": {
+  "vinduer_dorer": "MÅL USETT 3 (PAG-1903): NV-langveggen lest i Street View u1 apr. 2010, kontroll u0 mai 2024",
+  "vegger_ikke_sett": "TEGN USETT 1 (PAG-1914) / MÅL USETT 3 (PAG-1903): ikke sett, tegnet blanke: SØ-langveggen 123° (24,1 m) mot gårdsplassen, ingen panorama (kalkylen) og bare i skråfoto 2024 mot W (dør med trapp og ca. sju vinduer, ca. 40 px/m ovenfra, ikke målt); SV-gavlen 214° (8,6 m) bare 34 m unna (k1i nov. 2020); NØ-gavlen 37° (8,0 m) bare 25 m unna (k3i nov. 2020) og bak trær i 2010",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 6.8 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.5 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): DOM: gavl+halvvalm (endefall [0.4, 0.06]; under 0,20 = gavl). Endene uten gavl har dokumentets form (halvvalm: skråfoto 2024 mot W (10.05.2024) og mot E (02.05.2024): SV-enden halvvalm, NØ-enden gavl; DOM (tak_dom) leser det samme)",
+  "takform": "halvvalm",
+  "takform_merknad": "skråfoto 2024 mot W og E: SV-enden halvvalm, NØ-enden gavl, som DOM (tak_dom: endefall 0,40 / 0,06)"
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "gavl+halvvalm",
+  "ender": [
+   "halvvalm",
+   "gavl"
+  ],
+  "endefall": [
+   0.4,
+   0.06
+  ],
+  "mone": 6.8,
+  "takfot": 3.5,
+  "ende_xy": [
+   [
+    130.93,
+    -95.56
+   ],
+   [
+    144.66,
+    -75.45
+   ]
+  ],
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "gj-512 … gj-519",
+ "navn": "Isegran halvbastion, nordfronten langs Mindre-Alvs vei (natursteinsmuren med torv)",
+ "sak": "PAG-1775 (Vegar 22.11 18:39: «Det er et hus lagd av samme stein som Det grundmurede provianthus der, som i dag er hvitt»)",
+ "identitet": {
+  "funn": "Det eneste natursteinsverket i Vegars utsnitt er bastionsmuren langs veien. Fra veien leser den som et langt, lavt steinhus med torvtak, med gavlen til Kabelmagasinet felt inn i muren. Muren fantes ikke i modellen; der sto bar (hvit) bakke.",
+  "dokument": "Askeladden 213446-1 Halvbastion Isegran (koblet til bnr-193867421 i husregisteret)",
+  "ikke_steinhus": [
+   {"id": "bnr-193867413", "navn": "Minehallen", "hvorfor": "Street View apr. 2010 (OT6nc1QpDIn8n30nzZwvvQ) og skråfoto 02.05.2024: rød tegl i bindingsverk, mørkt tak; SEFRAK -100 «utmurt bindingsverk». Modellen tegner den lys/hvit med lyst tak: feil farge, men ikke stein. Ikke endret i denne saken."},
+   {"id": "bnr-193867421", "navn": "Kabelmagasinet", "hvorfor": "Street View apr. 2010 (sy7QNcuN4ZzYmW11SQoVEg, 1ZPX0YN6fgBfpbFwa4GUFA) og skråfoto 2024: kalket mur, slitt hvit/lys grå (tegl skinner gjennom). Hvit i modellen er riktig. Ikke endret."},
+   {"id": "pb-22", "navn": "Kruttmagasinet", "hvorfor": "Skråfoto 2024: jorddekket hvelv med lys natursteinsfront mot stien. Kan være det Vegar mener; ikke lest i Street View i denne saken."}
+  ]
+ },
+ "felt": {
+  "linje": {"verdi": "(-410,0 22,5) → (-377,9 33,85) [Kabelmagasinets NV-hjørne]; (-367,07 38,83) [NØ-hjørne] → (-354,0 46,0)", "klasse": "maalt", "kilde": "Kartverket DTM 1 m: foten av skråningen veg → bastionstopp (veg ca. 2,3 moh, topp 5,8–7,6 moh), kontrollert mot ortofoto 2024 og Street View"},
+  "hoyde": {"verdi": "2,5 m over veien, torvkant 0,35 m oppå", "klasse": "foto", "kilde": "Street View sy7QNcuN4ZzYmW11SQoVEg apr. 2010: murtoppen mot døra i Kabelmagasinets gavl (dør ca. 2 m)"},
+  "fot": {"verdi": "laveste DTM 1–2 m ut mot veien per 5–6 m-stykke (y0 −0,6 … −1,8 under linja)", "klasse": "maalt", "kilde": "data/bakke.json (DTM)"},
+  "vegg": {"verdi": "naturstein, farge [180,166,160], skygge [122,112,110], samme stein og mønster som Provianthuset", "klasse": "foto", "kilde": "Street View 2010 (grå/brun kløyvd naturstein i ujevne skift) + Provianthusets ark (bnr-193870317 hus.sokkel, naturstein)"},
+  "topp": {"verdi": "torv", "klasse": "foto", "kilde": "Street View 2010: vissent gress/torv over muren"},
+  "aapninger": {"verdi": "ingen i muren", "klasse": "foto", "kilde": "Street View 2010, tre panoramaer"},
+  "ikke_lest": "østfronten fra hjørnet (-354,46) og sørover mot Kruttmagasinet, og vestfronten bak Minehallen: ikke sett i Street View, ikke tegnet"
+ }
+}

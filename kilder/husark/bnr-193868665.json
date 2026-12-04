@@ -1,0 +1,540 @@
+{
+ "id": "bnr-193868665",
+ "navn": "okergult laftet uthus med stående panel og pulttak mot Færgeportgaten, inntil porten «85» (SEFRAK Uthus, Færgeportgt. 85)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1782 (HUS 23): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v0b, v0, v0c, v1, v1c, s1, s2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v0b",
+   "fasade": "gavlveggen mot gata (NØ), okt. 2022, 10°, 4,4 m: stående over- og underliggerpanel, slitt okergult, et lite vindu med sprosser og en tettet luke oppe. Takkanten stiger fra porten «85» mot det hvite nabohuset i NV (pulttak). Rutenettet treffer bakken (DTM: veggen +0,05 over kameraet), men det hvite husets hjørne står på u 1,9, ikke 2,4: Googles posisjon ligger ca. 0,5 m feil langs veggen. MÅLT her",
+   "pano": "YluQEr1B-FurLEWZp2z33w",
+   "dato": "okt. 2022",
+   "valgt_av": "mest vinkelrett, alle år (10° fra normalen, 4,4 m)"
+  },
+  {
+   "del": "v0",
+   "fasade": "samme vegg, mai 2024, 45°, 6,2 m, motlys: samme panel, vindu og luke; fargen i dag. Ikke målt (skrått)",
+   "pano": "440fgToXkvhC9qpokMD4GA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (45° fra normalen, 6,2 m)"
+  },
+  {
+   "del": "v0c",
+   "fasade": "samme, apr. 2010, 24°, 4,7 m: veggen solbelyst okergul, samme vindu og luke. Kontroll",
+   "pano": "dsHRNP1xz9-oqaL7DNYYSA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (24° fra normalen, 4,7 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "mot Ø-veggen (5,5 m) fra gata, mai 2024, 52°, 7,3 m: bildet ser porten «85» og gavlveggen; Ø-veggen innenfor porten ses ikke. Ikke brukt",
+   "pano": "440fgToXkvhC9qpokMD4GA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (52° fra normalen, 7,3 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "samme, apr. 2010, 72°, 6,8 m: samme. Ikke brukt",
+   "pano": "dsHRNP1xz9-oqaL7DNYYSA",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (72° fra normalen, 6,8 m)"
+  },
+  {
+   "del": "s1",
+   "fasade": "fra Færgeportgaten mot huset, mai 2024, 8 m: hele rekka fra Ø mot V: okergult toetasjes hus (bnr-193868029), porten «85», uthusets gavl med det lille vinduet, det hvite huset. Takkanten stiger mot V. Kontroll av identitet",
+   "pano": "dRAnOQjpNvWy8XSv7GfVgQ",
+   "dato": "mai 2024",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste (–° fra normalen, 8,2 m)"
+  },
+  {
+   "del": "s2",
+   "fasade": "samme, apr. 2010, 9 m: porten står åpen og viser en smal gjennomgang inn i gården; uthuset solbelyst gult. Kontroll",
+   "pano": "dsHRNP1xz9-oqaL7DNYYSA",
+   "dato": "apr. 2010",
+   "valgt_av": "sikt mot tyngdepunktet, nærmeste 2008–2010 (–° fra normalen, 8,9 m)"
+  }
+ ],
+ "maalt_mot": "gavlveggen mot gata målt i v0b (okt. 2022, 10°, 4,4 m) med boks.py; u flyttet +0,5 m etter hjørnet mot det hvite nabohuset (Googles posisjon). Bakken ved veggen fra DTM (+0,05). Takform, møne og takfot fra DOM − DTM (B_domkart.py) og takkanten i v0b.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-223 UTHUS, FÆRGEPORTGT. 85",
+  "kvartaltegning kvartal6",
+  {
+   "kilde": "SEFRAK 0106-1105-223 (kilder/arkiv/bnr-193868665/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "UTHUS, FÆRGEPORTGT. 85, 181 - Garasje, uthus, anneks til bolig, Hus i 1 1/2 etasje, Pulttak, Lafteverk, Vertikalt over-og underliggerpanel, med eller uten kantskjæring, Grunnmur. Naturstein uten bindemiddel (tørrmur), 1825-1849, 8.0 × 4.2 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 4.26 m, p90 4.45 m, sikkerhet lav (bare 7 piksler)"
+  },
+  {
+   "kilde": "Fredrikstad kommune skråfoto (Blom/Terratec Urbex) 2024, mot N/Ø/S/V (02.05/10.05.2024; bare lokalt, lisens ikke avklart)",
+   "klasse": "foto",
+   "sier": "huset er smalt og ligger klemt mellom det hvite huset (bnr-193868010) og bnr-193868029; takflaten kan ikke skilles sikkert fra nabotakene i midtutsnittet"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1, 1 m-ruter (hus23-verktoy/B_domkart.py)",
+   "sier": "jevnt fall fra 5,0–5,1 ved V-veggen til 2,8–3,0 ved Ø-kanten; ingen møne"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   186,
+   146,
+   92
+  ],
+  "vegg_merknad": "slitt okergul panel. Rå prøver: v0c apr. 2010 i skygge 102/91/59, hvitbalansert mot det hvite naboveggen i samme bilde (111/116/120) → ca. 214/182/116; v0 mai 2024 i motlys 124/105/99 og s1 mai 2024 122/95/77, mer brunt og falmet. Nyeste foto (2024) viser malingen mer slitt, satt mellom. Modellens 244/244/244 er feil (hvitt)",
+  "listverk": [
+   186,
+   146,
+   92
+  ],
+  "listverk_merknad": "ingen lyse hjørnebord eller vindskier; planker og lister i samme slitte okerfarge",
+  "tak": [
+   132,
+   122,
+   112
+  ],
+  "tak_merknad": "takflaten ses ikke fra gata (stiger bort fra kameraet). Ortofoto 2024 brungrå (modellens), skråfotoet skiller den ikke sikkert fra nabotakene",
+  "takfot": 3.6,
+  "takfot_merknad": "lav side mot Ø: DOM 4,4 → 3,7–3,9 den siste meteren innenfor Ø-kanten, forlenget og trukket 0,4. Takkanten i v0b ligger 4,4 på u 0 og stiger 0,27 m per m mot V; ved porten (1,7 m utenfor omrisset) ca. 3,9",
+  "mone": 5.0,
+  "takform": {
+   "form": "pult",
+   "hoy_side": {
+    "a": [
+     189.25,
+     103.61
+    ],
+    "b": [
+     193.55,
+     112.09
+    ]
+   }
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavlveggen mot Færgeportgaten",
+   "vender": "NØ",
+   "venstre": [
+    195.48,
+    110.68
+   ],
+   "hoyre": [
+    193.55,
+    112.09
+   ],
+   "bilde": "v0b",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 0.27,
+     "z": 2.31,
+     "b": 0.45,
+     "h": 0.61,
+     "merknad": "lite vindu med seks ruter, lys karm (v0b okt. 2022; u flyttet +0,5 etter hjørnet, ses også i v0 og v0c)",
+     "usikker": "u ±0,3 (Googles posisjon)"
+    },
+    {
+     "form": "tettet",
+     "u": 1.66,
+     "z": 2.21,
+     "b": 1.09,
+     "h": 1.19,
+     "farge": [
+      176,
+      138,
+      86
+     ],
+     "merknad": "tettet lasteluke: ramme av lister i panelet, samme farge som veggen (v0b)",
+     "usikker": "u ±0,3"
+    }
+   ],
+   "lest_u": [
+    0,
+    2.4
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v0 mai 2024 og s1 mai 2024 (farge i dag), hvitbalansert mot v0c apr. 2010",
+  "listverk": "Street View v0b, ingen lyse lister",
+  "tak": "ortofoto 2024 (modellens), ikke lest i Street View",
+  "takfot": "DOM (B_domkart.py), kontroll takkanten i v0b",
+  "mone": "DOM (B_domkart.py: 5,0–5,1 langs V-veggen) og takkanten i v0b (4,9 ved det hvite husets hjørne, toppen utenfor bildet)",
+  "takform": "pult",
+  "takform_merknad": "Modellen sier sal, tak_dom kunne ikke måle (18 piksler). Gavlen i Street View viser én skrå takkant, høy side mot V (bnr-193868010)",
+  "fasade_v0": "Street View v0b okt. 2022 (målt)"
+ },
+ "ukjent": [
+  "Ø-veggen (5,5 m) og veggene mot gården: usett. Porten «85» står åpen i apr. 2010 (s2), men gjennomgangen viser bare den smale passasjen",
+  "takfarge: ses ikke fra gata"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "panelveggen mot gata fortsetter 1,2–1,7 m SØ for omrisset til porten «85» (v0b: porten u −1,75, nabohjørnet 1,9; med flyttet u ca. −1,25). SEFRAK oppgir 8,0 × 4,2 m, omrisset er bare 2,4 m mot gata",
+   "hvorfor": "omrisset er trolig for smalt mot gata, eller porten og veggen over den hører til uthuset; ikke rettet uten mål fra gården"
+  },
+  {
+   "hva": "porten «85» (brun tofløyet plankeport med gangdør) i den samme panelveggen",
+   "hvorfor": "står utenfor omrisset; om den er uthusets eller bnr-193868029 sin, er ikke avgjort"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "pult",
+   "kilde": "Street View v0b okt. 2022 og s1 mai 2024: gavlen mot gata har én takkant som stiger fra porten mot det hvite huset i V; DOM − DTM faller jevnt fra 5,0 ved V-veggen til 2,8–3,0 mot Ø (B_domkart.py). SEFRAK 0106-1105-223 sier også pulttak"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/bnr-193868665/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "18 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 3,
+   "vender": "S",
+   "lengde": 3.4,
+   "beste": null,
+   "stopper": "hus"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "foto",
+    "kilde": "Gatevandring (gatekamera + Street View med dato)",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "Street View 2024 (ubehandlet/gråbrun tjærebrun) = 2019-trykket (dømt): tegningens farge",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "foto",
+    "kilde": "Street View-fasader (Vegars Chrome 29.10.2026)",
+    "dato": "2026",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193868665",
+   "p": [
+    [
+     193.55,
+     112.09
+    ],
+    [
+     195.48,
+     110.68
+    ],
+    [
+     193.98,
+     105.44
+    ],
+    [
+     192.55,
+     102.77
+    ],
+    [
+     189.25,
+     103.61
+    ],
+    [
+     191.45,
+     107.48
+    ]
+   ],
+   "h": 2.78,
+   "r": [
+    192.91,
+    107.08,
+    9.51,
+    3.39,
+    63.1
+   ],
+   "rf": 0.81,
+   "tk": [
+    [
+     192.91,
+     107.08,
+     9.51,
+     3.39,
+     63.1
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.8,
+   "tak2": [
+    [
+     [
+      194.6,
+      111.33,
+      1.799
+     ],
+     [
+      191.02,
+      103.16,
+      1.799
+     ],
+     [
+      192.55,
+      102.77,
+      0.238
+     ],
+     [
+      193.98,
+      105.44,
+      0.0
+     ],
+     [
+      195.48,
+      110.68,
+      0.729
+     ]
+    ],
+    [
+     [
+      191.02,
+      103.16,
+      1.799
+     ],
+     [
+      194.6,
+      111.33,
+      1.799
+     ],
+     [
+      193.55,
+      112.09,
+      0.535
+     ],
+     [
+      191.45,
+      107.48,
+      0.462
+     ],
+     [
+      189.25,
+      103.61,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      194.59,
+      111.33,
+      1.799
+     ],
+     [
+      195.48,
+      110.68,
+      0.729
+     ]
+    ],
+    [
+     [
+      193.55,
+      112.09,
+      0.535
+     ],
+     [
+      194.6,
+      111.33,
+      1.799
+     ]
+    ],
+    [
+     [
+      195.48,
+      110.68,
+      0.729
+     ],
+     [
+      193.98,
+      105.44,
+      0.0
+     ]
+    ],
+    [
+     [
+      193.98,
+      105.44,
+      0.0
+     ],
+     [
+      192.55,
+      102.77,
+      0.238
+     ]
+    ],
+    [
+     [
+      192.55,
+      102.77,
+      0.238
+     ],
+     [
+      191.02,
+      103.16,
+      1.799
+     ]
+    ],
+    [
+     [
+      191.02,
+      103.16,
+      1.799
+     ],
+     [
+      189.25,
+      103.61,
+      0.0
+     ]
+    ],
+    [
+     [
+      189.25,
+      103.61,
+      0.0
+     ],
+     [
+      191.45,
+      107.48,
+      0.462
+     ]
+    ],
+    [
+     [
+      191.45,
+      107.48,
+      0.462
+     ],
+     [
+      193.55,
+      112.09,
+      0.535
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "streetview",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868665,
+     "uuid": "bb2de8cb-2684-5ec4-aad7-620219364606",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391134"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: Street View 2024 (ubehandlet/gråbrun tjærebrun) = 2019-trykket (dømt): tegningens farge; tak: ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "takform": "sal",
+   "th": 0.9,
+   "fasade_sv": {
+    "kilde": "Street View mai 2024",
+    "sikkerhet": "høy",
+    "side": "NØ (gavl mot Færgeportgaten)",
+    "vegg": [
+     194.51,
+     111.39
+    ],
+    "n": [
+     0.5899,
+     0.8075
+    ],
+    "kamera": [
+     197.5,
+     116.7
+    ],
+    "heading": 206.0,
+    "rader": [
+     0
+    ],
+    "dorer": 0
+   },
+   "arker": [],
+   "vegg_kilde": "Street View 2024 (ubehandlet/gråbrun tjærebrun) = 2019-trykket (dømt): tegningens farge",
+   "vegg_aar": 2024,
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "karm_farge": "#4a2a24",
+   "takform_lest": "sal"
+  }
+ }
+}

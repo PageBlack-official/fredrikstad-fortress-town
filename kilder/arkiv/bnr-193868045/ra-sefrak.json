@@ -1,0 +1,119 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.955354354069181,59.20365520142958,10.956915289738376,59.204280221944586",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": "116956-24",
+    "bredde": 620,
+    "bygningsendring": null,
+    "bygningsnummer": 193868045,
+    "bygningstype": "669",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "286",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": null,
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 4400,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (DEN GAMLE SPISES AL)",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-286",
+    "takform": "22",
+    "taktekking": null,
+    "tidsangivelse": "164",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "17"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-286",
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (DEN GAMLE SPISES AL)",
+    "feltregistrert": "SARPSBORG 20-12-1995 E. S. MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 44.0,
+    "bredde_m": 6.2,
+    "takform": {
+     "kode": "22",
+     "betyr": "Helvalmtak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "17",
+     "betyr": "Bindingsverk"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "164",
+     "betyr": "Mellom årene 1675-1699"
+    },
+    "kjeller": null,
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "669"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 13.6,
+   "sefrakId": "0106-1105-223",
+   "objektnavn": "UTHUS, FÆRGEPORTGT. 85",
+   "bygningsnummer": 193868665
+  },
+  {
+   "avstand_m": 14.4,
+   "sefrakId": "0106-1105-216",
+   "objektnavn": "HOVEDBYGNING, FÆRGEPORTGT. 84",
+   "bygningsnummer": 193868010
+  },
+  {
+   "avstand_m": 14.4,
+   "sefrakId": "0106-1105-217",
+   "objektnavn": "SIDEBYGNING, FÆRGEPORTGT. 84",
+   "bygningsnummer": 193868010
+  },
+  {
+   "avstand_m": 15.0,
+   "sefrakId": "0106-1105-256",
+   "objektnavn": "HOVEDBYGNING, RAADHUSGT. 22/23",
+   "bygningsnummer": 193868088
+  },
+  {
+   "avstand_m": 15.3,
+   "sefrakId": "0106-1105-222",
+   "objektnavn": "HOVEDBYGNING, FÆRGEPORTGT. 85",
+   "bygningsnummer": 193868029
+  }
+ ]
+}

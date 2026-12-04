@@ -1,0 +1,22 @@
+runde 1 for (coarse=true nivaa=0): pan 10.8/s 42.2ms kall 292 | pinch 10.7/s 42.7ms kall 193
+runde 1 alle (coarse=true nivaa=0): pan 13.5/s 25.7ms kall 301 | pinch 14.3/s 15.9ms kall 203
+runde 2 alle (coarse=true nivaa=0): pan 13.4/s 23.9ms kall 292 | pinch 14.5/s 20ms kall 198
+runde 2 for (coarse=true nivaa=0): pan 15.5/s 26.3ms kall 293 | pinch 8.4/s 53.7ms kall 205
+runde 3 for (coarse=true nivaa=0): pan 13.9/s 25.2ms kall 305 | pinch 16.7/s 27.1ms kall 209
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:59459/index.html?skip=1&vaer=sol&liv=2&skyer=1&sol=ned", waiting until "load"
+
+    at gester (/Users/vegarbakken/sot-maskin/liv-1911/verktoy/mobil_maal.mjs:76:14)
+    at async file:///Users/vegarbakken/sot-maskin/liv-1911/verktoy/mobil_maal.mjs:106:14 {
+  log: [
+    '  - navigating to "http://127.0.0.1:59459/index.html?skip=1&vaer=sol&liv=2&skyer=1&sol=ned", waiting until "load"'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.16.0

@@ -1,0 +1,947 @@
+{
+ "id": "bnr-193868355",
+ "navn": "Det gamle rådhuset (Kirkegaten 27)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Fable",
+  "dato": "2026-11-23",
+  "grunn": "PAG-1791: begge gatefasadene stemmer med fotoet mai 2024 i det modellen kan tegne: v2h (langsida: 5 + 4 vinduer, dør, natursteinsetasjen, teglbåndet, valm, farger) og v1h-b3 (kortsida: 3 vinduer, stein og bånd, valm). Rettet 23.11: veggfarge (var gul), sokkelhøyde 2,52 → 2,3 og teglbånd z 2,3–2,65. Takformen valm (foto + DOM helvalm) motsier SEFRAK saltak; nisjene i steinen og pipa står i ikke_uttrykt + Fable mottak 23.11: ark lest",
+  "gjelder": "PAG-1739: bare data; PAG-1738 fletter, kontrollerer (ark foto | modell, regel 52) og godkjenner"
+ },
+ "lest_av": "Studio 22.11 (fork, verktoy/husark_maal.py på v2 og v1)",
+ "dokumentasjon": {
+  "sefrakId": "0106-1105-118",
+  "objektnavn": "HOVEDBYGNING, KIRKEGT. 27",
+  "feltregistrert": "SARPSBORG, 20/12-95  EDITH SAND MELUMSVIK",
+  "etasjetall": "2",
+  "lengde_m": 17.2,
+  "bredde_m": 8.4,
+  "skorsteiner": 1,
+  "takform": "11 Vanlig saltak",
+  "yttervegg": "21 Mur av naturstein fuget eller tørr",
+  "fasade": "10 Ingen kledning utenpå konstruksjonen",
+  "tidsangivelse": "173 Mellom årene 1750-1774",
+  "underbygning": "11 Grunnmur. Naturstein uten bindemiddel (tørrmur)",
+  "kjeller": "15 Støpt golv direkte på grunnen",
+  "fredet": "nei (RA Freda bygninger, kilder/arkiv/bnr-193868355/ra-freda.json)",
+  "kulturminneplan": "Kommunedelplan for kulturminner 2023-2035, Off. adm. og tjenesteyting nr. 1: «Kirkegaten 27 – Fredrikstad rådhus 1784-1865», nasjonal verdi, hensynssone, spesialområde i reguleringsplanen, NB!-reg., Rødlistet, Fylkesplanen (kilder/arkiv/bnr-193868355/kulturminneplan-2023-2035-off-adm-tjenesteyting.pdf)",
+  "datering_merknad": "SEFRAK 1750–1774 og kulturminneplanen «rådhus 1784–1865» (bruksperioden) står begge; ikke valgt",
+  "gamle_foto": "ingen funnet (foto-sok.json)"
+ },
+ "kilder": [
+  {
+   "del": "v2",
+   "fasade": "langsida mot Torvet (sør)",
+   "pano": "HMirfv0oBDhq7DdBSktrnQ",
+   "dato": "mai 2024",
+   "adresse": "59 Torvgaten",
+   "valgt_av": "verktoy/husark_bilde.py (4° fra normalen, 21,5 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "kortsida mot Kirkegaten (SØ)",
+   "pano": "JGsnabAmUS5wOhAwpV208A",
+   "dato": "mai 2024",
+   "adresse": "27 Kirkegaten",
+   "valgt_av": "verktoy/husark_bilde.py (39°, 7,6 m); for nært og skrått til mål, bare rekkefølge og antall"
+  }
+ ],
+ "maalt_mot": "Sørsida i v2: hjørne til hjørne 17,07 m mot SEFRAK lengde 17,2 m (faktor 1,01) og fotavtrykkets 18,2 m (1,07; omrisset er trolig litt for langt mot vest). Målene står uskalert (SEFRAK stemmer). Fot z 0,24 over kameraets bakke (snitt av hjørnene). Mønet: valmtakets topp i v2 regnet tilbake 4,2 m (halve SEFRAK-bredden 8,4). v1 ga sprikende høyder (4–12 m unna, 39° skrått, Googles posisjon): brukt bare til antall og rekkefølge.",
+ "hus": {
+  "vegg": [
+   250,
+   247,
+   234
+  ],
+  "vegg_merknad": "kremhvit puss på 2. etasje. Kontrollarket v2h (23.11): fotoets rå piksler i sol 254/249/230, mens 252/244/207 ble tegnet gul (254/244/195). Satt lysere og mindre gul så modellbildet leser fotoets piksler",
+  "listverk": [
+   240,
+   240,
+   234
+  ],
+  "listverk_merknad": "lyse karmer og gesims (lest med øyet i v2)",
+  "tak": [
+   206,
+   169,
+   138
+  ],
+  "tak_merknad": "rød tegl i sterk sol, median v2 (520,250–780,272): lysere enn teglen ser ut; ikke justert",
+  "takfot": 7.56,
+  "mone": 10.8,
+  "takform": {
+   "form": "valm"
+  },
+  "sokkel": {
+   "h": 2.3,
+   "type": "naturstein",
+   "farge": [
+    200,
+    181,
+    153
+   ],
+   "merknad": "hele første etasje er synlig natursteinsmur opp til et teglbånd ved z 2,3–2,65 (v2h 23.11: båndet 10 px av 217 px vegghøyde); SEFRAK yttervegg 21 Mur av naturstein"
+  },
+  "etasjer": 2,
+  "baand": [
+   {
+    "z": 2.3,
+    "h": 0.35,
+    "farge": [
+     226,
+     178,
+     146
+    ],
+    "merknad": "teglbånd (rød tegl, bleket i sol: rå piksler 240/205/172 i v2h) mellom steinetasjen og pussen"
+   }
+  ]
+ },
+ "felt_kilder": {
+  "vegg": "Street View mai 2024 v2h (kontrollbildet, pano HMirfv0oBDhq7DdBSktrnQ), median solbelyst vegg 254/249/230; rettet 23.11 i PAG-1791 fra 252/244/207",
+  "listverk": "Street View mai 2024 v2, øyet",
+  "tak": "Street View mai 2024 v2, median (520,250,780,272)",
+  "takfot": "Street View v2: 7,80 over kameraets bakke ved begge hjørner − fot 0,24",
+  "mone": "Street View v2, valmtoppen regnet tilbake halve SEFRAK-bredden; ±0,5 m",
+  "takform": "Street View v2 og v1: valm (takflatene skrår inn i begge ender, ingen gavl mot Kirkegaten). AVVIKER fra SEFRAK 0106-1105-118 takform 11 Vanlig saltak: fotoet i dag er entydig, men PAG-1738 må avgjøre (dokumentasjon vinner konstruksjon)",
+  "sokkel": "Street View mai 2024 v2h: overkant stein z 2,3 (ground 262 px, bånd 186–196 px, takfot 7,56 = 217 px); rettet 23.11 fra 2,52 (den gamle høyden tok med teglbåndet)",
+  "etasjer": "SEFRAK etasjetall 2; v2",
+  "baand": "Street View mai 2024 v2h, profil x 730–790: bånd 186–196 px over bakken 262 px, farge 240/205/172 i sol"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "S, mot Torvet",
+   "venstre": [
+    7.0,
+    70.48
+   ],
+   "hoyre": [
+    24.03,
+    63.97
+   ],
+   "bilde": "v2",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.94,
+     "z": 3.68,
+     "b": 1.44,
+     "h": 2.27
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.83,
+     "z": 3.67,
+     "b": 1.49,
+     "h": 2.25
+    },
+    {
+     "form": "vindu",
+     "type": "tredelt",
+     "u": 9.19,
+     "z": 3.8,
+     "b": 2.09,
+     "h": 2.29,
+     "merknad": "midtvinduet over inngangen, bredere"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.8,
+     "z": 3.78,
+     "b": 1.47,
+     "h": 2.06
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 15.63,
+     "z": 3.76,
+     "b": 1.48,
+     "h": 2.05
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.97,
+     "z": 0.8,
+     "b": 1.13,
+     "h": 1.28,
+     "merknad": "lavt vindu i natursteinsetasjen"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.85,
+     "z": 0.82,
+     "b": 1.2,
+     "h": 1.26
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 12.79,
+     "z": 0.85,
+     "b": 1.1,
+     "h": 1.23
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 15.65,
+     "z": 0.86,
+     "b": 1.2,
+     "h": 1.22
+    },
+    {
+     "form": "dor",
+     "type": "enkel",
+     "u": 9.29,
+     "z": 0.16,
+     "b": 1.57,
+     "h": 2.36,
+     "farge": [
+      188,
+      197,
+      167
+     ],
+     "merknad": "grågrønn dør med skilt over (inngangen mot Torvet)"
+    }
+   ]
+  },
+  {
+   "navn": "kortside",
+   "vender": "SØ, mot Kirkegaten",
+   "venstre": [
+    24.03,
+    63.97
+   ],
+   "hoyre": [
+    30.96,
+    73.73
+   ],
+   "bilde": "v1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 3.24,
+     "z": 3.68,
+     "b": 1.44,
+     "h": 2.27,
+     "usikker": "u fra v1 (skrått og nært); b, h og z fra vindusrekka i v2"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.2,
+     "z": 3.68,
+     "b": 1.44,
+     "h": 2.27,
+     "usikker": "som over"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.2,
+     "z": 3.68,
+     "b": 1.44,
+     "h": 2.27,
+     "usikker": "som over"
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "to murte, buede luker/nisjer med trelem i natursteinen mot Kirkegaten (v1)",
+   "hvorfor": "målene sprikte i v1; aapning-elementet trenger sikre mål"
+  },
+  {
+   "hva": "pipa midt på mønet",
+   "hvorfor": "SEFRAK 1 skorstein; pipe er ikke felt i husarket"
+  },
+  {
+   "hva": "porten i den lave fløyen mot vest (v2, til venstre)",
+   "hvorfor": "hører til nabobygget/fløyen utenfor dette fotavtrykket"
+  },
+  {
+   "hva": "kontrollarket mot Kirkegaten (v1h)",
+   "hvorfor": "nærplanet klipper modellbildet (kameraet 5,2 m fra hjørnet); arket er tegnet med kameraet 3 m bak langs blikket (bnr-193868355-v1h-b3)"
+  }
+ ],
+ "ukjent": [
+  {
+   "felt": "nord- og vestsida",
+   "hvorfor": "ingen panorama ser dem (gårdsrom og naboen)"
+  },
+  {
+   "felt": "takmaterialet utover fargen",
+   "hvorfor": "SEFRAK oppgir ikke taktekking"
+  },
+  {
+   "felt": "gamle foto",
+   "hvorfor": "DigitaltMuseum ikke lest (Cloudflare); Europeana/NB 0 treff"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet høy, før 10.0 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen kvartal7 (lys side, IoU 0.65)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.65))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "foto",
+    "kilde": "foto 10, tegning 3"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ],
+   [
+    "foto",
+    1
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)",
+   "Fasade fra rettet Street View-bilde (verktoy/fasade_rett.py)"
+  ],
+  "bygg": {
+   "id": "bnr-193868355",
+   "p": [
+    [
+     22.45,
+     77.3
+    ],
+    [
+     30.96,
+     73.73
+    ],
+    [
+     24.03,
+     63.97
+    ],
+    [
+     7.0,
+     70.48
+    ],
+    [
+     9.97,
+     79.62
+    ],
+    [
+     21.8,
+     75.96
+    ]
+   ],
+   "h": 7.8,
+   "r": [
+    18.8,
+    72.33,
+    21.71,
+    11.88,
+    -20.9
+   ],
+   "rf": 0.83,
+   "tk": [
+    [
+     18.8,
+     72.33,
+     21.71,
+     11.88,
+     -20.9
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    222,
+    206,
+    155
+   ],
+   "navn": "Det gamle raadhus",
+   "type": "apartments",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 17.2,
+   "tak2": [
+    [
+     [
+      14.29,
+      74.07,
+      6.117
+     ],
+     [
+      7.22,
+      71.16,
+      0.714
+     ],
+     [
+      7.0,
+      70.48,
+      0.0
+     ],
+     [
+      24.03,
+      63.97,
+      0.536
+     ],
+     [
+      25.05,
+      65.41,
+      2.256
+     ],
+     [
+      22.97,
+      70.46,
+      6.117
+     ]
+    ],
+    [
+     [
+      14.29,
+      74.07,
+      6.117
+     ],
+     [
+      22.97,
+      70.46,
+      6.117
+     ],
+     [
+      30.94,
+      73.74,
+      0.024
+     ],
+     [
+      22.45,
+      77.3,
+      0.0
+     ],
+     [
+      21.8,
+      75.96,
+      1.487
+     ],
+     [
+      12.3,
+      78.9,
+      2.426
+     ]
+    ],
+    [
+     [
+      22.97,
+      70.46,
+      6.117
+     ],
+     [
+      25.05,
+      65.41,
+      2.256
+     ],
+     [
+      30.96,
+      73.73,
+      0.0
+     ],
+     [
+      30.94,
+      73.74,
+      0.024
+     ]
+    ],
+    [
+     [
+      14.29,
+      74.07,
+      6.117
+     ],
+     [
+      12.3,
+      78.9,
+      2.426
+     ],
+     [
+      9.97,
+      79.62,
+      0.0
+     ],
+     [
+      7.22,
+      71.16,
+      0.714
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      22.45,
+      77.3,
+      0.0
+     ],
+     [
+      30.94,
+      73.74,
+      0.024
+     ]
+    ],
+    [
+     [
+      25.05,
+      65.41,
+      2.256
+     ],
+     [
+      24.03,
+      63.97,
+      0.536
+     ]
+    ],
+    [
+     [
+      30.96,
+      73.73,
+      0.0
+     ],
+     [
+      25.05,
+      65.41,
+      2.256
+     ]
+    ],
+    [
+     [
+      24.03,
+      63.97,
+      0.536
+     ],
+     [
+      7.0,
+      70.48,
+      0.0
+     ]
+    ],
+    [
+     [
+      7.0,
+      70.48,
+      0.0
+     ],
+     [
+      7.22,
+      71.16,
+      0.714
+     ]
+    ],
+    [
+     [
+      7.22,
+      71.16,
+      0.714
+     ],
+     [
+      9.97,
+      79.62,
+      0.0
+     ]
+    ],
+    [
+     [
+      12.3,
+      78.9,
+      2.426
+     ],
+     [
+      21.8,
+      75.96,
+      1.487
+     ]
+    ],
+    [
+     [
+      9.97,
+      79.62,
+      0.0
+     ],
+     [
+      12.3,
+      78.9,
+      2.426
+     ]
+    ],
+    [
+     [
+      21.8,
+      75.96,
+      1.487
+     ],
+     [
+      22.45,
+      77.3,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     22.3,
+     70.57,
+     10.6,
+     0.0
+    ]
+   ],
+   "vind": [
+    [
+     29.55,
+     71.75,
+     1.6,
+     -0.5789,
+     -0.8154,
+     0.8154,
+     -0.5789,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     27.58,
+     68.96,
+     1.6,
+     -0.5789,
+     -0.8154,
+     0.8154,
+     -0.5789,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     25.24,
+     65.68,
+     1.6,
+     -0.5789,
+     -0.8154,
+     0.8154,
+     -0.5789,
+     1.3,
+     1.4,
+     0,
+     0,
+     0
+    ],
+    [
+     8.82,
+     69.78,
+     1.55,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     0.9,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     11.48,
+     68.77,
+     1.55,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.2,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     14.94,
+     67.44,
+     1.23,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.0,
+     2.06,
+     1,
+     0,
+     1,
+     "#d8e4dc"
+    ],
+    [
+     18.68,
+     66.02,
+     1.55,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     0.8,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     21.67,
+     64.87,
+     1.55,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.2,
+     1.3,
+     0,
+     0,
+     1
+    ],
+    [
+     8.96,
+     69.73,
+     5.1,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.32,
+     2.44,
+     0,
+     0,
+     1
+    ],
+    [
+     11.65,
+     68.7,
+     5.14,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.32,
+     2.52,
+     0,
+     0,
+     1
+    ],
+    [
+     15.13,
+     67.37,
+     5.26,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     2.0,
+     2.36,
+     0,
+     0,
+     1
+    ],
+    [
+     18.6,
+     66.05,
+     5.28,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.32,
+     2.56,
+     0,
+     0,
+     1
+    ],
+    [
+     21.65,
+     64.88,
+     5.32,
+     -0.9341,
+     0.3571,
+     -0.3571,
+     -0.9341,
+     1.36,
+     2.56,
+     0,
+     0,
+     1
+    ]
+   ],
+   "osm_navn": "Banken",
+   "nr": 2,
+   "tekst": "Oppført i 1784. Byens første formannsskap og ordfører ble valgt her. Hans Nielsen Hauge satt fengslet i bygningen i 1797 . Er i dag bolighus og galleri.",
+   "tegnet_vegger": [
+    4
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868355,
+     "uuid": "af47ead7-30a5-507f-9230-ae64fb7e92a9",
+     "type": 142,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17862539"
+     ],
+     "matrikkelenheter": [
+      "17391062"
+     ]
+    }
+   ],
+   "takform": "valm",
+   "th": 0.47,
+   "fasade_tegning": {
+    "2": {
+     "tegning": "kvartal7",
+     "rader": [
+      4,
+      4
+     ],
+     "dorer": 0,
+     "notat": []
+    },
+    "1": {
+     "tegning": "kvartal7",
+     "rader": [
+      3
+     ],
+     "dorer": 0,
+     "notat": []
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.65))",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen kvartal7 (lys side, IoU 0.65)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: kvartaltegningen kvartal7 (lys side, IoU 0.65); tak: ortofoto 2024 (brungrå); tegningen har rød (kvartaltegningen kvartal7 (IoU 0.65))",
+   "sokkel": {
+    "h": 1.8,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   },
+   "karm_farge": "#6f8070",
+   "fasade_rett": [
+    2
+   ]
+  }
+ }
+}

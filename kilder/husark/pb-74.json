@@ -1,0 +1,326 @@
+{
+ "id": "pb-74",
+ "navn": "Færgeportgaten, det gule huset øst for nr. 79 (delt ut av bnr-193868215)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1760: delt ut av bnr-193868215. Ingen fasade lest. Ikke godkjent. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: delt ut av Færgeportgaten 79 i PAG-1760; ingen fasade lest."
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": null,
+ "dokumentasjon": [],
+ "arkiv": "kilder/arkiv/pb-74/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py"
+  }
+ },
+ "street_view": [],
+ "kilder": [],
+ "fasader": [],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "omriss",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "utfylling",
+    "kilde": "husdeling etter tegningen: Færgeportgaten 79 (Studio 22.11, PAG-1760 for PAG-1738; CEO 11:19 pkt. 1): omrisset tar med det gule nabohuset i østre ende. Grensen ",
+    "dato": "2010",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 4.7 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "kvartaltegningen kvartal5 (skygge side, IoU 0.64) (arvet ved husdeling etter tegningen: Færgeportgate)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (grå) = kvartaltegningen kvartal5 (IoU 0.64): tegningens farge (arvet ved husdeling etter tegningen: Færgeportgate)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-74",
+   "p": [
+    [
+     129.1,
+     141.7
+    ],
+    [
+     123.44,
+     130.54
+    ],
+    [
+     124.58,
+     129.95
+    ],
+    [
+     126.66,
+     133.82
+    ],
+    [
+     130.51,
+     131.13
+    ],
+    [
+     134.67,
+     138.88
+    ]
+   ],
+   "h": 4.5,
+   "r": [
+    129.05,
+    134.7,
+    6.25,
+    12.53,
+    -26.9
+   ],
+   "rf": 0.73,
+   "tk": [
+    [
+     129.05,
+     134.7,
+     6.25,
+     12.53,
+     -26.9
+    ]
+   ],
+   "tak": [
+    115,
+    117,
+    119
+   ],
+   "vegg": [
+    239,
+    240,
+    240
+   ],
+   "type": "retail",
+   "cov": 0.96,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 10.6,
+   "ph": [],
+   "fasade_kilde": "kvartaltegning",
+   "farge_kilde": "vegg: kvartaltegningen kvartal5 (skygge side, IoU 0.64); tak: ortofoto 2024 (grå) = kvartaltegningen kvartal5 (IoU 0.64): tegningens farge",
+   "takform": "sal",
+   "th": 0.52,
+   "fasade_sv": {
+    "kilde": "Street View aug. 2010",
+    "sikkerhet": "høy",
+    "side": "NØ (gatefasade)",
+    "vegg": [
+     121.46,
+     145.57
+    ],
+    "n": [
+     0.4519,
+     0.8921
+    ],
+    "kamera": [
+     119.5,
+     152.4
+    ],
+    "heading": 205.0,
+    "rader": [
+     1
+    ],
+    "dorer": 1
+   },
+   "tak_kilde": "ortofoto 2024 (grå) = kvartaltegningen kvartal5 (IoU 0.64): tegningens farge",
+   "tak_aar": 2024,
+   "vegg_kilde": "kvartaltegningen kvartal5 (skygge side, IoU 0.64)",
+   "vegg_aar": 2015,
+   "dor_farge": "#4a5260",
+   "karm_farge": "#e8e8e2",
+   "takform_lest": "sal",
+   "navn": null,
+   "adr": null,
+   "matrikkel": null,
+   "vind": [],
+   "piper": [],
+   "arker": [],
+   "tak2": [
+    [
+     [
+      131.89,
+      140.29,
+      3.129
+     ],
+     [
+      127.93,
+      132.93,
+      3.129
+     ],
+     [
+      130.51,
+      131.13,
+      0.0
+     ],
+     [
+      134.67,
+      138.88,
+      0.017
+     ]
+    ],
+    [
+     [
+      127.93,
+      132.93,
+      3.129
+     ],
+     [
+      131.89,
+      140.29,
+      3.129
+     ],
+     [
+      129.1,
+      141.7,
+      0.0
+     ],
+     [
+      123.44,
+      130.54,
+      0.316
+     ],
+     [
+      124.58,
+      129.95,
+      1.599
+     ],
+     [
+      126.66,
+      133.82,
+      1.593
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      131.89,
+      140.29,
+      3.129
+     ],
+     [
+      134.67,
+      138.88,
+      0.017
+     ]
+    ],
+    [
+     [
+      129.1,
+      141.7,
+      0.0
+     ],
+     [
+      131.89,
+      140.29,
+      3.129
+     ]
+    ],
+    [
+     [
+      130.51,
+      131.13,
+      0.0
+     ],
+     [
+      127.93,
+      132.93,
+      3.129
+     ]
+    ],
+    [
+     [
+      127.93,
+      132.93,
+      3.129
+     ],
+     [
+      126.66,
+      133.82,
+      1.593
+     ]
+    ],
+    [
+     [
+      126.66,
+      133.82,
+      1.593
+     ],
+     [
+      124.58,
+      129.95,
+      1.599
+     ]
+    ],
+    [
+     [
+      124.58,
+      129.95,
+      1.599
+     ],
+     [
+      123.44,
+      130.54,
+      0.316
+     ]
+    ],
+    [
+     [
+      123.44,
+      130.54,
+      0.316
+     ],
+     [
+      129.1,
+      141.7,
+      0.0
+     ]
+    ]
+   ],
+   "sk": null,
+   "fasade_tegning": {
+    "4": {
+     "tegning": "kvartal5",
+     "rader": [],
+     "dorer": 0,
+     "notat": [],
+     "kobling": "kontroll"
+    }
+   }
+  }
+ }
+}

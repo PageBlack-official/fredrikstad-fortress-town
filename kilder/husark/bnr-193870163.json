@@ -1,0 +1,475 @@
+{
+ "id": "bnr-193870163",
+ "navn": "garasje bak Lammers gate 4 / Heibergs gate 31 (Kartverket punktsøk: Heibergs gate 31 16 m, Lammers gate 4 18 m)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio (mottakskontroll PAG-1760 for PAG-1738)",
+  "dato": "2026-11-22",
+  "gjelder": "PAG-1751 (HUS 11): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): godkjent. Bnr-identiteten er sjekket mot geometri og naboskap (kameraet står utenfor omrisset og foran veggen, ingen andre omriss i siktlinja, veggen ligger på en kant i omrisset), og arket går gjennom legg_paa_husark. CEO dømmer."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1k, v1, v1b, v2, v2b, v2c, v0k, v3k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1k",
+   "fasade": "gavlen mot NØ, okt. 2022, 0°, 22,7 m, sett langs innkjørselen mellom Lammers gate 4 og nabohuset: hel gavl med to doble garasjeporter, lest og målt",
+   "pano": "QsGXmsMcazLkaT--xqnuaw",
+   "dato": "okt. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (0° fra normalen, 22,7 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "samme gavl, sep. 2026, 24°, 23,8 m: busker foran; en lys grå flate i z 1,4–2,6 bak buskene (farge i dag)",
+   "pano": "V8V0Z7IJQrUiq6ST2BqlFw",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (24° fra normalen, 23,8 m)"
+  },
+  {
+   "del": "v1b",
+   "fasade": "samme gavl, apr. 2010, 6°, 22,9 m: ingen gavl eller tak i rutenettet, bare en lav hvit flate nederst; huset ser ikke ut til å ha stått der i 2010",
+   "pano": "J0yaGPtEYZxnVyBLfewf-g",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år (6° fra normalen, 22,9 m)"
+  },
+  {
+   "del": "v2",
+   "fasade": "langsida mot SØ (Heibergs gate), sep. 2026, 7°, 41 m: høy hekk dekker alt",
+   "pano": "QFsJKHlF0dYKoR4FOvjjzg",
+   "dato": "sep. 2026",
+   "valgt_av": "nyeste (7° fra normalen, 41,1 m)"
+  },
+  {
+   "del": "v2b",
+   "fasade": "samme, sep. 2023, 4°, 35 m: hekken dekker alt",
+   "pano": "luH-Ccqjk3-Nde4zUoebJQ",
+   "dato": "sep. 2023",
+   "valgt_av": "mest vinkelrett, alle år (4° fra normalen, 35,1 m)"
+  },
+  {
+   "del": "v2c",
+   "fasade": "samme, apr. 2010, 6°, 36 m: hekken dekker; ingen garasje å se bak den",
+   "pano": "EFX4dHIYqNQ06wy23MOGjw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (6° fra normalen, 35,8 m)"
+  },
+  {
+   "del": "v0k",
+   "fasade": "langsida mot NV, okt. 2019, 29°, 74 m: busker og bil, rutenettet er bare et lite felt; ikke lesbart",
+   "pano": "DUnFeGeG4hsjxbQYfwl_xw",
+   "dato": "okt. 2019",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (29° fra normalen, 74,1 m)"
+  },
+  {
+   "del": "v3k",
+   "fasade": "gavlen mot SV, aug. 2022, 46°, 61 m fra Heibergs gate 25: bak stakitt og hus, ikke lesbart",
+   "pano": "AD3_wxdcaOySJewfKgQ_1g",
+   "dato": "aug. 2022",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (46° fra normalen, 60,6 m)"
+  }
+ ],
+ "maalt_mot": "v1k (pitch 90,6, fov 60): hjørnene ved foten (u 0,0 og 5,05; modellens vegg 5,59, omrisset fra ortofotoet tar med takutstikket), foten 0,56 under kameraets bakke (innkjørselen faller), takfoten 1,89 og mønet 2,79 over foten. Alle z i arket er målt over garasjens fot (0,56 er trukket fra). DOM p50 2,60 / p90 2,69 (lav sikkerhet, 15 piksler) stemmer med mønet.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.6 m, p90 2.69 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.0 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; tegnet_h 2.4 gir 1.4 m (umulig): målingen avgjør)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   214,
+   218,
+   216
+  ],
+  "vegg_merknad": "lys grå/hvitgrå panel: overskyet sep. 2026 181/185/182 (v1), i skygge okt. 2022 117/152/190 med blått skjær fra himmelen (v1k). Modellen hadde 252/188/144 (antatt)",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvite vindskier og hjørnebord (v1k, lysere enn panelet i samme skygge: 139/162/181)",
+  "tak": [
+   215,
+   215,
+   210
+  ],
+  "tak_merknad": "lys: ortofoto 2024 viser taket nesten hvitt (overeksponert, som innkjørselen); fra gata ses bare takkanten. Modellen hadde 244/120/104 (antatt rød)",
+  "takfot": 1.9,
+  "takfot_merknad": "v1k: 1,89 over foten. Modellen hadde 3,2; tegnet_h 2,4",
+  "mone": 2.8,
+  "mone_merknad": "toppen av gavlen i v1k 2,79; DOM p90 2,69"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "gavl",
+   "vender": "NØ, mot innkjørselen fra Lammers gate",
+   "venstre": [
+    175.63,
+    -342.85
+   ],
+   "hoyre": [
+    171.55,
+    -339.03
+   ],
+   "bilde": "v1k",
+   "elementer": [
+    {
+     "form": "port",
+     "u": 1.33,
+     "z": 0.0,
+     "b": 2.47,
+     "h": 1.89,
+     "farge": [
+      214,
+      218,
+      216
+     ],
+     "merknad": "dobbel garasjeport, to fløyer med diagonalpanel, samme farge som veggen"
+    },
+    {
+     "form": "port",
+     "u": 3.71,
+     "z": 0.0,
+     "b": 2.29,
+     "h": 1.89,
+     "farge": [
+      214,
+      218,
+      216
+     ],
+     "merknad": "dobbel garasjeport, to fløyer med diagonalpanel"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1 sep. 2026 (farge i dag) og v1k okt. 2022",
+  "listverk": "Street View v1k okt. 2022",
+  "tak": "ortofoto 2024 (lys, overeksponert)",
+  "takfot": "Street View v1k, målt",
+  "mone": "Street View v1k, målt; DOM p90 2,69",
+  "takform": "saltak med gavl mot NØ (v1k okt. 2022); enden mot SV er ikke sett. DOM kan ikke måle formen (27 piksler)",
+  "vinduer_dorer": "Street View v1k okt. 2022: to doble porter på gavlen; lampe over portene midt på gavlen (u 2,5, z ca. 2,2) ikke uttrykt",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (27 piksler). Dokumentet: sal (husarket: saltak med gavl mot NØ (v1k okt. 2022); enden mot SV er ikke sett. DOM kan ikke måle formen (27 piksler))"
+ },
+ "ukjent": [
+  "langsida mot SØ (v2): usett, hekken dekker i sep. 2026, sep. 2023 og apr. 2010",
+  "langsida mot NV (v0): usett, okt. 2019 fra 74 m bak busker",
+  "gavlen mot SV (v3): usett, aug. 2022 fra 61 m bak stakitt og hus; formen på den enden",
+  "takfarge sett fra gata"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "lampe over portene midt på NØ-gavlen",
+   "hvorfor": "lampe over portene midt på NØ-gavlen"
+  },
+  {
+   "hva": "huset står ikke i apr. 2010-panoramaet (v1b)",
+   "hvorfor": "bygd mellom 2010 og 2019"
+  },
+  {
+   "hva": "omrisset (5,6 × 6,2 m) er takutstikket fra ortofotoet; veggen målt 5,05 m",
+   "hvorfor": "omrisset (5,6 × 6,2 m) er takutstikket fra ortofotoet; veggen målt 5,05 m"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (27 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/bnr-193870163/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "27 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 6.2,
+   "beste": {
+    "pano": "DUnFeGeG4hsjxbQYfwl_xw",
+    "dato": "10.2019",
+    "vinkel": 29,
+    "avstand": 74.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "NØ",
+   "lengde": 5.6,
+   "beste": {
+    "pano": "QsGXmsMcazLkaT--xqnuaw",
+    "dato": "10.2022",
+    "vinkel": 0,
+    "avstand": 22.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 6.2,
+   "beste": {
+    "pano": "luH-Ccqjk3-Nde4zUoebJQ",
+    "dato": "09.2023",
+    "vinkel": 4,
+    "avstand": 35.1,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 5.6,
+   "beste": {
+    "pano": "AD3_wxdcaOySJewfKgQ_1g",
+    "dato": "08.2022",
+    "vinkel": 46,
+    "avstand": 60.6,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "tegnet_h/1,72"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "trykkfila 2015 (grunndata)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 10"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193870163",
+   "p": [
+    [
+     167.32,
+     -343.55
+    ],
+    [
+     171.55,
+     -339.03
+    ],
+    [
+     175.63,
+     -342.85
+    ],
+    [
+     171.41,
+     -347.37
+    ]
+   ],
+   "h": 3.2,
+   "r": [
+    171.48,
+    -343.2,
+    5.59,
+    6.19,
+    -43.1
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     172.08,
+     -343.21,
+     6.5,
+     7.0,
+     -43.1
+    ]
+   ],
+   "tak": [
+    244,
+    120,
+    104
+   ],
+   "vegg": [
+    252,
+    188,
+    144
+   ],
+   "navn": null,
+   "type": "garage",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": [
+    172,
+    100,
+    84
+   ],
+   "veggs": [
+    216,
+    164,
+    124
+   ],
+   "tegnet_h": 2.4,
+   "tak2": [
+    [
+     [
+      167.32,
+      -343.55,
+      0.0
+     ],
+     [
+      171.55,
+      -339.03,
+      0.0
+     ],
+     [
+      173.59,
+      -340.94,
+      2.796
+     ],
+     [
+      169.36,
+      -345.46,
+      2.796
+     ]
+    ],
+    [
+     [
+      175.63,
+      -342.85,
+      0.0
+     ],
+     [
+      171.41,
+      -347.37,
+      0.0
+     ],
+     [
+      169.36,
+      -345.46,
+      2.796
+     ],
+     [
+      173.59,
+      -340.94,
+      2.796
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      171.41,
+      -347.37,
+      0.0
+     ],
+     [
+      169.36,
+      -345.46,
+      2.796
+     ]
+    ],
+    [
+     [
+      169.36,
+      -345.46,
+      2.796
+     ],
+     [
+      167.32,
+      -343.55,
+      0.0
+     ]
+    ],
+    [
+     [
+      171.55,
+      -339.03,
+      0.0
+     ],
+     [
+      173.59,
+      -340.94,
+      2.796
+     ]
+    ],
+    [
+     [
+      173.59,
+      -340.94,
+      2.796
+     ],
+     [
+      175.63,
+      -342.85,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193870163,
+     "uuid": "ffff0b6d-f01a-5914-a56e-f1917946bb1e",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": false,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17392808"
+     ]
+    }
+   ],
+   "register_ukjent": [
+    "vinduer (10 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "tak_dom": {
+  "status": "kan ikke måles",
+  "grunn": "27 piksler",
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ }
+}

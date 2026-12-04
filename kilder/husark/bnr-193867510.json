@@ -1,0 +1,330 @@
+{
+ "id": "bnr-193867510",
+ "takarker": "lest",
+ "takarker_merknad": "satt ved overgangen 22.11.2026 (PAG-1738): arket ble godkjent med modellens takarker tatt ut, og slik står det. Arkene er ikke målt i arket",
+ "navn": "Ekserserhuset",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "Studio",
+  "dato": "2026-11-21",
+  "gjelder": "PAG-1737: Vegar 21.11 «du dømmer og pusher selv»; lest og målt av Studio fra Street View mai 2024. Fasit fra Fable: sunket, vinduene tilfeldige, mangler dør i front og på siden."
+ },
+ "lest_av": "Studio 21.11 (verktoy/husark_maal.py på lesebildene z0, z3, a1)",
+ "kilder": [
+  {
+   "del": "z0",
+   "fasade": "langside mot Tøihusgaten",
+   "pano": "__Lc7c7Q9No8i97TGZPe-w",
+   "dato": "mai 2024",
+   "adresse": "41 Tøihusgaten",
+   "valgt_av": "Studio (18° fra normalen, 36 m; trærne foran står mellom stammene)"
+  },
+  {
+   "del": "z3",
+   "fasade": "gavl mot Kasernegaten",
+   "pano": "bu8RfbMRmCt0EtqwzpFm_Q",
+   "dato": "mai 2024",
+   "adresse": "46 Kasernegaten",
+   "valgt_av": "verktoy/husark_bilde.py (16° fra normalen, 33 m)"
+  },
+  {
+   "del": "a1",
+   "fasade": "gavl mot sør",
+   "pano": "AYQBsF6Ei_ZewjdNFN_ndA",
+   "dato": "mai 2024",
+   "adresse": "75 Tøihusgaten",
+   "valgt_av": "Studio (66° fra normalen, 9 m: eneste 2024-bilde)"
+  },
+  {
+   "del": "b0",
+   "fasade": "langside, nært (kontroll av døra)",
+   "pano": "v41_qgAMzfwW9qoG1GVk5g",
+   "dato": "aug. 2010"
+  }
+ ],
+ "maalt_mot": "Gavlen mot Kasernegaten: hjørnene i z3 ga 12,7 m mot 13,0 m i fotavtrykket (ganget med 1,02); bakken under gavlen står 0,75 m over kameraets bakke (trukket fra). Langsida: døra står midt på (u 18,6 av 37,2; målt 19,24 fra Googles posisjon), vinduene speilet om døra med de målte avstandene 5,0, 9,85 og 14,5 m; hjørnene er skjult av treet og bautaen. Høyder over husfoten: takfot 4,0 (langsida 3,95, gavlen 3,9), møne 7,8 (gavlen 7,84), halvvalmen begynner ved 6,8 i fotoet; gavl_til 5,8 er tak_enkel-parameteren som gir valmfoten 6,2–6,8 m i modellen (fotavtrykket er skjevt, endene blir ulike).",
+ "hus": {
+  "vegg": [
+   222,
+   168,
+   110
+  ],
+  "vegg_merknad": "stående panel, dempet oker. Fotoet: langsida i sol 150/108/66 (z0), gavlen i skygge 125/102/78 (z3), kulør 30°, metning ca. 0,5. Modellens lysnivå er høyere enn skjermbildet, så kuløren og metningen er tatt fra fotoet og lysheten fra byens andre hus (Fable 23:45: «dempet oker», ikke mettet oransje)",
+  "listverk": [
+   236,
+   236,
+   230
+  ],
+  "tak": [
+   92,
+   88,
+   90
+  ],
+  "tak_merknad": "mørk grå tegl. Fotoet: valmen i z3 56/69/86 (skygge, himmelrefleks), langsida i sol i z0 135/108/96 (Fable 23:45: «svart/mørk grå tegl»)",
+  "takfot": 4.0,
+  "mone": 7.8,
+  "takform": {
+   "form": "halvvalm",
+   "ende": "gavl",
+   "gavl_til": 5.8,
+   "andre_ende": "halvvalm",
+   "usikker": "sørenden: halvvalmen ses i a1 nært og skrått, høyden er satt lik nordenden"
+  },
+  "sokkel": {
+   "h": 0.3,
+   "type": "naturstein",
+   "farge": [
+    174,
+    168,
+    160
+   ],
+   "skygge": [
+    118,
+    114,
+    110
+   ]
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "SØ, mot Tøihusgaten",
+   "venstre": [
+    -67.29,
+    -74.97
+   ],
+   "hoyre": [
+    -47.93,
+    -43.18
+   ],
+   "bilde": "z0",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.1,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95,
+     "usikker": "ytterst til venstre, halvt bak treet"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.75,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 13.6,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_planker",
+     "u": 18.6,
+     "z": 0.0,
+     "b": 2.5,
+     "h": 2.95,
+     "farge": [
+      214,
+      216,
+      212
+     ],
+     "merknad": "lys grå tofløyet plankedør med svarte beslag, midt på langsida"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 23.6,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 28.45,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 33.1,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    }
+   ]
+  },
+  {
+   "navn": "gavl",
+   "vender": "N, mot Kasernegaten (kafeen)",
+   "venstre": [
+    -47.93,
+    -43.18
+   ],
+   "hoyre": [
+    -60.37,
+    -39.5
+   ],
+   "bilde": "z3",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.45,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 2.0
+    },
+    {
+     "form": "dor",
+     "type": "tofloyet_overlys",
+     "u": 6.9,
+     "z": 0.2,
+     "b": 1.1,
+     "h": 3.0,
+     "farge": [
+      236,
+      238,
+      234
+     ],
+     "merknad": "hvit dør med glass øverst (z3; Fable 23:45). Tegnes som Bullgårdens tofløyede fyllingsdør med glassfelt øverst"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 9.3,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 2.0
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.75,
+     "z": 4.6,
+     "b": 1.1,
+     "h": 1.45,
+     "merknad": "to vinduer i gavlen over takfoten"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.05,
+     "z": 4.6,
+     "b": 1.1,
+     "h": 1.45
+    }
+   ]
+  },
+  {
+   "navn": "sorgavl",
+   "vender": "S, mot Tøihusgaten",
+   "venstre": [
+    -80.47,
+    -71.27
+   ],
+   "hoyre": [
+    -67.29,
+    -74.97
+   ],
+   "bilde": "a1",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.75,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95,
+     "usikker": "a1 er tatt 9 m unna og 66° skrått: avstanden mellom vinduene er målt (4,2 m), plassen er satt symmetrisk om gavlens midte"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 8.95,
+     "z": 1.25,
+     "b": 1.1,
+     "h": 1.95
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 5.8,
+     "z": 4.6,
+     "b": 1.0,
+     "h": 1.3
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 7.9,
+     "z": 4.6,
+     "b": 1.0,
+     "h": 1.3
+    }
+   ]
+  }
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "langsida mot nordvest (hagen)",
+   "hvorfor": "ingen panorama ser den: hvit mur og hekk står foran fra Kasernegaten, og 2024-bildene fra plassen er over 50 m unna gjennom trær. Vinduene modellen hadde, står (behold_ulest)"
+  },
+  {
+   "hva": "tofløyet plankedør med svarte beslag",
+   "hvorfor": "tegnes som én flat dør i dørfargen; plankene og beslagene er under det kartet viser"
+  },
+  {
+   "hva": "bautaen foran langsida og lyktestolpene",
+   "hvorfor": "finnes ikke i modellen; ikke en del av huset"
+  },
+  {
+   "hva": "6-rute vinduer med like høye ruter",
+   "hvorfor": "tegnes som sprossevindu (post, losholt og sprosse i nedre ramme = 6 ruter); øverste rad er litt høyere enn de to nederste"
+  },
+  {
+   "hva": "gavlen mot Kasernegaten: takfoten står 1,4 m høyere i det vestre hjørnet enn i det østre",
+   "hvorfor": "fotavtrykket er skjevt mot takkroppen; i fotoet er takfoten lik i begge hjørner. Rettes med takkroppen, ikke i arket"
+  }
+ ],
+ "dokumentasjon": [
+  {
+   "kilde": "Askeladden 116956-11 (api.ra.no/kulturminner, lokalitet 116956; forskriftsfredet 11.12.2008)",
+   "sier": "oppført 1808 (sikker), tre, klassisistisk preg, en av få forsvarsbygninger i tre"
+  },
+  {
+   "kilde": "lokalhistoriewiki.no/wiki/Ekserserhuset",
+   "sier": "én etasje, panelt bindingsverk med ytre bordkledning, halvvalmet tak; ekserser- og ridehus"
+  },
+  {
+   "kilde": "Askeladden-fotavtrykket",
+   "sier": "ca. 41,1 × 13,0 m (regnet av omrisset)"
+  },
+  {
+   "kilde": "oppmålingstegning, landsverneplanen (Verneplan for Fredrikstad festning 2006), digitaltmuseum",
+   "sier": "ikke funnet på nett 21.11"
+  }
+ ],
+ "felt_kilder": {
+  "konstruksjon": "lokalhistoriewiki.no/wiki/Ekserserhuset (bindingsverk, bordkledning, én etasje)",
+  "takform": "lokalhistoriewiki.no/wiki/Ekserserhuset (halvvalm) = Street View z3 mai 2024",
+  "maal_fotavtrykk": "Askeladden-fotavtrykket 41,1 × 13,0 m = modellens fotavtrykk (z3 målte gavlen 12,7 m)",
+  "takfot": "Street View z0/z3 mai 2024 (målt, verktoy/husark_maal.py); ikke oppgitt i dokumentasjonen",
+  "mone": "Street View z3 mai 2024 (målt); ikke oppgitt i dokumentasjonen",
+  "vegg": "Street View z0 (sol) og z3 (skygge) mai 2024: farge målt i fotoet",
+  "tak": "Street View z3/z0 mai 2024: mørk grå tegl (dokumentasjonen sier ikke noe om tekkingen)",
+  "vinduer_dorer": "Street View z0, z3, a1 mai 2024; ikke beskrevet i dokumentasjonen"
+ }
+}

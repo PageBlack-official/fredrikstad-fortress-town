@@ -1,0 +1,1 @@
+location.href.slice(0,40)

@@ -1,0 +1,500 @@
+{
+ "id": "pb-30",
+ "navn": "Liten mørk trebu med saltak på forhøyningen i parken øst for Færgeportgaten 85 (gavl mot V med gyllent merke); ikke i matrikkelen eller SEFRAK",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3k, v3k2, v3, v0k2, v2k, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3k",
+   "fasade": "vestgavlen, nov. 2020, 5°, 45 m (fra Færgeportgaten 85, løv av): mørk, tjærebrun stående panel, saltak med mørkt tak, gyllent ovalt merke i gavlen, åpning/dør midt i gavlen med et hvitt rundt skilt, benker og plankegjerde foran. Bua står ca. 1,9 m over kameraets bakke (DTM)",
+   "pano": "aCHxGctu8mHMyNMBbliMSQ",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (5° fra normalen, 45,3 m)"
+  },
+  {
+   "del": "v3k2",
+   "fasade": "samme sted, apr. 2010, 6°, 43 m: ingen bu, bare trær og gress (bua er satt opp mellom 2010 og 2020)",
+   "pano": "ljCE29Byn9ly5U4jApw2rA",
+   "dato": "apr. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (6° fra normalen, 43,3 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "aug. 2010, 19°, 29 m: løv og gress, ingen bu",
+   "pano": "gfPgRFsXM1Au7RxSEeddGw",
+   "dato": "aug. 2010",
+   "valgt_av": "nyeste (19° fra normalen, 29,4 m)"
+  },
+  {
+   "del": "v0k2",
+   "fasade": "aug. 2010, 73°: ingen bu",
+   "pano": "AOQ8Fy9NXgcGzbYU0cDEcw",
+   "dato": "aug. 2010",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, noen) (73° fra normalen, 32,5 m)"
+  },
+  {
+   "del": "v2k",
+   "fasade": "fra Voldgaten 10, nov. 2020, 52°, 74 m: bua ses langt borte mellom trærne, for lite til å lese",
+   "pano": "RflM2Ei9httOpR5w95FdfA",
+   "dato": "nov. 2020",
+   "valgt_av": "kalkylen (husark_kalkyle_dok.py, idag) (52° fra normalen, 74,5 m)"
+  }
+ ],
+ "maalt_mot": "v3k (nov. 2020, 5°, 45 m), rutenettet med bakken ved bua 1,93 m over kameraets (dtm.py): rutenettet står ca. 0,6 m til venstre for bua (Googles posisjon). Takfot ved gavlhjørnene ca. 4,0 i rutenettet = 2,1 over buas bakke; mønet ca. 5,9 = 4,0. DOM1 − DTM1 (dom_pkt.py) 4,4 midt i omrisset, men trærne står over.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 3.23 m, p90 4.62 m, sikkerhet middels (15 piksler; krympet bare 0.5 m)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   62,
+   52,
+   46
+  ],
+  "vegg_merknad": "mørk tjærebrun/svart stående panel i v3k nov. 2020 (overskyet); skråfoto 2024 N: 85/89/86 i skygge og dis. Tolket",
+  "listverk": [
+   62,
+   52,
+   46
+  ],
+  "listverk_merknad": "vindskiene er like mørke som veggen (v3k); ingen lyse lister",
+  "tak": [
+   95,
+   88,
+   78
+  ],
+  "tak_merknad": "mørkt gråbrunt tak, mosegrodd: v3k mørkt; skråfoto 2024 N 129/126/114 i dis (grusen 167/167/152). Tolket",
+  "takfot": 2.1,
+  "takfot_merknad": "v3k: gavlhjørnene ca. 2,1 over buas bakke (bakken 1,93 over kameraet etter DTM); ±0,4 ved 45 m",
+  "mone": 4.0,
+  "mone_merknad": "v3k: mønet ca. 4,0 over bakken; DOM 4,4 (trær over)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "vestgavl",
+   "vender": "V, mot Færgeportgaten 85 og parken",
+   "venstre": [
+    251.79,
+    114.35
+   ],
+   "hoyre": [
+    251.68,
+    110.42
+   ],
+   "bilde": "v3k",
+   "elementer": [
+    {
+     "form": "dor",
+     "type": "fyllingsdor",
+     "u": 1.95,
+     "z": 0.0,
+     "b": 0.9,
+     "h": 1.9,
+     "farge": [
+      55,
+      46,
+      40
+     ],
+     "merknad": "åpning/dør midt i gavlen med hvitt rundt skilt; plassert midt i gavlen etter bildet (rutenettet står 0,6 m feil), 45 m, usikker"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3k nov. 2020 og skråfoto 2024 N, tolket",
+  "listverk": "Street View v3k nov. 2020",
+  "tak": "Street View v3k nov. 2020 og skråfoto 2024 N",
+  "takfot": "Street View v3k nov. 2020 med DTM-korreksjon",
+  "mone": "Street View v3k nov. 2020; DOM1 − DTM1 som kontroll",
+  "takform": "saltak",
+  "vinduer_dorer": "vestgavlen v3k nov. 2020 (45 m); de andre veggene usett"
+ },
+ "ukjent": [
+  "nord-, øst- og sørveggen",
+  "dørens nøyaktige mål"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gyllent ovalt merke i vestgavlen",
+   "hvorfor": "ikke et element kartet har"
+  },
+  {
+   "hva": "benker og plankegjerde foran gavlen",
+   "hvorfor": "ikke en del av huset"
+  },
+  {
+   "hva": "bua står på en forhøyning ca. 1,9 m over Færgeportgaten",
+   "hvorfor": "terrenget i kartet; ikke husarket"
+  },
+  {
+   "hva": "bua står ikke i Street View 2010; byggeår ukjent (2010–2020)",
+   "hvorfor": "ingen kilde"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "Street View v3k nov. 2020 (gavl mot V) og skråfoto 2024 N og S (ett møne Ø–V)",
+   "dato": "2020-11"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-30/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "12 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "N",
+   "lengde": 5.3,
+   "beste": {
+    "pano": "AOQ8Fy9NXgcGzbYU0cDEcw",
+    "dato": "08.2010",
+    "vinkel": 73,
+    "avstand": 32.5,
+    "tre": null,
+    "i_dag": false
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 1,
+   "vender": "Ø",
+   "lengde": 3.3,
+   "beste": null,
+   "stopper": "ingen pano"
+  },
+  {
+   "vegg": 2,
+   "vender": "S",
+   "lengde": 5.3,
+   "beste": {
+    "pano": "RflM2Ei9httOpR5w95FdfA",
+    "dato": "11.2020",
+    "vinkel": 52,
+    "avstand": 74.5,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  },
+  {
+   "vegg": 3,
+   "vender": "V",
+   "lengde": 3.9,
+   "beste": {
+    "pano": "aCHxGctu8mHMyNMBbliMSQ",
+    "dato": "11.2020",
+    "vinkel": 5,
+    "avstand": 45.3,
+    "tre": "løv av",
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 2.2 m",
+    "dato": "2026-11-22",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-193869556 (Krutthuset, 10.7 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (mørk grå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 6"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-30",
+   "p": [
+    [
+     251.79,
+     114.35
+    ],
+    [
+     257.06,
+     113.58
+    ],
+    [
+     256.97,
+     110.27
+    ],
+    [
+     251.68,
+     110.42
+    ]
+   ],
+   "ph": [],
+   "h": 2.6,
+   "r": [
+    254.38,
+    112.31,
+    5.29,
+    3.93,
+    -1.6
+   ],
+   "rf": 0.92,
+   "tk": [
+    [
+     254.38,
+     112.31,
+     5.29,
+     3.93,
+     -1.6
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    218,
+    165,
+    125
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      257.02,
+      112.05,
+      1.965
+     ],
+     [
+      251.74,
+      112.39,
+      1.965
+     ],
+     [
+      251.68,
+      110.42,
+      0.0
+     ],
+     [
+      256.97,
+      110.27,
+      0.181
+     ]
+    ],
+    [
+     [
+      251.74,
+      112.39,
+      1.965
+     ],
+     [
+      257.02,
+      112.05,
+      1.965
+     ],
+     [
+      257.06,
+      113.58,
+      0.439
+     ],
+     [
+      251.79,
+      114.35,
+      0.0
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      251.79,
+      114.35,
+      0.0
+     ],
+     [
+      257.06,
+      113.58,
+      0.439
+     ]
+    ],
+    [
+     [
+      257.02,
+      112.05,
+      1.965
+     ],
+     [
+      256.97,
+      110.27,
+      0.181
+     ]
+    ],
+    [
+     [
+      257.06,
+      113.58,
+      0.439
+     ],
+     [
+      257.02,
+      112.05,
+      1.965
+     ]
+    ],
+    [
+     [
+      256.97,
+      110.27,
+      0.181
+     ],
+     [
+      251.68,
+      110.42,
+      0.0
+     ]
+    ],
+    [
+     [
+      251.68,
+      110.42,
+      0.0
+     ],
+     [
+      251.74,
+      112.39,
+      1.965
+     ]
+    ],
+    [
+     [
+      251.73,
+      112.38,
+      1.965
+     ],
+     [
+      251.79,
+      114.35,
+      0.0
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-193869556 (Krutthuset, 10.7 m unna); tak: ortofoto 2024 (mørk grå)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 254: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "th": 0.51,
+   "tak_kilde": "ortofoto 2024 (mørk grå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-193869556 (Krutthuset, 10.7 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "vinduer (6 fylt inn av regel, ikke tegnet)",
+    "veggfarge (arvet, ikke lest: nabohuset bnr-193869556 (Krutthuset, 10.7 m unna))"
+   ]
+  }
+ },
+ "tillegg": {
+  "kilde": "Vegar 23.11 00:42 (PAG-1789, skjermbilde fra iPhone på /rask 7ccad9a, krutthuset-skur-rampe-vegar-23112026.png): «Det er dette huset til høyre rampen går ut ifra. Ikke hovedbygningen.» Huset er pb-30, geitehuset i beitet sør for Krutthuset (eneste lille hus der med mørkt tak; boden pb-29 i nord har tegltak).",
+  "ramper": [
+   {
+    "x": 251.735,
+    "y": 112.385,
+    "n": [
+     -0.9996,
+     0.028
+    ],
+    "b": 1.0,
+    "z": 1.1,
+    "lengde": 3.0,
+    "farge": [
+     150,
+     148,
+     134
+    ],
+    "toner": 1
+   }
+  ],
+  "ramper_kilde": "Lest i skråfoto Urbex 02.05.2024: mot øst (pb30-2024-E) ses rampa fra luka i vestgavlen rett ut mot vest, lyst grått forvitret plankedekke med tverrlister, ca. 1 m bred; mot sør (pb30-2024-S) ligger den langs E–V-aksen, ca. 130 px = ca. 3,0 m lang (målestokken 2 m = 88 px). Fargen er plankene i skråfotoet (134/139/128 og 161/162/145 i dis, grusen ved siden 159/156/140), tonet ned for disen. Luka står ca. 1,1 m over bakken i Street View mai 2024 (wByVDejT, gjerdet 1,05 m som mål) og okt. 2022 (R-ilCB62, geita står i luka). Terskelhøyden er derfor anslått, ikke målt.",
+  "vind": [
+   [
+    251.735,
+    112.385,
+    1.6,
+    0.028,
+    0.9996,
+    -0.9996,
+    0.028,
+    0.9,
+    1.0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "vind_kilde": "Luka i vestgavlen med lite overbygg: Street View nov. 2020 (YdZF8f-C), okt. 2022 (R-ilCB62) og mai 2024 (wByVDejT, icCtcUH6); ca. 0,9 m bred og 1,0 m høy, terskel ca. 1,1 m. Husarkets fasade sa dør fra bakken (v3k, 45 m, usikker); de nærmere bildene viser en hevet luke. Overbygget og det gylne ovale skiltet er ikke tegnet.",
+  "vegg": [
+   62,
+   52,
+   46
+  ],
+  "farge_kilde": "vegg: husarket (Studio 22.11): mørk tjærebrun stående panel i Street View nov. 2020 (v3k) og skråfoto 2024 mot nord, også mørk i okt. 2022; ikke lenger nabohusets (Krutthusets) farge. tak: ortofoto 2024 (mørk grå), uendret",
+  "vegg_klasse": "foto"
+ }
+}

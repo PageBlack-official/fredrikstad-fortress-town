@@ -1,0 +1,122 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.955377864647845,59.2039633129775,10.957022490959009,59.20484829109142",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 3,
+    "askeladdenId": "116956-22",
+    "bredde": 1090,
+    "bygningsendring": null,
+    "bygningsnummer": 193868061,
+    "bygningstype": "521",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "287",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "15",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 5980,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-287",
+    "takform": "11",
+    "taktekking": null,
+    "tidsangivelse": "172",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "21"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-287",
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": {
+     "kode": "2",
+     "betyr": "Hus i 2 etasjer"
+    },
+    "lengde_m": 59.8,
+    "bredde_m": 10.9,
+    "takform": {
+     "kode": "11",
+     "betyr": "Vanlig saltak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "21",
+     "betyr": "Mur av naturstein fuget eller tørr"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "172",
+     "betyr": "Mellom årene 1725-1749"
+    },
+    "kjeller": {
+     "kode": "15",
+     "betyr": "Støpt golv direkte på grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 3,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "521"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 14.4,
+   "sefrakId": "0106-1105-289",
+   "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (MARKETENTERIET)",
+   "bygningsnummer": 193868037
+  },
+  {
+   "avstand_m": 16.6,
+   "sefrakId": "0106-1105-257",
+   "objektnavn": "SIDEBYGNING, RAADHUSGT. 22/23 (KONTORET)",
+   "bygningsnummer": 193868673
+  },
+  {
+   "avstand_m": 17.1,
+   "sefrakId": "0106-1105-288",
+   "objektnavn": "BRAKKE, SMEDJEGT. 88",
+   "bygningsnummer": 193868053
+  },
+  {
+   "avstand_m": 19.2,
+   "sefrakId": "0106-1105-246",
+   "objektnavn": "SIDEBYGNING, KIRKEGT. 32A",
+   "bygningsnummer": 193972306
+  },
+  {
+   "avstand_m": 19.3,
+   "sefrakId": "0106-1105-260",
+   "objektnavn": "SIDEBYGNING, SMEDJEGT. 91",
+   "bygningsnummer": 193972373
+  }
+ ]
+}

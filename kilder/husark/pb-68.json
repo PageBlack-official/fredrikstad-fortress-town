@@ -1,0 +1,1204 @@
+{
+ "id": "pb-68",
+ "navn": "Tøihuset, nordfløya (museet)",
+ "format": 1,
+ "godkjent": {
+  "ja": true,
+  "av": "PAG-1756: Vegars foto og ord 22.11 14:14–14:15 («Kun sten og slike vinduer/innganger»), lest av Fable i oppdraget",
+  "dato": "2026-11-22",
+  "gjelder": "Tøihuset, alle tre fløyene med samme konstruksjon. Studio monterte 22.11."
+ },
+ "lest_av": "Studio 22.11 (PAG-1756) fra Vegars tre foto; rekkefølge og avstand mot HUS 12-målingen av pb-69 (PAG-1752, ikke flettet) og kvartaltegningen",
+ "kilder": [
+  {
+   "del": "foto3",
+   "fasade": "vestgavlen mot vannet: to lasteluker i pussede felt med skodder og ramper, lite rundbuevindu, små dører i sokkelen",
+   "dato": "22.11.2026",
+   "fil": "kilder/arkiv/pb-68/toihuset-gavl-ramper-vegar-22112026.jpg",
+   "valgt_av": "Vegar (fasit)"
+  }
+ ],
+ "maalt_mot": "foto 1: takfoten 4,3 over foten, vinduene som andel av veggen (underkant 1,5, høyde 2,05, bredde 1,35), feltet rundt glassdøra 4,1 m. foto 3: gavlen 17,06 m = 740 px (43,4 px/m), høydene fra takfoten. u på sørveggen forankret i HUS 12s felt (u 17,9–22,0) og tegningens port (u 48,6).",
+ "dokumentasjon": [
+  "Askeladden 116956-7 Tøyhuset (forskriftsfredet 2008)",
+  "kvartaltegningen Toihuset (kilder/fasade-tegning/Toihuset.json)",
+  {
+   "kilde": "Vegar 22.11 14:14",
+   "klasse": "foto",
+   "sier": "Her kan du se hvordan dørene mot gatene er laget og hvordan huset til Tøihusplassen er konstruert for Tøihuset. Kun sten og slike vinduer/innganger."
+  },
+  {
+   "kilde": "Vegar 22.11 14:15",
+   "klasse": "foto",
+   "sier": "Helt i enden så er det noen ramper som går fra det som er nå vinduer nedover mot vannet."
+  },
+  {
+   "kilde": "ortofoto 2024 + DTM",
+   "klasse": "kart",
+   "sier": "gavlen mot vannet er vestenden av nordfløya (vender 285°, 30 m fra elva); bakken der ligger 5,6–5,9 moh, 2,2 m under østenden"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   176,
+   106,
+   88
+  ],
+  "vegg_merknad": "rød tegl over hele veggen, ingen panel og ingen puss utenom feltene rundt inngangene (Vegar: «Kun sten og slike vinduer/innganger»). Fotoene 1 og 2 er tatt i lav ettermiddagssol (tegl 216–220/157–164/91–107 rått, trekker mot oransje); fotoet av gavlen i skygge gir 171/125/103. Tonen er hvitbalansert mot de pussede feltene og satt til varm rød tegl, ikke oransje: 176/106/88 (modellens 184/98/78 ble for mettet i kartets sollys).",
+  "vegg_monster": "tegl",
+  "vegg_monster_merknad": "murstein tegnet i veggflaten (skift 8,2 cm, stein 27 cm, lyse fuger), borte på avstand",
+  "listverk": [
+   240,
+   240,
+   236
+  ],
+  "listverk_merknad": "hvitmalte karmer og sprosser (alle tre fotoene)",
+  "tak": [
+   122,
+   110,
+   100
+  ],
+  "tak_forvitret": true,
+  "tak_merknad": "gammel, forvitret tegl: grå-brun med mose og røde flekker (foto 1 i sol 149/117/89, foto 2 130/107/73, foto 3 i skygge 108/101/104). Dempet grå-brun med varm undertone 122/110/100; røde flekker og mose tegnes som store, myke flekker i takflaten (tak_forvitret)",
+  "takfot": 4.3,
+  "takfot_merknad": "4,34 over foten (HUS 12, v1b, pb-69); foto 1: takfoten ca. 4,4 over gresset ved sokkelen (lest som andel mot sokkel og vinduer). Samme takfot på alle tre fløyene: taket er felles for hele omrisset (husdeling felles_tak) og beholdes, bare fargen er arkets",
+  "sokkel": {
+   "h": 0.5,
+   "type": "naturstein",
+   "farge": [
+    150,
+    142,
+    130
+   ],
+   "skygge": [
+    104,
+    98,
+    90
+   ]
+  },
+  "sokkel_merknad": "lav sokkel av grå naturstein, 0,4–0,6 m i foto 1 og 2; går ned til bakken der terrenget faller (vestgavlen på nordfløya: ca. 2,3 m i foto 3)",
+  "baand": {
+   "z": 4.05,
+   "h": 0.25,
+   "farge": [
+    232,
+    228,
+    218
+   ],
+   "ut": 0.08,
+   "merknad": "lys pusset gesims/list under takfoten (foto 1, 2 og 3)"
+  },
+  "etasjer": 1,
+  "felt_erstatter": true,
+  "valm_ender": [
+   "vestgavlen mot vannet",
+   "østenden mot Laboratoriegaten"
+  ],
+  "valm_merknad": "valm i begge ender: vestenden i foto 3 (Vegar), østenden er ytterhjørnet mot gata som sørøsthjørnet i foto 2; kartets felles tak hadde gavl"
+ },
+ "behold_ulest": false,
+ "fasader": [
+  {
+   "navn": "vestgavlen mot vannet",
+   "vender": "V, mot elva",
+   "venstre": [
+    -136.58,
+    -67.68
+   ],
+   "hoyre": [
+    -140.99,
+    -84.16
+   ],
+   "bilde": "foto 3 (Vegar 22.11)",
+   "elementer": [
+    {
+     "form": "felt",
+     "u": 2.4,
+     "z": -2.0,
+     "b": 2.9,
+     "h": 2.6,
+     "farge": [
+      236,
+      232,
+      220
+     ],
+     "merknad": "lyst pusset felt rundt den lille døra i sokkelen (foto 3)"
+    },
+    {
+     "form": "port_rund",
+     "u": 2.4,
+     "z": -2.0,
+     "b": 2.0,
+     "h": 2.07,
+     "farge": [
+      116,
+      108,
+      74
+     ],
+     "merknad": "liten rundbuet dør i olivengrønn plank, nede i sokkelen i hjørnet (foto 3)",
+     "usikker": "bakken i kartet ligger ca. 0,6 m lavere enn fotoet viser (DTM)"
+    },
+    {
+     "form": "felt",
+     "u": 5.9,
+     "z": 0.34,
+     "b": 4.8,
+     "h": 3.71,
+     "farge": [
+      236,
+      232,
+      220
+     ],
+     "merknad": "stort lyst pusset felt rundt lasteluka (foto 3)"
+    },
+    {
+     "form": "luke_rund",
+     "u": 5.9,
+     "z": 0.67,
+     "b": 2.4,
+     "h": 3.17,
+     "merknad": "rundbuet lasteluke, nå glasset: sprosser i buen og over, hvit panelfylling nederst (foto 3)"
+    },
+    {
+     "form": "skodde",
+     "ut": true,
+     "u": 4.7,
+     "z": 0.67,
+     "b": 1.2,
+     "h": 3.2,
+     "farge": [
+      96,
+      88,
+      80
+     ],
+     "merknad": "tofløyet treskodde som står åpen ut fra veggen (foto 3)"
+    },
+    {
+     "form": "skodde",
+     "ut": true,
+     "u": 7.1,
+     "z": 0.67,
+     "b": 1.2,
+     "h": 3.2,
+     "farge": [
+      96,
+      88,
+      80
+     ],
+     "merknad": "samme, høyre fløy"
+    },
+    {
+     "form": "rampe",
+     "u": 5.9,
+     "z": 0.67,
+     "b": 2.7,
+     "lengde": 9.0,
+     "farge": [
+      150,
+      140,
+      128
+     ],
+     "merknad": "lang, slak trerampe fra luka ned til bakken mot vannet: langsgående planker i lys, grå-brun forvitret tre, tynne, lave tverrlister (3–4 cm) på den øvre delen, på stolper (foto 3; Vegar 14:15; Fable 22.11 15:00 og 17:10)",
+     "usikker": "lengden ikke målt: satt så rampa når forbi fotoets underkant (kameraet 11 m fra gavlen, 1,6 m øye, 91° synsvinkel)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 9.2,
+     "z": 1.63,
+     "b": 1.13,
+     "h": 1.5,
+     "merknad": "lite rundbuevindu i teglen mellom lukene (foto 3)"
+    },
+    {
+     "form": "felt",
+     "u": 12.3,
+     "z": 0.34,
+     "b": 4.8,
+     "h": 3.71,
+     "farge": [
+      236,
+      232,
+      220
+     ],
+     "merknad": "samme felt, høyre luke (foto 3)"
+    },
+    {
+     "form": "luke_rund",
+     "u": 12.3,
+     "z": 0.67,
+     "b": 2.4,
+     "h": 3.17,
+     "merknad": "samme luke",
+     "usikker": "høyre side står skrått i fotoet: bredden satt lik den venstre"
+    },
+    {
+     "form": "skodde",
+     "ut": true,
+     "u": 11.1,
+     "z": 0.67,
+     "b": 1.2,
+     "h": 3.2,
+     "farge": [
+      62,
+      62,
+      64
+     ],
+     "merknad": "mørke skodder (foto 3)"
+    },
+    {
+     "form": "skodde",
+     "ut": true,
+     "u": 13.5,
+     "z": 0.67,
+     "b": 1.2,
+     "h": 3.2,
+     "farge": [
+      62,
+      62,
+      64
+     ],
+     "merknad": "samme"
+    },
+    {
+     "form": "rampe",
+     "u": 12.3,
+     "z": 0.67,
+     "b": 2.7,
+     "lengde": 9.0,
+     "farge": [
+      150,
+      140,
+      128
+     ],
+     "merknad": "samme rampe, høyre luke"
+    },
+    {
+     "form": "felt",
+     "u": 15.0,
+     "z": -2.0,
+     "b": 2.9,
+     "h": 2.6,
+     "farge": [
+      236,
+      232,
+      220
+     ],
+     "merknad": "lyst felt rundt døra i sokkelen, høyre hjørne"
+    },
+    {
+     "form": "port_rund",
+     "u": 15.0,
+     "z": -2.0,
+     "b": 2.0,
+     "h": 2.07,
+     "farge": [
+      116,
+      108,
+      74
+     ],
+     "merknad": "samme lille dør, høyre hjørne"
+    },
+    {
+     "form": "nedlop",
+     "u": 0.4,
+     "z": -2.0,
+     "b": 0.1,
+     "h": 6.2,
+     "farge": [
+      40,
+      40,
+      42
+     ],
+     "merknad": "nedløp i venstre hjørne (foto 3)"
+    },
+    {
+     "form": "nedlop",
+     "u": 16.66,
+     "z": -2.0,
+     "b": 0.1,
+     "h": 6.2,
+     "farge": [
+      40,
+      40,
+      42
+     ],
+     "merknad": "nedløp i høyre hjørne (foto 3)"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "nordveggen mot Tøihusgaten",
+   "vender": "N, mot Tøihusgaten",
+   "venstre": [
+    -1.27,
+    -101.35
+   ],
+   "hoyre": [
+    -136.58,
+    -67.68
+   ],
+   "bilde": "ikke i Vegars foto",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 1.0,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»); flyttet fra u 0.85 så vinduet ikke står i hjørnet"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 3.61,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 6.36,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 9.11,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 11.87,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 14.62,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 17.38,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 20.14,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 22.89,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 25.64,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 28.4,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 31.15,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 33.9,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 36.66,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 39.42,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 42.17,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 44.93,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 47.68,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 50.43,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 53.19,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 55.95,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 58.7,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 61.46,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 64.21,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 66.96,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 72.47,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 75.23,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 77.98,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 80.74,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 83.49,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 86.24,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 89.0,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 91.76,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 94.51,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 97.27,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 100.02,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 102.77,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 105.53,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 108.28,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 111.04,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 113.8,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 116.55,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 119.3,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 122.06,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 124.81,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 127.56,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 130.33,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 133.08,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 135.83,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 138.44,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»); flyttet fra u 138.59 så vinduet ikke står i hjørnet"
+    },
+    {
+     "form": "felt",
+     "u": 69.72,
+     "z": 0.5,
+     "b": 3.6,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "lyst felt rundt inngangen mot gata, som på sørfløya (foto 1)",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 69.72,
+     "z": 0.5,
+     "b": 2.2,
+     "h": 3.1,
+     "merknad": "rundbuet glassdør ned til sokkelen mot gata, som i foto 1",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "sørveggen mot gården",
+   "vender": "S, mot gårdsplassen",
+   "venstre": [
+    -140.99,
+    -84.16
+   ],
+   "hoyre": [
+    -21.44,
+    -114.05
+   ],
+   "bilde": "ikke i Vegars foto",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 10.24,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 14.8,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 19.39,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 23.33,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 29.88,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 33.4,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 66.89,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 71.9,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 76.84,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 79.81,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 83.39,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 86.82,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 89.55,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 92.36,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 104.43,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 107.91,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 111.58,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 118.62,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 41.16,
+     "z": 0.05,
+     "b": 1.47,
+     "h": 2.7,
+     "merknad": "rundbuet glassdør som i foto 1",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 62.26,
+     "z": 0.05,
+     "b": 1.05,
+     "h": 2.7,
+     "merknad": "rundbuet glassdør som i foto 1",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "felt",
+     "u": 97.18,
+     "z": 0.5,
+     "b": 3.9,
+     "h": 3.55,
+     "farge": [
+      228,
+      222,
+      192
+     ],
+     "merknad": "blekgult felt rundt porten, som i foto 2",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "port_rund",
+     "u": 97.18,
+     "z": 0.05,
+     "b": 2.96,
+     "h": 3.2,
+     "farge": [
+      174,
+      160,
+      108
+     ],
+     "merknad": "rundbuet plankeport som i foto 2",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 100.63,
+     "z": 0.05,
+     "b": 0.95,
+     "h": 2.7,
+     "merknad": "rundbuet glassdør som i foto 1",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "dor_rund",
+     "u": 102.07,
+     "z": 0.05,
+     "b": 1.11,
+     "h": 2.7,
+     "merknad": "rundbuet glassdør som i foto 1",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "felt",
+     "u": 121.11,
+     "z": 0.5,
+     "b": 3.9,
+     "h": 3.55,
+     "farge": [
+      228,
+      222,
+      192
+     ],
+     "merknad": "blekgult felt rundt porten, som i foto 2",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "port_rund",
+     "u": 121.11,
+     "z": 0.05,
+     "b": 3.2,
+     "h": 3.2,
+     "farge": [
+      174,
+      160,
+      108
+     ],
+     "merknad": "rundbuet plankeport som i foto 2",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "felt",
+     "u": 41.16,
+     "z": 0.5,
+     "b": 2.6,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "lyst felt rundt døra",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "felt",
+     "u": 62.26,
+     "z": 0.5,
+     "b": 2.3,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "lyst felt rundt døra",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "felt",
+     "u": 101.35,
+     "z": 0.5,
+     "b": 3.1,
+     "h": 3.55,
+     "farge": [
+      240,
+      238,
+      230
+     ],
+     "merknad": "lyst felt rundt de to dørene",
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  },
+  {
+   "navn": "østenden mot Laboratoriegaten",
+   "vender": "Ø, mot gata",
+   "venstre": [
+    -5.3,
+    -118.17
+   ],
+   "hoyre": [
+    -1.27,
+    -101.35
+   ],
+   "bilde": "ikke i Vegars foto",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 1.14,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 6.63,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    },
+    {
+     "form": "vindu",
+     "type": "rundbue_straaler",
+     "u": 12.33,
+     "z": 1.5,
+     "b": 1.35,
+     "h": 2.05,
+     "usikker": "plassering fra kvartaltegningen (modellens rad), formen fra Vegars foto («samme konstruksjon på alle tre fløyene»)"
+    }
+   ],
+   "z_over": "fot",
+   "z_merknad": "PAG-1778: høydene her er målt over kartets tegnede fot (maalt_mot: «over foten»), og arket er kontrollert mot Vegars foto 22.11 slik. Fot per fasade gjelder ikke denne fasaden"
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Vegars foto 1–3 (22.11), hvitbalansert",
+  "tak": "Vegars foto 1–3 (22.11)",
+  "takfot": "HUS 12 v1b + foto 1",
+  "takform": "felles tak for hele omrisset (husdeling), uendret",
+  "vinduer_dorer": "Vegars foto 1–3; vegger uten foto: kvartaltegningens rad med fotoets form"
+ },
+ "ukjent": [
+  "takarker mot gården (HUS 12 så fire på pb-69 i v1b, ikke målt)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gatelykt på stolpe og lite skilt ved porten (foto 1 og 2)",
+   "hvorfor": "kartet har ingen gatelykter som form (oppdraget: ta med bare om formen finnes)"
+  },
+  {
+   "hva": "snøfangere langs takfoten og mørke takrenner (foto 3)",
+   "hvorfor": "ingen form for det i kartet, og det felles taket har ingen takfotkant å henge dem på uten ny geometri langs hele omrisset; nedløpene på gavlen mot vannet er med (Fable 22.11 15:00 punkt 4: står som ikke uttrykt)"
+  },
+  {
+   "hva": "høyre luke står skrått i fotoet",
+   "hvorfor": "bredden satt lik den venstre (2,4)"
+  }
+ ]
+}

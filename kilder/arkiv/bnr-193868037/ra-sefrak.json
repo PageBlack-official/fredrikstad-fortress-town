@@ -1,0 +1,122 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.955054681917234,59.2043988863384,10.956131545298835,59.20494000408889",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": "116956-25",
+    "bredde": 760,
+    "bygningsendring": null,
+    "bygningsnummer": 193868037,
+    "bygningstype": "319",
+    "endingsgrad": null,
+    "etasjetall": "1",
+    "fasade": "10",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "289",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "31",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 1370,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (MARKETENTERIET)",
+    "opprinneligSosialtMiljø": "14",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-289",
+    "takform": "23",
+    "taktekking": null,
+    "tidsangivelse": "182",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-289",
+    "objektnavn": "HOVEDBYGNING, SMEDJEGT. 88 (MARKETENTERIET)",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": {
+     "kode": "1",
+     "betyr": "Hus i 1 etasje"
+    },
+    "lengde_m": 13.7,
+    "bredde_m": 7.6,
+    "takform": {
+     "kode": "23",
+     "betyr": "Halvvalmtak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": {
+     "kode": "10",
+     "betyr": "Ingen kledning utenpå konstruksjonen"
+    },
+    "tidsangivelse": {
+     "kode": "182",
+     "betyr": "Mellom årene 1825-1849"
+    },
+    "kjeller": {
+     "kode": "31",
+     "betyr": "Kryperom. Rommet overdekket med trebjelker og tregolv"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "319"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 9.4,
+   "sefrakId": "0106-1105-247",
+   "objektnavn": "UTHUS I, KIRKEGT. 32A",
+   "bygningsnummer": 193972322
+  },
+  {
+   "avstand_m": 10.7,
+   "sefrakId": "0106-1105-244",
+   "objektnavn": "UTHUS, SMEDJEGT. 89",
+   "bygningsnummer": 193972314
+  },
+  {
+   "avstand_m": 11.0,
+   "sefrakId": "0106-1105-246",
+   "objektnavn": "SIDEBYGNING, KIRKEGT. 32A",
+   "bygningsnummer": 193972306
+  },
+  {
+   "avstand_m": 16.9,
+   "sefrakId": "0106-1105-260",
+   "objektnavn": "SIDEBYGNING, SMEDJEGT. 91",
+   "bygningsnummer": 193972373
+  },
+  {
+   "avstand_m": 17.7,
+   "sefrakId": "0106-1105-243",
+   "objektnavn": "HOVEDBYGNING, SMEDJEGT. 89",
+   "bygningsnummer": 193868126
+  }
+ ]
+}

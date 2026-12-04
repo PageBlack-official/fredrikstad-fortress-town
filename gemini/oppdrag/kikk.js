@@ -1,0 +1,1 @@
+(function(){var m=document.querySelectorAll("message-content");var l=m.length?m[m.length-1].textContent.length:-1;var b=[].slice.call(document.querySelectorAll("button[aria-label]")).map(function(x){return x.getAttribute("aria-label")}).filter(function(s){return /topp|Send/i.test(s)}).join(",");return m.length+" | "+l+" | "+b+" | hidden="+document.hidden})()

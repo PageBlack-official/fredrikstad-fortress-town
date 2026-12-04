@@ -1,0 +1,964 @@
+{
+ "id": "bnr-193868398",
+ "navn": "Toldbodgt. 38, hovedbygning (tomannsbolig, murhus med høy natursteinskjeller)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1741 (HUS 5): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter. | Mottakskontroll PAG-1760 (Studio 22.11): ikke godkjent. Grunn: takformen er avgjort etter kilderekkefølgen (SEFRAK halvvalm, skråfoto 02.05.2024 viser valmet østende, DOM-gavlen forkastet), men halvvalm krever målt ende og gavl_til i arket, og det er ikke målt."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v4c, v4, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v4c",
+   "fasade": "langsida mot NV (Toldbodgaten), nov. 2020, 21°, 6,6 m: hele veggen med kjeller og 1. etasje, lest og målt",
+   "pano": "Zv1YlZYLOQolaKyc_35E5Q",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) (21° fra normalen, 6,6 m)"
+  },
+  {
+   "del": "v4",
+   "fasade": "samme langside, mai 2024, 6°, 4,7 m: samme vinduer og kjelleråpninger; sol, pussen bleket (245/229/211), ikke målt",
+   "pano": "w23Kbz8fidIjsOXOfN3tPA",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (6° fra normalen, 4,7 m)"
+  }
+ ],
+ "maalt_mot": "v4c: takfoten (z 6,05 ved venstre og 5,81 ved høyre hjørne), toppen av sokkelen (z 2,0–2,2) og bakken (z 0,0–0,1). Venstre hjørne leses u 0,8 ved takfoten og 1,9 ved bakken (rutenettet heller), høyre hjørne u 13,0.",
+ "dokumentasjon": [
+  "SEFRAK 0106-1105-172 HOVEDBYGNING, TOLDBODGT. 38",
+  "kvartaltegning Kvartal4BITMP",
+  {
+   "kilde": "SEFRAK 0106-1105-173 (kilder/arkiv/bnr-193868398/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "SIDEBYGNING, TOLDBODGATEN 38, 121 - Tomannsbolig, vertikal, Hus i 2 etasjer, Vanlig saltak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein uten bindemiddel (tørrmur), 2 piper, 1825-1849, 9.0 × 6.0 m"
+  },
+  {
+   "kilde": "SEFRAK 0106-1105-172 (kilder/arkiv/bnr-193868398/sefrak.json)",
+   "klasse": "dokument",
+   "sier": "HOVEDBYGNING, TOLDBODGT. 38, 121 - Tomannsbolig, vertikal, Hus i 1 1/2 etasje, Halvvalmtak, Mur av teglstein, Alle typer sement-/kalkpuss, Grunnmur. Naturstein med bindemiddel, fuget, 2 piper, 1825-1849, 13.6 × 10.0 m"
+  },
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 8.15 m, p90 9.07 m, sikkerhet middels (rest 1.1 m; kalibreringshus)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   196,
+   176,
+   136
+  ],
+  "vegg_merknad": "falmet okergul kalkpuss som flasser (grått under): overskyet nov. 2020 160/144/124, sol mai 2024 245/229/211 (bleket). Tolket som lys okergul. SEFRAK: teglmur med puss (stemmer)",
+  "listverk": [
+   40,
+   60,
+   56
+  ],
+  "listverk_merknad": "mørk grønne vinduskarmer (v4c 36/51/51); hjørnekvadre i puss",
+  "tak": [
+   170,
+   108,
+   92
+  ],
+  "tak_merknad": "modellens (ortofoto 2024); takkanten ses mørk i v4c",
+  "takfot": 5.9,
+  "takfot_merknad": "takrenna, z 6,05 og 5,81 ved hjørnene (v4c). DOM-kanten 5,7, møne 9,0",
+  "sokkel": {
+   "h": 2.1,
+   "type": "naturstein",
+   "farge": [
+    100,
+    92,
+    74
+   ]
+  },
+  "mone": 9.0
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langside",
+   "vender": "NV, mot Toldbodgaten",
+   "venstre": [
+    21.13,
+    167.98
+   ],
+   "hoyre": [
+    13.43,
+    156.89
+   ],
+   "bilde": "v4c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.52,
+     "z": 2.9,
+     "b": 1.1,
+     "h": 1.71,
+     "merknad": "1. etasje, mørk grønn karm, seks ruter",
+     "usikker": "bredden usikker: venstre del av bildet er langt unna og rutenettet heller (venstre hjørne leses u 0,8 ved takfoten og 1,9 ved bakken)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 4.35,
+     "z": 2.9,
+     "b": 1.1,
+     "h": 1.75,
+     "merknad": "1. etasje, mørk grønn karm",
+     "usikker": "bredden usikker: venstre del av bildet er langt unna og rutenettet heller (venstre hjørne leses u 0,8 ved takfoten og 1,9 ved bakken)"
+    },
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 6.78,
+     "z": 2.94,
+     "b": 1.08,
+     "h": 1.76,
+     "merknad": "1. etasje, med gesims over"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 9.23,
+     "z": 2.91,
+     "b": 1.35,
+     "h": 1.81,
+     "merknad": "1. etasje, tofløyet med overlys"
+    },
+    {
+     "form": "vindu",
+     "type": "krysspost",
+     "u": 11.1,
+     "z": 2.92,
+     "b": 1.59,
+     "h": 1.8,
+     "merknad": "1. etasje, tofløyet med overlys"
+    },
+    {
+     "form": "aapning",
+     "type": "vindu",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 2.94,
+     "z": 0.78,
+     "b": 0.8,
+     "h": 0.74,
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "rundbuet kjellervindu i natursteinssokkelen, teglbue"
+    },
+    {
+     "form": "aapning",
+     "type": "vindu",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 4.67,
+     "z": 0.93,
+     "b": 0.5,
+     "h": 0.62,
+     "farge": [
+      150,
+      140,
+      125
+     ],
+     "merknad": "rundbuet åpning, gjenmurt/lys plate"
+    },
+    {
+     "form": "aapning",
+     "type": "vindu",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 6.33,
+     "z": 0.7,
+     "b": 0.51,
+     "h": 0.78,
+     "farge": [
+      30,
+      30,
+      32
+     ],
+     "merknad": "rundbuet kjellervindu"
+    },
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 8.35,
+     "z": 0.0,
+     "b": 1.48,
+     "h": 1.91,
+     "farge": [
+      40,
+      38,
+      36
+     ],
+     "merknad": "rundbuet kjellerinngang med teglbue, trapp ned og gjerde foran"
+    },
+    {
+     "form": "aapning",
+     "type": "vindu",
+     "bue": "rund",
+     "omramming": "tegl",
+     "u": 10.52,
+     "z": 0.71,
+     "b": 0.81,
+     "h": 0.81,
+     "farge": [
+      35,
+      35,
+      35
+     ],
+     "merknad": "rundbuet kjellervindu med sorte skodder"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v4c nov. 2020 og v4 mai 2024; SEFRAK -172: teglmur, puss",
+  "listverk": "Street View v4c",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "Street View v4c, målt",
+  "sokkel": "Street View v4c, målt (natursteinskjeller 2,0–2,2 m); SEFRAK -172: naturstein med bindemiddel, fuget",
+  "takform": "SEFRAK -172: halvvalmtak (DOM over fløyene: saltak/saltak, ikke avgjort)",
+  "vinduer_dorer": "Street View v4c nov. 2020, målt; v4 mai 2024 samme",
+  "mone": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): 9.0 m over bakken (p90 av profilet langs mønet, midtre halvdel); takfot i DOM 3.7 m",
+  "takform_dom": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json): formen er ikke lest (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl). Dokumentet: halvvalm (husarket: SEFRAK -172: halvvalmtak (DOM over fløyene: saltak/saltak, ikke avgjort))"
+ },
+ "ukjent": [
+  "breddene på de to vinduene lengst til venstre",
+  "endeveggene og veggen mot gården (inntil mur og nabohus)",
+  "takformen: SEFRAK halvvalm, DOM saltak over fløyene",
+  "mønet (DOM 9,0)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pussen flasser, og grått og okergult står flekkvis",
+   "hvorfor": "arket har én veggfarge"
+  },
+  {
+   "hva": "hjørnekvadre i puss og gesims over midtvinduet",
+   "hvorfor": "kartet tegner ikke slike detaljer"
+  },
+  {
+   "hva": "takformen målt",
+   "hvorfor": "høydemodellen kan ikke lese endene (fløyene måles hver for seg, og endene mot den andre fløyen leses som gavl); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)"
+  },
+  {
+   "hva": "halvvalm (SEFRAK, skråfoto) er ikke tegnet",
+   "hvorfor": "hus.takform halvvalm krever målt ende og gavl_til; vestenden er ikke sett"
+  }
+ ],
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert og kontrollert",
+ "arkiv": "kilder/arkiv/bnr-193868398/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "målt",
+   "form": "fløyer: saltak / saltak",
+   "ender": [
+    "gavl",
+    "gavl",
+    "gavl",
+    "gavl"
+   ],
+   "gavl": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "mone": 9.0,
+   "takfot": 3.7
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SV",
+   "lengde": 10.7,
+   "beste": null,
+   "stopper": "mur"
+  },
+  {
+   "vegg": 2,
+   "vender": "SØ",
+   "lengde": 8.6,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 4,
+   "vender": "NV",
+   "lengde": 13.5,
+   "beste": {
+    "pano": "w23Kbz8fidIjsOXOfN3tPA",
+    "dato": "05.2024",
+    "vinkel": 6,
+    "avstand": 4.7,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM 1 m, vegg og takhelning tilpasset per hus (rapport/hoyder), sikkerhet middels, før 8.5 m",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "sokkel": {
+    "klasse": "foto",
+    "kilde": "sokkel fra Street View-avlesningen (verktoy/sokkel.py, 02.11)",
+    "dato": "2026-11-02",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "tegning",
+    "kilde": "tegning 6"
+   }
+  },
+  "elementer": [
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ],
+   [
+    "tegning",
+    0
+   ]
+  ],
+  "elementkilder": [
+   "kvartaltegning som vektor (verktoy/fasade_tegning.py, 29.10)"
+  ],
+  "bygg": {
+   "id": "bnr-193868398",
+   "p": [
+    [
+     40.05,
+     158.83
+    ],
+    [
+     37.19,
+     153.62
+    ],
+    [
+     36.54,
+     152.28
+    ],
+    [
+     27.35,
+     157.84
+    ],
+    [
+     22.6,
+     150.72
+    ],
+    [
+     13.43,
+     156.89
+    ],
+    [
+     21.13,
+     167.98
+    ],
+    [
+     25.02,
+     166.51
+    ],
+    [
+     30.81,
+     162.41
+    ]
+   ],
+   "h": 6.5,
+   "r": [
+    26.44,
+    157.27,
+    22.82,
+    15.17,
+    -27.1
+   ],
+   "rf": 0.65,
+   "tk": [
+    [
+     26.44,
+     157.27,
+     22.82,
+     15.17,
+     -27.1
+    ]
+   ],
+   "tak": [
+    170,
+    108,
+    92
+   ],
+   "vegg": [
+    250,
+    226,
+    206
+   ],
+   "navn": null,
+   "type": "semidetached_house",
+   "adr": null,
+   "cov": 0.9,
+   "gml": 1,
+   "sk": null,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 14.7,
+   "tak2": [
+    [
+     [
+      27.31,
+      157.79,
+      0.002
+     ],
+     [
+      26.03,
+      162.87,
+      3.712
+     ],
+     [
+      26.03,
+      162.87,
+      3.712
+     ],
+     [
+      29.07,
+      163.64,
+      1.493
+     ],
+     [
+      25.6,
+      166.1,
+      5.733
+     ],
+     [
+      18.19,
+      153.68,
+      5.733
+     ],
+     [
+      22.6,
+      150.72,
+      0.43
+     ]
+    ],
+    [
+     [
+      18.19,
+      153.68,
+      5.733
+     ],
+     [
+      25.6,
+      166.1,
+      5.733
+     ],
+     [
+      25.02,
+      166.51,
+      5.025
+     ],
+     [
+      21.13,
+      167.98,
+      0.931
+     ],
+     [
+      13.43,
+      156.89,
+      0.0
+     ]
+    ],
+    [
+     [
+      26.03,
+      162.87,
+      3.712
+     ],
+     [
+      27.31,
+      157.79,
+      0.002
+     ],
+     [
+      27.35,
+      157.84,
+      0.067
+     ],
+     [
+      36.54,
+      152.28,
+      0.0
+     ],
+     [
+      37.19,
+      153.62,
+      1.484
+     ],
+     [
+      38.26,
+      155.57,
+      3.712
+     ]
+    ],
+    [
+     [
+      26.03,
+      162.87,
+      3.712
+     ],
+     [
+      38.26,
+      155.57,
+      3.712
+     ],
+     [
+      40.05,
+      158.83,
+      0.0
+     ],
+     [
+      30.81,
+      162.41,
+      1.659
+     ],
+     [
+      29.07,
+      163.64,
+      1.493
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      38.26,
+      155.57,
+      3.712
+     ],
+     [
+      37.19,
+      153.62,
+      1.484
+     ]
+    ],
+    [
+     [
+      40.05,
+      158.83,
+      0.0
+     ],
+     [
+      38.26,
+      155.57,
+      3.712
+     ]
+    ],
+    [
+     [
+      37.19,
+      153.62,
+      1.484
+     ],
+     [
+      36.54,
+      152.28,
+      0.0
+     ]
+    ],
+    [
+     [
+      36.54,
+      152.28,
+      0.0
+     ],
+     [
+      27.35,
+      157.84,
+      0.067
+     ]
+    ],
+    [
+     [
+      27.31,
+      157.79,
+      0.002
+     ],
+     [
+      22.6,
+      150.72,
+      0.43
+     ]
+    ],
+    [
+     [
+      27.35,
+      157.84,
+      0.067
+     ],
+     [
+      27.31,
+      157.79,
+      0.002
+     ]
+    ],
+    [
+     [
+      22.6,
+      150.72,
+      0.43
+     ],
+     [
+      18.19,
+      153.68,
+      5.733
+     ]
+    ],
+    [
+     [
+      18.19,
+      153.68,
+      5.733
+     ],
+     [
+      13.43,
+      156.89,
+      0.0
+     ]
+    ],
+    [
+     [
+      13.43,
+      156.89,
+      0.0
+     ],
+     [
+      21.13,
+      167.98,
+      0.931
+     ]
+    ],
+    [
+     [
+      21.13,
+      167.98,
+      0.931
+     ],
+     [
+      25.02,
+      166.51,
+      5.025
+     ]
+    ],
+    [
+     [
+      25.6,
+      166.1,
+      5.733
+     ],
+     [
+      29.07,
+      163.64,
+      1.493
+     ]
+    ],
+    [
+     [
+      25.02,
+      166.51,
+      5.025
+     ],
+     [
+      25.6,
+      166.1,
+      5.733
+     ]
+    ],
+    [
+     [
+      29.07,
+      163.64,
+      1.493
+     ],
+     [
+      30.81,
+      162.41,
+      1.659
+     ]
+    ],
+    [
+     [
+      30.81,
+      162.41,
+      1.659
+     ],
+     [
+      40.05,
+      158.83,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     21.97,
+     159.53,
+     9.08,
+     -125.3
+    ]
+   ],
+   "vind": [
+    [
+     16.61,
+     161.47,
+     1.1,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     1.05,
+     2.2,
+     1,
+     0,
+     1
+    ],
+    [
+     13.91,
+     157.59,
+     1.6,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     15.26,
+     159.53,
+     1.6,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     17.95,
+     163.4,
+     1.6,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     19.3,
+     165.34,
+     1.6,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ],
+    [
+     20.65,
+     167.28,
+     1.6,
+     0.5703,
+     0.8214,
+     -0.8214,
+     0.5703,
+     0.85,
+     1.4,
+     0,
+     0,
+     1
+    ]
+   ],
+   "arker": [
+    [
+     18.79,
+     154.83,
+     9.16,
+     -0.5414,
+     -0.8408,
+     1.25,
+     1.35
+    ]
+   ],
+   "tegnet_vegger": [
+    2
+   ],
+   "fasade_kilde": "kvartaltegning",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193868398,
+     "uuid": "b8166541-c4b8-5442-80a3-b11f0e2dfbcb",
+     "type": 121,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [
+      "17874400"
+     ],
+     "matrikkelenheter": [
+      "6508895229",
+      "6508895230",
+      "6508895231",
+      "6508895232"
+     ]
+    }
+   ],
+   "takform": "vinkel:sal+sal",
+   "th": 0.47,
+   "fasade_tegning": {
+    "3": {
+     "tegning": "Kvartal4BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "4": {
+     "tegning": "Kvartal4BITMP",
+     "rader": [],
+     "dorer": 0,
+     "notat": []
+    },
+    "5": {
+     "tegning": "Street View",
+     "rader": [
+      5
+     ],
+     "dorer": 1,
+     "notat": [
+      "Street View aug. 2010"
+     ]
+    }
+   },
+   "tak_kilde": "ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (falmet tegl); tegningen har rød (2019-trykket (dømt))",
+   "sokkel": {
+    "h": 0.6,
+    "farge": [
+     174,
+     168,
+     160
+    ],
+    "skygge": [
+     118,
+     114,
+     110
+    ],
+    "type": "naturstein"
+   }
+  }
+ },
+ "tak_dom": {
+  "status": "målt",
+  "form": "fløyer: saltak / saltak",
+  "ender": [
+   "gavl",
+   "gavl",
+   "gavl",
+   "gavl"
+  ],
+  "mone": 9.0,
+  "takfot": 3.7,
+  "kilde": "Kartverket DOM 1 m − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py 22.11 (kilder/husregister/tak_dom.json)",
+  "dato": "2026-11-22"
+ },
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "halvvalm",
+   "kilde": "SEFRAK 0106-1105-172 (halvvalmtak); skråfoto Blom/Terratec Urbex 02.05.2024 retning S og V (PAG-1760, lokalt, ikke committet) viser valmet østende, ikke gavl. DOM (fløyer saltak/saltak, gavl i alle ender) leser et sammensatt omriss og er forkastet for endene. Halvvalm mot helvalm er ikke skilt i fotoet; dokumentet står",
+   "dato": "2026-11-22"
+  }
+ }
+}

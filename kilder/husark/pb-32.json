@@ -1,0 +1,371 @@
+{
+ "id": "pb-32",
+ "navn": "Rødmalt hagebod/lekestue med hvite hjørnebord og rødt teglstak i hagen til Huitfeldts gate 30 (ved drivhuset); ikke i matrikkelen eller SEFRAK",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1765 (HUS 19): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v3c, v3, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v3c",
+   "fasade": "langveggen mot SV (gata), apr. 2010, 5°, 13,2 m, løv av: rødmalt stående panel, hvite hjørnebord og vindskier, ett bredt vindu med diagonale sprosser (rombegitter) i øvre del og hvit nedre del, rødt teglstak med takutstikk; taket går ca. 1 m forbi veggen til høyre over et åpent rom",
+   "pano": "iGzv5iWu-_KeYGCrt32auw",
+   "dato": "apr. 2010",
+   "valgt_av": "løv av (nov.–apr.) (5° fra normalen, 13,2 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "samme vegg, mai 2024, 4°, 12,5 m (nyeste): uendret, samme vindu og farge; taket litt mosegrodd; delvis dekket av busker og et blomstrende tre",
+   "pano": "afFSmnOOrjtUMs9b5prISQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste (4° fra normalen, 12,5 m)"
+  }
+ ],
+ "maalt_mot": "v3c (apr. 2010): rutenettet står bak boden (boden er nærmere kameraet enn veggplanet i omrisset), så målene er tatt med takets bredde = omrissets 4,7 m (takkant x 85–610 i 1280-bildet, utsnitt 480–880 skalert 2,5×: 112 px/m) og regnet ut fra det. Veggen (hjørnebord til hjørnebord) er ca. 3,3 m, takfoten ca. 1,7 over bakken; DOM1 − DTM1 (dom_pkt.py) gir 1,7 ved kanten og 2,4–2,75 i midten.",
+ "dokumentasjon": [
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 2.49 m, p90 2.65 m, sikkerhet lav (målt overflate ligger under kartets tak alene (vegg ville blitt 1.3 m): taket i kartet er for høyt/bratt for dette huset, eller omrisset dekker et lavere tilbygg — sjekk h_med_maalt_takhelning; bare 4 piksler)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   172,
+   72,
+   60
+  ],
+  "vegg_merknad": "falurødt panel, v3c i sol 184/86/70 (hvite hjørnebord 250/254/251); tolket litt mørkere",
+  "listverk": [
+   245,
+   245,
+   240
+  ],
+  "listverk_merknad": "hvite hjørnebord, vindskier og vindusramme (v3c, v3)",
+  "tak": [
+   198,
+   118,
+   90
+  ],
+  "tak_merknad": "rød tegl, v3c i sol 212/141/109; v3 mai 2024 209/170/127 i sterk sol med mose; skråfoto 2024 rødbrunt",
+  "takfot": 1.75,
+  "takfot_merknad": "v3c: underkant takutstikk ca. 1,7 over bakken med takbredden som mål; DOM 1,7 ved kanten (DTM: bakken ved veggen 0,16 under kameraets)",
+  "mone": 2.65,
+  "mone_merknad": "DOM1 − DTM1: 2,4–2,75 i midten av omrisset (hoyder.json p90 2,65)"
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "langvegg mot gata",
+   "vender": "SV, mot Huitfeldts gate",
+   "venstre": [
+    331.67,
+    -169.85
+   ],
+   "hoyre": [
+    334.89,
+    -173.27
+   ],
+   "bilde": "v3c",
+   "elementer": [
+    {
+     "form": "vindu",
+     "type": "sprosser",
+     "u": 2.1,
+     "z": 0.67,
+     "b": 1.43,
+     "h": 0.93,
+     "merknad": "bredt vindu med diagonale sprosser (rombegitter) i øvre del og hvit nedre del; målt med takbredden som skala, ±0,2 m"
+    }
+   ],
+   "lest_u": [
+    0.0,
+    4.7
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v3c apr. 2010 og v3 mai 2024",
+  "listverk": "Street View v3c apr. 2010",
+  "tak": "Street View v3c apr. 2010, v3 mai 2024 og skråfoto 2024",
+  "takfot": "Street View v3c (takbredden som skala) og DOM1 − DTM1",
+  "mone": "DOM1 − DTM1",
+  "takform": "saltak",
+  "vinduer_dorer": "langveggen mot SV: v3c apr. 2010 og v3 mai 2024; de andre veggene usett"
+ },
+ "ukjent": [
+  "dør og åpninger på gavlene og bakveggen",
+  "det åpne rommet under taket til høyre (SØ-enden): om det er en åpen veranda eller et skur"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "taket går ca. 1 m forbi den lukkede veggen i SØ-enden over et åpent rom",
+   "hvorfor": "kartet tegner veggen i hele omrisset"
+  },
+  {
+   "hva": "rutenettet står bak boden i v3c (omrisset eller Googles posisjon ligger ca. 1 m feil)",
+   "hvorfor": "målene er skalert med takbredden i stedet"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "foto",
+   "verdi": "saltak",
+   "kilde": "Street View v3c apr. 2010 og v3 mai 2024 (takfall mot gata, vindskier på endene) og skråfoto 2024 N/Ø/S/V (to takfall, gavler med hvite vindskier)",
+   "dato": "2024-05"
+  }
+ },
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "bare sett",
+ "arkiv": "kilder/arkiv/pb-32/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "12 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 0,
+   "vender": "NV",
+   "lengde": 3.7,
+   "beste": null,
+   "stopper": "hus"
+  },
+  {
+   "vegg": 3,
+   "vender": "SV",
+   "lengde": 4.7,
+   "beste": {
+    "pano": "afFSmnOOrjtUMs9b5prISQ",
+    "dato": "05.2024",
+    "vinkel": 4,
+    "avstand": 12.5,
+    "tre": null,
+    "i_dag": true
+   },
+   "stopper": null
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10: mangler i modellen",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "utfylling",
+    "kilde": "nabohuset bnr-300498849 (garage, 1.5 m unna)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (rød tegl)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "vinduer": {
+    "klasse": "ukjent",
+    "kilde": "ingen vinduer i modellen"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-32",
+   "p": [
+    [
+     331.67,
+     -169.85
+    ],
+    [
+     334.33,
+     -167.35
+    ],
+    [
+     337.55,
+     -170.76
+    ],
+    [
+     334.89,
+     -173.27
+    ]
+   ],
+   "ph": [],
+   "h": 2.3,
+   "r": [
+    334.61,
+    -170.31,
+    4.69,
+    3.65,
+    -46.6
+   ],
+   "rf": 1.0,
+   "tk": [
+    [
+     334.61,
+     -170.31,
+     4.69,
+     3.65,
+     -46.6
+    ]
+   ],
+   "tak": [
+    196,
+    92,
+    72
+   ],
+   "vegg": [
+    242,
+    240,
+    232
+   ],
+   "taks": null,
+   "veggs": null,
+   "navn": null,
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "tak2": [
+    [
+     [
+      336.22,
+      -172.02,
+      1.829
+     ],
+     [
+      333.0,
+      -168.6,
+      1.829
+     ],
+     [
+      331.67,
+      -169.85,
+      0.002
+     ],
+     [
+      334.89,
+      -173.27,
+      0.0
+     ]
+    ],
+    [
+     [
+      333.0,
+      -168.6,
+      1.829
+     ],
+     [
+      336.22,
+      -172.02,
+      1.829
+     ],
+     [
+      337.55,
+      -170.76,
+      0.0
+     ],
+     [
+      334.33,
+      -167.35,
+      0.005
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      331.67,
+      -169.85,
+      0.002
+     ],
+     [
+      333.0,
+      -168.6,
+      1.829
+     ]
+    ],
+    [
+     [
+      333.0,
+      -168.6,
+      1.829
+     ],
+     [
+      334.33,
+      -167.35,
+      0.005
+     ]
+    ],
+    [
+     [
+      336.22,
+      -172.01,
+      1.829
+     ],
+     [
+      334.89,
+      -173.27,
+      0.0
+     ]
+    ],
+    [
+     [
+      337.55,
+      -170.76,
+      0.0
+     ],
+     [
+      336.22,
+      -172.02,
+      1.829
+     ]
+    ]
+   ],
+   "piper": [],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "farge_kilde": "vegg: nabohuset bnr-300498849 (garage, 1.5 m unna); tak: ortofoto 2024 (rød tegl)",
+   "kilde": "kommunekart FKB 29.10 (kommunehus 373: mangler i modellen)",
+   "sk": null,
+   "takform": "sal",
+   "tak_kilde": "ortofoto 2024 (rød tegl)",
+   "tak_aar": 2024,
+   "vegg_kilde": "nabohuset bnr-300498849 (garage, 1.5 m unna)",
+   "vegg_aar": null,
+   "register_ukjent": [
+    "veggfarge (arvet, ikke lest: nabohuset bnr-300498849 (garage, 1.5 m unna))",
+    "høyde (DOM p50 − 1 m (tak_enkel.py, reserve uten sikker tilpasning))"
+   ]
+  }
+ }
+}

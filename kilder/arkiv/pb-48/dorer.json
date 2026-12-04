@@ -1,0 +1,45 @@
+{
+ "hentet": "2026-11-22",
+ "dorer": [
+  {
+   "dor": "Street View, alle år",
+   "hva": "kilder/gate/sv_tid.json (6067 panoramaer, 2010–2024, tidsmaskinen) + sv_lager; per fasade nyeste, mest vinkelrette og beste løv av (nov.–apr.), uten modellens hindre der de stoppet alt; i tillegg kalkylens valg (rapport/hus2/kalkyle.json)"
+  },
+  {
+   "dor": "ortofoto 2024",
+   "hva": "Fredrikstad kommune, 0,125 m/px, utsnitt 50 × 50 m med omrisset (bare lokalt, lisens ikke avklart)"
+  },
+  {
+   "dor": "DOM/DTM",
+   "hva": "Kartverket DOM1 − DTM1 per omriss (rapport/hoyder/hoyder.json)"
+  },
+  {
+   "dor": "skråfoto",
+   "hva": "Fredrikstad kommunes skråfoto (Blom/Terratec Urbex, 2024), fire retninger per hus (hus8b-verktoy/urbex.mjs); bare lokalt, lisens ikke avklart, ikke committet"
+  },
+  {
+   "dor": "kulturminnesøk",
+   "hva": "Askeladden (kilder/dok/askeladden.json) innen 25 m, SEFRAK (api.ra.no), lokalhistoriewiki (kilder/dok/lokalhistoriewiki.json)"
+  },
+  {
+   "dor": "gamle foto",
+   "hva": "Nasjonalbiblioteket api.nb.no (bilder): søk på gatenavn og husnavn 22.11 gav 19 postkort/foto av gatene (Raadhusgaten, Færgeportgaten, Voldgaten, Voldportgaten, Kirkegaten, Torvet); bare de som sikkert viser huset er brukt. DigitaltMuseum: api.dimu.org svarer 302 uten nøkkel, ikke brukt"
+  },
+  {
+   "dor": "skråfoto 2024",
+   "hva": "fire retninger, 02.05.2024: taket ses fra øst og vest mellom trærne, ikke fra nord og sør; veggene ses ikke"
+  },
+  {
+   "dor": "SEFRAK/Matrikkel/Askeladden",
+   "hva": "ingen matrikkel, ingen SEFRAK-post, ingen Askeladden-post"
+  },
+  {
+   "dor": "Vegars bilder i Dropbox (PAG-1788)",
+   "hva": "indeks kilder/arkiv/_dropbox-indeks.json (filene lest via ~/Library/CloudStorage/Dropbox-PageBlack): 0 bilder viser boden. Åpnet: 0194 (porten i Voldportgaten 69: gjennom porten ses bare et plankegjerde i gården, ingen bygning)"
+  },
+  {
+   "dor": "Vegars kvartaltegninger (PAG-1788)",
+   "hva": "Kvartal4BITMP: usikker. Ingen blokkregistrering passer: H_F5_core legger omrisset på gavlen til det store valmhuset (feil), f4_ut (21 punkter, median 46 px) og f5_ptover gir tomme utsnitt. Tegningen viser to små bygg med pyramidetak ved hovedhuset (bak mot NV og foran ved gata); om ett av dem er pb-48 kan ikke avgjøres uten ny registrering"
+  }
+ ]
+}

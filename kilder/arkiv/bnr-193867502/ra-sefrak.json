@@ -1,0 +1,119 @@
+{
+ "kilde": "Riksantikvaren, OGC API Kulturminner – SEFRAK-bygninger (NLOD)",
+ "sporring": "https://api.ra.no/KulturminnerSEFRAKbygninger/collections/sefrakbygninger/items?f=json&limit=50&bbox=10.95042994055124,59.20241706801672,10.951749980515157,59.20311602794248",
+ "hentet": "2026-11-22",
+ "koblet_paa": "bygningsnummer",
+ "kodeliste": "SOSI produktspesifikasjon SEFRAK 20160503 (hus5-tmp/sefrak-koder.json)",
+ "resultat": "1 post(er)",
+ "eksakt": [
+  {
+   "raa": {
+    "antallSkorsteiner": 2,
+    "askeladdenId": "116956-12",
+    "bredde": 2800,
+    "bygningsendring": null,
+    "bygningsnummer": 193867502,
+    "bygningstype": "311",
+    "endingsgrad": null,
+    "etasjetall": "2",
+    "fasade": null,
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "forholdAndreHus": "AF",
+    "fredning": null,
+    "fysiskMiljø": "11",
+    "husløpenr": "277",
+    "registreringkretsnr": "1105",
+    "SEFRAKkommune": "0106",
+    "kjeller": "14",
+    "kulturminneHovedgruppe": null,
+    "kulturminneVerneverdi": null,
+    "lengde": 2400,
+    "lokaltNavn": null,
+    "objektnavn": "HOVEDBYGNING, TOLDBODGT. 35",
+    "opprinneligSosialtMiljø": "24",
+    "sefrakFunksjon": null,
+    "sefrakStatus": 2,
+    "sefrakTiltak": null,
+    "sefrakId": "0106-1105-277",
+    "takform": "22",
+    "taktekking": null,
+    "tidsangivelse": "173",
+    "underbyggingsKonstr": "11",
+    "vernevedtak": null,
+    "vurdertDato": null,
+    "yttervegg": "22"
+   },
+   "lest": {
+    "sefrakId": "0106-1105-277",
+    "objektnavn": "HOVEDBYGNING, TOLDBODGT. 35",
+    "feltregistrert": "SARPSBORG 20-12-1995 MELUMSVIK",
+    "etasjetall": {
+     "kode": "2",
+     "betyr": "Hus i 2 etasjer"
+    },
+    "lengde_m": 24.0,
+    "bredde_m": 28.0,
+    "takform": {
+     "kode": "22",
+     "betyr": "Helvalmtak"
+    },
+    "taktekking": null,
+    "yttervegg": {
+     "kode": "22",
+     "betyr": "Mur av teglstein"
+    },
+    "fasade": null,
+    "tidsangivelse": {
+     "kode": "173",
+     "betyr": "Mellom årene 1750-1774"
+    },
+    "kjeller": {
+     "kode": "14",
+     "betyr": "Tregolv mindre enn ca. 50 cm over grunnen"
+    },
+    "underbygning": {
+     "kode": "11",
+     "betyr": "Grunnmur. Naturstein uten bindemiddel (tørrmur)"
+    },
+    "skorsteiner": 2,
+    "forhold_andre_hus": {
+     "kode": "AF",
+     "betyr": "Bygning som er en del av et anlegg, og er frittstående"
+    },
+    "bygningstype": "311"
+   }
+  }
+ ],
+ "naer_ikke_koblet": [
+  {
+   "avstand_m": 15.6,
+   "sefrakId": "0106-1105-278",
+   "objektnavn": "SIDEBYGNING, TOLBODGT. 35",
+   "bygningsnummer": 193868460
+  },
+  {
+   "avstand_m": 22.4,
+   "sefrakId": "0106-1105-044",
+   "objektnavn": "HOVEDBYGNING, TOLDBODGATEN 36 B",
+   "bygningsnummer": 193867596
+  },
+  {
+   "avstand_m": 27.1,
+   "sefrakId": "0106-1105-046",
+   "objektnavn": "UTHUS I, TOLDBODGT. 36 B",
+   "bygningsnummer": 193971873
+  },
+  {
+   "avstand_m": 31.4,
+   "sefrakId": "0106-1105-045",
+   "objektnavn": "SIDEBYGNING, TOLDBODGT. 36 B",
+   "bygningsnummer": 193971903
+  },
+  {
+   "avstand_m": 31.4,
+   "sefrakId": "0106-1105-053",
+   "objektnavn": "UTHUS II, TOLDBODGT. 36B",
+   "bygningsnummer": 193971903
+  }
+ ]
+}

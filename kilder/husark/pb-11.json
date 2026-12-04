@@ -1,0 +1,442 @@
+{
+ "id": "pb-11",
+ "navn": "Mellomporten, strandporten i Nordre redang for enden av Torvgaten (RA 116956-53)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": null,
+  "dato": null,
+  "gjelder": "PAG-1781 (HUS 22): lest og målt av Studio 22.11, bare data. Ikke mottakskontrollert; PAG-1738 fletter."
+ },
+ "lest_av": "Studio 22.11 (alle panoramaår i tidsmaskinen kilder/gate/sv_tid.json + kalkylens valg; lesebildene v1b, v1, v1c, v3, v3b, v0g, v0g2, v2g, v2g2, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1b",
+   "fasade": "bysiden (SØ) fra Torvgaten, juli 2017, 5°, 10,2 m, overskyet: bruddsteinsmur med hvit rundbuet arkitrav (huggen stein), tofløyet brun treport slått inn mot sidene, tegltekket pyramidetak med mørk takskjegg og grønn dreiet knapp; redangmuren av bruddstein på begge sider. Rutenettet ligger ca. 0,65 m for langt til høyre (steinens venstre kant ved piksel 408, rød linje ved 447), bredden 6,08 m stemmer med omrisset 6,1",
+   "pano": "tUG4L986AzdnQZ7xZRIeyA",
+   "dato": "juli 2017",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (5° fra normalen, 10,2 m)"
+  },
+  {
+   "del": "v1",
+   "fasade": "bysiden, mai 2024, 4°, 19,8 m, sol: samme port uendret (bruddstein, hvit bue, åpne portblader, tegltak, knapp)",
+   "pano": "5DLuTRNAzec1PMNGgjhCAQ",
+   "dato": "mai 2024",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (4° fra normalen, 19,8 m)"
+  },
+  {
+   "del": "v1c",
+   "fasade": "bysiden, nov. 2020, 3°, 18,2 m: samme",
+   "pano": "a_QO6PFXOz_dB5UxDDpacA",
+   "dato": "nov. 2020",
+   "valgt_av": "løv av (nov.–apr.) [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (3° fra normalen, 18,2 m)"
+  },
+  {
+   "del": "v3",
+   "fasade": "elvesiden (NV), apr. 2010, 24°, 13,5 m: hvitpusset portal med pilastre, arkitrav og en kronet plate/monogram over buen, rundbuet åpning uten portblader; rutenettet bommer (kameraet står på lavere bakke mot kaia), ikke målt",
+   "pano": "fzaFfkWQKxg4OKOLimSKHQ",
+   "dato": "apr. 2010",
+   "valgt_av": "nyeste [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (24° fra normalen, 13,5 m)"
+  },
+  {
+   "del": "v3b",
+   "fasade": "elvesiden, apr. 2010, 21°, 24,9 m: samme, for langt unna til å måle",
+   "pano": "ajl4Da5FSPbVpEFHTGELpA",
+   "dato": "apr. 2010",
+   "valgt_av": "mest vinkelrett, alle år [reserve: modellen sier voll; hindre i modellen ikke brukt, bildet avgjør] (21° fra normalen, 24,9 m)"
+  },
+  {
+   "del": "v0g",
+   "fasade": "NØ-siden langs redangen fra Toldbodgaten, nov. 2020, 20°, 19,4 m: porten langt unna bak trærne, sidene står inn i redangmuren",
+   "pano": "5GokZGOntiBTmcZJbIDkHw",
+   "dato": "nov. 2020",
+   "valgt_av": "alle vegger, alle år (alle_vegger.py, bare hus som hinder) (20° fra normalen, 19,4 m)"
+  },
+  {
+   "del": "v0g2",
+   "fasade": "samme fra apr. 2010",
+   "pano": "npGtwFUOa8ijQqoma3LQYw",
+   "dato": "apr. 2010",
+   "valgt_av": "alle vegger, alle år (alle_vegger.py, bare hus som hinder) (20° fra normalen, 20,1 m)"
+  },
+  {
+   "del": "v2g",
+   "fasade": "SV-siden fra Toldbodgaten, aug. 2010, 7°, 25,7 m: porten liten bak treet, hvit elveside og tegltak",
+   "pano": "kG0cd3O4v9SzMdg-45VHFg",
+   "dato": "aug. 2010",
+   "valgt_av": "alle vegger, alle år (alle_vegger.py, bare hus som hinder) (7° fra normalen, 25,7 m)"
+  },
+  {
+   "del": "v2g2",
+   "fasade": "samme fra nov. 2020",
+   "pano": "jwabRcjdY47183FRIkyL3Q",
+   "dato": "nov. 2020",
+   "valgt_av": "alle vegger, alle år (alle_vegger.py, bare hus som hinder) (6° fra normalen, 25,9 m)"
+  }
+ ],
+ "maalt_mot": "v1b (5°, 10,2 m): u flyttet +0,65 m etter steinens kanter (bredden 6,08 m mot omrisset 6,1); bakken ved porten er gatas (brostein, flatt inn i porten). Kontroll: pyramidetoppen 5,45 m over bakken, DOM − DTM p50 5,6, p90 6,05 (8 piksler, lav sikkerhet)",
+ "dokumentasjon": [
+  "Askeladden 116956-53 Mellomporten",
+  "lokalhistoriewiki Mellomporten i Fredrikstad",
+  {
+   "kilde": "Kartverket DOM1 − DTM1 (rapport/hoyder/hoyder.json)",
+   "sier": "overflaten over bakken i omrisset: p50 5.61 m, p90 6.05 m, sikkerhet lav (bare 8 piksler; krympet bare 0.5 m)"
+  },
+  {
+   "kilde": "Riksantikvaren, Askeladden 116956-53 Mellomporten (kilder/dok/askeladden.json)",
+   "klasse": "dokument",
+   "sier": "Inventar nr. 1079, forskriftsfredet 2008, 1700-tallets andre kvartal, utsmykningen trolig 1760–70. Murt, hvelvet port i Nordre redang for enden av Torvgaten, en av tre strandporter. Pilasterbårne arkitraver rundt de rundbuede åpningene; vederlag og arkitrav av huggen stein, fundament og østside av bruddstein, hvelv og vestside i pusset tegl, sluttstein av blåstein fra Halden. Tegltekket pyramidetak med dreiet knapp av barokk karakter. Tofløyet treport mot bysiden på innstøpte stabler; portbladene på elvesiden fjernet. Fredrik IVs monogram på sluttsteinen mot elva. Askeladden-punktet ligger inne i omrisset til pb-11"
+  },
+  {
+   "kilde": "lokalhistoriewiki: Mellomporten i Fredrikstad (kilder/dok/lokalhistoriewiki.json)",
+   "klasse": "dokument",
+   "sier": "artikkel om porten (treff på navnet)"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   160,
+   146,
+   130
+  ],
+  "vegg_merknad": "bysiden (SØ, den som ses fra Torvgaten): bruddstein, v1b juli 2017 overskyet 155/141/125 (gatesteinen samme bilde 155/150/145), uendret i v1 mai 2024. Elvesiden er hvit puss (se ikke_uttrykt). Modellen hadde grå puss 204/200/192 uten dømt kilde",
+  "tak": [
+   150,
+   104,
+   90
+  ],
+  "tak_merknad": "rødbrun tegl med mose: v1b 131/113/102 (median), 144/121/109 (75 %), overskyet; skråfoto S og W 2024 rødbrun tegl. Lysnet litt for overskyet vær",
+  "listverk": [
+   95,
+   55,
+   42
+  ],
+  "listverk_merknad": "mørk rødbrun takskjegg/gesims (v1b 65/38/27 i skygge under takfoten)",
+  "takfot": 3.88,
+  "takfot_merknad": "v1b: underkant takskjegg 3,88 over bakken ved porten (boks.py)",
+  "mone": 5.45,
+  "mone_merknad": "v1b: pyramidetoppen (uten knappen) 5,45 over bakken; knappen når ca. 6,3. DOM − DTM p50 5,6, p90 6,05",
+  "takform": {
+   "form": "valm"
+  }
+ },
+ "behold_ulest": true,
+ "fasader": [
+  {
+   "navn": "bysiden mot Torvgaten",
+   "vender": "SØ, mot Torvgaten",
+   "venstre": [
+    -67.58,
+    72.19
+   ],
+   "hoyre": [
+    -64.34,
+    77.38
+   ],
+   "bilde": "v1b",
+   "elementer": [
+    {
+     "form": "aapning",
+     "type": "port",
+     "bue": "rund",
+     "u": 3.05,
+     "z": 0.0,
+     "b": 2.28,
+     "h": 2.98,
+     "merknad": "rundbuet gjennomgang med hvit arkitrav av huggen stein (ytre bue ca. 3,4 m høy, ca. 0,3 m bred); tofløyet brun treport (137/87/71) slått inn mot sidene i alle år (2010–2024), åpen gjennom til elvesiden. u flyttet +0,65 etter steinens kanter",
+     "usikker": "±0,1 (5°, 10 m)"
+    }
+   ]
+  }
+ ],
+ "felt_kilder": {
+  "vegg": "Street View v1b juli 2017 og v1 mai 2024; Askeladden (østside av bruddstein)",
+  "tak": "Street View v1b og skråfoto S/W 2024",
+  "listverk": "Street View v1b",
+  "takfot": "Street View v1b",
+  "mone": "Street View v1b, kontroll DOM",
+  "takform": "pyramide",
+  "vinduer_dorer": "Street View v1b (5°, 10,2 m)"
+ },
+ "ukjent": [
+  "elvesiden (NV) er ikke målt: bare apr. 2010 fra lavere bakke (24°, 13,5 m), rutenettet bommer",
+  "knappen på pyramidetoppen (ikke eget felt)"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "pyramidetak med dreiet knapp",
+   "hvorfor": "husarkveien (tak_enkel.FORMER) har ikke pyramide; valm over et 6,1 × 2,6 m omriss gir et kort møne"
+  },
+  {
+   "hva": "elvesiden er hvit puss (pusset tegl etter Askeladden; v3 apr. 2010 hvit i sol/skygge 127/144/161 blålig skygge) med pilastre og kronet monogram over buen, mens bysiden er bruddstein",
+   "hvorfor": "arket har én veggfarge; bysiden er valgt fordi den er den som ses fra Torvgaten og er målt"
+  },
+  {
+   "hva": "hvit arkitrav (huggen stein) rundt buen på bysiden",
+   "hvorfor": "ikke eget element; bare beskrevet i merknaden til åpningen"
+  },
+  {
+   "hva": "identitet: Askeladden-punktet for 116956-53 Mellomporten ligger inne i omrisset; omrisset (6,1 m) stemmer med steinmurens bredde (6,08 m i v1b) og tar ikke med redangmuren",
+   "hvorfor": "kontroll, ingen feil"
+  }
+ ],
+ "felt": {
+  "takform": {
+   "klasse": "dokument",
+   "verdi": "pyramide",
+   "kilde": "Askeladden 116956-53 («tegltekket pyramidetak som krones av en dreiet knapp») og Street View v1b juli 2017",
+   "dato": "2008-12-11"
+  }
+ },
+ "takform_merknad": "Askeladden og v1b/v1/v3: pyramidetak med knapp; arket tegner valm (husarkveien har ikke pyramide), på omrisset 6,1 × 2,6 m gir det et møne på ca. 3,5 m der porten har spiss",
+ "opphav": "husregister (verktoy/husregister_ark.py, 2026-11-22)",
+ "kategori": "dokumentert, ikke sett i dag",
+ "arkiv": "kilder/arkiv/pb-11/ (fylles når huset leses)",
+ "maalt": {
+  "takform_dom": {
+   "kilde": "Kartverket DOM − DTM 1 m (CC BY 4.0), verktoy/tak_dom.py",
+   "status": "kan ikke måles",
+   "grunn": "11 piksler"
+  }
+ },
+ "street_view": [
+  {
+   "vegg": 1,
+   "vender": "SØ",
+   "lengde": 6.1,
+   "beste": null,
+   "stopper": "voll"
+  },
+  {
+   "vegg": 3,
+   "vender": "NV",
+   "lengde": 6.1,
+   "beste": null,
+   "stopper": "voll"
+  }
+ ],
+ "registeret": "kilder/husregister/register.json (tilstand og kilde per felt regnes der)",
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "hoyde",
+   "vegg",
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "tegning",
+    "kilde": "trykkfila Gamlebyen (grunndata, gml)",
+    "dato": "2015"
+   },
+   "hoyde": {
+    "klasse": "utfylling",
+    "kilde": "tegnet_h/1,72"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vegg": {
+    "klasse": "ukjent",
+    "kilde": "portal uten dømt kilde: grått puss (verktoy/vegg_nye.py, avvik A14)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "foto",
+    "kilde": "ortofoto 2024 (brungrå)",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "grunndata (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 6"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "pb-11",
+   "p": [
+    [
+     -66.54,
+     78.75
+    ],
+    [
+     -64.34,
+     77.38
+    ],
+    [
+     -67.58,
+     72.19
+    ],
+    [
+     -69.77,
+     73.56
+    ]
+   ],
+   "h": 3.5,
+   "r": [
+    -67.06,
+    75.47,
+    2.6,
+    6.12,
+    -31.9
+   ],
+   "rf": 0.99,
+   "tk": [
+    [
+     -66.45,
+     75.6,
+     3.5,
+     7.0,
+     -31.9
+    ]
+   ],
+   "tak": [
+    132,
+    122,
+    112
+   ],
+   "vegg": [
+    204,
+    200,
+    192
+   ],
+   "navn": "Mellomporten",
+   "type": "yes",
+   "adr": null,
+   "cov": 0.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.1,
+   "tak2": [
+    [
+     [
+      -69.77,
+      73.56,
+      0.0
+     ],
+     [
+      -66.54,
+      78.75,
+      0.0
+     ],
+     [
+      -65.44,
+      78.07,
+      1.295
+     ],
+     [
+      -68.67,
+      72.87,
+      1.295
+     ]
+    ],
+    [
+     [
+      -64.34,
+      77.38,
+      0.0
+     ],
+     [
+      -67.58,
+      72.19,
+      0.0
+     ],
+     [
+      -68.67,
+      72.87,
+      1.295
+     ],
+     [
+      -65.44,
+      78.07,
+      1.295
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -66.54,
+      78.75,
+      0.0
+     ],
+     [
+      -65.44,
+      78.07,
+      1.295
+     ]
+    ],
+    [
+     [
+      -65.44,
+      78.07,
+      1.295
+     ],
+     [
+      -64.34,
+      77.38,
+      0.0
+     ]
+    ],
+    [
+     [
+      -67.58,
+      72.19,
+      0.0
+     ],
+     [
+      -68.67,
+      72.87,
+      1.295
+     ]
+    ],
+    [
+     [
+      -68.67,
+      72.87,
+      1.295
+     ],
+     [
+      -69.77,
+      73.56,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -66.65,
+     75.94,
+     4.48,
+     -121.8
+    ]
+   ],
+   "vind": [],
+   "nr": 44,
+   "tekst": "Bygget i 1727 . Over porten monogrammet til Fredrik IV.",
+   "fasade_kilde": "antatt",
+   "tak_kilde": "ortofoto 2024 (brungrå)",
+   "tak_aar": 2024,
+   "vegg_kilde": "portal uten dømt kilde: grått puss (verktoy/vegg_nye.py, avvik A14)",
+   "vegg_aar": null,
+   "farge_kilde": "vegg: portal uten dømt kilde: grått puss (verktoy/vegg_nye.py, avvik A14); tak: ortofoto 2024 (brungrå)",
+   "register_ukjent": [
+    "vinduer (6 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "profiler": [
+  "maskin",
+  "telefon"
+ ],
+ "runder": 1,
+ "f2a": {
+  "maskin/frys": [
+   {
+    "vann": true,
+    "sek": 3,
+    "kartBilder": 12,
+    "pass3d": 0,
+    "livBilder": 12,
+    "frosset": true,
+    "fi": {
+     "paa": true,
+     "frosset": true,
+     "vann": 1,
+     "fulle": 9,
+     "liv": 30,
+     "frys": 1,
+     "pass3d": 12,
+     "livBilder": 37
+    },
+    "kallLiv": 1
+   }
+  ],
+  "maskin/uten": [
+   {
+    "vann": true,
+    "sek": 3,
+    "kartBilder": 13,
+    "pass3d": 13,
+    "livBilder": 0,
+    "frosset": false,
+    "fi": {
+     "paa": false,
+     "frosset": false,
+     "vann": 1,
+     "fulle": 37,
+     "liv": 0,
+     "frys": 0,
+     "pass3d": 39,
+     "livBilder": 6
+    },
+    "kallLiv": null
+   }
+  ],
+  "telefon/frys": [
+   {
+    "vann": true,
+    "sek": 3,
+    "kartBilder": 12,
+    "pass3d": 0,
+    "livBilder": 12,
+    "frosset": true,
+    "fi": {
+     "paa": true,
+     "frosset": true,
+     "vann": 1,
+     "fulle": 9,
+     "liv": 16,
+     "frys": 2,
+     "pass3d": 13,
+     "livBilder": 24
+    },
+    "kallLiv": 1
+   }
+  ],
+  "telefon/uten": [
+   {
+    "vann": true,
+    "sek": 3,
+    "kartBilder": 11,
+    "pass3d": 11,
+    "livBilder": 0,
+    "frosset": false,
+    "fi": {
+     "paa": false,
+     "frosset": false,
+     "vann": 1,
+     "fulle": 26,
+     "liv": 0,
+     "frys": 0,
+     "pass3d": 28,
+     "livBilder": 6
+    },
+    "kallLiv": null
+   }
+  ]
+ },
+ "f2b": {
+  "maskin/frys": [
+   {
+    "liv": {
+     "bilder_s": 26.5,
+     "mellom_ms": 34,
+     "ramme_ms": 32.9,
+     "pass3d_ms": 12.3,
+     "blekk_ms": 13.2,
+     "kall": 1,
+     "andelLiv": 1
+    },
+    "full": {
+     "bilder_s": 5.8,
+     "mellom_ms": 171.3,
+     "ramme_ms": 170,
+     "pass3d_ms": 117.9,
+     "blekk_ms": 42.6,
+     "kall": 411,
+     "andelLiv": 1
+    },
+    "forhold": 0.194
+   }
+  ],
+  "maskin/uten": [
+   {
+    "full": {
+     "bilder_s": 7,
+     "mellom_ms": 138.7,
+     "ramme_ms": 137.6,
+     "pass3d_ms": 87,
+     "blekk_ms": 43.5,
+     "kall": 410,
+     "andelLiv": 0
+    }
+   }
+  ],
+  "telefon/frys": [
+   {
+    "liv": {
+     "bilder_s": 67,
+     "mellom_ms": 13.5,
+     "ramme_ms": 12.4,
+     "pass3d_ms": 4,
+     "blekk_ms": 4.5,
+     "kall": 1,
+     "andelLiv": 1
+    },
+    "full": {
+     "bilder_s": 10.8,
+     "mellom_ms": 89.9,
+     "ramme_ms": 88.8,
+     "pass3d_ms": 68,
+     "blekk_ms": 16.4,
+     "kall": 336,
+     "andelLiv": 1
+    },
+    "forhold": 0.14
+   }
+  ],
+  "telefon/uten": [
+   {
+    "full": {
+     "bilder_s": 12.3,
+     "mellom_ms": 78.9,
+     "ramme_ms": 77.4,
+     "pass3d_ms": 56.5,
+     "blekk_ms": 16.7,
+     "kall": 335,
+     "andelLiv": 0
+    }
+   }
+  ]
+ },
+ "f3": {
+  "maskin/hjem": {
+   "frys-t5": {
+    "livFor": 19,
+    "paa": true,
+    "frosset": true,
+    "vann": 1,
+    "fulle": 8,
+    "liv": 21,
+    "frys": 1,
+    "pass3d": 11,
+    "livBilder": 28,
+    "sisteLiv": 1
+   },
+   "full-t5": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 29,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 31,
+    "livBilder": 6,
+    "sisteLiv": 0
+   },
+   "full-t6": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 29,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 31,
+    "livBilder": 6,
+    "sisteLiv": 0
+   }
+  },
+  "maskin/naer": {
+   "frys-t5": {
+    "livFor": 28,
+    "paa": true,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 9,
+    "liv": 28,
+    "frys": 1,
+    "pass3d": 12,
+    "livBilder": 35,
+    "sisteLiv": 0
+   },
+   "full-t5": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 44,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 46,
+    "livBilder": 6,
+    "sisteLiv": 0
+   },
+   "full-t6": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 46,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 48,
+    "livBilder": 6,
+    "sisteLiv": 0
+   }
+  },
+  "telefon/hjem": {
+   "frys-t5": {
+    "livFor": 4,
+    "paa": true,
+    "frosset": true,
+    "vann": 1,
+    "fulle": 9,
+    "liv": 6,
+    "frys": 2,
+    "pass3d": 13,
+    "livBilder": 14,
+    "sisteLiv": 1
+   },
+   "full-t5": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 18,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 20,
+    "livBilder": 6,
+    "sisteLiv": 0
+   },
+   "full-t6": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 18,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 20,
+    "livBilder": 6,
+    "sisteLiv": 0
+   }
+  },
+  "telefon/naer": {
+   "frys-t5": {
+    "livFor": 11,
+    "paa": true,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 10,
+    "liv": 11,
+    "frys": 2,
+    "pass3d": 14,
+    "livBilder": 19,
+    "sisteLiv": 0
+   },
+   "full-t5": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 26,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 28,
+    "livBilder": 6,
+    "sisteLiv": 0
+   },
+   "full-t6": {
+    "livFor": 0,
+    "paa": false,
+    "frosset": false,
+    "vann": 1,
+    "fulle": 24,
+    "liv": 0,
+    "frys": 0,
+    "pass3d": 26,
+    "livBilder": 6,
+    "sisteLiv": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "id": "bnr-193971873",
+ "navn": "Uthus, Toldbodgata 36B (SEFRAK: uthus I, lokalt navn skjul)",
+ "format": 1,
+ "godkjent": {
+  "ja": false,
+  "av": "Studio, PAG-1960",
+  "dato": "2026-11-27",
+  "gjelder": "PAG-1740: USETT. Ingen fasade er lest; arket skal ikke godkjennes før huset er sett fra et annet sted. | PAG-1796 (GODKJENN 5, Studio 23.11): alle dører prøvd, fortsatt usett.",
+  "forslag": false,
+  "grunn": "PAG-1960 (DØRER 3): alle dører prøvd for SØ-veggen (114°, 5,1 m). Street View 2010/2017/2020/2024 fra Kasernegata (alle 7 med fri linje i modellen): plankegjerde, hekk, drivhus og biler foran; nov. 2020 (qc) viser øvre del av veggen. Skråfoto 2024 alle fire retninger: mot V viser hele bordveggen ovenfra, uten åpninger i den delen som ses. Ortofoto, DOM (p50 4,0, lav sikkerhet), SEFRAK -046 (pult, 8,0 × 2,0), Askeladden (ingen), kvartaltegning (ikke tegnet), Vegars bilder og Dropbox (ingen treff) prøvd. Lest inn: veggfargen (værgrå bord). Usett: nedre 1,5 m av SØ-veggen og de tre andre veggene. Ingen fasade er lest i høyde fra bakken til takfot, så arket har ingen fasade og kan ikke godkjennes (et godkjent ark uten lest fasade stopper byggingen)."
+ },
+ "lest_av": "Studio 22.11 (lesebildene v1 fra verktoy/husark_bilde.py, mål med verktoy/husark_maal.py)",
+ "kilder": [
+  {
+   "del": "v1",
+   "fasade": "veggen mot plassen (SØ): skjult bak et 1,8 m hvitt plankegjerde og et blomstrende tre",
+   "pano": "NEi_29JsVUo7_VkRigAskw",
+   "dato": "mai 2024",
+   "adresse": "46 Kasernegaten",
+   "valgt_av": "verktoy/husark_bilde.py (48° fra normalen, 30,0 m, hele bredden)"
+  }
+ ],
+ "maalt_mot": "Ingenting målt. Fasaden (5,1 m) projiseres i lesebildet over et hvitt plankegjerde og inn i kronen på et tre, 30 m unna. Gjerdet og treet ligger mellom kameraet og huset.",
+ "dokumentasjon": [
+  {
+   "kilde": "SEFRAK 0106-1105-046 (kilder/arkiv/bnr-193971873/sefrak.json)",
+   "sier": "UTHUS I, TOLDBODGT. 36 B, lokalt navn skjul, 181 - Garasje, uthus, anneks til bolig, Hus i 1 etasje, Pulttak, Bindingsverk, Vertikalt trepanel,høvlet,pløyd, med eller uten kantprofil, Punktvis bæring. Naturstein uten bindemiddel (tørrmur), 1875-1899, 8.0 × 2.0 m"
+  }
+ ],
+ "hus": {
+  "vegg": [
+   96,
+   90,
+   80
+  ],
+  "tak": [
+   104,
+   104,
+   102
+  ],
+  "takfot": 3.51,
+  "merknad": "modellens verdier, uendret og ikke lest",
+  "vegg_merknad": "PAG-1960: værgrå/gråbrun stående bordkledning (ubehandlet eller slitt beis). Skråfoto 2024 mot V (SØ-veggen i sol): rå 97/102/101, dis i bildet 43/52/63; Street View nov. 2020 (qc, 22,7 m, 60°, overskyet): 58/54/47. Tolket 96/90/80. Modellens 244/244/244 (hvit) stemmer ikke."
+ },
+ "behold_ulest": true,
+ "fasader": [],
+ "felt_kilder": {
+  "vegg": "skråfoto 2024 mot V (Urbex 02.05.2024, lokalt) + Street View nov. 2020 (CIHM… qc, øvre del over gjerdet), tolket",
+  "tak": "ortofoto 2024 (modellens)",
+  "takfot": "ukjent (modellens 3,51)",
+  "vinduer_dorer": "ukjent (modellens fire vinduer er «antatt»)",
+  "vegger_ikke_sett": "ikke sett: 114° (SØ, nedre ca. 1,5 m bak plankegjerde, varebil og drivhuset pb-49 i alle år; øvre del sett, uten åpninger), 24° (NØ), 204° (SV), 294° (NV mot nabohuset)"
+ },
+ "ukjent": [
+  "alle felt: huset ses ikke i panoramaet husark_bilde.py valgte (NEi_29JsVUo7_VkRigAskw); alternativene er ikke prøvd i denne saken"
+ ],
+ "ikke_uttrykt": [
+  {
+   "hva": "gjerdet og treet foran huset",
+   "hvorfor": "bildevalget så fri sikt; gjerdet er enten ikke i modellen eller lavere der"
+  },
+  {
+   "hva": "uthuset er usett fra bakken i alle år",
+   "hvorfor": "plankegjerde og hekk mot Kasernegata, gatehusene mot Toldbodgata; gjerdet mangler i modellen"
+  },
+  {
+   "hva": "SEFRAK: pulttak, 8,0 × 2,0 m, mot omrisset 5,1 × 2,9 m",
+   "hvorfor": "fallretningen kan ikke leses i DOM (4,0–4,5 m jevnt) og ikke ses; modellens tak står"
+  },
+  {
+   "hva": "SØ-veggen (114°, 5,1 m) er bare sett i øvre del: stående værgrå bordkledning uten vinduer eller dører fra ca. 1,5 m over bakken til takfoten (Street View nov. 2020 qc, skråfoto 2024 mot V)",
+   "hvorfor": "nedre del står bak plankegjerdet mot Kasernegata, varebiler og drivhuset pb-49 i alle panoramaår (2010, 2017, 2020, 2024) og i vegetasjon i skråfotoet; en dør der kan verken bekreftes eller avvises. Ingen fasade er lagt i arket, så modellens fire «antatte» vinduer står i kartet til huset kan godkjennes"
+  },
+  {
+   "hva": "identitet bekreftet: uthuset er det værgrå bordkledde skjulet inntil NØ-siden av Vennehaabet (bnr-193867596), nord for drivhuset pb-49",
+   "hvorfor": "skråfoto 2024 mot V har bordveggen i bildets midtpunkt (husets tyngdepunkt), og retningen fra qc (354,5°) treffer samme vegg over gjerdet"
+  }
+ ],
+ "tegning": {
+  "lest": "2026-11-22",
+  "av": "verktoy/husregister_ark.py --tegning",
+  "grunnlag": "kjeden uten arkene (modell, rettelser, kvartaltegning, Street View, DOM, dokumentene; utfyllingen tatt ut). Kilde per felt fra registeret. Felt i «ukjent» er tegnet nøkternt og er ikke lest",
+  "ukjent": [
+   "vinduer"
+  ],
+  "kilder": {
+   "omriss": {
+    "klasse": "maalt",
+    "kilde": "kommunekart FKB 29.10",
+    "dato": "2026-10-29",
+    "hvem": "Claude"
+   },
+   "hoyde": {
+    "klasse": "maalt",
+    "kilde": "Kartverket DOM−DTM, tilpasset takflatene (tak_enkel.py)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "takform": {
+    "klasse": "tegning",
+    "kilde": "rent tak etter tegningen og DOM (verktoy/tak_enkel.py, 30.10)",
+    "dato": "2026-10-30",
+    "hvem": "Claude"
+   },
+   "vegg": {
+    "klasse": "tegning",
+    "kilde": "2019-trykket (dømt)",
+    "dato": "2019",
+    "hvem": "Claude"
+   },
+   "tak": {
+    "klasse": "tegning",
+    "kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+    "dato": "2024",
+    "hvem": "Claude"
+   },
+   "piper": {
+    "klasse": "tegning",
+    "kilde": "piper/arker fra grunndata, flyttet av kommunekart FKB 29.10: pipene står på det nye taket (trykkfila Gamlebyen 2015, gml)",
+    "dato": "2015"
+   },
+   "vinduer": {
+    "klasse": "utfylling",
+    "kilde": "utfylling 4"
+   }
+  },
+  "elementer": [],
+  "elementkilder": [],
+  "bygg": {
+   "id": "bnr-193971873",
+   "p": [
+    [
+     -74.87,
+     29.18
+    ],
+    [
+     -72.33,
+     27.75
+    ],
+    [
+     -74.43,
+     23.14
+    ],
+    [
+     -76.97,
+     24.57
+    ]
+   ],
+   "h": 3.51,
+   "r": [
+    -74.65,
+    26.16,
+    5.31,
+    2.9,
+    65.5
+   ],
+   "rf": 0.95,
+   "tk": [
+    [
+     -74.65,
+     26.16,
+     5.31,
+     2.9,
+     65.5
+    ]
+   ],
+   "tak": [
+    104,
+    104,
+    102
+   ],
+   "vegg": [
+    244,
+    244,
+    244
+   ],
+   "navn": null,
+   "type": "shed",
+   "adr": null,
+   "cov": 1.0,
+   "gml": 1,
+   "taks": null,
+   "veggs": null,
+   "tegnet_h": 6.1,
+   "tak2": [
+    [
+     [
+      -73.53,
+      28.43,
+      1.534
+     ],
+     [
+      -75.77,
+      23.89,
+      1.534
+     ],
+     [
+      -74.43,
+      23.14,
+      0.0
+     ],
+     [
+      -72.33,
+      27.75,
+      0.157
+     ]
+    ],
+    [
+     [
+      -75.77,
+      23.89,
+      1.534
+     ],
+     [
+      -73.53,
+      28.43,
+      1.534
+     ],
+     [
+      -74.87,
+      29.18,
+      0.0
+     ],
+     [
+      -76.97,
+      24.57,
+      0.157
+     ]
+    ]
+   ],
+   "gavl2": [
+    [
+     [
+      -73.53,
+      28.43,
+      1.534
+     ],
+     [
+      -72.33,
+      27.75,
+      0.157
+     ]
+    ],
+    [
+     [
+      -74.87,
+      29.18,
+      0.0
+     ],
+     [
+      -73.53,
+      28.43,
+      1.534
+     ]
+    ],
+    [
+     [
+      -72.33,
+      27.75,
+      0.157
+     ],
+     [
+      -74.43,
+      23.14,
+      0.0
+     ]
+    ],
+    [
+     [
+      -74.43,
+      23.14,
+      0.0
+     ],
+     [
+      -75.77,
+      23.89,
+      1.534
+     ]
+    ],
+    [
+     [
+      -75.77,
+      23.89,
+      1.534
+     ],
+     [
+      -76.97,
+      24.57,
+      0.157
+     ]
+    ],
+    [
+     [
+      -76.97,
+      24.57,
+      0.157
+     ],
+     [
+      -74.87,
+      29.18,
+      0.0
+     ]
+    ]
+   ],
+   "ph": [],
+   "piper": [
+    [
+     -74.15,
+     26.61,
+     4.04,
+     -114.4
+    ]
+   ],
+   "vind": [],
+   "fasade_kilde": "antatt",
+   "matrikkel": [
+    {
+     "bygningsnummer": 193971873,
+     "uuid": "06aca4a3-04b2-57c1-88ca-2cccfd36560e",
+     "type": 181,
+     "kulturminne": false,
+     "sefrak": true,
+     "adresser": [],
+     "matrikkelenheter": [
+      "17391075"
+     ]
+    }
+   ],
+   "farge_kilde": "vegg: 2019-trykket (dømt); tak: ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+   "bekreftet": true,
+   "sk": null,
+   "takform": "sal",
+   "th": 0.41,
+   "tak_kilde": "ortofoto 2024 (mørk grå); tegningen har rød (2019-trykket (dømt))",
+   "tak_aar": 2024,
+   "vegg_kilde": "2019-trykket (dømt)",
+   "vegg_aar": 2015,
+   "register_ukjent": [
+    "vinduer (4 fylt inn av regel, ikke tegnet)"
+   ]
+  }
+ },
+ "usett": true
+}
