@@ -973,3 +973,12 @@ Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css,
   kilden per felt, `vfh.erstattet` det som ble byttet (åpningstider fra egen nettside vinner over OSM). Nøkkel: `vfh.simpleview_tlp`;
   `vfh.oppdatert` = simpleview_updated_at, så en senere runde henter bare det som er endret.
 - `merknad` (kort tekst) er nøkterne fakta fra VF&H-teksten, skrevet om og kjørt gjennom ki-sensur (VF&H-tekstene er reklamespråk).
+
+## Byggeår, navn og historie per bygg (07.12, PAG-2105 del D)
+- kilder/bygg-innhold.json: historie.verdi kan være `{kort ≤ 280, lang ≤ 1200}` (nye) eller streng (eldre). Regel 49 godtar begge.
+- 17 hus fylt fra lokalhistoriewiki (kategorien «Gamlebyen i Fredrikstad», 53 artikler med «Infoboks bygning»; 29 var brukt fra før).
+  Et hus får tekst bare når to kilder peker på samme bygg: wikiens infoboksadresse, wikiens koordinat (Kartverket punktsøk 30 m) og
+  modellens navn. Modellens navn er feil på noen hus (bnr-193918239 heter «Bullgården» i modellen, men er Prestegården i Voldportgaten 69;
+  Bullgården er Toldbodgaten 37 = bnr-193868320). Innholdets navn vinner i kortet.
+- API: `https://lokalhistoriewiki.no/api.php?action=parse&page=<tittel>&prop=wikitext&format=json`; kategori:
+  `action=query&list=categorymembers&cmtitle=Kategori:Gamlebyen_i_Fredrikstad&cmlimit=500&cmnamespace=0`; koordinat: `prop=coordinates`.
