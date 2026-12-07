@@ -14,6 +14,7 @@ Hvert sted kobles til bygget det står i (punktet i grunnrisset), så kortet kan
 
   python3 verktoy/steder.py hent     henter OSM-svaret (Overpass) til kilder/osm-steder.json
   python3 verktoy/steder.py bygg     lager data/steder.json fra kildene
+  python3 verktoy/steder.py spokelser   legger bare spøkelsene (kilder/spokelser.json) inn i data/steder.json
 Regel 47 passer på at hvert sted har kategori, plass i modellen og kilde.
 """
 import json, math, os, re, sys, datetime, urllib.request, urllib.parse
@@ -28,7 +29,7 @@ SPORRING = ('[out:json][timeout:90];(' + ''.join(f'nwr({BBOX[0]},{BBOX[1]},{BBOX
 
 # kategoriene i søket, i rekkefølgen de vises
 KATEGORIER = [
-    ('spise', 'Spise og drikke'), ('kultur', 'Kultur og museer'), ('se', 'Severdigheter'), ('kulturminne', 'Kulturminner'), ('handle', 'Butikker og verksteder'),
+    ('spise', 'Spise og drikke'), ('kultur', 'Kultur og museer'), ('se', 'Severdigheter'), ('spokelse', 'Spøkelser'), ('kulturminne', 'Kulturminner'), ('handle', 'Butikker og verksteder'),
     ('sove', 'Overnatting'), ('parkering', 'Parkering'), ('toalett', 'Toalett'),
 ]
 
@@ -230,9 +231,44 @@ def bygg():
     steder.sort(key=lambda s: ([k for k, _ in KATEGORIER].index(s['kategori']), s['navn'].lower()))
     ut = {'kategorier': [{'id': k, 'navn': n} for k, n in KATEGORIER], 'steder': steder,
           'kilder': {'osm': f"© OpenStreetMap-bidragsytere (ODbL), hentet {osm.get('hentet')}", 'parkering': 'Fredrikstad kommune', 'brosjyre': 'Visit Fredrikstad 2015'}}
+    ut['steder'] += spokelsessteder(bygg)
     json.dump(ut, open(os.path.join(ROT, 'data', 'steder.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     from collections import Counter
     print('steder', len(steder), dict(Counter(s['kategori'] for s in steder)), 'i bygg', sum(1 for s in steder if s['bygg_id']))
+
+# Spøkelseshistoriene (PAG-2105, Vegar 07.12: «det er ikke vitenskap. Spøkelsesturisme har alltid trukket folk»): kilder/spokelser.json.
+# Hvert hus: bygg_id (bygningsnummer via data/adresser.json), navn, merknad {kort, lang} fortalt som fortelling, og kilder[] med medium,
+# år og URL. Adressen sjekkes mot data/adresser.json; nåla står midt i byggets grunnriss. Hus med usikker adresse står i «usikre» og kommer ikke på kartet.
+def spokelsessteder(bygg=None):
+    sti = os.path.join(ROT, 'kilder', 'spokelser.json')
+    if not os.path.exists(sti): return []
+    if bygg is None: bygg = datalag.alle()['bygg']
+    K = json.load(open(sti, encoding='utf8')); adr = json.load(open(os.path.join(ROT, 'data', 'adresser.json'), encoding='utf8'))
+    adr = adr if isinstance(adr, list) else adr.get('adresser', [])
+    ut = []
+    for h in K['hus']:
+        a = next((x for x in adr if x.get('bygg_id') == h['bygg_id'] and (not h.get('adresse') or x.get('adresse') == h['adresse'])), None) \
+            or next((x for x in adr if x.get('bygg_id') == h['bygg_id']), None)
+        if not a: raise SystemExit(f"spokelser: {h['bygg_id']} har ikke adresse i data/adresser.json")
+        g = next((x for x in bygg if x.get('id') == h['bygg_id'] and x.get('p')), None)
+        if not g: raise SystemExit(f"spokelser: {h['bygg_id']} finnes ikke i modellen")
+        x, y = sum(q[0] for q in g['p']) / len(g['p']), sum(q[1] for q in g['p']) / len(g['p'])   # nåla midt i grunnrisset
+        ut.append({'id': 'spokelse-' + h['bygg_id'], 'navn': h['navn'], 'kategori': 'spokelse', 'type': 'Spøkelseshistorie', 'x': round(x, 1), 'y': round(y, 1),
+                   'bygg_id': h['bygg_id'], 'adresse': h.get('adresse') or a.get('adresse'), 'merknad': {'kort': h['kort'], 'lang': h.get('lang') or ''},
+                   'kilder': [{k: v for k, v in q.items() if k in ('tittel', 'medium', 'utgiver', 'aar', 'url', 'hentet')} for q in h['kilder']],
+                   'kilde': 'Fortelling, ikke fakta: ' + '; '.join(f"{q.get('utgiver') or q['tittel']} ({q['aar']})" for q in h['kilder']),
+                   'hentet': max(q['hentet'] for q in h['kilder'])})
+    return ut
+
+def spokelser():
+    """Legger spøkelsene inn i data/steder.json uten å bygge resten på nytt (bygg() ville også flyttet andre steders bygg_id
+    når geometrien har endret seg, 07.12). Idempotent: kategorien «spokelse» byttes ut, alt annet står byte for byte."""
+    sti = os.path.join(ROT, 'data', 'steder.json'); d = json.load(open(sti, encoding='utf8'))
+    d['steder'] = [s for s in d['steder'] if s['kategori'] != 'spokelse']
+    d['kategorier'] = [{'id': k, 'navn': n} for k, n in KATEGORIER]
+    nye = spokelsessteder(); rekke = [k for k, _ in KATEGORIER]
+    d['steder'] = sorted(d['steder'] + nye, key=lambda s: rekke.index(s['kategori']))   # stabil: rekkefølgen innen hver kategori står
+    json.dump(d, open(sti, 'w', encoding='utf8'), ensure_ascii=False, indent=1); print('spøkelser', len(nye), 'steder', len(d['steder']))
 
 def kulturminner():
     url = 'https://arcgis.fredrikstad.kommune.no/server/rest/services/BSU/Kulturminneplan_kommunekart/MapServer/19/query?' + urllib.parse.urlencode({
@@ -242,4 +278,4 @@ def kulturminner():
     json.dump(j, open(os.path.join(ROT, 'kilder', 'kulturminner.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0); print('kulturminner', len(j['features']))
 
 if __name__ == '__main__':
-    {'hent': hent, 'bygg': bygg, 'kulturminner': kulturminner}[sys.argv[1] if len(sys.argv) > 1 else 'bygg']()
+    {'hent': hent, 'bygg': bygg, 'kulturminner': kulturminner, 'spokelser': spokelser}[sys.argv[1] if len(sys.argv) > 1 else 'bygg']()

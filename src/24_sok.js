@@ -23,10 +23,11 @@ const IKON = {   // én strek per kategori, samme stil som knappene
   sove: '<path d="M3 18V7M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3M7 11.5h.01"/>',
   parkering: '<path d="M7 20V4h6a4.5 4.5 0 0 1 0 9H7"/>',
   anbefalt: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
+  spokelse: '<path d="M6 20.5V10.5a6 6 0 0 1 12 0v10l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z"/><path d="M9.8 10.6h.01M14.2 10.6h.01"/>',   // laken med takket kant, to øyne (PAG-2105)
   toalett: '<circle cx="8" cy="5" r="1.6"/><circle cx="16" cy="5" r="1.6"/><path d="M8 8v12M6 10h4M16 8l-3 7h6l-3-7v12"/>',
 };
 // fargen per kategori (som Apple Kart: én farge per slags sted, hvitt symbol på farget sirkel)
-const FARGE = { spise: '#f0892b', kultur: '#d6457a', se: '#139a8a', kulturminne: '#9c7350', handle: '#e2a312', sove: '#8657cf', parkering: '#2f6fd6', anbefalt: '#e0483e', toalett: '#7a838e' };
+const FARGE = { spise: '#f0892b', kultur: '#d6457a', se: '#139a8a', kulturminne: '#9c7350', handle: '#e2a312', sove: '#8657cf', parkering: '#2f6fd6', anbefalt: '#e0483e', toalett: '#7a838e', spokelse: '#34405a' };   // spøkelser: nattblå skifer, mørkere enn parkering og toalett
 // merket: ikonet hvitt på en sirkel i kategoriens farge; rett opp, aldri dreid (Vegar 06.11: «du har lagt dem skrått»)
 const merke = (k, d = 24) => `<span class="merke" style="--f:${FARGE[k] || '#5f6670'};--d:${d}px">${svg(k, Math.round(d * 0.6), 2.1)}</span>`;
 const svg = (k, s = 18, w = 1.7) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || IKON.se}</svg>`;
@@ -46,7 +47,9 @@ function fyllSted(s, b, p = s){
   const bygg = b && (b.navn || b.adr);
   kort.querySelector('.a').textContent = [p.type ?? s.type, s.adresse || (bygg && bygg !== s.navn ? bygg : '')].filter(Boolean).join(' · ');
   { const m = p.merknad ?? s.merknad ?? '', stor = t => t && t[0].toUpperCase() + t.slice(1);   // kommunens tekst kan starte med liten bokstav
-    tekstFelt(kort.querySelector('.b'), m && typeof m === 'object' ? { kort: stor(m.kort), lang: stor(m.lang) } : stor(m)); }   // {kort, lang}: lang tekst (16_interaksjon)
+    const t = m && typeof m === 'object' ? { kort: stor(m.kort), lang: stor(m.lang) } : stor(m);   // {kort, lang}: lang tekst (16_interaksjon)
+    const fort = s.kategori === 'spokelse';   // spøkelsene: fortellingen er hovedteksten (.hist), ikke en merknad
+    tekstFelt(kort.querySelector('.b'), fort ? '' : t); tekstFelt(kort.querySelector('.hist'), fort ? t : ''); }
   const linjer = [];
   // gjesteversjonen (?gjest, gange.js): gangtid langs gatene fra hotellet, øverst – ikke for hotellets eget bygg
   if (GANGE.aktiv && !GANGE.eier(p.bygg_id ?? s.bygg_id)) { const g = GANGE.tekst(p.x, p.y);
@@ -57,12 +60,13 @@ function fyllSted(s, b, p = s){
   if (s.telefon) linjer.push(`<li><a href="tel:${esc(s.telefon.replace(/\s/g, ''))}">${esc(s.telefon)}</a></li>`);
   if (s.nettside) linjer.push(`<li><a href="${esc(/^https?:/.test(s.nettside) ? s.nettside : 'https://' + s.nettside)}" target="_blank" rel="noopener">${s.kategori === 'kulturminne' ? 'Kulturminneplanen (PDF)' : esc(s.nettside.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a></li>`);
   if (s.punkter) linjer.push(`<li>${s.punkter.length} plasser i kartet</li>`);
+  for (const q of s.kilder || []) linjer.push(`<li class="kildelenke">${q.url ? `<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.tittel)}</a>` : esc(q.tittel)} <small>${esc([q.medium, q.utgiver, q.aar].filter(Boolean).join(', '))}</small></li>`);   // spøkelsene: hver fortelling viser kilden sin
   const ll = tilLngLat(p.x, p.y);
   const vei = IOS ? `https://maps.apple.com/?daddr=${ll.lat.toFixed(6)},${ll.lng.toFixed(6)}&dirflg=w` : `https://www.google.com/maps/dir/?api=1&destination=${ll.lat.toFixed(6)},${ll.lng.toFixed(6)}&travelmode=walking`;
   linjer.push(`<li class="vei"><a href="${vei}" target="_blank" rel="noopener">Veibeskrivelse</a></li>`);
   kort.querySelector('.her').innerHTML = linjer.join('');
   kort.querySelector('.ogsa').innerHTML = ''; kort.querySelector('.ogsa-t').textContent = ''; kort.querySelector('.farge').innerHTML = '';
-  kort.querySelector('.aar').textContent = ''; tekstFelt(kort.querySelector('.hist'), ''); kort.querySelector('.naa').textContent = '';   // hus-innhold hører ikke til et sted
+  kort.querySelector('.aar').textContent = ''; kort.querySelector('.naa').textContent = '';   // hus-innhold hører ikke til et sted
   kort.querySelector('.id').textContent = s.kilde === 'OpenStreetMap' ? '© OpenStreetMap-bidragsytere' : (s.kilde || '');
 }
 let valgtSted = null;
@@ -103,7 +107,7 @@ knapp.setAttribute('aria-label', 'Finn steder i Gamlebyen');
 const panel = document.createElement('div'); panel.id = 'sokpanel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Finn steder'); panel.hidden = true;
 panel.innerHTML = `<div class="felt">${'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>'}<input type="search" placeholder="Spisested, museum, parkering …" aria-label="Søk etter sted" autocomplete="off" enterkeyhint="search"><button type="button" class="lukk" aria-label="Lukk">×</button></div>
 <div class="kat" role="group" aria-label="Kategorier">${S.kategorier.filter(k => S.steder.some(s => s.kategori === k.id)).map(k => `<button type="button" data-k="${k.id}" aria-pressed="false">${merke(k.id, 22)}<span>${esc(k.navn)}</span></button>`).join('')}</div>
-<ul class="treff" role="listbox" aria-label="Treff"></ul><p class="kilde">Steder: © OpenStreetMap-bidragsytere, Fredrikstad kommune (parkering, kulturminneplanen)</p>`;
+<ul class="treff" role="listbox" aria-label="Treff"></ul><p class="kilde">Steder: © OpenStreetMap-bidragsytere, Fredrikstad kommune (parkering, kulturminneplanen). Spøkelser: fortellinger slik kildene har dem, ikke fakta</p>`;
 (document.getElementById('topp') || document.body).prepend(knapp); document.body.append(panel);
 const inn = panel.querySelector('input'), liste = panel.querySelector('.treff');
 const INDEKS = S.steder.map(s => ({ s, t: enkel([s.navn, s.type, s.mat, s.adresse, KAT.get(s.kategori)].join(' ')) }));

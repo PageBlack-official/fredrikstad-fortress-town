@@ -948,3 +948,15 @@ Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css,
 - Kontroll: `PW_GPU=1 PW_MODUL=$HOME/sot-maskin/repo/node_modules/playwright/index.js node verktoy/kort-lang.mjs ut/lest/index.html rapport/<mappe> [hus-id] [m393 s451 l852 d1440]`
   (ekte tekst, prøvetekst 2500 tegn og 12 steder, bare i nettleseren; maal.json har høydene) og `node verktoy/kort-dra-test.mjs ut/lest/index.html`
   (grep opp/ned, rulling i «full», Les mer/Vis mindre; exit 1 hvis kameraet flytter seg eller noe feiler).
+
+## Spøkelser i «Finn» (07.12, PAG-2105 del B)
+    ~/sot-maskin/py/bin/python verktoy/steder.py spokelser     legger kilder/spokelser.json inn i data/steder.json (bare kategorien spokelse; alt annet står byte for byte)
+- `steder.py bygg` ga 07.12 fire andre bygg_id-er enn data/steder.json (geometrien har flyttet seg siden 05.11). Bygg ikke hele fila
+  på nytt for å legge til én kategori; bruk en egen underkommando som spokelser.
+- Kategorien `spokelse` («Spøkelser», #34405a, laken med takket kant) står etter Severdigheter. Valgt kategori-knapp får en lys ring rundt
+  merket, så mørke merker skilles fra den mørke knappen.
+- Hvert hus i kilder/spokelser.json: bygg_id, navn, adresse, kort (≤ 280), lang (≤ 1200), adresse_grunn og kilder[] (tittel, medium, utgiver,
+  aar, url, hentet). Kortet viser fortellingen som .hist med «Les mer», kildene som lenker og «Fortelling, ikke fakta: …» nederst.
+  Usikre adresser står i «usikre» og kommer ikke på kartet. Spor (betalingsmur, robots, 404) står i «spor».
+- Regel 47 er rød fra før 07.12: osm-n831600437 peker på pb-66, som ikke finnes. Det kommer ikke fra spøkelsene.
+- Kontroll: `node verktoy/ikon-bilder.mjs ut/lest/index.html <mappe> spokelse ["A=<svg-innhold>" …]` (ikonraden, nålene, valgt sted, nærbilde).
