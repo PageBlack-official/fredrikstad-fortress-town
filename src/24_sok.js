@@ -67,7 +67,7 @@ function fyllSted(s, b, p = s){
   kort.querySelector('.her').innerHTML = linjer.join('');
   kort.querySelector('.ogsa').innerHTML = ''; kort.querySelector('.ogsa-t').textContent = ''; kort.querySelector('.farge').innerHTML = '';
   kort.querySelector('.aar').textContent = ''; kort.querySelector('.naa').textContent = '';   // hus-innhold hører ikke til et sted
-  kort.querySelector('.id').textContent = s.kilde === 'OpenStreetMap' ? '© OpenStreetMap-bidragsytere' : (s.kilde || '');
+  kort.querySelector('.id').textContent = [s.kilde === 'OpenStreetMap' ? '© OpenStreetMap-bidragsytere' : (s.kilde || ''), s.vfh && s.kilde !== 'Visit Fredrikstad & Hvaler' ? 'Visit Fredrikstad & Hvaler' : ''].filter(Boolean).join(' · ');   // VF&H-feltene (verktoy/vfh.py)
 }
 let valgtSted = null;
 let valgtNaal = null;   // nøkkelen til nåla som er valgt: id, eller id#n for plass n
@@ -107,7 +107,7 @@ knapp.setAttribute('aria-label', 'Finn steder i Gamlebyen');
 const panel = document.createElement('div'); panel.id = 'sokpanel'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Finn steder'); panel.hidden = true;
 panel.innerHTML = `<div class="felt">${'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>'}<input type="search" placeholder="Spisested, museum, parkering …" aria-label="Søk etter sted" autocomplete="off" enterkeyhint="search"><button type="button" class="lukk" aria-label="Lukk">×</button></div>
 <div class="kat" role="group" aria-label="Kategorier">${S.kategorier.filter(k => S.steder.some(s => s.kategori === k.id)).map(k => `<button type="button" data-k="${k.id}" aria-pressed="false">${merke(k.id, 22)}<span>${esc(k.navn)}</span></button>`).join('')}</div>
-<ul class="treff" role="listbox" aria-label="Treff"></ul><p class="kilde">Steder: © OpenStreetMap-bidragsytere, Fredrikstad kommune (parkering, kulturminneplanen). Spøkelser: fortellinger slik kildene har dem, ikke fakta</p>`;
+<ul class="treff" role="listbox" aria-label="Treff"></ul><p class="kilde">Steder: © OpenStreetMap-bidragsytere, Visit Fredrikstad &amp; Hvaler, Fredrikstad kommune (parkering, kulturminneplanen). Spøkelser: fortellinger slik kildene har dem, ikke fakta</p>`;
 (document.getElementById('topp') || document.body).prepend(knapp); document.body.append(panel);
 const inn = panel.querySelector('input'), liste = panel.querySelector('.treff');
 const INDEKS = S.steder.map(s => ({ s, t: enkel([s.navn, s.type, s.mat, s.adresse, KAT.get(s.kategori)].join(' ')) }));

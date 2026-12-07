@@ -960,3 +960,16 @@ Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css,
   Usikre adresser står i «usikre» og kommer ikke på kartet. Spor (betalingsmur, robots, 404) står i «spor».
 - Regel 47 er rød fra før 07.12: osm-n831600437 peker på pb-66, som ikke finnes. Det kommer ikke fra spøkelsene.
 - Kontroll: `node verktoy/ikon-bilder.mjs ut/lest/index.html <mappe> spokelse ["A=<svg-innhold>" …]` (ikonraden, nålene, valgt sted, nærbilde).
+
+## VF&H-basen i «Finn» (07.12, PAG-2105 del C)
+    ~/sot-maskin/py/bin/python verktoy/vfh.py      legger VF&H inn i data/steder.json (idempotent; forrige runde tas ut først)
+- Kilde: kilder/vfh/produkter-gamlebyen.json (159 produkter fra VF&H-snapshot 25.11, med Kartverkets punktsøk per produkt),
+  kilder/vfh/aapningstider.json (fra stedets egen nettside, URL + dato; 10 av 48). VF&H-basens egne åpningstider er fra 2016–17 eller en
+  utløpt sesong og brukes ikke. Bilder fra basen brukes ikke (fotografens rett er ikke avklart). Maya (VF&H) ga fri bruk 25.11.
+- Kobling: oppgitt adresse → data/adresser.json; ellers nærmeste registeradresse fra punktsøket (40 m). Uten registeradresse = utenfor.
+- Utvalget står i VALG i verktøyet (48 av 159: mat, butikker, gallerier, museer, overnatting, turistinformasjon). Ikke med: aktiviteter uten
+  fast sted, utleielokaler, catering/julebord, transport, tjenester, alt utenfor Gamlebyen.
+- Sammenslåing: samme sted i steder.json (OSM/Vegars liste) får bare felt som mangler; `sted.vfh.felt` sier hvilke, `vfh.felt_kilder`
+  kilden per felt, `vfh.erstattet` det som ble byttet (åpningstider fra egen nettside vinner over OSM). Nøkkel: `vfh.simpleview_tlp`;
+  `vfh.oppdatert` = simpleview_updated_at, så en senere runde henter bare det som er endret.
+- `merknad` (kort tekst) er nøkterne fakta fra VF&H-teksten, skrevet om og kjørt gjennom ki-sensur (VF&H-tekstene er reklamespråk).
