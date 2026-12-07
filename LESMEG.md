@@ -927,3 +927,24 @@ følger veggen geometrisk (også over til en del), loggen står i `geometri_dom.
   solbelyste Street View-piksler ga bleke teglhus (Artillerismien, Marketenteriet). Endres et tall i paletten, følger alle hus med ordet.
 - takform bygges på nytt fra omrisset med tak_enkel, mønehøyden beholdes.
 - Etter rett.py kjøres fasit.py sjekk; den skal bare vise husene du rettet. Godtatt: `fasit.py lag` og commit begge filene.
+
+## /rask-bygget og huskortet med lang tekst (07.12, PAG-2105)
+Byggeveien til /rask (STEG 0 07.12: byte-likt med det som lå ute, bortsett fra `<meta name="kilde">`):
+    MAALT=../gemini-test/maalt-inn MAALT_TVING="$(cat ../gemini-test/tving-ider.txt)" ~/sot-maskin/py/bin/python verktoy/bygg_maalt.py
+    cp ut/enkel/index.html ut/lest/index.html
+    sh ../gemini-test/publiser-rask.sh "rask: <hva som er nytt>"      (commit-teksten er argument fra 07.12; uten argument stopper skriptet)
+- `verktoy/bygg_lest.py` er IKKE /rask-veien (gir 501 bygg mot 538). `python3 bygg.py enkel` uten MAALT gir andre trapper/vinduer på 70 bygg.
+- Kildekart-kommentarene i bygget har tmp-mappas navn; sett TMPDIR=/tmp/ og se bort fra de linjene når du sammenligner.
+Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css, src/kropp.html):
+- Kortet er aldri høyere enn skjermen (border-box, max-height = skjermen − 68 px topp − 16 px bunn − safe-area). Tittel, × og knapperaden
+  (`.fot`: «Les mer» + «Del») står; bare `.rull` klippes eller ruller (overscroll-behavior: contain).
+- Smal (< 720 px): «kort» = høyst 45 % av skjermhøyden, klippet ved bunnen av en hel linje (linjeBunn måler tekstlinjene med Range),
+  uttoning til 12 % (`.klipp`). «full» (`#kort.full`) = teksten ruller inne i kortet. «Les mer»/«Vis mindre» (aria-expanded) eller grepet/
+  tittelen opp/ned bytter. Byttet er FLIP på transform med BEV.kort.inn/kurve.inn opp og BEV.kort.ut/kurve.flytt ned; kameraet står.
+  «Les mer» vises bare når teksten er målt for lang, eller et felt har en egen `lang`.
+- Bred: sidepanelet; `.rull` ruller under tittelen, uttoning når det er mer under.
+- Tekstfelt fra data kan være streng eller `{kort, lang}` (`tekstFelt(el, v)`, eksportert fra 16): «kort» viser kort, «full» og bred viser lang.
+  Brukt for .hist (bygg-innhold historie), .b (byggets tekst, stedets merknad).
+- Kontroll: `PW_GPU=1 PW_MODUL=$HOME/sot-maskin/repo/node_modules/playwright/index.js node verktoy/kort-lang.mjs ut/lest/index.html rapport/<mappe> [hus-id] [m393 s451 l852 d1440]`
+  (ekte tekst, prøvetekst 2500 tegn og 12 steder, bare i nettleseren; maal.json har høydene) og `node verktoy/kort-dra-test.mjs ut/lest/index.html`
+  (grep opp/ned, rulling i «full», Les mer/Vis mindre; exit 1 hvis kameraet flytter seg eller noe feiler).

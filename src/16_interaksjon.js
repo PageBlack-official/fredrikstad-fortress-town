@@ -50,9 +50,9 @@ function fyllKort(b){
   kort.querySelector('h2').textContent = navn || adr[0] || b.adr || 'Bygg i Gamlebyen';
   kort.querySelector('.a').textContent = (navn ? adr.join(', ') : adr.slice(1).join(', ')) || b.adr || (b.tekst ? 'Fra kartbrosjyren til Visit Fredrikstad (2015)' : ''); // OSM-typen (engelsk, f.eks. «office») vises ikke
   kort.querySelector('.aar').textContent = inn.byggeaar ? (/^\d/.test(inn.byggeaar) ? 'Oppført '+inn.byggeaar : inn.byggeaar) : '';
-  kort.querySelector('.hist').textContent = inn.historie || '';
+  tekstFelt(kort.querySelector('.hist'), inn.historie);   // streng eller {kort, lang} (lang tekst: se «to høyder» under)
   kort.querySelector('.naa').textContent = [inn.bruk_i_dag ? 'I dag: '+inn.bruk_i_dag : '', b.geiter || ''].filter(Boolean).join(' ');   // b.geiter: tillegg i arket (PAG-1789, Krutthuset: bare det Vegar har sagt)
-  kort.querySelector('.b').textContent = b.tekst || '';   // tomt kort fremfor plassholder: det som vises, er ferdig
+  tekstFelt(kort.querySelector('.b'), b.tekst);   // tomt kort fremfor plassholder: det som vises, er ferdig
   const liste=(ul,vs)=>{ ul.innerHTML=''; vs.forEach(v=>{ const li=document.createElement('li'); li.textContent=v.navn; ul.appendChild(li); }); };
   // bygg delt i fløyer (husdeling «felles_tak», Tøihuset): fløyas egne steder øverst; de andre fløyenes og de uten kjent plass under «Også i …»
   const fl=b.floyer||[], hele=v=>v.hele_bygget;
@@ -66,6 +66,75 @@ function fyllKort(b){
   const f=kort.querySelector('.farge'); f.innerHTML='';
   if(b.vegg){ f.innerHTML += `<i style="background:rgb(${b.vegg})"></i>Godkjent fasadefarge`; }
 }
+// ---- lang tekst (SOT INNHOLD 1, 07.12): kortet er aldri høyere enn skjermen. Smal skjerm har to høyder: «kort» er tittel, adresse og
+// de første linjene, høyst 45 % av skjermen, klippet ved en hel linje med myk uttoning; «full» går opp til toppfeltet, og teksten ruller
+// inne i kortet. «Les mer» / «Vis mindre» eller grepet bytter. Bred skjerm: sidepanelet, tittel og × står, teksten ruller under.
+// Høyden måles (ikke tegn): «Les mer» kommer bare når teksten faktisk er for lang. Byttet animerer bare transform (FLIP), og kartet står.
+const rull=kort.querySelector('.rull'), mer=kort.querySelector('.mer'), KORT_ANDEL=0.45;
+const hoyde={full:false, rid:0};
+const erFull=()=>SIDEPANEL.matches || hoyde.full;
+// et tekstfelt: streng, eller {kort, lang} fra data (kort ≤ 280 tegn vises i «kort», lang i «full»). Skrives feltet direkte
+// (ferga, turene), glemmes paret, så en gammel tekst aldri kommer tilbake ved bytte.
+function tekstFelt(el, v){
+  if(v && typeof v==='object'){ el._tk={kort:v.kort||'', lang:v.lang||''}; el.textContent=(erFull()&&el._tk.lang)||el._tk.kort; }
+  else { el._tk=null; el.textContent=v||''; }
+}
+function byttTekst(){ rull.querySelectorAll('p').forEach(el=>{ const t=el._tk; if(!t) return;
+  if(el.textContent!==t.kort && el.textContent!==t.lang){ el._tk=null; return; }
+  const ny=(erFull()&&t.lang)||t.kort; if(el.textContent!==ny) el.textContent=ny; }); }
+const harLang=()=>[...rull.querySelectorAll('p')].some(el=>el._tk && el._tk.lang && el._tk.lang!==el._tk.kort && !el.hidden);
+// nederste linje som står helt innenfor maks px fra toppen av teksten (tekstlinjene og listepunktene, ikke tegn)
+function linjeBunn(maks){
+  const r0=rull.getBoundingClientRect().top-rull.scrollTop, rg=document.createRange(); let best=0;
+  const ta=b=>{ b-=r0; if(b<=maks+0.5 && b>best) best=b; };
+  const w=document.createTreeWalker(rull, NodeFilter.SHOW_TEXT); let n;
+  while((n=w.nextNode())){ if(!n.textContent.trim() || n.parentElement.closest('li.vei')) continue; rg.selectNodeContents(n); for(const r of rg.getClientRects()) ta(r.bottom); }
+  rull.querySelectorAll('li.vei,.farge').forEach(e=>ta(e.getBoundingClientRect().bottom));
+  return best;
+}
+function uttoning(){ rull.classList.toggle('klipp', rull.scrollTop+rull.clientHeight < rull.scrollHeight-2); }
+function settMer(full){ mer.setAttribute('aria-expanded', String(full)); mer.querySelector('span').textContent = full ? 'Vis mindre' : 'Les mer'; }
+function maalKort(){
+  hoyde.rid=0;
+  const smal=!SIDEPANEL.matches;
+  kort.classList.toggle('full', smal && hoyde.full); rull.style.maxHeight='';
+  if(!smal){ mer.hidden=true; uttoning(); return; }
+  if(hoyde.full){ mer.hidden=false; settMer(true); uttoning(); return; }
+  mer.hidden=false; settMer(false);   // knappen står i samme rad som «Del», så kortets høyde er den samme med og uten
+  const plass=Math.round(innerHeight*KORT_ANDEL)-(kort.offsetHeight-rull.offsetHeight);
+  const forLang=rull.scrollHeight>plass+1;
+  if(forLang){ const b=linjeBunn(plass-2); rull.style.maxHeight=Math.max(b>24 ? b+2 : plass, 24)+'px'; }   // +2: under bokstavene, over neste linje
+  rull.classList.toggle('klipp', forLang);
+  mer.hidden=!(forLang || harLang());
+}
+const maalSnart=()=>{ if(!hoyde.rid) hoyde.rid=requestAnimationFrame(maalKort); };
+new MutationObserver(maalSnart).observe(rull, {childList:true, subtree:true, characterData:true});
+addEventListener('resize', maalSnart); SIDEPANEL.addEventListener('change', ()=>{ byttTekst(); maalSnart(); });
+rull.addEventListener('scroll', uttoning, {passive:true});
+// nytt innhold i kortet: alltid «kort» og øverst
+function nyttInnhold(){ if(hoyde.anim){ hoyde.anim.cancel(); hoyde.anim=null; } hoyde.full=false; kort.classList.remove('full'); rull.scrollTop=0; }
+// bytt høyde: FLIP på transform. Fra der kortet står nå (også midt i et dra) til den nye plassen; kartet og kameraet røres ikke.
+function byttHoyde(full){
+  if(SIDEPANEL.matches || !kort_.apent) return;
+  if(hoyde.anim){ hoyde.anim.cancel(); hoyde.anim=null; }
+  const top0=kort.getBoundingClientRect().top;
+  kort.style.transition='none'; kort.style.transform='';
+  const ferdig=()=>{ hoyde.anim=null; kort.style.transition=''; };
+  if(full){
+    hoyde.full=true; byttTekst(); maalKort(); const top1=kort.getBoundingClientRect().top;
+    hoyde.anim=kort.animate([{transform:`translateY(${top0-top1}px)`},{transform:'none'}], {duration:BEV.kort.inn, easing:BEV.kurve.inn});
+    hoyde.anim.onfinish=ferdig;
+  } else {
+    // ned: det fulle kortet glir ned til der det korte skal stå, og byttes først da (ellers blir det et hull under kortet mens det glir)
+    const topFull=kort.getBoundingClientRect().top; rull.scrollTop=0;
+    hoyde.full=false; byttTekst(); maalKort(); const top1=kort.getBoundingClientRect().top;
+    hoyde.full=true; byttTekst(); maalKort();
+    const a=hoyde.anim=kort.animate([{transform:`translateY(${top0-topFull}px)`},{transform:`translateY(${top1-topFull}px)`}], {duration:BEV.kort.ut, easing:BEV.kurve.flytt, fill:'forwards'});
+    a.onfinish=()=>{ hoyde.full=false; byttTekst(); maalKort(); a.cancel(); ferdig(); };
+  }
+  settMer(full);
+}
+mer.addEventListener('click', ()=>byttHoyde(!hoyde.full));
 // den delen av skjermen kortet ikke dekker (layoutmål uten transform, så det gjelder også mens kortet glir inn)
 function friFlate(){
   if(!kort_.apent) return {x0:0, y0:0, x1:innerWidth, y1:innerHeight};
@@ -85,6 +154,7 @@ function velgPunkt(fyll, x, y){
   kort_.vedVelg.forEach(f=>f(null));
   if(valgt){ valgt.userData.lift=false; valgt=null; }
   kort_.ferge=null;
+  nyttInnhold();
   if(!kort_.apent){ kort_.forKamera=kameraNaa(); kort_.egenFlytt=false; fyll(); visKort(true); }
   else { fyll(); kortInnhold.animate([{opacity:0},{opacity:1}], {duration:BEV.kort.innhold, easing:'ease-out'}); }
   const ll=tilLngLat(x,y), fri=friFlate(), mx=(fri.x0+fri.x1)/2, my=(fri.y0+fri.y1)/2;
@@ -100,6 +170,7 @@ function fyllFergeKort(id){ const k=SENERE.ferge.kort(id); if(!k) return;
 function velgFerge(id){
   if(valgt){ valgt.userData.lift=false; valgt=null; }
   const nytt=kort_.ferge!==id; kort_.ferge=id;
+  if(nytt) nyttInnhold();
   if(!kort_.apent){ kort_.forKamera=kameraNaa(); kort_.egenFlytt=false; fyllFergeKort(id); visKort(true); }
   else if(nytt){ fyllFergeKort(id); kortInnhold.animate([{opacity:0},{opacity:1}], {duration:BEV.kort.innhold, easing:'ease-out'}); }
   lenkeSkriv();
@@ -111,14 +182,16 @@ function velgHus(g){
   kort_.ferge=null; kort_.vedVelg.forEach(f=>f(g));
   if(valgt===g) return;
   if(valgt) valgt.userData.lift=false;
-  valgt=g; g.userData.lift=true;
+  valgt=g; g.userData.lift=true; nyttInnhold();
   if(!kort_.apent){ kort_.forKamera=kameraNaa(); kort_.egenFlytt=false; fyllKort(g.userData.b); visKort(true); }
   else { fyllKort(g.userData.b); kortInnhold.animate([{opacity:0},{opacity:1}], {duration:BEV.kort.innhold, easing:'ease-out'}); }   // nytt hus i åpent kort: innholdet tones over, kortet står
   glidTilHus(g); lenkeSkriv();   // hus= i lenka (15_lenke)
 }
 function visKort(vis){
+  if(vis && !kort_.apent) nyttInnhold();
   kort_.apent=vis; kort.style.transform='';
   kort.classList.toggle('vis', vis); kort.setAttribute('aria-hidden', vis?'false':'true');
+  if(vis) maalKort();
   if(vis && !kort_.historikk){ try{ window.history.pushState({...(window.history.state||{}), kort:1}, ''); kort_.historikk=true; }catch(e){ /* innebygd uten historikk */ } }
 }
 // lukk: tilbake=true glir kameraet tilbake dit det stod før kortet (om du ikke har flyttet kartet selv); fraHistorikk: nettleserens tilbake
@@ -162,14 +235,18 @@ map.doubleClickZoom.disable();
 // (Apple, «Designing Fluid Interfaces»: prosjiser endepunktet), og det glir videre ned eller tilbake med farten det hadde.
 const ark={id:null, y0:0, dy:0, spor:[]};
 kort.addEventListener('pointerdown', e=>{ if(SIDEPANEL.matches || !kort_.apent || e.target.closest('button,a') || e.button>0) return;
+  if(hoyde.full && e.target.closest('.rull') && rull.scrollHeight>rull.clientHeight+1) return;   // «full»: fingeren ruller teksten, grepet og tittelen drar kortet
+  if(hoyde.anim){ hoyde.anim.cancel(); hoyde.anim=null; }
   ark.id=e.pointerId; ark.y0=e.clientY; ark.dy=0; ark.spor=[[performance.now(), e.clientY]]; kort.setPointerCapture(e.pointerId); kort.style.transition='none'; });
 kort.addEventListener('pointermove', e=>{ if(e.pointerId!==ark.id) return;
-  const dy=e.clientY-ark.y0; ark.dy = dy>0 ? dy : dy*0.15;   // opp gir motstand (gummistrikk), ned følger fingeren
+  const dy=e.clientY-ark.y0; ark.dy = dy>0 ? dy : dy*(!hoyde.full && !mer.hidden ? 0.5 : 0.15);   // opp gir motstand (gummistrikk; mindre når kortet har mer å vise), ned følger fingeren
   kort.style.transform=`translateY(${ark.dy}px)`; ark.spor.push([performance.now(), e.clientY]); if(ark.spor.length>6) ark.spor.shift(); });
 function arkSlipp(e){ if(e.pointerId!==ark.id) return; ark.id=null; kort.style.transition='';
   const [t0,y0]=ark.spor[0], [t1,y1]=ark.spor[ark.spor.length-1]; const v = t1>t0 ? (y1-y0)/(t1-t0) : 0;   // px/ms
   const ende = ark.dy + v*250;   // prosjisert endepunkt
-  if(ende > kort.offsetHeight*0.4){ const igjen=kort.offsetHeight+24-ark.dy;
+  if(hoyde.full && ende <= kort.offsetHeight*0.6){ if(ende > 60) byttHoyde(false); else kort.style.transform=''; return; }   // «full»: ned = «kort», langt ned = lukk
+  if(!hoyde.full && ende < -40 && !mer.hidden){ byttHoyde(true); return; }   // «kort»: opp = «full»
+  if(ende > kort.offsetHeight*(hoyde.full ? 0.6 : 0.4)){ const igjen=kort.offsetHeight+24-ark.dy;
     kort.style.transitionDuration = Math.round(THREE.MathUtils.clamp(v>0 ? igjen/v : BEV.kort.ut, 120, BEV.kort.ut))+'ms';   // farten fra fingeren tas med
     kort.style.transform=''; lukkKort(); }
   else kort.style.transform='';   // tilbake på plass (kortets egen overgang, fra der fingeren slapp)
@@ -242,4 +319,4 @@ function maalHud(naa){
 }
 registrer({ dbgTegn: () => dbgTegn, maalHud: () => maalHud, hover: () => hover, husBoks: () => husBoks, valgt: () => valgt, velgHus: () => velgHus });   // brukes av tidligere moduler via SENERE (tilstand.js)
 
-export { velgHus, BYGG_ID, fyllFergeKort, kort, kortInnhold, kort_, lukkKort, velgPunkt };
+export { tekstFelt, velgHus, BYGG_ID, fyllFergeKort, kort, kortInnhold, kort_, lukkKort, velgPunkt };

@@ -12,15 +12,26 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden;font-family:
 #hjem:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 /* huskortet (29.10): bunnark på smal skjerm, sidepanel fra venstre på bred. Tider og kurver fra 15_bevegelse.js (--t-…, --k-…):
    inn bremser (Material emphasized decelerate), ut akselererer og er kortere. Bare transform og opacity animeres (ingen ny layout per bilde). */
-#kort{z-index:5;position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:380px;margin:0 auto;background:var(--paper);border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(40,30,20,.18);transform:translateY(calc(100% + 40px));visibility:hidden;transition:transform var(--t-kort-ut,240ms) var(--k-ut,cubic-bezier(.3,0,.8,.15)),visibility 0s var(--t-kort-ut,240ms);touch-action:none;will-change:transform}
+#kort{z-index:5;position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:380px;margin:0 auto;background:var(--paper);border-radius:14px;padding:16px 18px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden;max-height:calc(100vh - 84px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 84px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));box-shadow:0 10px 30px rgba(40,30,20,.18);transform:translateY(calc(100% + 40px));visibility:hidden;transition:transform var(--t-kort-ut,240ms) var(--k-ut,cubic-bezier(.3,0,.8,.15)),visibility 0s var(--t-kort-ut,240ms);touch-action:none;will-change:transform}
 #kort.vis{transform:none;visibility:visible;transition:transform var(--t-kort-inn,380ms) var(--k-inn,cubic-bezier(.05,.7,.1,1)),visibility 0s}
-#kort .grep{width:36px;height:4px;border-radius:2px;background:rgba(43,36,32,.18);margin:-8px auto 10px}
+#kort .grep{flex:none;width:36px;height:4px;border-radius:2px;background:rgba(43,36,32,.18);margin:-8px auto 10px}
+/* lang tekst (07.12): kortet er aldri høyere enn skjermen. Tittel, × og knapperaden står; bare .rull klippes eller ruller.
+   Smal: «kort» (16_interaksjon måler og klipper ved en hel linje, høyst 45 % av skjermen) og «full» (.full: teksten ruller inne i kortet).
+   Uttoningen (.klipp) viser at det er mer under. Rulling i kortet går ikke videre til siden eller kartet (overscroll-behavior). */
+#kort .innhold{display:flex;flex-direction:column;flex:0 1 auto;min-height:0}
+#kort .rull{flex:0 1 auto;min-height:0;overflow:hidden;overscroll-behavior:contain;outline:0}
+#kort.full .rull{overflow-y:auto;-webkit-overflow-scrolling:touch}
+#kort.full{touch-action:auto}#kort.full .rull{touch-action:pan-y}#kort.full .grep,#kort.full h2,#kort.full .fot{touch-action:none}
+#kort .rull.klipp{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 46px),rgba(0,0,0,.12));mask-image:linear-gradient(to bottom,#000 calc(100% - 46px),rgba(0,0,0,.12))}
+#kort .fot{flex:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#kort .tur{flex:none}
 @media (min-width:720px){
-  #kort{left:max(16px,env(safe-area-inset-left,0px));top:calc(68px + env(safe-area-inset-top,0px));right:auto;bottom:auto;width:340px;max-width:calc(100vw - 32px);max-height:calc(100% - 84px);overflow:auto;margin:0;transform:translateX(calc(-100% - 40px));touch-action:auto}
+  #kort{left:max(16px,env(safe-area-inset-left,0px));top:calc(68px + env(safe-area-inset-top,0px));right:auto;bottom:auto;width:340px;max-width:calc(100vw - 32px);max-height:calc(100% - 84px);margin:0;transform:translateX(calc(-100% - 40px));touch-action:auto}
   #kort .grep{display:none}
+  #kort .rull{overflow-y:auto}
 }
 /* «Reduser bevegelse» gjelder ikke kortet: Vegars valg (CHANGELOG v27, se 15_bevegelse.js) */
-#kort h2{margin:0 0 4px;font-size:18px;font-weight:600}
+#kort h2{flex:none;margin:0 0 4px;padding-right:26px;font-size:18px;font-weight:600}
 #kort p{margin:2px 0;font-size:13px;color:var(--muted)}
 #kort .lukk{position:absolute;right:12px;top:10px;border:0;background:none;font-size:20px;color:var(--muted);cursor:pointer}
 #kort .farge{display:flex;gap:6px;margin-top:10px;align-items:center;font-size:12px;color:var(--muted)}
@@ -34,9 +45,11 @@ html,body{margin:0;height:100%;background:var(--bg);overflow:hidden;font-family:
 #kort .naa{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--ink);opacity:.85}
 #kort .farge i{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid rgba(0,0,0,.15)}
 /* «Del» (02.11): kopierer lenka til utsikten og huset (15_lenke); haken er bekreftelsen */
-#kort .del{display:inline-flex;align-items:center;gap:6px;margin-top:12px;border:0;border-radius:18px;padding:8px 13px;background:rgba(43,36,32,.07);color:var(--ink);font:500 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;cursor:pointer;transition:background var(--t-kort-ut,240ms) var(--k-flytt,ease)}
-#kort .del:hover{background:rgba(43,36,32,.12)}
-#kort .del:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#kort .del,#kort .mer{display:inline-flex;align-items:center;gap:6px;margin:0;border:0;border-radius:18px;padding:8px 13px;background:rgba(43,36,32,.07);color:var(--ink);font:500 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;cursor:pointer;transition:background var(--t-kort-ut,240ms) var(--k-flytt,ease)}
+#kort .mer svg{transition:transform var(--t-kort-ut,240ms) var(--k-flytt,ease)}
+#kort .mer[aria-expanded=true] svg{transform:rotate(180deg)}
+#kort .del:hover,#kort .mer:hover{background:rgba(43,36,32,.12)}
+#kort .del:focus-visible,#kort .mer:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 #kort .del .ok{display:none}
 #kort .del.delt .ok{display:block}
 #kort .del.delt .ikon{display:none}

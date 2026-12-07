@@ -1,7 +1,7 @@
 import * as maplibregl from 'maplibre-gl';
 import { DATA, Q0, map, tilLngLat } from './00_oppsett.js';
 import { buildings } from './06_kirka-bygget-etter-2017.js';
-import { BYGG_ID, kort, kort_, velgHus, velgPunkt } from './16_interaksjon.js';
+import { BYGG_ID, kort, kort_, tekstFelt, velgHus, velgPunkt } from './16_interaksjon.js';
 import { GANGE } from './gange.js';
 // ---- søk og kategorier (Vegar: «parkering, finne steder å spise, kultur»): finn et sted, fly dit, les kortet ----
 // Stedene står i data/steder.json (verktoy/steder.py: OpenStreetMap, kommunens parkering, kartbrosjyren). Et sted i et bygg løfter bygget
@@ -45,7 +45,8 @@ function fyllSted(s, b, p = s){
   kort.querySelector('h2').textContent = s.navn;
   const bygg = b && (b.navn || b.adr);
   kort.querySelector('.a').textContent = [p.type ?? s.type, s.adresse || (bygg && bygg !== s.navn ? bygg : '')].filter(Boolean).join(' · ');
-  { const m = p.merknad ?? s.merknad ?? ''; kort.querySelector('.b').textContent = m && m[0].toUpperCase() + m.slice(1); }   // kommunens tekst kan starte med liten bokstav
+  { const m = p.merknad ?? s.merknad ?? '', stor = t => t && t[0].toUpperCase() + t.slice(1);   // kommunens tekst kan starte med liten bokstav
+    tekstFelt(kort.querySelector('.b'), m && typeof m === 'object' ? { kort: stor(m.kort), lang: stor(m.lang) } : stor(m)); }   // {kort, lang}: lang tekst (16_interaksjon)
   const linjer = [];
   // gjesteversjonen (?gjest, gange.js): gangtid langs gatene fra hotellet, øverst – ikke for hotellets eget bygg
   if (GANGE.aktiv && !GANGE.eier(p.bygg_id ?? s.bygg_id)) { const g = GANGE.tekst(p.x, p.y);
@@ -61,7 +62,7 @@ function fyllSted(s, b, p = s){
   linjer.push(`<li class="vei"><a href="${vei}" target="_blank" rel="noopener">Veibeskrivelse</a></li>`);
   kort.querySelector('.her').innerHTML = linjer.join('');
   kort.querySelector('.ogsa').innerHTML = ''; kort.querySelector('.ogsa-t').textContent = ''; kort.querySelector('.farge').innerHTML = '';
-  kort.querySelector('.aar').textContent = ''; kort.querySelector('.hist').textContent = ''; kort.querySelector('.naa').textContent = '';   // hus-innhold hører ikke til et sted
+  kort.querySelector('.aar').textContent = ''; tekstFelt(kort.querySelector('.hist'), ''); kort.querySelector('.naa').textContent = '';   // hus-innhold hører ikke til et sted
   kort.querySelector('.id').textContent = s.kilde === 'OpenStreetMap' ? '© OpenStreetMap-bidragsytere' : (s.kilde || '');
 }
 let valgtSted = null;
