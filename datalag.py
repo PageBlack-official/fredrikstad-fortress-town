@@ -1909,6 +1909,11 @@ def koble_til_plass(data):
 # legger innhold på bygget her, nøklet på id — kartet får det gjennom byggekjeden, ikke hardkodet i data/bygg.json.
 INNHOLD_FELT = ('navn', 'byggeaar', 'historie', 'bruk_i_dag')
 
+# Stiene som går inn i bygget. Siste commit som rører en av dem er <meta name="kilde"> (bygg.py), sperren i publiser.sh og
+# regelrapporten (regler/kjor.py, 09). kilder/ og verktoy/ kom med 07.12 (PAG-2116): bygg-innhold.json, spokelser.json og
+# bygg_maalt.py går inn i bygget, men endret ikke hashen, så to ulike bygg kunne få samme kilde.
+KILDE_STIER = ('src', 'data', 'regler', 'bygg.py', 'datalag.py', 'assets', 'kilder', 'verktoy', 'VERSJON')
+
 
 def innhold_hus():
     """{id: {felt: {verdi, kilder[]}}} fra kilder/bygg-innhold.json. Regel 49 leser samme fil herfra, så leservei og

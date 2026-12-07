@@ -22,7 +22,11 @@ rettelser = datalag.les('rettelser')
 versjon = les('VERSJON').strip()
 # kilden bygget kommer fra (samme hash som sperren i publiser.sh og regelrapporten bruker), som meta i siden: maskinsjekken leser den
 import subprocess
-try: kilde = subprocess.run(['git', '-C', ROT, 'log', '-1', '--format=%h', '--', 'src', 'data', 'regler', 'bygg.py', 'datalag.py', 'assets'], capture_output=True, text=True).stdout.strip() or 'ukjent'
+try:
+    kilde = subprocess.run(['git', '-C', ROT, 'log', '-1', '--format=%h', '--', *datalag.KILDE_STIER], capture_output=True, text=True).stdout.strip() or 'ukjent'
+    # bygd fra urettede filer = ikke den commiten; merket bryter regel 09 (som krever en ren hash), så et slikt bygg går ikke ut som om det var den
+    if subprocess.run(['git', '-C', ROT, 'status', '--porcelain', '--', *datalag.KILDE_STIER], capture_output=True, text=True).stdout.strip():
+        kilde += '-urettet'
 except Exception: kilde = 'ukjent'
 data['logg'].append(f'bygd fra kilde, versjon {versjon}, modus {MODUS}, {len(rettelser)} rettelser lagt oppå')
 datatekst = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
@@ -72,6 +76,9 @@ html = (html.replace('{{MAPLIBRE_CSS}}', les('assets/maplibre-gl-6.14.0.css').st
             .replace('{{KILDE}}', kilde)
             .replace('{{APP}}', '<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="ikon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gamlebyen"><meta name="theme-color" content="#e2e1d6">' if MODUS == 'server' else '')
             .replace('{{SW}}', "<script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});</script>" if MODUS == 'server' else ''))
+# bygg-sum (07.12, PAG-2116): sha256 av siden med tomt merke. Målingene i MAALT ligger utenfor repoet og endrer ikke kilde-hashen;
+# summen skiller likevel to ulike bygg.
+html = html.replace('{{BYGGSUM}}', hashlib.sha256(html.replace('{{BYGGSUM}}', '').encode()).hexdigest()[:12])
 open(os.path.join(UT, 'index.html'), 'w', encoding='utf8').write(html)
 
 if MODUS == 'server':

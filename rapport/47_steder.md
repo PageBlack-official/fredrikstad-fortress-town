@@ -1,4 +1,4 @@
 # 47_steder: FEIL
 
-- osm-n831600437: peker på bygg pb-66 som ikke finnes
-- spise 14, kultur 9, se 54, kulturminne 38, handle 18, sove 3, parkering 20, toalett 1; 93 i et bygg
+- dobbel: Du og jeg pappa (osm-n10100990020, vfh-2198003)
+- spise 16, kultur 14, se 57, spokelse 2, kulturminne 38, handle 28, sove 4, parkering 20, toalett 1; 113 i et bygg

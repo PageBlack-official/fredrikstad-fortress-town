@@ -1,3 +1,3 @@
 # 49_innhold_kildefestet: OK
 
-69 fakta i 185 hus, alle med kilde + dato
+319 fakta i 271 hus, alle med kilde + dato

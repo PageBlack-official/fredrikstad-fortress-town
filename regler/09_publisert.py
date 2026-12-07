@@ -13,7 +13,7 @@ from _felles import *
 PAGES = 'https://pageblack-official.github.io/fredrikstad-fortress-town/'
 onsket = open(os.path.join(ROT, 'VERSJON')).read().strip()
 def git(*a): return subprocess.run(['git', '-C', ROT, *a], capture_output=True, text=True)
-naa = git('log', '-1', '--format=%h', '--', 'src', 'data', 'regler', 'bygg.py', 'datalag.py', 'assets').stdout.strip()
+naa = git('log', '-1', '--format=%h', '--', 'src', 'data', 'regler', 'bygg.py', 'datalag.py', 'assets', 'kilder', 'verktoy', 'VERSJON').stdout.strip()
 linjer = []; ok = True
 def hent(url):
     with urllib.request.urlopen(urllib.request.Request(url + '?n=' + str(os.getpid()), headers={'Cache-Control': 'no-cache', 'User-Agent': 'sot-regel-09'}), timeout=20) as r:

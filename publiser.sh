@@ -14,7 +14,7 @@ if [ "$MODUS" != "prove" ] && [ "$MODUS" != "prove1" ] && [ "$MODUS" != "forside
 PROVE=prove; [ "$MODUS" = "prove1" ] && PROVE=prove1
 # Sperre: ingen publisering uten fersk samlerapport kjørt mot akkurat denne kilden (regler/kjor.py). På /prove/ slipper røde regler
 # gjennom, men listes; forsiden stopper på røde regler utenom 09 (publisert versjon er alltid gammel rett før en ny publisering).
-HASH=$(git -C "$ROT" log -1 --format=%h -- src data regler bygg.py datalag.py assets); URETTET=$(git -C "$ROT" status --porcelain -- src data regler bygg.py datalag.py assets)
+HASH=$(git -C "$ROT" log -1 --format=%h -- src data regler bygg.py datalag.py assets kilder verktoy VERSJON); URETTET=$(git -C "$ROT" status --porcelain -- src data regler bygg.py datalag.py assets kilder verktoy VERSJON)
 RAPP="$ROT/rapport/rapport.md"; VERSJON=$(cat "$ROT/VERSJON")
 if [ -n "$URETTET" ]; then echo "STOPP: urettede endringer i kilden; commit først, så regler/kjor.py"; exit 1; fi
 if ! grep -q "^Kilde: $HASH versjon $VERSJON " "$RAPP" 2>/dev/null; then echo "STOPP: rapport/rapport.md er ikke kjørt mot $HASH (kjør: PYTHONPATH=regler python3 regler/kjor.py)"; exit 1; fi
