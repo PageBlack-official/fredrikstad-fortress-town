@@ -982,3 +982,18 @@ Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css,
   Bullgården er Toldbodgaten 37 = bnr-193868320). Innholdets navn vinner i kortet.
 - API: `https://lokalhistoriewiki.no/api.php?action=parse&page=<tittel>&prop=wikitext&format=json`; kategori:
   `action=query&list=categorymembers&cmtitle=Kategori:Gamlebyen_i_Fredrikstad&cmlimit=500&cmnamespace=0`; koordinat: `prop=coordinates`.
+
+## Byggeår fra SEFRAK, delte tekster, navnelista og kilde-hash (07.12, PAG-2116)
+    python3 verktoy/sefrak_aar.py [--tørr]     SEFRAK-tidsangivelse som byggeår («1775–1799») på hus uten byggeår (idempotent)
+    python3 verktoy/del_historie.py [--tørr]   eldre historie-strenger -> {kort (hele setninger ≤ 280), lang (ordrett)}
+- sefrak_aar: kilde kilder/arkiv/sefrak-gamlebyen-22112026.json. Hus med byggeår fra en annen kilde beholder det; verktøyet rører bare
+  tomme felt og sine egne (note «SEFRAK tidsangivelse …»). Flere poster på ett bygningsnummer: enige = perioden, ellers hovedbygningen
+  (objektnavn «HOVEDBYGNING») eller den eneste som ikke er side-/uthus, ellers tomt. 07.12: 44 -> 237 av 441 hus i data/bygg.json.
+- Et eksakt år fra wiki/verneplan (Forsvarsbygg 2006) erstatter SEFRAK-perioden når de stemmer overens.
+- Navnelista modell / kartbrosjyren 2015 / lokalhistoriewiki: rapport/innhold2/navn.md. Rang for tittel: Vegar og brosjyren over wiki.
+  Innholdsnavnet i kilder/bygg-innhold.json vinner i kortet (src/16 fyllKort), så et wikinavn der slår brosjyren. Ikke legg inn flere.
+- `<meta name="kilde">` er siste commit som rører datalag.KILDE_STIER (src, data, regler, bygg.py, datalag.py, assets, kilder, verktoy,
+  VERSJON); samme liste i publiser.sh og regler/09, kjor.py. Bygg fra urettede filer får «-urettet» (regel 09 blir da rød).
+  `<meta name="bygg-sum">` = sha256 av siden (12 tegn): skiller to ulike bygg også når MAALT (../gemini-test, utenfor repoet) er endret.
+- Hygge og Lykke pekte på pb-66, som ble slått sammen inn i bnr-193867928 (Voldportgaten 75). Regel 47 er fortsatt rød for en dobbel
+  fra VF&H-runden: «Du og jeg pappa» (osm-n10100990020 på bnr-193867944, vfh-2198003 på bnr-193868622).

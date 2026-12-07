@@ -23,7 +23,8 @@ for s in S['steder']:
     if s.get('bygg_id') and (s['bygg_id'] not in bygg or bygg[s['bygg_id']].get('skjul')): feil.append(f"- {hvem}: peker på bygg {s['bygg_id']} som ikke finnes")
 for k in kat:
     if not any(s['kategori'] == k for s in S['steder']): feil.append(f'- kategorien {k} er tom')
-st = [s for s in S['steder'] if s['kategori'] not in ('toalett', 'parkering')]
+# spokelse er et eget lag om samme hus (PAG-2116): et spøkelse og et sted i samme hus er ikke en dobbeltoppføring
+st = [s for s in S['steder'] if s['kategori'] not in ('toalett', 'parkering', 'spokelse')]
 for i, a in enumerate(st):
     for b in st[i + 1:]:
         if enkel(a['navn']) == enkel(b['navn']) and math.hypot(a['x'] - b['x'], a['y'] - b['y']) < 60: feil.append(f"- dobbel: {a['navn']} ({a['id']}, {b['id']})")
