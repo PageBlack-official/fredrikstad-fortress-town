@@ -196,7 +196,11 @@ def tak_dom_ender_bygg(x, R):
     k['ender'] = ('fri', 'fri')
     tak2, gavl2 = TE.tak_hus(P, dict(th=th, kropper=[k]))
     tmax = max((q[2] for f in tak2 for q in f), default=0) or 1.0
-    x['tak2'], x['gavl2'], x['th'] = tak2, gavl2, round(gammel / tmax, 3)
+    # th (takets skala, målt i Kartverket for mange hus, regel 02) står; høydene i det nye taket skaleres så mønet står der det sto
+    th0 = x.get('th') or 1.0
+    sk = gammel / (tmax * th0)
+    x['tak2'] = [[[q[0], q[1], round(q[2] * sk, 3)] + list(q[3:]) for q in f] for f in tak2]
+    x['gavl2'] = [[[q[0], q[1], round(q[2] * sk, 3)] + list(q[3:]) for q in g] for g in gavl2]
     x['takform'] = R.get('takform') or x.get('takform')
     x.pop('takakse', None)        # sk står (src/07 tegner tak2 først), så bare takfeltene endres
     for felt in ('piper', 'arker'):
