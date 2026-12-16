@@ -1,5 +1,34 @@
-# 13_deler_staar_paa_topp: OK
+# 13_deler_staar_paa_topp: FEIL
 
 - bygg 230 (Det nye rådhus) del 0: h 20.0, målt topp 20.0, p90 i delen 20.0, kropp p50 10.6 → ok
-- bygg 252 (None) del 0: h 16.3, målt topp 16.3, p90 i delen 15.8, kropp p50 10.2 → ok
-- piper og arker: 469 sjekket, 0 står ikke på taket
+- bygg 252 (None) del 0: h 16.3, målt topp 16.3, p90 i delen 15.8, kropp p50 10.5 → ok
+- piper og arker: 448 sjekket, 29 står ikke på taket
+- bnr-193868568 (Brannstasjon - uthus til Infanterikasernen) pipe i (40.18, -32.89): z 6.16, h 2.9, tak 4.95, inne True
+- bnr-193868045 (Den gamle spisesal) pipe i (211.21, 117.56): z 6.56, h 4.0, tak 5.89, inne True
+- bnr-193868428 (Kommisjonsgården) pipe i (33.11, 175.84): z 9.87, h 5.0, tak 8.13, inne True
+- bnr-193869580 (Voldportravelinet) pipe i (296.07, 5.49): z 4.86, h 2.76, tak 5.93, inne True
+- bnr-193869580 (Voldportravelinet) pipe i (300.03, 4.95): z 5.9, h 2.76, tak 4.23, inne True
+- bnr-13415889 (None) pipe i (-425.25, 360.57): z 11.73, h 6.9, tak 6.9, inne True
+- bnr-13415889 (None) arke i (-416.46, 363.8): z 7.41, h 6.9, tak 6.9, inne True
+- bnr-13415889 (None) arke i (-417.08, 359.73): z 7.41, h 6.9, tak 6.9, inne True
+- bnr-13415889 (None) arke i (-417.71, 355.65): z 7.41, h 6.9, tak 6.9, inne True
+- bnr-193868347 (None) arke i (30.87, 75.56): z 6.85, h 5.9, tak 6.44, inne True
+- bnr-193868371 (None) pipe i (7.78, 140.83): z 11.92, h 5.8, tak 10.62, inne True
+- bnr-193868371 (None) pipe i (7.11, 140.69): z 11.92, h 5.8, tak 10.23, inne True
+- bnr-193868371 (None) arke i (17.93, 147.05): z 6.92, h 5.8, tak 7.91, inne True
+- bnr-193868371 (None) arke i (15.43, 143.77): z 8.81, h 5.8, tak 9.71, inne True
+- bnr-193868371 (None) arke i (12.93, 140.49): z 10.71, h 5.8, tak 9.76, inne True
+- bnr-193868371 (None) arke i (10.43, 137.22): z 11.48, h 5.8, tak 9.81, inne True
+- bnr-193868312 (Rosinggården) pipe i (53.81, 58.34): z 13.45, h 9.7, tak 14.24, inne True
+- bnr-193971946 (None) arke i (20.87, 111.93): z 5.25, h 3.5, tak 3.95, inne True
+- bnr-193868290 (None) arke i (37.99, 61.2): z 9.88, h 8.0, tak 9.34, inne True
+- bnr-193868215 (None) arke i (125.21, 143.44): z 4.86, h 4.0, tak 4.38, inne True
+- bnr-193868452 (None) pipe i (68.91, 186.43): z 10.87, h 5.7, tak 9.76, inne True
+- bnr-193972063 (None) arke i (73.13, -110.53): z 10.85, h 10.2, tak 10.44, inne True
+- bnr-193972063 (None) arke i (67.49, -108.76): z 10.41, h 10.2, tak 10.97, inne True
+- bnr-6276539 (None) arke i (349.79, -178.87): z 6.32, h 4.9, tak 5.5, inne True
+- pb-14 (None) pipe i (140.63, 39.68): z 8.59, h 3.18, tak 10.1, inne True
+- bnr-193972071 (None) pipe i (67.19, -83.9): z 7.6, h 3.69, tak 8.31, inne True
+- bnr-193971350 (None) pipe i (150.52, 170.23): z 4.21, h 2.3, tak 4.62, inne True
+- bnr-193874568 (None) pipe i (400.78, -211.5): z 5.08, h 2.3, tak 5.71, inne True
+- bnr-193972160 (None) pipe i (175.57, 94.26): z 5.6, h 5.6, tak 7.25, inne True

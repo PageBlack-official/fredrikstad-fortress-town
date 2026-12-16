@@ -375,6 +375,7 @@ def bygg_fra_arkene(data):
     import husregister as HR
     alle_ark, god, dom = husark_alle(), husark_ark(), dom_hus()
     U = utfylling_v39() if UTFYLLING else {}
+    LIG = ligner()
     ind = indeks(data['bygg'])
     mangler = []
     inn = husark_inn()    # omriss lagt inn i et godkjent ark (deler[].type inn): skjult, tegnes ikke fra sitt eget ark
@@ -392,6 +393,8 @@ def bygg_fra_arkene(data):
         data['bygg'][ind[id_]] = json.loads(json.dumps(T['bygg']))
         legg_paa_tillegg(data['bygg'][ind[id_]], alle_ark.get(id_) or {})
         legg_paa_utfylling(data['bygg'][ind[id_]], U.get(id_))
+        if id_ in LIG:
+            legg_paa_ligner(data['bygg'][ind[id_]], alle_ark[id_])
         # delene i tegningen (PAG-1970, omriss_dom fra DOM/DTM skrevet inn med husregister_ark.py --tegning): egne bygg «<id>~<n>»
         UD = utfylling_deler(T['bygg'], T.get('deler'), U.get(id_))     # PAG-1976: utfyllingen følger veggen inn i delen
         for y in T.get('deler') or []:
@@ -539,6 +542,162 @@ def utfylling_deler(x, deler, u):
         if best and best[0] <= 0.3 and w[2] + w[8] / 2 <= float(best[1]['h']) - 0.1:
             ut.setdefault(best[1]['id'], []).append(w)
     return ut
+
+
+# ---- LIGNER (ligner-16122026, Vegar 16.12: «Det holder med at folk kjenner igjen huset», regel A6) ----
+# Et ark som ikke er godkjent, men har leste fasader mot gate/plass og ingen hard stopp, tegnes på `ligner` (kilder/husark-ligner.json,
+# skrevet av verktoy/ligner.py; godkjent.ja i arket røres ikke). Bare de LESTE fasadene hentes fra arket: vinduer, dører, porter og
+# trapper (+ trapp under dør over 0,12 m, HUSOPPSKRIFT 4). Geometrien (omriss, høyde, tak, takendene) er kartets. Hver lest fasade
+# legges på kartets vegg med samme normal; u skaleres til kartets vegglengde (avviket er under 1,5 m og 15 %, ellers holdes huset).
+# Kartets elementer på en lest strekning (≤ 0,6 m, som behold_ulest) tas ut; usette vegger beholder tegning + utfylling-v39.
+LIGNER_FIL = os.path.join(ROT, 'kilder', 'husark-ligner.json')
+LIGNER = os.environ.get('LIGNER', '1') != '0'
+LIGNER_VINKEL = 20.0      # grader mellom fasadens og veggens normal
+LIGNER_AVSTAND = 1.5      # m fra fasadens midtpunkt til veggens linje
+
+
+def ligner():
+    """{id: {ja, regel, grunn, dato}} for husene som tegnes på ligner (bare ja)."""
+    if not (LIGNER and os.path.exists(LIGNER_FIL)):
+        return {}
+    return {k: v for k, v in (json.load(open(LIGNER_FIL, encoding='utf8')).get('hus') or {}).items() if v.get('ja')}
+
+
+def _vegger(p, grense=5.0):
+    """Kartets vegger: omrissets kanter med nabokanter som står under `grense` grader på hverandre slått sammen. [(A, B)]."""
+    n = len(p)
+    if n < 3:
+        return []
+    kanter = [(tuple(p[i]), tuple(p[(i + 1) % n])) for i in range(n)]
+    kanter = [k for k in kanter if math.hypot(k[1][0] - k[0][0], k[1][1] - k[0][1]) > 0.05]
+    retn = lambda k: math.atan2(k[1][1] - k[0][1], k[1][0] - k[0][0])
+    def samme(k1, k2):
+        d = abs((retn(k1) - retn(k2) + math.pi) % (2 * math.pi) - math.pi)
+        return math.degrees(d) < grense
+    # start på en kant som ikke fortsetter den forrige
+    s = next((i for i in range(len(kanter)) if not samme(kanter[i - 1], kanter[i])), 0)
+    kanter = kanter[s:] + kanter[:s]
+    ut = []
+    for k in kanter:
+        if ut and samme((ut[-1][0], ut[-1][1]), k):
+            ut[-1] = (ut[-1][0], k[1])
+        else:
+            ut.append(k)
+    return ut
+
+
+def _flytt_F(F, dx, dy):
+    if not (dx or dy):
+        return F
+    F = dict(F)
+    F['venstre'] = [F['venstre'][0] + dx, F['venstre'][1] + dy]; F['hoyre'] = [F['hoyre'][0] + dx, F['hoyre'][1] + dy]
+    return F
+
+
+def ligner_fasader(xb, a):
+    """Arkets leste fasader lagt på kartets vegger: [{F (arkets), M (fasaden på kartets vegg), s (skala), L_ark, L_kart, avvik}]
+    og [(fasadenavn, grunn)] for fasader uten vegg. xb = bygget slik tegningen gir det (omriss etter geometri_dom)."""
+    dx, dy = ((xb.get('geometri_dom') or {}).get('flytt') or (0.0, 0.0))
+    V = _vegger(xb.get('p') or [])
+    ok, feil = [], []
+    for F0 in a.get('fasader') or []:
+        if _ikke_maalt(F0) or not F0.get('venstre') or not F0.get('hoyre'):
+            continue
+        F = _flytt_F(F0, dx, dy)
+        (ax, ay), (ex, ey), (nx, ny), L = _fasade_ramme(F)
+        mx, my = ax + ex * L / 2, ay + ey * L / 2
+        best = None
+        for A, B in V:
+            wx, wy = B[0] - A[0], B[1] - A[1]; Lw = math.hypot(wx, wy)
+            if Lw < 0.5:
+                continue
+            wex, wey = wx / Lw, wy / Lw
+            # veggens utover-normal: omrisset kan gå begge veier rundt, så normalen tas mot fasadens og retningen snus etter den
+            if wex * ex + wey * ey < 0:
+                A, B = B, A; wex, wey = -wex, -wey
+            if math.degrees(math.acos(max(-1.0, min(1.0, wex * ex + wey * ey)))) > LIGNER_VINKEL:
+                continue
+            d = abs((mx - A[0]) * wey - (my - A[1]) * wex)
+            t = (mx - A[0]) * wex + (my - A[1]) * wey
+            if d > LIGNER_AVSTAND or t < -0.5 or t > Lw + 0.5:
+                continue
+            if best is None or d < best[0]:
+                best = (d, A, B, Lw)
+        if best is None:
+            feil.append((F0.get('navn'), 'ingen vegg i kartet langs fasaden'))
+            continue
+        _, A, B, Lw = best
+        M = dict(F0, venstre=[round(A[0], 3), round(A[1], 3)], hoyre=[round(B[0], 3), round(B[1], 3)])
+        s = Lw / L
+        if F0.get('lest_u'):
+            M['lest_u'] = [round(u * s, 3) for u in F0['lest_u']]
+        M['elementer'] = [dict(e, u=round(e['u'] * s, 3)) if 'u' in e else e for e in F0.get('elementer') or []]
+        ok.append(dict(F=F0, M=M, s=s, L_ark=round(L, 2), L_kart=round(Lw, 2), avvik=round(abs(Lw - L), 2)))
+    return ok, feil
+
+
+LIGNER_FORMER_UT = ('ark', 'felt', 'rampe', 'markise', 'kafebord')   # geometri og tilbehør: ikke del av ligner
+
+
+def ligner_elementer(xb, a):
+    """(vind, trapper, fasade_grunn, LL) for et ligner-hus: arkets elementer på kartets vegger, og de leste strekningene."""
+    ok, _ = ligner_fasader(xb, a)
+    H = a.get('hus') or {}
+    vind, trapper, fg, LL = [], [], [], []
+    for r in ok:
+        M = r['M']
+        (ax, ay), (ex, ey), (nx, ny), L_ = _fasade_ramme(M)
+        u0, u1 = M.get('lest_u') or (0.0, L_)
+        LL.append(((ax + ex * u0, ay + ey * u0), (ax + ex * u1, ay + ey * u1), (nx, ny), M.get('navn')))
+        if (M.get('z_over') or ('fot' if H.get('fot') is not None else 'bakken')) == 'bakken':
+            fg.append([round(ax + ex * u0, 2), round(ay + ey * u0, 2), round(ax + ex * u1, 2), round(ay + ey * u1, 2), round(nx, 4), round(ny, 4)])
+        for e in M['elementer']:
+            if e.get('form') in LIGNER_FORMER_UT or er_fasadefelt(e) or (e.get('form') in ('lykt', 'skodde') and e.get('ut')):
+                continue
+            px, py = ax + ex * e['u'], ay + ey * e['u']
+            if e['form'] == 'trapp':
+                so = H.get('sokkel') or {}
+                sf = so.get('farge', [150, 146, 140]) if e.get('farge') == 'sokkel' else e.get('farge', [150, 146, 140])
+                th_ = e.get('z') or 0
+                if th_ <= 0:
+                    dorer = [d for d in M['elementer'] if d.get('form') in ('dor', 'port') and d.get('z', 0) > 0
+                             and abs(d['u'] - e['u']) <= max(d.get('b', 0), e['b']) / 2]
+                    if not dorer:
+                        continue
+                    th_ = min(dorer, key=lambda d: abs(d['u'] - e['u']))['z']
+                trapper.append(dict(x=round(px, 2), y=round(py, 2), n=[round(nx, 4), round(ny, 4)], b=e['b'], h=th_, dyp=e.get('dyp', 0.3),
+                                    trinn=e.get('trinn'), farge=sf, skygge=so.get('skygge') if e.get('farge') == 'sokkel' else None,
+                                    stein=e.get('farge') == 'sokkel' and so.get('type') == 'naturstein', rekkverk=e.get('rekkverk')))
+                continue
+            try:
+                v = husark_element_vektor(M, e)
+            except (KeyError, SystemExit):
+                v = None
+            if v:
+                if e.get('ut'):
+                    v[0], v[1] = round(v[0] + nx * float(e['ut']), 2), round(v[1] + ny * float(e['ut']), 2)
+                vind.append(v)
+    # trapp under dør (HUSOPPSKRIFT 4): alltid på ligner-hus
+    trapper += _trapp_under_dor({'fasader': [r['M'] for r in ok]}, H, trapper)
+    return vind, trapper, fg, LL
+
+
+def legg_paa_ligner(x, a):
+    """Legger arkets leste fasader på et hus som tegnes fra tegningen (bygg_fra_arkene). Se LIGNER over."""
+    vind, trapper, fg, LL = ligner_elementer(x, a)
+    if not LL:
+        return x
+    x['vind'] = [w for w in (x.get('vind') or []) if ulest(w, LL)] + vind
+    tr = [t for t in (x.get('trapper') or []) if ulest((t['x'], t['y']), LL)] if isinstance(x.get('trapper'), list) else []
+    x['trapper'] = tr + trapper
+    if fg:
+        x['fasade_grunn'] = [g for g in (x.get('fasade_grunn') or [])] + fg
+    H = a.get('hus') or {}
+    fk = str(((a.get('felt_kilder') or {}).get('vegg')) or '')
+    if H.get('vegg') and 'modell' not in fk:
+        x['vegg'] = list(H['vegg'])      # veggfargen lest i fotoet (huset har én farge i arket)
+    x['ligner'] = dict(fil=f"kilder/husark/{a['id']}.json", vegger=[l[3] for l in LL], vind=len(vind), trapper=len(trapper))
+    return x
 
 
 def legg_paa_tillegg(x, ark):

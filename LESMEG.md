@@ -881,6 +881,8 @@ Til husene er lest, tegnes vinduene, dørene og portene v39 (d6cd102) hadde, som
   biter får vinduer og elementer på flyttede vegger følger veggen.
 - Laget skal bort når husene er lest. Det er ikke en kilde, og ingen verktøy skal lese det som en.
 
+**LIGNER (16.12, regel A6):** `verktoy/ligner.py [--tørt]` sorterer ikke-godkjente husark i TEGNES/HOLDES (kilder/husark-ligner.json); `datalag.legg_paa_ligner` legger bare de leste fasadene (vinduer, dører, porter, trapper, veggfarge) på kartets vegger, skalert til kartets vegglengde, og geometrien står; `LIGNER=0` gir kartet uten, `--hold id:grunn` holder et hus.
+
 ## Omriss og terreng fra DOM/DTM (PAG-1970 GEOMETRI 1, Vegars dom 26.11 00:55: «skript som måler, ikke agent som gjetter»)
     python3 verktoy/omriss_dom.py --kalibrer                  kalibrering mot de godkjente husarkene (kilder/husregister/omriss_dom.json)
     python3 verktoy/omriss_dom.py <id …> [--skriv] [--bilde <mappe>]

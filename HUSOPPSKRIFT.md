@@ -27,6 +27,8 @@ Tak for hele byen på én gang: `verktoy/tak_fra_dom.py && verktoy/floy_dom.py` 
 - Kildene uenige med under 0,3 m: ta midten.
 - Kilden mangler: ta det vanligste for hustypen.
 
+Hus som alt er lest, uten godkjenning (A6 ligner): `verktoy/ligner.py` (TEGNES/HOLDES i kilder/husark-ligner.json, lista i rapport/ligner/liste.md).
+
 ## 5. Farger og materiale
 Fra fotoet, via paletten per materiale (kilder/palett.json).
 

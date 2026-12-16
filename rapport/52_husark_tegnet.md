@@ -1,9 +1,10 @@
-# 52_husark_tegnet: OK
+# 52_husark_tegnet: FEIL
 
-husregisteret: 350 hus, 98 med godkjent husark, 0 tegner utfylling uten merke; tilstand roedt 88, ukjent 218, ukontrollert 45
-utfylling-v39 (midlertidig): 1805 elementer på 175 hus uten godkjent ark (lov, merket i registeret); 0 godkjente hus tegner utfylling for hus uten ark
-utfylling-v39 (midlertidig, vegg uten lesning): 205 elementer på 25 godkjente hus, alle på frie vegger uten lesning
-kartet bygges fra arkene: 249 hus tegnet nøyaktig som arkets tegning, 98 fra godkjent husark, 4 fra Vegars dom
+husregisteret: 349 hus, 116 med godkjent husark, 0 tegner utfylling uten merke; tilstand roedt 88, ukjent 218, ukontrollert 45
+utfylling-v39 (midlertidig): 1614 elementer på 160 hus uten godkjent ark (lov, merket i registeret); 0 godkjente hus tegner utfylling for hus uten ark
+utfylling-v39 (midlertidig, vegg uten lesning): 206 elementer på 25 godkjente hus
+kartet bygges fra arkene: 79 hus tegnet nøyaktig som arkets tegning, 116 fra godkjent husark, 4 fra Vegars dom
+ligner (A6, kilder/husark-ligner.json): 38 hus tegner arkets leste fasader, 262 leste elementer, alle tegnet
 OK bnr-13384401 General Ohmes vei 26 (lys grått bolighus i to etasjer): alle 6 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): fasaden er 8,4 m mellom hjørnene i v0k, modellens vegg 10,4 m – omrisset er ikke rettet; lest_u 0,78–9,16
   ikke uttrykt (står i arket): balkong med glassrekkverk over inngangen – kartet tegner ikke balkonger
@@ -37,6 +38,28 @@ OK bnr-13416370 Bingsgata 17 (bolighus, Cicignon): alle 5 elementer, farger, sok
   ikke uttrykt (står i arket): den flate delen inntil frontkroppen på bakfløya (skråfoto 2024 N) – bakfløya er én pultkropp; den flate delen ligger på samme høyde som pultens lave side og er ikke egen del (OMRISS 2, PAG-1893)
   ikke uttrykt (står i arket): FLETT 11: den blå døra med lampe ytterst til venstre (øst) i v5h hører ikke til bnr-13416370 – I v5h står døra (bildekolonne 120–205) i en lav hvit panelbygning med eget, lavere tak øst for husets hjørne; husets østhjørne med nedløpet står i kolonne 205–220. FKB-omrisset (også rått i data/bygg.json) slutter i (-444,52; 411,56), og Googles kamera projiserer det hjørnet til kolonne 177. Mellom hjørnet og pb-3 (-442,36; 411,26) er det en glippe på 2,2 m uten omriss og uten matrikkelpunkt; punktet for 13416370 står i (-450,2; 408,3), inne i huset. Døra og veggbiten tilhører altså tilbygget i glippa (ikke i modellen), ikke dette huset, og tegnes ikke her. Lampa og husnummeret «17» ved kolonne 240 sitter på husets egen vegg (u ca. 0,4), men er ikke ført inn som element.
   ikke uttrykt (står i arket): den nedre delen av begge gavlene (Ø og V, under ca. takfoten) – GODKJENN 9 (PAG-1897): skjult av pb-3/tilbygget (Ø) og uthuset (V) i skråfoto 2024; ingen gatebilder ser gavlene. Gavlvinduene er lest, veggen under er ikke sett
+OK bnr-13416559 Ove Ramms gate 10 (SEFRAK: bolighus): alle 16 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): grovpuss – kartet tegner ikke pussstruktur
+  ikke uttrykt (står i arket): markiser og terrasse med rekkverk og trapp – kartet tegner dem ikke
+  ikke uttrykt (står i arket): terrassen huset står på (ca. 1,95 m over gata) – modellens terreng er flatt her
+  ikke uttrykt (står i arket): rundbuede vinduer i arkene – takarkene tegnes uten egne vinduer
+  ikke uttrykt (står i arket): glassfeltene og overlyset i terrassedøra – dørtypene tegner ikke glass; tegnet som tofløyet dør med overlys
+  ikke uttrykt (står i arket): N-langsida mot hagen (9°): skråfoto S 02.05.2024 viser 6 åpninger i 2. etg. (fem små vinduer og et høyt trappevindu midt på) og i 1. etg. et lite vindu, to tofløyede vinduer, et lite vindu og en inngangsportal med mørk dør midt på – i skygge og skrått ovenfra; plassene kan ikke måles ±0,5 m. Modellens elementer står (behold_ulest)
+  ikke uttrykt (står i arket): døra under baldakinen i østgavlen (baldakin u 5,4–7,2, z ca. 3,2 i q1g; døra ses i skråfoto W 02.05.2024) – hekken dekker de nederste ca. 1,5 m i alle Street View-år; døra er ikke målt. Rettet: PAG-1790 la dør med baldakin på vestgavlen, men den står på østgavlen (q1g/q1a og skråfoto W); vestgavlen har karnapp
+  ikke uttrykt (står i arket): kjellervindu under karnappet i vestgavlen (q2g) – under terrassenivået; VINDU_TYPE har ikke kjellervindu
+  ikke uttrykt (står i arket): terrassen huset står på: DTM 7,35 moh ved sørveggen mot gata 5,45 (1,9 m) – prøvd hus.fot 1,9 i kopien (PAG-1968): huset løftes, men ark foto | modell kan ikke kontrolleres, fordi Googles posisjon ved Cicignongata ligger flere meter feil (q2g/q2a/q2c). Terrenget er ikke satt; egen runde
+  ikke uttrykt (står i arket): gressvollen mot S og V (fall ca. 1,9 m, stakitt nederst) – ingen mur i foto eller ortofoto; skråningen er bakke, ikke husark (PAG-1973)
+  ikke uttrykt (står i arket): den trappede konsollen under karnappen (q2g) – deler[].bunn henger karnappen over bakken; konsollen har ingen form i husarket
+  ikke uttrykt (står i arket): karnappens tak er valmet til sidene med utstikk (q2g) – tegnet som pulttak fra veggen; valm på en del på 2,4 × 0,5 m blir flatt (OMRISS 2)
+OK bnr-13418292 Det lave gule uthuset i gården ved Ridehusgata 12: alle 5 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): benken og søppeldunkene foran veggen – løsøre
+  ikke uttrykt (står i arket): det diagonale krysset (X) i de to små vinduene på vestveggen og i gavlvinduet – VINDU_TYPE har ingen X-sprosse; tegnet som krysspost
+  ikke uttrykt (står i arket): to hvite postkasser på østre hjørne av sørgavlen – løsøre
+  ikke uttrykt (står i arket): omrisset kan være ca. 10 % for stort – vestveggen måles 7,8 mot 8,6 m (v1) og huset står ca. 12–20 % større i modellbildet enn i fotoet i både g0 og g1; kan også være Googles posisjon (1–1,5 m). Omrisset er ikke husarkdata
+  ikke uttrykt (står i arket): gavlvinduet i sørgavlen (z 2,4, 0,75 × 0,5) – GODKJENN 10 (PAG-1898): huset er ikke godkjent, og regel 44 godtar vinduer over takfoten i en gavl bare på husark-hus; tegnes når arket godkjennes
+  ikke uttrykt (står i arket): nordgavlen (7°) og østveggen (97°): usett etter alle dører (PAG-1960) – Street View 2019–2024 (ni panoramaer, alle år) viser gatehusene foran; skråfoto 2024 mot S viser bare gavltrekanten (okergul, ingen åpning) over et lavt tak inntil veggen; ortofoto 2024: veggen står inntil nabobebyggelsen. Ingen kvartaltegning, Askeladden-oppføring eller Vegar-foto for huset; SEFRAK og Matrikkel sier ikke noe om veggen. Veggene tegnes blanke i veggfargen, ingen gjettede åpninger.
+  ikke uttrykt (står i arket): det lave taket som ligger inntil nordgavlen (skråfoto 2024 mot S) – står ikke i modellen og hører ikke til huset; kartet viser tomt der
+  ikke uttrykt (står i arket): modellkameraet i skråarket (ark 3) står langt unna huset – tegnerutinen sentrerer feil for dette huset; gavlene og taket leses likevel
 OK bnr-16290424 Voldportgaten 72, sidebygning («Bakgårn»): alle 5 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): den hvitpussede bygningen med buede vinduer og grønn dør til venstre – naboen (Voldportgaten 72A, eget hus), ikke dette fotavtrykket
   ikke uttrykt (står i arket): det hvite plankegjerdet til høyre – gjerde, ikke hus
@@ -46,11 +69,23 @@ OK bnr-16290424 Voldportgaten 72, sidebygning («Bakgårn»): alle 5 elementer, 
 OK bnr-16300365 Garasje ved Cicignongata 5: alle 1 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): gesimsen med tannsnitt i gavlen – arket har ikke felt for det (sett i bildet, ikke tegnet)
   ikke uttrykt (står i arket): takformen målt – høydemodellen kan ikke lese endene (19 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)
+OK bnr-193820387 Garasje til Cicignongata 2 (Bjarne Aas gate 1), mot Cicignongata: alle 2 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): leddport med vannrette lameller – tegnes som mørk dør uten gangdør; formen har ikke lameller
+  ikke uttrykt (står i arket): sedum/gress på taket – taket tegnes som flate i én farge
+  ikke uttrykt (står i arket): terrenget som stiger mot S (garasjen står delvis inn i skråningen mot Strandpromenaden) – kartets bakke er flat her; ikke kontrollert i modellen
+  ikke uttrykt (står i arket): busken foran Ø-hjørnet og hekken langs Strandpromenaden – ikke i modellen
+  ikke uttrykt (står i arket): Ø-veggen (98°) og S-veggen (188°) – usett etter alle dører (PAG-1966): panoramaår 2017–2024 viser hekk, busker og terrassemuren; skråfoto 2024 mot N viser en brunrød stripe under taket med et lite mørkt felt, mot W hekk og skygge; tegnet blanke i veggfargen
 OK bnr-193820573 Dobbelgarasje ved Cicignongata 5 (vest i gata, mellom Ove Ramms gate 10 og Cicignongata 8; ingen egen adresse i matrikkelen): alle 2 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): flatt tak – modellen tegner sal; takformen er ikke satt i arket (formatet eies av PAG-1738)
   ikke uttrykt (står i arket): bakken ved portene ligger ca. 0,6 m over kameraets bakke i v0b – kan være Googles posisjon (veggplanet lenger inne), ikke kontrollert mot DTM
   ikke uttrykt (står i arket): takformen målt – høydemodellen kan ikke lese endene (23 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)
-OK bnr-193867324 Artillerismien / Gyldenløves corps de garde (Smedjegata 87): alle 9 elementer, farger, sokkel, bånd og takform tegnet
+OK bnr-193820832 Uthuset i Cicignongata 7 (SEFRAK: uthus): alle 9 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): stående panel – kartet tegner ikke kledning
+  ikke uttrykt (står i arket): plankegjerdet med port foran uthuset mot Cicignongata – mangler i modellen; dekker vegg, dør og vindu under ca. 1,2 m i alle panoramaene (PAG-1889)
+  ikke uttrykt (står i arket): utfyllingsvinduer på de uleste veggene når arket godkjennes – prøvebygging med arket godkjent: regel 52 FEIL «godkjent, men tegner 4 elementer utfylling-v39». Uthuset står ikke i vegglesning.UNNTATT_GARASJER. Gavlene og baksida må leses, eller huset tas inn i unntaket (kode), før godkjenning (PAG-1889)
+  ikke uttrykt (står i arket): ventil/luke i toppen av begge gavlene (skråfoto 2024 mot N og S) – DØRER 6 (PAG-1975): for liten til å måles (ca. 0,8 × 0,6 m)
+  ikke uttrykt (står i arket): hvite skodder ved døra og det store vinduet på Ø-langsida (v0 mai 2024) – sett, men ikke målt (døra står åpen i mai 2024, nedre halvdel bak gjerdet); skodde-formen finnes, men bredde og plass er ikke lest (PAG-1976)
+FEIL bnr-193867324 Artillerismien / Gyldenløves corps de garde (Smedjegata 87): ikke tegnet: veggfarge; takfarge
   ikke uttrykt (står i arket): NØ-langsida 41° (27,3 m), NV-gavlen 309° (10,9 m) og SØ-gavlen 131° (10,4 m): USETT, tegnet blanke i husets veggfarge – TEGN USETT 1 (PAG-1914): NØ-langsida har ingen panorama innen 60 m med fri sikt og ligger i slagskygge under trær i skråfoto 2024 mot S; NV-gavlen ses bare 52 m unna (k0i nov. 2020), SØ-gavlen bare 38–51 m unna bak biler (k2n aug. 2010, k2i okt. 2019); i skråfoto mot N ses vinduer i SØ-gavlen ovenfra, ikke målt. Ingen åpninger er gjettet (behold_ulest false). Prøvde dører: Street View alle år innen 60 m, skråfoto 2024 fire retninger, SEFRAK og registerarkets dokumentasjon
 OK bnr-193867405 Kullboden, Fredrikstad Museum, Isegran (SEFRAK: kullbod): alle 5 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): utmurt bindingsverk (brune stolper og skråbånd i teglveggen) – arket har én veggfarge
@@ -67,7 +102,7 @@ OK bnr-193867421 Kabelmagasinet på Isegran: lavt pusset murhus med rødt teglsa
   ikke uttrykt (står i arket): pipa i SØ-gavlen som en pilaster fra bakken til 1,2 m over mønet – TEGN USETT 2 (PAG-1942): pipa over mønet er ført i hus.piper (u 6,15, skråfoto 2024 mot N); pilasteren ned gavlen er ikke en form (veggfarge)
   ikke uttrykt (står i arket): langveggene 65° (14,7 m) og 245° (14,7 m): USETT, tegnet blanke i husets veggfarge – TEGN USETT 2 (PAG-1942): jordvollen ligger opp mot takfoten på begge (Street View apr. 2010, skråfoto 2024 N/E/W); ingen åpninger gjettet (behold_ulest false). dører prøvd: rapport/dorer1/usett.csv (PAG-1917) og rapport/dorer2/usett.csv (PAG-1922)
   ikke uttrykt (står i arket): lykt på armen til venstre for døra i NV-gavlen – TEGN USETT 2 (PAG-1942): sett i Commons 2006 og k0n 2010, ikke en form
-OK bnr-193867448 Annekset: alle 10 elementer, farger, sokkel, bånd og takform tegnet
+FEIL bnr-193867448 Annekset: ikke tegnet: takform sal
   ikke uttrykt (står i arket): h 3,0 m i modellen mot 1,5 etasje i SEFRAK – målt DOM; kontrolleres
   ikke uttrykt (står i arket): segmentbuer i teglen over vinduene og trappa foran døra på SØ-siden – MÅL USETT 2 (PAG-1898): sett, ikke målt
   ikke uttrykt (står i arket): NV-langveggen 300° (11,2 m): USETT, tegnet blank i husets veggfarge – TEGN USETT 2 (PAG-1942): skråfoto 2024 mot E viser to vinduer i dyp skygge ved NØ-enden under takfoten, resten bak trekronene; ikke målbart (ingen hjørner, ± 1 m), så ingen åpninger er tegnet (behold_ulest false), som SØ-veggen på Vollmesterboligen i PAG-1914. dører prøvd: rapport/dorer1/usett.csv (PAG-1917) og rapport/dorer2/usett.csv (PAG-1922)
@@ -76,7 +111,7 @@ OK bnr-193867448 Annekset: alle 10 elementer, farger, sokkel, bånd og takform t
 OK bnr-193867456 Lysthuset: alle 2 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): Ø-veggen kan ha en dør eller åpning nær SØ-hjørnet – skråfoto mot W viser en mørk flekk i slagskygge; kan ikke leses
   ikke uttrykt (står i arket): takfoten – modellens 3,0; ikke målt
-OK bnr-193867480 Widdingstua på Isegran (Fredrikstad museum, SEFRAK -097): laftet stue med rødt stående panel og saltak, gavler mot NØ og SV: alle 1 elementer, farger, sokkel, bånd og takform tegnet
+FEIL bnr-193867480 Widdingstua på Isegran (Fredrikstad museum, SEFRAK -097): laftet stue med rødt stående panel og saltak, gavler mot NØ og SV: ikke tegnet: takform sal
   ikke uttrykt (står i arket): skiftet takfarge: rød tegl i 2010, mørk grå i 2024 – arket har nyeste farge; når taket ble skiftet er ikke kjent
   ikke uttrykt (står i arket): lampe ved døra – sett i k0n 2010, ikke målt
   ikke uttrykt (står i arket): SØ-langveggen 139° (11,7 m) og NØ-gavlen 43° (8,0 m): USETT, tegnet blanke i husets veggfarge – TEGN USETT 2 (PAG-1942): slagskygge under trærne (SØ) og bare skrått i Street View 2010; i skråfoto 2024 i skygge eller bak trær, ingen åpninger gjettet (behold_ulest false). dører prøvd: rapport/dorer1/usett.csv (PAG-1917) og rapport/dorer2/usett.csv (PAG-1922)
@@ -96,7 +131,7 @@ OK bnr-193867510 Ekserserhuset: alle 16 elementer, farger, sokkel, bånd og takf
 OK bnr-193867545 Arnesgården: alle 1 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): panelet (stående og liggende) – kartet tegner ikke kledning
   ikke uttrykt (står i arket): langsida mot Kirkegaten og fasadene mot gården – ikke lest i denne saken; elementene fra kvartaltegningen står
-OK bnr-193867588 Dunkejongården, Torvgata 60 A (SEFRAK 0106-1105-036): alle 11 elementer, farger, sokkel, bånd og takform tegnet
+OK bnr-193867588 Dunkejongården, Torvgata 60 A (SEFRAK 0106-1105-036): alle 31 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): skiltet «Dunkejongården» på gavlen – arket har ikke felt for det (sett i bildet, ikke tegnet)
   ikke uttrykt (står i arket): hvite lisener på langveggen – arket har ikke felt for det (sett i bildet, ikke tegnet)
   ikke uttrykt (står i arket): tre piper (modellen) ikke kontrollert – arket har ikke felt for det (sett i bildet, ikke tegnet)
@@ -119,6 +154,22 @@ OK bnr-193867693 Voldgaten 5: toetasjes panelt bygård, lys grågrønn, rødt te
   ikke uttrykt (står i arket): takvinduer (4–5 i skråfoto) og takarker mot gården – ikke målt
   ikke uttrykt (står i arket): vinduene til venstre leses 1,5–1,7 m brede i v2b – bildekant i tett skudd; ført med bredden fra midtvinduene (1,15–1,2)
   ikke uttrykt (står i arket): granittsokkel 1,25 m – sokkelhøyden er ikke et felt i arket
+OK bnr-193867707 Kasernegata 56 / Voldgata 5 (SEFRAK 0106-1105-014): alle 24 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): konsollgesims under takfoten – arket har ikke felt for det (sett i bildet, ikke tegnet)
+  ikke uttrykt (står i arket): kjellervindu bak busk på gavlen (u ca. 1,9) – arket har ikke felt for det (sett i bildet, ikke tegnet)
+  ikke uttrykt (står i arket): sildebeinsfeltet over porten og etasjebåndet/gesimsen i grønt på langsida – arket har ikke felt for dekorfelt over port; båndet er ikke målt
+  ikke uttrykt (står i arket): plasseringen av vinduene på langsida er ±0,5 m – lest i skråfoto; ingen panorama står ≥ 6 m fra veggen og vinkelrett (gata er 3–4 m bred)
+  ikke uttrykt (står i arket): hjørnelisener i listverkets farge og tannsnittgesims under takfoten – husarket har ingen form for lisener eller tannsnitt; sett i a0sh mai 2024
+  ikke uttrykt (står i arket): langsida mot Kasernegata kan bare ses i skråfoto 2024 mot S (og 60–80° skrått fra gata) – ingen panorama i noe år står ≥ 6 m ut og under 47° uten nabohus i siktlinja; foto | modell fra skråfotoets kamera finnes ikke (ståstedet er ukjent). Trenger Vegars foto fra motsatt fortau eller et kalibrert skråfotokamera. REVISJON 7
+  ikke uttrykt (står i arket): takvindu i takflaten mot Kasernegata (skråfoto 2024 mot S), omtrent midt mellom pipa og østenden – ikke målt: skråfotoet har ingen kjent målestokk langs takflaten. REVISJON 7
+OK bnr-193867715 Kasernegaten 55 (Michael Mørchs Minde), toetasjes laksfarget panelt hjørnehus mot Voldgaten med avskåret hjørne og grønn port: alle 21 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): nordenden av taket står rett mot nabotaket i Voldgaten (vertikal kant i skråfoto mot W), ikke valm – arket har én takform; valm i SEFRAK og over hjørnet/vestenden
+  ikke uttrykt (står i arket): det avskårne hjørnet ser ut til å være ca. 2,3 m bredt i v3b, omrisset har 3,6 m – ikke avgjort; kan være Googles posisjon
+  ikke uttrykt (står i arket): lykter på veggene og skilt – ikke målt
+  ikke uttrykt (står i arket): omrisset er et L: hovedhuset langs Kasernegaten (SEFRAK -063 15,6 × 8,4 m) og fløya langs Voldgaten (13,0 m fasade, samme panel og takhøyde). SEFRAK har også -064 sidebygning (pult, 8,0 × 4,8) og -065 uthus (pult) på samme bygningsnummer – fløya ser ut som en del av samme hus fra gata og ovenfra; sidebygningene ligger trolig i gården og er ikke skilt ut
+  ikke uttrykt (står i arket): DØRER 6 (PAG-1975): taket over L-en tegnes som en skrå flate som stikker opp over fløya mot Voldgaten sett fra v2h (mai 2024) og v4h; fotoet viser vanlig tak med 4 takvinduer mot Kasernegaten og 4 mot Voldgaten (skråfoto 2024 mot N og W), kartet har ingen – geometri: valm over et L-omriss med nordenden mot nabotaket; takvinduene er ikke målt
+  ikke uttrykt (står i arket): 4 + 4 takvinduer (skråfoto 2024 mot N og W) – PAG-1976: fløya langs Kasernegaten er en del fra geometri_kutt; maal_kutt fører ikke takvinduer inn i deler[], og hus.takvinduer på hovedkroppen ville bare gi de fire mot Voldgaten. Ikke posisjonsmålt i denne runden
+  ikke uttrykt (står i arket): det avskårne hjørnet 2,3 m (v3b) mot 3,6 i omrisset – PAG-1976: DOM-kanten langs hjørneveggen stemmer med omrisset (omriss_dom d −0,15), og v3b er tatt skrått; ikke avgjort, omrisset står
 OK bnr-193867766 Torvgaten 66, lys grå panelt toetasjes hus med inngangsdør og garasjeport: alle 13 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): steintrapp foran døra – ikke målt som trapp-element
   ikke uttrykt (står i arket): lykt ved døra – ikke målt
@@ -149,6 +200,11 @@ OK bnr-193867839 Kasernegata 49, hjørnet mot Rådhusgata (SEFRAK 0106-1105-066)
   ikke uttrykt (står i arket): hvite foringer med profilerte overstykker – arket har ikke felt for det (sett i bildet, ikke tegnet)
   ikke uttrykt (står i arket): roser og klatreplanter på veggen – arket har ikke felt for det (sett i bildet, ikke tegnet)
   ikke uttrykt (står i arket): takformen målt – høydemodellen kan ikke lese endene (sammensatt fotavtrykk (74%), ingen fløy kan måles); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)
+OK bnr-193867847 Kasernegaten 51, toetasjes panelt bygård i lys gråbeige med høy natursteinssokkel og port (husnummer 51 på porten): alle 28 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): rutemønster (kryss) i brystningsfeltet under vinduene i 2. etasje og profilert gesims – kartet har ikke slike detaljer
+  ikke uttrykt (står i arket): høy natursteinssokkel (ca. 1,4 m) med lyst panelbånd over – ikke målt som eget felt
+  ikke uttrykt (står i arket): lykt på arm ved porten – ikke målt
+  ikke uttrykt (står i arket): omrisset tar med en fløy mot S (kant 0, 4, 5) i tillegg til hovedkroppen 16,7 × 10,6 m (SEFRAK -016: 16,4 × 10,4). SEFRAK -018 er en sidebygning 8,4 × 4,0 m med pulttak, men DOM viser tak opp mot ca. 20 moh i fløya – GEOMETRI 7 (PAG-1981): fløya er skilt ut som del (geometri_kutt «fløya mot S», DOM 9,1–9,4); veggene 110°/200°/290° er ikke målt. Før: fløyens form er ikke avgjort; omrisset er ikke delt
 OK bnr-193867855 Torvgata 67: alle 15 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): omrisset er 13,2 m langs Torvgata mot 12,2 m i bildet (SEFRAK 12,8) – omrisset er ikke endret (bare data)
   ikke uttrykt (står i arket): gata stiger ca. 0,9 m vestover langs langsida – terrenget i modellen er flatt her (DTM 1 m ser ikke fallet); langsidas vinduer og dør står derfor høyere over modellens bakke enn over gata i fotoet, og trappa får flere trinn
@@ -168,6 +224,11 @@ OK bnr-193867928 Voldportgata 75, gavlhuset mot Torsnesveien (SEFRAK: hovedbygni
   ikke uttrykt (står i arket): båndet mot Voldportgata står 3,75–4,2 (p1/p3), mot Torsnesveien 4,1–4,25 – hus.baand gjelder hele huset; avviket er under 0,2 m
   ikke uttrykt (står i arket): jernrekkverk ved trappa til døra u 13,07 – tynn stang, ikke målt
   ikke uttrykt (står i arket): sidebygningens møne ligger ca. 4 m inn fra Voldportgata i kartet, DOM har det 2,7–3 m inn (takflaten mot gården er lengre enn mot gata) – OMRISS 1: delen har symmetrisk saltak over omrisset (7,7–8,2 m dypt mot SEFRAK 6,5); et skjevt møne kan ikke uttrykkes i deler[]
+OK bnr-193867936 Rådhusgata 16, det gule murhuset på hjørnet mot Torvgata (SEFRAK: hovedbygning); omrisset tar også med teglhuset nordøst for det: alle 11 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): omrisset er delt (22.11, kilder/husdeling.json): pb-70 er det andre huset – fasaden «langside» u 0–14,75 (teglhuset) og ikke_uttrykt om teglhuset hører til pb-70. Flytt det til kilder/husark/pb-70.json før godkjenning
+  ikke uttrykt (står i arket): veggfargen: fotoet er blek gul (v5h sol 253/249/192, langsida 245/223/170), modellen tegner oker 221/177/90 – ikke rettet i denne runden; arket er ikke godkjent, så kartet bruker registerfargen
+  ikke uttrykt (står i arket): omrisset er delt (kilder/husdeling.json), fasadene flyttet – PAG-1976: langsida u 0–14,8 (teglhuset) er flyttet til pb-70-arket med flytt_fasade.py; det gule huset beholder u 14,8–29,5 som egen fasade
+  ikke uttrykt (står i arket): hjørnekjeder i puss – kartet tegner ikke hjørnekjeder; den grå 1. etasjen er nå hus.sokkel/tillegg.sokkel (PAG-1977)
 OK bnr-193867944 Therese M, Voldportgata 73 / Rådhusgata (SEFRAK: hovedbygning): alle 17 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): butikkvinduene har én stor rute og flat segmentbue – VINDU_TYPE har ingen type for butikkvindu; tegnet som sprosser
   ikke uttrykt (står i arket): oransjerød tegl på gårdssida av taket – arket har én takfarge
@@ -178,6 +239,31 @@ OK bnr-193867944 Therese M, Voldportgata 73 / Rådhusgata (SEFRAK: hovedbygning)
 OK bnr-193867979 Voldportgata 74 (Rokkes hotell): alle 24 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): porten er et rundbuet portrom med rektangulære tofløyete treporter og en tett bueflate over – port_rund tegner en plankeport med rundbue helt opp; ingen form for port med tett buefelt
   ikke uttrykt (står i arket): gateetasjens lyskasser, blomsterkasser, skilt og markiser – ikke former i husarket
+FEIL bnr-193867987 Raadhusgaten 18, okergult panelt hjørnehus i 1½ etasje med halvvalm mot vest (kafé), hjørnet Voldportgaten/Raadhusgaten: ikke tegnet: gatefasade: markise (ukjent form); gatefasade: markise (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); gatefasade: kafebord (ukjent form); vestgavl: vindu sprosser u 8.62 z 5.48; vestgavl: markise (ukjent form); vestgavl: markise (ukjent form); vestgavl: kafebord (ukjent form); vestgavl: kafebord (ukjent form)
+  ikke uttrykt (står i arket): to markiser på hver fasade, lykt på arm ved hjørnet, uteservering – kartet har ikke markiser eller møbler
+  ikke uttrykt (står i arket): N-veggen 12° (3,4 m) er usett og tegnes blank etter TEGN USETT – alle dører prøvd i DØRER 6 (Street View alle år, skråfoto N/E/S/W, ortofoto, DOM, kvartaltegning, SEFRAK, Vegars bilder, Dropbox)
+  ikke uttrykt (står i arket): den lille arken/takvinduet mot sør vest for den brede takarken (v6h, skråfoto mot N ved u ca. 7) – GEOMETRI 3 (PAG-1976): for liten til å måles (1–2 piksler i skråfotoet); ikke ført
+  ikke uttrykt (står i arket): hjørnet mot Voldportgaten/Raadhusgaten er åpent under 2. etasje (bærende hjørnestolpe, inngang til kafeen innenfor) – GEOMETRI 3 (PAG-1976): det krever en hjørnebit (gatefasaden u 0–1,4, vestgavlen u 7,75–10,1) som del med bunn ca. 2,6, og innerveggene med døra er ikke lest. geometri_kutt tar én rett linje per post, så en hjørnebit kan ikke kuttes ut ennå (VERKTØY MANGLER). Tegnes fortsatt som åpning i hver fasade
+  ikke uttrykt (står i arket): den hvite hjørnestolpen i det åpne hjørnet (v7h mai 2024, skråfoto mot E) – GEOMETRI 5 (PAG-1978): en frittstående stolpe er ingen form i husarket; hjørnet tegnes åpent under 2. etasje uten stolpe
+  ikke uttrykt (står i arket): GEOMETRI 10 (PAG-1987): valmtoppen står fortsatt ca. 20 px til venstre og 12–18 px for lavt i v7h (modell 653–657/172–179, foto 676/161 der valmkantene møtes ved pipefoten); pipa 12–17 px til venstre (modell 667–673/179–187, foto 684/163) – Valmdybden er målt i DOM (3,85 m, F1/valmdybde.py) og pipa er flyttet til DOM-kuppelen (s 5,3); begge er data, ikke tilpasset bildet. Tre kameraer gir samme avvik (G9-kamfit med Googles xy, kamfit med fri xy + takfoten ved østhjørnet, og med fri z: rms 3,5–4,0 px på gavlpunktene). Avviket svarer til at mønet står ca. 0,8 m lenger mot SSV (gatefasaden) og ca. 0,5 m høyere enn modellen. DOM gir mønet q +0,2 m mot NNØ (minus kalibreringen 0,4 m: −0,2) og platået 9,70, så det er ikke avgjort. Ikke rettet; ikke godkjent
+OK bnr-193868029 Færgeportgata 85, hjørnet mot Voldgata (SEFRAK: hovedbygning): alle 15 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): stående panel med over-/underligger – kartet tegner ikke kledning
+  ikke uttrykt (står i arket): langsida er 8,2 m mellom hjørnene i bildet, modellens 9,5 – omrisset er ikke rettet i denne saken
+  ikke uttrykt (står i arket): NØ-veggen k4 (24°, 3,6 m) – GEOMETRI 3 (PAG-1976): k4 er NØ-veggen til den lave kroppen, 5 m inn fra gata mot det åpne smuget, ikke uthusets gavl (DOM: grensa 029/665 ligger ved u 13,2 som omrisset). Bildene fra gata (q0c/q0d/q0h) viser porten og uthusgavlen i gatelinja foran k4. Ikke sett
+  ikke uttrykt (står i arket): SØ-langsida: omrisset 9,46 m, fotoet 8,2 m mellom hjørnene (v0c), DOM-kanten mot naboen i SV ved v ≈ 8,5 – naboens tak (8–10 m) begynner ved v 8,5–9; 0,4–1,0 m av omrisset ligger trolig under naboens takfot. Ikke kuttet: en bort-stripe gir hull mot naboen, og forskjellen er innenfor DOM-toleransen (0,7 m)
+  ikke uttrykt (står i arket): den skrå overkanten på panelveggen ved porten og det lille vannbrettet over porten – muren (geometri_kutt utenfor) har flat topp 3,9 m
+  ikke uttrykt (står i arket): panelveggen med porten «85» har en skrå overkant, ca. 4,4 m ved gavlhjørnet og 3,8 m ved fuga mot uthuset (q0d okt. 2022, 125 px/m fra porthøyden 2,0 m = 250 px; samme som GEOMETRI 4: 4,5 → 3,7); arket har én høyde 3,9 – mur utenfor omrisset (geometri_kutt utenfor) har bare én hoyde; avviket er innen ± 0,4 m
+  ikke uttrykt (står i arket): vinduet til høyre over porten i q0d (px 790–865, overkant ca. 3,1 m) står i gavlen til nabouthuset bnr-193868665, ikke i panelveggen: fuga mellom panelveggen og uthusgavlen står ved px ca. 620, og projeksjonen av omrissene (kamera 197,64/114,42, retning 191,8) gir muren px 450–791 og uthuset fra px 762 – GEOMETRI 6 (PAG-1980): det er naboens vegg; kartet tegner uthuset hvitt (registerfarge), fotoet viser okergult panel. Hører til bnr-193868665
+OK bnr-193868037 Marketenteriet / Slaveriets marketenterilokale (Smedjegata 88): alle 18 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): den gjenmurte døra i SV-gavlen (u 1,77–3,14, topp 2,9, teglbue over; gwa/gwd) – GEOMETRI 5 (PAG-1978): samme tegl som veggen; et felt i egen farge ville tegne den tydeligere enn fotoet
+  ikke uttrykt (står i arket): lyse karmer på SØ-vinduene (gsc/gsb) mot grønne på NV og SV – GEOMETRI 5: arket har én listverkfarge per hus (listverk per fasade er verktøyhull 5b)
+  ikke uttrykt (står i arket): gesims under takfoten (teglregelen) – deler-16122026: gesimsen i src/07 er en ring rundt hele huset og ville tegnet en vannrett kant over fløyveggene; den må deles ved fløyene før den slås på her
+  ikke uttrykt (står i arket): FKB-omrisset er trolig takkant (SEFRAK 13,7 × 7,6 mot FKB 14,0 × 8,5) – åpen regel (KILDERANG.md), ikke brukt i denne pakka
+OK bnr-193868053 Undervisningsbrakke (opprinnelig underoffisersmesse), Smedjegata 88: alle 9 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): stående panel – kartet tegner ikke kledning
+  ikke uttrykt (står i arket): lykt over døra i gavlen – ikke et element i kartet
+  ikke uttrykt (står i arket): carporten foran tilbygget i NØ (aug. 2010) – ikke et hus i registeret; om den står i 2024, er ikke avgjort
+  ikke uttrykt (står i arket): åpninger i tilbyggets SØ-vegg og NØ-gavl – ikke lest (skygge, presenning, carport i 2010); tegnet blanke etter TEGN USETT
 OK bnr-193868088 Rådhusgaten 22: alle 8 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): nedløpsrøret ved venstre hjørne – ingen form for det
   ikke uttrykt (står i arket): brune hjørnebord, vindusomramminger og kroner over vinduene i 1. etasje – husarket har ikke felt for omramming; fargen står i hus.omramming. Etasjebåndet er tegnet som baand.
@@ -193,6 +279,11 @@ OK bnr-193868126 Smedjegaten 89, hovedbygning (hjørnet Smedjegaten/Kirkegaten):
   ikke uttrykt (står i arket): skiltet på gavlen og ringeklokka – for små
   ikke uttrykt (står i arket): plankegjerdet i bakgården (k2b) – mangler i modellen (PAG-1892)
   ikke uttrykt (står i arket): del 2 er en bit av nabohuset Smedjegt. 87 (bnr-193868134), tegnet i Smedjegt. 89s ark – omrisset til bnr-193868134 slutter 1,6 m for kort mot Smedjegt. 89, og deler[] kan ikke legge til et omriss i et ark som ikke kan godkjennes (bnr-193868134 har ingen fasader); naboens farge og høyde er lest i v0h/v1h og DOM, ikke målt i et eget ark
+OK bnr-193868142 Prestegården, Kirkegata 32 / Færgeportgata 78 (SEFRAK: hovedbygning -248 og sidebygning -249 på samme bygningsnummer): alle 22 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): profilert gesims mellom etasjene – kartet tegner ikke bånd uten mål
+  ikke uttrykt (står i arket): takvinduenes og takarkens høyde/dybde (inn, h) – GEOMETRI 8 (PAG-1982): inn er regnet fra høyden i skråfotoet (± 0,5), h på gårdsarken er ikke lest
+  ikke uttrykt (står i arket): NV-endens valm og takfargen mot Street View – GEOMETRI 8 (PAG-1982): f5pb mai 2024: fotoet har full valm ned til takfoten over 2. etasje, modellen viser høy vegg under valmen; taket 215/168/138 tegnes lysere enn den rødbrune teglen i fotoet. Fargen er satt fra skråfoto mot nabo og er ikke kontrollert i Street View i render (ny fargerunde trengs)
+  ikke uttrykt (står i arket): brune hjørnebord og den lyse profilen i etasjebåndet – GEOMETRI 10 (PAG-1987): kartet har ikke hjørnebord; båndet tegnes i én farge
 OK bnr-193868215 Færgeportgaten 79 (Vinmonopolet 2010, Ølgaarden 2017), hvitpusset murhus mot gata: alle 5 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): omrisset er delt (PAG-1760, kilder/husdeling.json): det gule nabohuset i u 0–6,25 er pb-74; fasaden og elementene er flyttet 6,25 m – grensen er fra Street View v2b; DOM viser ingen høydeforskjell. Matrikkelpunktet står i den hvite biten
   ikke uttrykt (står i arket): blå skodder – kartet har ikke skodder
@@ -259,6 +350,15 @@ OK bnr-193870163 garasje bak Lammers gate 4 / Heibergs gate 31 (Kartverket punkt
   ikke uttrykt (står i arket): huset står ikke i apr. 2010-panoramaet (v1b) – bygd mellom 2010 og 2019
   ikke uttrykt (står i arket): omrisset (5,6 × 6,2 m) er takutstikket fra ortofotoet; veggen målt 5,05 m – omrisset (5,6 × 6,2 m) er takutstikket fra ortofotoet; veggen målt 5,05 m
   ikke uttrykt (står i arket): takformen målt – høydemodellen kan ikke lese endene (27 piksler); skråfoto er ikke hentet. Formen er ukjent og tegnes nøkternt etter dokumentet (datalag.tak_etter_kilde)
+OK bnr-193870198 Laboratoriet (Sykestua): alle 26 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): rombeformede vinduer i østgavlen – ingen romben-form i modellen; tegnes som ovalt gittervindu
+  ikke uttrykt (står i arket): vestre del av nordveggen og sørsida – ingen bilde i dette arket; modellens elementer står (ulest)
+  ikke uttrykt (står i arket): piper: SEFRAK og bildene viser 2, modellen har 3 – pipene eies ikke av husarket (datalag); avviket står i felt.piper for registeret
+  ikke uttrykt (står i arket): to lave åpninger ved foten av S-veggen (u ca. 6,9 og 12,6, ca. 1,2–1,5 m brede): kjellerlysgraver eller luker – står under/ved bakken bak busker; ingen kjellervindu-type i VINDU_TYPE
+  ikke uttrykt (står i arket): to lykter på S-veggen (u ca. 5,0 og 20,5, ca. 2 m over bakken) – små, bare sett ovenfra
+  ikke uttrykt (står i arket): kvartaltegningen (sistekvartal, vegg 1) har seks vinduer i S-veggen, men samlet i u 8,0–22,9 med ca. 3 m mellom; skråfotoet viser seks vinduer jevnt fordelt i u 3,2–22,5 (ca. 3,9 m mellom) – skråfotoet er ført (fotoet vinner; tegningen er forvrengt); tegningens høyder (underkant ca. 0,75, høyde ca. 1,6 ved takfot 3,4) avviker også fra skråfotoets snitt (z 1,55, h 1,0) og avgjøres i en senere runde med bedre bilde
+  ikke uttrykt (står i arket): når S-veggen og V-gavlen ble lyse (rød tegl i 2010 og nov. 2020, lys i mai 2024), og om det er kalk eller puss – bare fargen i 2024 er sett; overflaten kan ikke leses på 40–54 m
+  ikke uttrykt (står i arket): modellens/v39-elementer – alle fire veggene er lest (N v3h, Ø v0h, S skråfoto 2024, V E1c 2020); behold_ulest false, så ingen gjettede elementer står igjen (ett v39-vindu ved NV-hjørnet ga regel 52 FEIL i DØRER 6)
 OK bnr-193870228 Voldgaten 2, hovedhuset (SEFRAK 0106-1105-004): alle 13 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): omrisset er delt (PAG-1760, kilder/husdeling.json): hovedhuset beholder id-en, sidebygningen bak er pb-73 – NV-fasaden (v1k, sidebygningens vegg) er flyttet til arket for pb-73
   ikke uttrykt (står i arket): profilert gesims med konsoller under takfoten, omramminger med kapitél over vinduene – kartet tegner én karmfarge og ingen gesims
@@ -297,6 +397,12 @@ OK bnr-193870325 Hovedvakten – det gamle slaveri: alle 29 elementer, farger, s
   ikke uttrykt (står i arket): jernrista i den lave åpningen ved S-hjørnet på Ø-veggen og de grønne lyktene som form – rista er ført som luke; lyktene som lykt
   ikke uttrykt (står i arket): pipene: kartet tegner modellens fire piper langs mønet (én i S-enden); fotoene viser to på V-siden og ingen i S-enden – pipene er ikke målt i DØRER 1
   ikke uttrykt (står i arket): takfoten leses 3,9–4,1 over bakken på gavlene i 2010-bildene, DOM gir 3,5 – arket bruker DOM; gavlelementene er målt relativt til takfoten
+OK bnr-193870333 Kruttårnet: alle 3 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): takform: RA og SEFRAK sier pyramidetak, modellen har saltak med fire gavler – PAG-1738 avgjør
+  ikke uttrykt (står i arket): modellens piper (registeret: Street View-fasader 29.10) mot SEFRAK uten skorsteiner – kontrolleres
+  ikke uttrykt (står i arket): pyramidetak i tegl bekreftet i foto (aug. 2010 fra N: valmflate over N-veggen; skråfoto 2024 mot E: fire valmflater); N-veggen er naturstein med en liten rundbuet nisje/glugg til venstre for midten og en liten firkantet lufteåpning nede til venstre (aug. 2010) – arket har ingen lest fasade; N-veggen er ikke målt i DØRER 6 (bildet er fra 2010)
+  ikke uttrykt (står i arket): modellens 26 vinduer på Ø-, S- og V-veggen (to rader, registerets utfylling) – ingen kilde viser vinduer der; veggene er usett og tegnes blanke etter TEGN USETT (behold_ulest false)
+  ikke uttrykt (står i arket): nisjens grå steinomramming og fotsoner – ingen form for omramming rundt en åpning i husarket; foten er skjult av biler og gressbanken
 OK bnr-193874363 Garasje bak Heibergs gate 33 (innerst i innkjørselen): alle 2 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): lampe over porten – arket har ikke felt for det (sett i gavlSO-apr2024)
   ikke uttrykt (står i arket): porten tegnes med gangdør i høyre fløy – formen `port` har alltid gangdør; fotoet (gavlSO-apr2024) viser tofløyet bordport uten gangdør, delt på midten, med svarte hengselbeslag
@@ -325,6 +431,14 @@ OK bnr-193971288 Voldportgaten 71, uthus I: hvitpusset murhus i 2 etasjer mot ga
   ikke uttrykt (står i arket): muren med rundbuet portrom og grønn port NV for huset (mellom dette huset og bnr-193868533) – muren har ikke eget omriss og står ikke i modellen; den er ikke en del av dette huset
   ikke uttrykt (står i arket): naboen i SØ (bnr-193868258, gult trehus) tegnes i kontrollarkene som en høy, blank beige vegg over takfoten til dette huset; i fotoet er den lavere, med vinduer mot gata – naboens ark er ikke godkjent (registerets tegning, h 6,6); hører til naboens sak, ikke dette arket
   ikke uttrykt (står i arket): blomsterkassebeslag under vinduene i 2. etasje – ingen form for beslag
+OK bnr-193971369 Sidebygningen i Torvgata 57 (SEFRAK: sidebygning, kafé): alle 10 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): blå markise over den østre delen – kartet tegner ikke markiser
+  ikke uttrykt (står i arket): villvin over den vestre delen – kartet tegner ikke vegetasjon på vegg
+  ikke uttrykt (står i arket): sokkelen (0,46 m grå puss) ses ikke i kartet: bakken foran langsida dekker veggfoten, og vinduene står nærmere bakken enn i fotoet – husfoten i kartet står under gatebakken (som 69 A, Torvgata 57 +0,36 i GAMLEBYEN). Kan rettes med hus.fot når __veggBakke/__husFot er lest i bygget kart; ikke gjort, fordi denne forken ikke bygger
+  ikke uttrykt (står i arket): sokkelen følger gata: i fotoet ses ca. 0,5 m i V-enden og ca. 0,15 m i Ø-enden; kartet har én sokkelhøyde over hus.fot og en bakke som stiger 0,75 m langs veggen (fotoet ca. 0,4) – én sokkelhøyde per hus; terrenget i kartet er ikke et husarkfelt (REVISJON 7)
+  ikke uttrykt (står i arket): ingen panorama ≥ 6 m fra gatefasaden – gata er ca. 7 m; alle standpunkter 2010–2024 (pano.py, alle år) står 2–5 m ut. Skråfoto 2024 mot N ses rett forfra (ark 3)
+  ikke uttrykt (står i arket): V-gavlen (291°) – usett i alle dører; tegnet blank i veggfargen etter TEGN USETT-regelen (PAG-1960)
+  ikke uttrykt (står i arket): bakveggens vinduer og dør – lest fra skråfoto alene, ± 0,5 m i høyden og ± 0,3 m langs veggen; det lave skuret foran skjuler nedre del av vestre halvdel (PAG-1960)
 OK bnr-193971946 Sidebygning, Kirkegt. 28 A, langs Voldportgaten (Google: Voldportgaten 70): alle 5 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): smijernsgitter foran vinduene – kartet har ikke gitter
   ikke uttrykt (står i arket): skilt og postkasser ved døra – kartet har ikke skilt
@@ -352,6 +466,13 @@ OK bnr-193972187 Voldportgaten 72A, kremhvitt pusset murhus med pulttak, butikkv
   ikke uttrykt (står i arket): skiltet «Seeker Galleri» i vinduet, blomsterkrukker – kartet har ikke slike
   ikke uttrykt (står i arket): vegglykta til høyre for døra (u ca. 5,35) – står på nabohusets vegg, utenfor omrisset
 OK bnr-193972306 sidebygning til Kirkegata 32A, gavlen mot Smedjegata ved nr. 91 (SEFRAK 0106-1105-246, galleri): alle 2 elementer, farger, sokkel, bånd og takform tegnet
+OK bnr-193972373 Sidebygningen i Smedjegata 91 (SEFRAK: sidebygning, lager): alle 9 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): stående panel – kartet tegner ikke kledning
+  ikke uttrykt (står i arket): den hvite/lysgrå gavlveggen mot SØ – Street View mai 2024 (pano HePFlWzf1rALp2HnGv2TJg, kontrollark a2h, 23.11): gavlen er lys grå/hvit, langsida oker. Arket har én veggfarge, så gavlen tegnes oker. Krever farge per vegg (ny form)
+  ikke uttrykt (står i arket): kontrollbildet foto | modell – nærplanet klipper modellbildet i k1h og v1h (kameraet 4,7 m fra veggen; kuttet flytter seg 3/6/10 m bak). Tre andre panoramaer fra mai 2024 (RtPz90b…, HePFlWzf…, 6puL-qKK…) ble prøvd 23.11: a2h viser gavlen og knekktaket, a3h klipper igjen, a1h ser huset bak gjerdet. Ingen gir hele gatefasaden uten klipp
+  ikke uttrykt (står i arket): ingen standpunkt ≥ 6 m fra gatefasaden mot Smedjegata – Smedjegata er her en ca. 4 m bred grusvei med plankegjerde på motsatt side. pano.py (alle år 2010–2025, R 45 m) gir 2–3 m ut fra veggplanet for alle panoramaer som ser fasaden (Co9G mai 2024, 6puL mai 2024, T2CF mai 2024, 0qRK nov. 2020, rzDA nov. 2020, goxJ nov. 2020, aCft okt. 2019); de som står lenger unna (HePF, ZxHP, Buj6, DJBg) ser bare SØ-gavlen. Nærplanet klipper modellbildet på 3–5 m. Fasaden kan derfor ikke kontrolleres foto | modell etter mottakskravet. Ikke et datafelt
+  ikke uttrykt (står i arket): nedre ca. 2 m av SØ-gavlen – står bak plankegjerdet og det røde naboskuret i alle bilder; tegnet blank i gavlfargen (PAG-1960)
+  ikke uttrykt (står i arket): bakveggen mot gården (SV) – usett i alle dører (Street View alle år, skråfoto fire retninger, ortofoto); tegnet blank i veggfargen etter TEGN USETT-regelen (PAG-1960)
 OK bnr-193972403 uthus I (sidebygning) i Tøihusgata 45, langs gata (SEFRAK 0106-1105-010): alle 6 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): profilert list over porten og lykta – kartet tegner ikke slike detaljer
 OK bnr-193972438 Uthus i bakgården, Kasernegata 50 (SEFRAK: uthus, lokalt navn bakgård): alle 2 elementer, farger, sokkel, bånd og takform tegnet
@@ -431,7 +552,7 @@ OK bnr-6276539 Heibergs gate 43: alle 4 elementer, farger, sokkel, bånd og takf
   ikke uttrykt (står i arket): karnappet på SV-veggen (v3b apr. 2010) – lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format
   ikke uttrykt (står i arket): pyramidetaket – husarket har ingen pyramideform ennå; tegnes etter dokumentet (tak_etter_kilde)
   ikke uttrykt (står i arket): mansarden tegnes som helvalm – kjent forenkling, ikke lest: hus.knekk er ikke målt (CEO 11:19)
-OK bnr-6276822 Lammers gate 2: alle 14 elementer, farger, sokkel, bånd og takform tegnet
+FEIL bnr-6276822 Lammers gate 2: ikke tegnet: takform sal
   ikke uttrykt (står i arket): balkongen med smijernsrekkverk i 2. etasje – lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format
   ikke uttrykt (står i arket): lavt tilbygg på SV-sida (skråfoto 2024) – lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format
   ikke uttrykt (står i arket): villvin over venstre del av fasaden (sep. 2026) – lest i HUS 13 (PAG-1753), ikke uttrykt i arkets format
@@ -440,6 +561,11 @@ OK bnr-6276830 Lammers gate 4 (mørk beiset trehus i to etasjer med lavere fløy
   ikke uttrykt (står i arket): den lave fløyen med pulttak (u 5,9–10,2 på NØ-sida) – samme omriss; arket har ett tak. Høy side inntil toetasjesdelen
   ikke uttrykt (står i arket): baldakinen over inngangen (z ca. 3,8) – kartet tegner ikke baldakiner
   ikke uttrykt (står i arket): liggende panel – kartet tegner ikke kledning
+OK pb-3 Garasjen ved Bings gate 24: alle 1 elementer, farger, sokkel, bånd og takform tegnet
+  ikke uttrykt (står i arket): garasjeport med fyllinger – modellens port (ant 9) har planker og gangdør; leddport finnes ikke
+  ikke uttrykt (står i arket): takutstikket mot vest (ca. 0,6 m) – ikke felt i husarket
+  ikke uttrykt (står i arket): fronten er 3,2 m i fotoet (v0, hjørne til hjørne) mot 4,3 m i omrisset – omrisset tar trolig med gangen eller takutstikket mot vest; kartet tegner garasjen 1,1 m for bred over gangen. Omrisset må rettes (husdeling/omriss), ikke i arket
+  ikke uttrykt (står i arket): sørveggen (188°) delvis sett i skråfoto 2024 mot N (02.05.2024): kremgul vegg som gavlen, én mørk åpning ca. 0,8–1,7 m fra V-hjørnet høyt på veggen – nedre del bak busker og naboens skygge; åpningen kan ikke måles (± 0,5 m) og er ikke tegnet (TEGN USETT: blank i veggfargen)
 OK pb-6 Færgeportgata 85 (uten matrikkelnummer i modellen): alle 10 elementer, farger, sokkel, bånd og takform tegnet
   ikke uttrykt (står i arket): endene på taket er valmet/halvvalmet (DOM faller mot begge ender, SEFRAK takformkode 25) – pb-6 er bare halve taket (omrisset delt langs mønet); halvvalm på et halvt saltak finnes ikke i husarket
   ikke uttrykt (står i arket): omrisset er delt langs mønet: pb-6 og bnr-193868010 er ett hus (SEFRAK -216) – omrissdeling (PAG-1738), ikke husarkfelt
@@ -459,3 +585,154 @@ OK pb-69 Tøihuset, sørfløya (Askeladden 116956-7): alle 47 elementer, farger,
   ikke uttrykt (står i arket): gatelykt på stolpe og lite skilt ved porten (foto 1 og 2) – kartet har ingen gatelykter som form (oppdraget: ta med bare om formen finnes)
   ikke uttrykt (står i arket): snøfangere langs takfoten og mørke takrenner (foto 3) – ingen form for det i kartet, og det felles taket har ingen takfotkant å henge dem på uten ny geometri langs hele omrisset; nedløpene på gavlen mot vannet er med (Fable 22.11 15:00 punkt 4: står som ikke uttrykt)
   ikke uttrykt (står i arket): fire takarker mot gården og arken i vestvalmen (HUS 12) – ikke målt; bare arken mot vollen er med
+FEIL bnr-193867537 Infanterikasernen: kartet tegner noe annet enn arket
+FEIL bnr-193867529 Kirken: kartet tegner noe annet enn arket
+FEIL bnr-193868061 Artillerigården: kartet tegner noe annet enn arket
+FEIL bnr-193870295 Bakeriet: kartet tegner noe annet enn arket
+FEIL bnr-193869548 Voldporten med vaktstuen: kartet tegner noe annet enn arket
+FEIL bnr-193868460 Kjørbogårdens sidebygning: kartet tegner noe annet enn arket
+FEIL bnr-193868428 Kommisjonsgården: kartet tegner noe annet enn arket
+FEIL bnr-193869580 Voldportravelinet: kartet tegner noe annet enn arket
+FEIL pb-2 Sprøytehuset / Proviantboden: kartet tegner noe annet enn arket
+FEIL bnr-13415889 : kartet tegner noe annet enn arket
+FEIL bnr-193820417 : kartet tegner noe annet enn arket
+FEIL bnr-193820883 : kartet tegner noe annet enn arket
+FEIL bnr-13415897 : kartet tegner noe annet enn arket
+FEIL bnr-13416362 : kartet tegner noe annet enn arket
+FEIL bnr-13416427 : kartet tegner noe annet enn arket
+FEIL bnr-193820409 : kartet tegner noe annet enn arket
+FEIL bnr-13416435 : kartet tegner noe annet enn arket
+FEIL bnr-193868339 : kartet tegner noe annet enn arket
+FEIL bnr-193868347 : kartet tegner noe annet enn arket
+FEIL bnr-193874401 : kartet tegner noe annet enn arket
+FEIL bnr-6275990 : kartet tegner noe annet enn arket
+FEIL bnr-13384452 : kartet tegner noe annet enn arket
+FEIL bnr-6276482 : kartet tegner noe annet enn arket
+FEIL bnr-193868258 : kartet tegner noe annet enn arket
+FEIL pb-5 : kartet tegner noe annet enn arket
+FEIL bnr-193971954 : kartet tegner noe annet enn arket
+FEIL bnr-6247822 : kartet tegner noe annet enn arket
+FEIL bnr-193972322 : kartet tegner noe annet enn arket
+FEIL bnr-16312916 : kartet tegner noe annet enn arket
+FEIL bnr-6242812 : kartet tegner noe annet enn arket
+FEIL bnr-193868541 : kartet tegner noe annet enn arket
+FEIL bnr-193868371 : kartet tegner noe annet enn arket
+FEIL bnr-193868134 : kartet tegner noe annet enn arket
+FEIL bnr-193971199 : kartet tegner noe annet enn arket
+FEIL bnr-193918247 : kartet tegner noe annet enn arket
+FEIL bnr-193972276 : kartet tegner noe annet enn arket
+FEIL bnr-193972292 : kartet tegner noe annet enn arket
+FEIL bnr-193974686 : kartet tegner noe annet enn arket
+FEIL bnr-193868312 Rosinggården: kartet tegner noe annet enn arket
+FEIL bnr-193971334 : kartet tegner noe annet enn arket
+FEIL bnr-193867618 : kartet tegner noe annet enn arket
+FEIL bnr-193868207 : kartet tegner noe annet enn arket
+FEIL bnr-193972314 Feiergården: kartet tegner noe annet enn arket
+FEIL bnr-24218023 : kartet tegner noe annet enn arket
+FEIL bnr-193972365 : kartet tegner noe annet enn arket
+FEIL bnr-193867359 : kartet tegner noe annet enn arket
+FEIL bnr-193868002 : kartet tegner noe annet enn arket
+FEIL bnr-6251331 : kartet tegner noe annet enn arket
+FEIL bnr-300279164 : kartet tegner noe annet enn arket
+FEIL bnr-193971318 : kartet tegner noe annet enn arket
+FEIL bnr-193971970 : kartet tegner noe annet enn arket
+FEIL bnr-193972179 : kartet tegner noe annet enn arket
+FEIL bnr-193867952 : kartet tegner noe annet enn arket
+FEIL bnr-193868398 : kartet tegner noe annet enn arket
+FEIL bnr-193868622 Majorens Kro & Stue: kartet tegner noe annet enn arket
+FEIL bnr-193868452 : kartet tegner noe annet enn arket
+FEIL bnr-193972012 Det nye rådhus: kartet tegner noe annet enn arket
+FEIL bnr-193972411 Sindinggården: kartet tegner noe annet enn arket
+FEIL bnr-193870260 : kartet tegner noe annet enn arket
+FEIL bnr-193868592 : kartet tegner noe annet enn arket
+FEIL pb-7 : kartet tegner noe annet enn arket
+FEIL bnr-13394024 : kartet tegner noe annet enn arket
+FEIL bnr-193987370 : kartet tegner noe annet enn arket
+FEIL bnr-193972594 : kartet tegner noe annet enn arket
+FEIL bnr-193972101 : kartet tegner noe annet enn arket
+FEIL bnr-193867804 : kartet tegner noe annet enn arket
+FEIL pb-8 : kartet tegner noe annet enn arket
+FEIL bnr-193867596 Vennehaabet: kartet tegner noe annet enn arket
+FEIL bnr-193972446 : kartet tegner noe annet enn arket
+FEIL bnr-193867758 : kartet tegner noe annet enn arket
+FEIL bnr-193867731 : kartet tegner noe annet enn arket
+FEIL bnr-193870252 : kartet tegner noe annet enn arket
+FEIL pb-9 Færgeporten: kartet tegner noe annet enn arket
+FEIL pb-10 Kongeporten: kartet tegner noe annet enn arket
+FEIL bnr-193992765 : kartet tegner noe annet enn arket
+FEIL bnr-193870147 : kartet tegner noe annet enn arket
+FEIL bnr-193868533 : kartet tegner noe annet enn arket
+FEIL pb-13 : kartet tegner noe annet enn arket
+FEIL bnr-193991718 : kartet tegner noe annet enn arket
+FEIL bnr-193972128 : kartet tegner noe annet enn arket
+FEIL bnr-193972195 : kartet tegner noe annet enn arket
+FEIL bnr-193972209 : kartet tegner noe annet enn arket
+FEIL bnr-193971911 : kartet tegner noe annet enn arket
+FEIL bnr-193971903 : kartet tegner noe annet enn arket
+FEIL bnr-193971873 : kartet tegner noe annet enn arket
+FEIL bnr-193971962 : kartet tegner noe annet enn arket
+FEIL bnr-193971989 : kartet tegner noe annet enn arket
+FEIL bnr-193971350 : kartet tegner noe annet enn arket
+FEIL bnr-193971342 : kartet tegner noe annet enn arket
+FEIL bnr-193971385 : kartet tegner noe annet enn arket
+FEIL bnr-193971229 : kartet tegner noe annet enn arket
+FEIL bnr-193971261 : kartet tegner noe annet enn arket
+FEIL bnr-193971296 : kartet tegner noe annet enn arket
+FEIL bnr-193972772 : kartet tegner noe annet enn arket
+FEIL bnr-193972578 : kartet tegner noe annet enn arket
+FEIL bnr-193972535 : kartet tegner noe annet enn arket
+FEIL bnr-193972349 : kartet tegner noe annet enn arket
+FEIL bnr-193972381 : kartet tegner noe annet enn arket
+FEIL bnr-193972454 : kartet tegner noe annet enn arket
+FEIL bnr-193972497 : kartet tegner noe annet enn arket
+FEIL bnr-193967132 : kartet tegner noe annet enn arket
+FEIL bnr-193868665 : kartet tegner noe annet enn arket
+FEIL bnr-193868584 : kartet tegner noe annet enn arket
+FEIL bnr-193868657 : kartet tegner noe annet enn arket
+FEIL bnr-193868606 : kartet tegner noe annet enn arket
+FEIL bnr-193868614 : kartet tegner noe annet enn arket
+FEIL bnr-193868401 : kartet tegner noe annet enn arket
+FEIL bnr-193868444 : kartet tegner noe annet enn arket
+FEIL bnr-193867685 : kartet tegner noe annet enn arket
+FEIL bnr-193867553 : kartet tegner noe annet enn arket
+FEIL bnr-193867332 : kartet tegner noe annet enn arket
+FEIL bnr-6254179 : kartet tegner noe annet enn arket
+FEIL bnr-6246729 : kartet tegner noe annet enn arket
+FEIL bnr-193971210 : kartet tegner noe annet enn arket
+FEIL bnr-300506942 : kartet tegner noe annet enn arket
+FEIL bnr-193971539 : kartet tegner noe annet enn arket
+FEIL bnr-193820557 : kartet tegner noe annet enn arket
+FEIL bnr-16324507 : kartet tegner noe annet enn arket
+FEIL bnr-13416419 : kartet tegner noe annet enn arket
+FEIL bnr-13418268 : kartet tegner noe annet enn arket
+FEIL pb-22 Kruttmagasinet: kartet tegner noe annet enn arket
+FEIL bnr-193870201 : kartet tegner noe annet enn arket
+FEIL bnr-193972047 : kartet tegner noe annet enn arket
+FEIL pb-23 : kartet tegner noe annet enn arket
+FEIL bnr-193870287 : kartet tegner noe annet enn arket
+FEIL bnr-193972217 : kartet tegner noe annet enn arket
+FEIL pb-24 : kartet tegner noe annet enn arket
+FEIL pb-30 : kartet tegner noe annet enn arket
+FEIL bnr-300002508 : kartet tegner noe annet enn arket
+FEIL pb-32 : kartet tegner noe annet enn arket
+FEIL pb-34 : kartet tegner noe annet enn arket
+FEIL pb-36 : kartet tegner noe annet enn arket
+FEIL pb-38 : kartet tegner noe annet enn arket
+FEIL pb-42 : kartet tegner noe annet enn arket
+FEIL pb-44 : kartet tegner noe annet enn arket
+FEIL pb-45 : kartet tegner noe annet enn arket
+FEIL pb-46 : kartet tegner noe annet enn arket
+FEIL pb-48 : kartet tegner noe annet enn arket
+FEIL pb-49 : kartet tegner noe annet enn arket
+FEIL pb-50 : kartet tegner noe annet enn arket
+FEIL pb-51 : kartet tegner noe annet enn arket
+FEIL pb-52 : kartet tegner noe annet enn arket
+FEIL pb-53 : kartet tegner noe annet enn arket
+FEIL pb-54 : kartet tegner noe annet enn arket
+FEIL pb-55 : kartet tegner noe annet enn arket
+FEIL pb-56 : kartet tegner noe annet enn arket
+FEIL pb-58 : kartet tegner noe annet enn arket
+FEIL pb-61 : kartet tegner noe annet enn arket
+FEIL pb-63 : kartet tegner noe annet enn arket
+FEIL pb-64 : kartet tegner noe annet enn arket
+FEIL pb-65 : kartet tegner noe annet enn arket

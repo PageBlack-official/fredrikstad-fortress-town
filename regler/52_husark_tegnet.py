@@ -178,6 +178,10 @@ for x in reg:
     fra_tillegg = {json.dumps(v) for v in ((datalag.husark_alle().get(x['id']) or {}).get('tillegg') or {}).get('vind') or []}
     # utfylling-v39 (midlertidig) (PAG-1831, Vegar 24.11 valg A): lov på hus som ikke er godkjent, merket i registeret; telles under
     fra_utf = {json.dumps(v) for v in (UTF.get(x['id']) or {}).get('vind') or []}
+    # ligner (A6): arkets leste elementer har kilden i arket (husark), ikke i rettelseslaget
+    if x['id'] in datalag.ligner():
+        fra_utf |= {json.dumps(v) for v in datalag.ligner_elementer(
+            json.loads(json.dumps((datalag.husark_alle()[x['id']].get('tegning') or {})['bygg'])), datalag.husark_alle()[x['id']])[0]}
     for v in x.get('vind') or []:
         if json.dumps(v) in fra_tillegg or json.dumps(v) in fra_utf:
             continue
@@ -192,6 +196,7 @@ for x in reg:
 # tegnes nøyaktig som tegningen i arket (datalag.bygg_fra_arkene). Rødt hvis kartet tegner noe annet enn arket, eller arket mangler
 # tegning. Om tegningen er eldre enn råmaterialet, står i registeret (tegning_foreldet), og gir ikke rødt: arket er sannheten.
 ALLE_ARK = datalag.husark_alle(); n_ark = 0
+LIG = datalag.ligner(); n_lig = n_lig_el = 0
 for x in reg:
     if x['id'] in ARK or x['id'] in DOMHUS:
         continue
@@ -200,6 +205,16 @@ for x in reg:
         ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: arket har ingen tegning"); continue
     # tillegget i arket (PAG-1789: rampe og geitelinja på Krutthuset) legges oppå tegningen samme vei som i datalaget
     forvent = datalag.legg_paa_utfylling(datalag.legg_paa_tillegg(json.loads(json.dumps(T['bygg'])), ALLE_ARK.get(x['id']) or {}), UTF.get(x['id']))
+    # LIGNER (ligner-16122026, regel A6): de leste fasadene i arket legges på tegningen (datalag.legg_paa_ligner). Hvert lest
+    # element (vindu, dør, port, trapp) skal stå i kartet; ellers rødt
+    if x['id'] in LIG:
+        forvent = datalag.legg_paa_ligner(forvent, ALLE_ARK[x['id']])
+        lv, lt, _, _ = datalag.ligner_elementer(json.loads(json.dumps(T['bygg'])), ALLE_ARK[x['id']])
+        her = {json.dumps(w) for w in x.get('vind') or []}
+        mangler_l = sum(1 for w in lv if json.dumps(w) not in her) + sum(1 for t in lt if t not in (x.get('trapper') or []))
+        if mangler_l:
+            ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: ligner, {mangler_l} leste elementer er ikke tegnet"); continue
+        n_lig += 1; n_lig_el += len(lv) + len(lt)
     # takaksen (PAG-1950): kartet legger taket i tegningen om til hovedfasaden (datalag.alle -> takakse.rett_alle, b79d03e). Det
     # forventede taket går gjennom samme steg, så regelen ser bare avvik fra arket, ikke takaksen. takakse-koden er urørt.
     forvent = takakse.rett_alle({'bygg': [forvent]})['bygg'][0]
@@ -220,6 +235,7 @@ for x in reg:
     n_ark += 1
 linjer.insert(0, f"kartet bygges fra arkene: {n_ark} hus tegnet nøyaktig som arkets tegning, {len(ARK)} fra godkjent husark, "
               f"{sum(1 for x in reg if x['id'] in DOMHUS)} fra Vegars dom")
+linjer.insert(1, f"ligner (A6, kilder/husark-ligner.json): {n_lig} hus tegner arkets leste fasader, {n_lig_el} leste elementer, alle tegnet")
 T_ = {}
 p_ = os.path.join(HR.REG_DIR, 'register.json')
 if os.path.exists(p_):
