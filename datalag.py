@@ -687,17 +687,81 @@ def legg_paa_ligner(x, a):
     vind, trapper, fg, LL = ligner_elementer(x, a)
     if not LL:
         return x
-    x['vind'] = [w for w in (x.get('vind') or []) if ulest(w, LL)] + vind
-    tr = [t for t in (x.get('trapper') or []) if ulest((t['x'], t['y']), LL)] if isinstance(x.get('trapper'), list) else []
-    x['trapper'] = tr + trapper
+    gamle_v = list(x.get('vind') or [])
+    gamle_t = list(x.get('trapper') or []) if isinstance(x.get('trapper'), list) else []
+    x['vind'] = [w for w in gamle_v if ulest(w, LL)] + vind
+    tr = [t for t in gamle_t if ulest((t['x'], t['y']), LL)]
+    # ligner-2 regel 2: en lest fasade tar aldri bort husets inngang (kartets dør/port med trapp står der arket ingen har)
+    inn_v, inn_t = _ligner_behold_inngang(gamle_v, gamle_t, vind, LL)
+    x['vind'] += inn_v
+    x['trapper'] = tr + trapper + inn_t
     if fg:
         x['fasade_grunn'] = [g for g in (x.get('fasade_grunn') or [])] + fg
-    H = a.get('hus') or {}
-    fk = str(((a.get('felt_kilder') or {}).get('vegg')) or '')
-    if H.get('vegg') and 'modell' not in fk:
-        x['vegg'] = list(H['vegg'])      # veggfargen lest i fotoet (huset har én farge i arket)
+    # ligner-2 regel 1: kartets veggfarge og takfarge står (arkets hus.vegg er lest i sol/skygge og treffer dårlig)
     x['ligner'] = dict(fil=f"kilder/husark/{a['id']}.json", vegger=[l[3] for l in LL], vind=len(vind), trapper=len(trapper))
+    if inn_v:
+        x['ligner']['inngang_beholdt'] = len(inn_v)
     return x
+
+
+def er_inngang(v):
+    """Dør eller port i elementvektoren (typ 2 = port; typ 1 med dør-/åpnings-/portmønster, ikke beslag, skodde, tettet)."""
+    return len(v) > 11 and (int(v[9]) == 2 or (int(v[9]) == 1 and int(v[11]) in (1, 7, 8, 9, 15, 19)))
+
+
+def _ligner_strekning(p, LL, grense=0.6):
+    """Indeksen til den leste strekningen et punkt står på (≤ grense m), ellers None."""
+    best = None
+    for i, ((x0, y0), (x1, y1), _, _) in enumerate(LL):
+        dx, dy = x1 - x0, y1 - y0; L2 = dx * dx + dy * dy
+        t = 0.0 if L2 == 0 else max(0.0, min(1.0, ((p[0] - x0) * dx + (p[1] - y0) * dy) / L2))
+        d = math.hypot(p[0] - x0 - t * dx, p[1] - y0 - t * dy)
+        if d <= grense and (best is None or d < best[0]):
+            best = (d, i)
+    return None if best is None else best[1]
+
+
+def _ligner_behold_inngang(gamle_v, gamle_t, nye_v, LL):
+    """Kartets dører/porter på en lest strekning der arket ingen dør/port har, med trappene sine. Kolliderer en med et lest
+    element, flyttes den (med trappa) til nærmeste ledige plass på strekningen. Huset går aldri fra ≥ 1 dør til 0."""
+    tatt = [v for v in gamle_v if er_inngang(v) and not ulest(v, LL)]
+    if not tatt:
+        return [], []
+    har = {_ligner_strekning(v, LL) for v in nye_v if er_inngang(v)}
+    har.discard(None)
+    behold = [v for v in tatt if _ligner_strekning(v, LL) not in har]
+    if not behold and not any(er_inngang(v) for v in nye_v) and not any(er_inngang(v) and ulest(v, LL) for v in gamle_v):
+        behold = tatt
+    ut_v, ut_t = [], []
+    for v in behold:
+        i = _ligner_strekning(v, LL)
+        (x0, y0), (x1, y1), _, _ = LL[i]
+        L = math.hypot(x1 - x0, y1 - y0) or 1.0
+        ex, ey = (x1 - x0) / L, (y1 - y0) / L
+        u = (v[0] - x0) * ex + (v[1] - y0) * ey
+        b, h, zm = float(v[7]), float(v[8]), float(v[2])
+        andre = [(((w[0] - x0) * ex + (w[1] - y0) * ey), float(w[7]), float(w[2]), float(w[8]))
+                 for w in nye_v + ut_v if _ligner_strekning(w, LL) == i]
+        def fri(uu):
+            return all(abs(uu - wu) >= (b + wb) / 2 + 0.1 or abs(zm - wz) >= (h + wh) / 2 for wu, wb, wz, wh in andre)
+        lo, hi = b / 2 + 0.3, L - b / 2 - 0.3          # regel 04: halv bredde + 0,3 m til hjørnet
+        kand = [u] + [u + s * k * 0.05 for k in range(1, int(L / 0.05) + 2) for s in (1, -1)]
+        nu = next((c for c in kand if lo <= c <= hi and fri(c)), None)
+        if nu is None:
+            # ingen ledig plass på veggen: har huset en annen dør/port, står den gamle ikke; ellers står den der den sto
+            if any(er_inngang(q) for q in nye_v + ut_v) or any(er_inngang(q) and ulest(q, LL) for q in gamle_v):
+                continue
+            nu = u
+        du = nu - u
+        w = json.loads(json.dumps(v))
+        w[0], w[1] = round(v[0] + ex * du, 2), round(v[1] + ey * du, 2)
+        ut_v.append(w)
+        for t in gamle_t:
+            if math.hypot(t['x'] - v[0], t['y'] - v[1]) <= b / 2 + 0.6 and not ulest((t['x'], t['y']), LL):
+                t2 = dict(t, x=round(t['x'] + ex * du, 2), y=round(t['y'] + ey * du, 2))
+                if t2 not in ut_t:
+                    ut_t.append(t2)
+    return ut_v, ut_t
 
 
 def legg_paa_tillegg(x, ark):

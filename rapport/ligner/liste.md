@@ -19,7 +19,7 @@ Regel A6 ligner (ligner-16122026). Kilde: kilder/husark-ligner.json. Skript: ver
   - nye røde linjer i regel 48: 2
   - Vegars lag: 1
 
-Sum på TEGNES-husene, før → etter: vinduer 590 → 553, dorer 23 → 43, porter 2 → 10, trapper 0 → 15
+Sum på TEGNES-husene, før → etter: vinduer 590 → 553, dorer 23 → 46, porter 2 → 10, trapper 0 → 15
 
 ## TEGNES
 
@@ -30,12 +30,12 @@ Sum på TEGNES-husene, før → etter: vinduer 590 → 553, dorer 23 → 43, por
 | bnr-193868363 | Binggården | 3 | 0.0 | 24 → 27 | 2 → 3 | 0 → 0 | 0 → 1 |
 | bnr-193868622 | Majorens Kro & Stue, Voldportgaten 73 | 1 | 0.0 | 7 → 7 | 2 → 1 | 0 → 1 | 0 → 1 |
 | bnr-193868258 | Sidebygningen i Voldportgata 71 (SEFRAK: sidebygning, butikk) | 1 | 0.0 | 34 → 24 | 1 → 2 | 0 → 0 | 0 → 1 |
-| bnr-193971954 | Uthuset i Voldportgata 70 (SEFRAK: uthus, butikk) | 1 | 0.0 | 16 → 16 | 1 → 0 | 0 → 0 | 0 → 0 |
-| bnr-193868533 | Voldportgaten 72, uthus til Kirkegaten 29 A: hvitkalket murhus med to gittervinduer og teglak mot Voldportgaten, øst for teglgavlen pb-13 | 1 | 0.0 | 4 → 4 | 1 → 0 | 0 → 0 | 0 → 0 |
+| bnr-193971954 | Uthuset i Voldportgata 70 (SEFRAK: uthus, butikk) | 1 | 0.0 | 16 → 16 | 1 → 1 | 0 → 0 | 0 → 0 |
+| bnr-193868533 | Voldportgaten 72, uthus til Kirkegaten 29 A: hvitkalket murhus med to gittervinduer og teglak mot Voldportgaten, øst for teglgavlen pb-13 | 1 | 0.0 | 4 → 4 | 1 → 1 | 0 → 0 | 0 → 0 |
 | bnr-193868347 | Hovedbygning, Kirkegaten 28B | 1 | 0.0 | 4 → 6 | 0 → 1 | 0 → 0 | 0 → 1 |
 | bnr-193867537 | Infanterikasernen (Torvkasernen) | 1 | 0.0 | 210 → 189 | 5 → 11 | 0 → 0 | 0 → 1 |
 | bnr-193972136 | Uthus, Kirkegata 29A (SEFRAK: uthus I) | 1 | 0.0 | 5 → 6 | 0 → 3 | 0 → 0 | 0 → 0 |
-| bnr-193971334 | Uthus I, Rådhusgata 18 (SEFRAK: uthus I) | 1 | 0.0 | 7 → 10 | 1 → 0 | 0 → 0 | 0 → 0 |
+| bnr-193971334 | Uthus I, Rådhusgata 18 (SEFRAK: uthus I) | 1 | 0.0 | 7 → 10 | 1 → 1 | 0 → 0 | 0 → 0 |
 | pb-46 | murport i teglmuren langs Rådhusgata ved nr. 13 (Infanterikasernens gård, ved Kasernegata 47) | 1 | 0.0 | 0 → 0 | 0 → 0 | 0 → 1 | 0 → 0 |
 | bnr-193870295 | Bakeribygningen / Baker- og bryggerhuset | 1 | 0.0 | 26 → 23 | 2 → 2 | 0 → 0 | 0 → 0 |
 | bnr-193868460 | Kjørbogårdens sidebygning | 1 | 0.0 | 15 → 14 | 1 → 1 | 0 → 0 | 0 → 0 |
