@@ -11,6 +11,9 @@ Det som ikke når veggen er ark, og står ikke her. spiss = p90 av høyden over 
 vegglivet i strekningens ytterste 0,5 m.
 Klar (slås på i kartet: frontispis med gjennom, datalag.legg_paa_tak_dom): bredde 2,5–8 m, spiss ≤ møne + 1,0, under 10 % under
 trekroner. Resten står i lista som forslag.
+Hus med navn (landemerker): `paa: false` (forslag), bortsett fra fløyer over 4 m brede som reiser seg over 1,5 m over hovedtaket
+(et kjennetegn folk ser). Vegars lag: alltid forslag. `paa` i floy_dom.json er bryteren datalag leser; en fløy med
+`paa_laast: true` beholder sin `paa` når skriptet kjøres på nytt (slå av/på etter dom uten ny kode).
 
     ~/sot-maskin/py/bin/python verktoy/floy_dom.py [--tørt]
 -> kilder/husregister/floy_dom.json og rapport/tak-dom/floyer.md"""
@@ -75,6 +78,7 @@ def main(tort=False):
     vegar = {r['id'] for r in datalag.vegar_linjer() if r['felt'] == 'takform'} | set(datalag.dom_hus())
     god = datalag.husark_ark()
     hus, rader = {}, []
+    gammel = (json.load(open(UT, encoding='utf8')).get('hus') or {}) if os.path.exists(UT) else {}
     for id_, m in sorted(TD.items()):
         if m.get('status') != 'målt' or str(m.get('form', '')).startswith('fløyer') or 'ende_xy' not in m or id_ not in ind:
             continue
@@ -96,6 +100,8 @@ def main(tort=False):
                 grunner.append('Vegars lag')
             if id_ in god:
                 grunner.append('godkjent husark (fløyer legges i arket)')
+            if x.get('navn') and not (f['b'] > 4.0 and f['over_tak'] > 1.5):
+                grunner.append('hus med navn (landemerke): forslag, fløyen er ikke over 4 m bred og 1,5 m over taket')
             if any(fr.get('gjennom') for fr in x.get('frontispiser') or []):
                 grunner.append('har alt fløy gjennom taket')
             if str(x.get('takform') or '').split(':')[-1].startswith(('pult', 'flatt', 'knekk', 'vinkel', 'atrium')) or x.get('_knekk'):
@@ -104,6 +110,10 @@ def main(tort=False):
             f['paa'] = not grunner
             if grunner:
                 f['grunn'] = '; '.join(grunner)
+            gl = next((g for g in (gammel.get(id_) or {}).get('floyer') or []
+                       if g.get('paa_laast') and g.get('vegg') == f['vegg'] and abs(g.get('s', 1e9) - f['s']) < 1.0), None)
+            if gl:
+                f['paa'] = bool(gl['paa']); f['paa_laast'] = True
             rader.append((id_, (x.get('navn') or '').replace('|', '/')[:40], f))
         hus[id_] = dict(floyer=F, ende_xy=m['ende_xy'], L=m['L'], B=m['B'], mone=m['mone'], takfot=m['takfot'],
                         kilde='DOM − DTM 1 m i husets akser, rute 0,5 m (verktoy/floy_dom.py)')

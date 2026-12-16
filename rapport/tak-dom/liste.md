@@ -1,6 +1,6 @@
 # Tak for hele byen: endene på taket fra høydemodellen
 
-Skrevet av verktoy/tak_fra_dom.py. 84 hus endret, 366 hoppet over, 46 der kartet alt tegner det målte.
+Skrevet av verktoy/tak_fra_dom.py. 41 hus endret, 415 hoppet over, 40 der kartet alt tegner det målte.
 
 Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-dom-ender.json.
 
@@ -8,90 +8,61 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 
 | id | navn/adresse | før | etter | merknad |
 |---|---|---|---|---|
-| bnr-13384401 |  | valm/valm | halvvalm/halvvalm |  |
-| bnr-13384444 |  | valm/valm | halvvalm/halvvalm |  |
 | bnr-13384452 |  | gavl/gavl | gavl/halvvalm |  |
 | bnr-13389616 |  | gavl/valm | halvvalm/valm |  |
-| bnr-13393524 |  | gavl/halvvalm | halvvalm/valm |  |
-| bnr-13393540 |  | halvvalm/gavl | valm/halvvalm |  |
-| bnr-13415846 |  | valm/gavl | gavl/gavl |  |
-| bnr-13415854 |  | gavl/halvvalm | valm/valm |  |
-| bnr-13415862 |  | valm/halvvalm | valm/valm |  |
-| bnr-13415870 |  | halvvalm/valm | valm/valm |  |
-| bnr-13415900 |  | halvvalm/valm | valm/valm |  |
-| bnr-13415919 |  | valm/valm | gavl/valm |  |
-| bnr-13416087 |  | halvvalm/valm | valm/gavl |  |
+| bnr-13393524 |  | gavl/halvvalm | halvvalm/halvvalm | ende 2: usikkert skille (halvvalm / målt valm), beholdt |
+| bnr-13393540 |  | halvvalm/gavl | halvvalm/halvvalm | ende 1: usikkert skille (halvvalm / målt valm), beholdt |
+| bnr-13416087 |  | halvvalm/valm | halvvalm/gavl | ende 1: usikkert skille (halvvalm / målt valm), beholdt |
 | bnr-13416192 |  | gavl/gavl | halvvalm/halvvalm |  |
 | bnr-13416206 | Cube 8 Gallery | gavl/gavl | valm/valm |  |
 | bnr-13416230 |  | gavl/gavl | halvvalm/halvvalm |  |
 | bnr-13416249 |  | gavl/gavl | halvvalm/halvvalm |  |
-| bnr-13416346 |  | valm/halvvalm | halvvalm/halvvalm |  |
-| bnr-13416435 |  | halvvalm/halvvalm | valm/valm |  |
 | bnr-13416451 |  | gavl/valm | gavl/gavl |  |
-| bnr-13416478 |  | valm/halvvalm | gavl/valm |  |
-| bnr-13416559 |  | valm/valm | valm/halvvalm |  |
-| bnr-13418268 |  | halvvalm/valm | halvvalm/gavl | ende 1 mot nabohus, beholdt |
 | bnr-193820409 |  | valm/gavl | gavl/halvvalm |  |
-| bnr-193820433 |  | halvvalm/valm | valm/halvvalm |  |
-| bnr-193820522 |  | halvvalm/valm | gavl/valm | ende 2 mot nabohus, beholdt |
 | bnr-193820638 |  | valm/gavl | gavl/gavl |  |
-| bnr-193820654 |  | gavl/valm | halvvalm/halvvalm |  |
-| bnr-193820662 |  | valm/halvvalm | halvvalm/halvvalm |  |
+| bnr-193820654 |  | gavl/valm | halvvalm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193820670 |  | gavl/gavl | valm/valm |  |
-| bnr-193820719 |  | gavl/valm | gavl/halvvalm |  |
 | bnr-193867359 |  | gavl/halvvalm | gavl/gavl |  |
 | bnr-193867448 | Annekset | gavl/gavl | gavl/halvvalm |  |
-| bnr-193867464 | Isegranhuset | valm/valm | valm/halvvalm |  |
 | bnr-193867480 | Widdingstua | gavl/gavl | halvvalm/gavl |  |
-| bnr-193867502 | Kiørboegården | valm/valm | halvvalm/valm |  |
-| bnr-193867545 | Arnesgården | halvvalm/halvvalm | halvvalm/gavl | ende 1 mot nabohus, beholdt |
-| bnr-193867588 | Dunkejongården | gavl/halvvalm | gavl/gavl |  |
-| bnr-193867782 |  | halvvalm/halvvalm | gavl/halvvalm |  |
-| bnr-193868061 | Artillerigården | valm/valm | halvvalm/halvvalm |  |
-| bnr-193868096 |  | valm/halvvalm | valm/gavl | ende 1 mot nabohus, beholdt |
-| bnr-193868223 | Muldvadgården | halvvalm/halvvalm | gavl/halvvalm |  |
 | bnr-193868460 | Kjørbogårdens sidebygning | gavl/halvvalm | valm/gavl |  |
-| bnr-193868495 |  | valm/valm | halvvalm/valm |  |
 | bnr-193870252 |  | gavl/halvvalm | valm/halvvalm |  |
 | bnr-193870295 | Bakeriet | gavl/gavl | halvvalm/gavl |  |
-| bnr-193874401 |  | valm/valm | gavl/valm | ende 2 mot nabohus, beholdt |
-| bnr-193971229 |  | gavl/gavl | gavl/halvvalm |  |
+| bnr-193874401 |  | valm/valm | gavl/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193972292 |  | gavl/halvvalm | gavl/gavl |  |
-| bnr-193972411 | Sindinggården | gavl/halvvalm | gavl/gavl |  |
 | bnr-193992846 |  | gavl/gavl | valm/valm |  |
 | bnr-193992854 |  | gavl/gavl | valm/valm |  |
-| bnr-250003021 |  | gavl/gavl | halvvalm/valm |  |
 | bnr-300006318 |  | gavl/gavl | halvvalm/valm |  |
-| bnr-6251765 |  | gavl/gavl | halvvalm/gavl |  |
-| bnr-6269281 |  | valm/halvvalm | valm/gavl | ende 1 mot nabohus, beholdt |
-| bnr-6275338 |  | valm/valm | halvvalm/valm |  |
+| bnr-6269281 |  | valm/halvvalm | valm/gavl | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-6275990 |  | valm/valm | valm/gavl |  |
-| bnr-6276377 |  | halvvalm/valm | halvvalm/gavl |  |
 | bnr-6276385 |  | gavl/gavl | valm/halvvalm |  |
-| bnr-6276393 |  | valm/valm | valm/halvvalm |  |
 | bnr-6276407 |  | gavl/gavl | gavl/valm | ende 1 mot nabohus, beholdt |
-| bnr-6276415 |  | valm/gavl | halvvalm/valm |  |
-| bnr-6276423 |  | halvvalm/halvvalm | valm/valm |  |
-| bnr-6276458 |  | valm/valm | valm/halvvalm |  |
-| bnr-6276474 |  | valm/valm | halvvalm/valm |  |
-| bnr-6276490 |  | valm/valm | valm/halvvalm |  |
-| bnr-6276539 |  | valm/halvvalm | valm/valm |  |
+| bnr-6276415 |  | valm/gavl | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-6276741 |  | gavl/halvvalm | halvvalm/halvvalm |  |
 | bnr-6276768 |  | gavl/gavl | halvvalm/halvvalm |  |
-| bnr-6276784 |  | valm/gavl | halvvalm/halvvalm |  |
-| bnr-6276792 |  | halvvalm/gavl | valm/valm |  |
-| bnr-6276806 |  | halvvalm/gavl | valm/halvvalm |  |
-| bnr-6276814 |  | gavl/valm | halvvalm/halvvalm |  |
+| bnr-6276784 |  | valm/gavl | valm/halvvalm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-6276792 |  | halvvalm/gavl | halvvalm/valm | ende 1: usikkert skille (halvvalm / målt valm), beholdt |
+| bnr-6276814 |  | gavl/valm | halvvalm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-6276822 |  | gavl/gavl | gavl/halvvalm |  |
-| bnr-6276830 |  | gavl/gavl | gavl/valm |  |
 | bnr-6277047 |  | gavl/halvvalm | gavl/gavl |  |
 | bnr-6277055 |  | valm/gavl | gavl/gavl |  |
 | bnr-6277071 |  | valm/gavl | gavl/gavl |  |
 | bnr-6277616 |  | halvvalm/gavl | halvvalm/halvvalm |  |
-| pb-13 |  | valm/valm | valm/gavl | ende 1 mot nabohus, beholdt |
-| pb-68 | Tøihuset, nordfløya | valm/valm | halvvalm/valm |  |
-| pb-69 | Tøihuset, sørfløya | valm/valm | valm/halvvalm |  |
 | pb-9 | Færgeporten | gavl/gavl | halvvalm/gavl |  |
+
+## Ender
+
+Endret og holdt tilbake per ende (bare hus som er målt og ikke hoppet over).
+
+| ende | antall |
+|---|---|
+| ende mot nabohus | 9 |
+| gavl → halvvalm | 25 |
+| gavl → valm | 15 |
+| halvvalm → gavl | 5 |
+| regel 1: usikkert skille | 35 |
+| regel 2: husark lest i foto | 23 |
+| valm → gavl | 8 |
 
 ## Hoppet over
 
@@ -100,9 +71,12 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | kan ikke måles | 202 |
 | sammensatt (fløyer), ikke tatt i denne runden | 45 |
 | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) | 37 |
-| ende mot nabohus (ingen fri gavl) | 24 |
-| mønet i kartet står på tvers av målt lengdeakse (usikkert) | 16 |
+| DOM-ruta har ikke ett tydelig møne | 34 |
+| alle endringer holdt tilbake (usikkert skille) | 20 |
+| alle endringer holdt tilbake (husark lest i foto) | 17 |
 | takformen er pult (pult/flatt/knekk/vinkel) | 12 |
+| mønet i kartet står på tvers av målt lengdeakse (usikkert) | 9 |
+| alle endringer holdt tilbake (mot nabohus, beholdt) | 8 |
 | møne − takfot under 1.5 m | 5 |
 | Vegars lag (takform i vegar.json / dom) | 5 |
 | under 40 piksler | 5 |
@@ -113,31 +87,47 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | takformen er atrium (pult/flatt/knekk/vinkel) | 1 |
 | godkjent husark har takform.ender med tall | 1 |
 | over 30 % under trekroner | 1 |
+| omrisset er delt i flere takkropper (geometri_dom.deler) | 1 |
 
 | id | navn/adresse | før | grunn |
 |---|---|---|---|
+| bnr-13384401 |  | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt; ende 2: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-13384444 |  | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt; ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-13384460 |  |  | møne − takfot under 1.5 m |
 | bnr-13384479 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
 | bnr-13393532 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-13394024 |  | halvvalm/gavl | ende 1 mot nabohus, beholdt |
 | bnr-13414904 |  |  | takformen er knekk (pult/flatt/knekk/vinkel) |
+| bnr-13415846 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-13415854 |  |  | DOM-ruta har ikke ett tydelig møne: to møner |
+| bnr-13415862 |  | valm/halvvalm | ende 2: usikkert skille (halvvalm / målt valm), beholdt |
+| bnr-13415870 |  | halvvalm/valm | ende 1: usikkert skille (halvvalm / målt valm), beholdt |
 | bnr-13415889 |  |  | mønets retning i kartet kan ikke leses |
 | bnr-13415897 |  |  | kan ikke måles: sammensatt fotavtrykk (78%), ingen fløy kan måles |
+| bnr-13415900 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-13415919 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
 | bnr-13415927 |  |  | mønets retning i kartet kan ikke leses |
 | bnr-13416060 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-13416109 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
+| bnr-13416214 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-13416265 |  |  | kan ikke måles: møne − takfot 1.2 m (flatt tak eller støy) |
-| bnr-13416281 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-13416281 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-13416311 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-13416338 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-13416346 |  | valm/halvvalm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-13416354 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-13416362 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-13416370 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-13416400 |  | gavl/halvvalm | ende 2 mot nabohus, beholdt |
 | bnr-13416419 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-13416427 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-13416435 |  | halvvalm/halvvalm | ende 1: usikkert skille (halvvalm / målt valm), beholdt; ende 2: usikkert skille (halvvalm / målt valm), beholdt |
+| bnr-13416478 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
 | bnr-13416486 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-13416559 |  | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-13416575 |  |  | kan ikke måles: sammensatt fotavtrykk (79%), ingen fløy kan måles |
 | bnr-13416796 | Installatøren Arena |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-13418268 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-13418292 |  |  | kan ikke måles: møne − takfot 1.0 m (flatt tak eller støy) |
 | bnr-16290424 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
 | bnr-16293962 |  |  | kan ikke måles: 19 piksler |
@@ -148,12 +138,14 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-16324507 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193820387 |  |  | kan ikke måles: 22 piksler |
 | bnr-193820417 |  |  | kan ikke måles: 15 piksler |
+| bnr-193820433 |  | halvvalm/valm | ende 1: usikkert skille (halvvalm / målt valm), beholdt; ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193820441 |  |  | kan ikke måles: 21 piksler |
 | bnr-193820476 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193820484 |  |  | kan ikke måles: møne − takfot 0.1 m (flatt tak eller støy) |
 | bnr-193820492 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193820506 |  |  | kan ikke måles: 12 piksler |
 | bnr-193820514 |  |  | kan ikke måles: 18 piksler |
+| bnr-193820522 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193820530 |  |  | kan ikke måles: sammensatt fotavtrykk (73%), ingen fløy kan måles |
 | bnr-193820549 |  |  | kan ikke måles: 13 piksler |
 | bnr-193820557 |  |  | kan ikke måles: 23 piksler |
@@ -162,8 +154,10 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193820581 |  |  | kan ikke måles: 19 piksler |
 | bnr-193820603 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193820646 |  |  | kan ikke måles: 16 piksler |
+| bnr-193820662 |  | valm/halvvalm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193820697 |  |  | kan ikke måles: 15 piksler |
-| bnr-193820727 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-193820719 |  |  | DOM-ruta har ikke ett tydelig møne: to møner |
+| bnr-193820727 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193820735 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193820743 |  |  | kan ikke måles: sammensatt fotavtrykk (73%), ingen fløy kan måles |
 | bnr-193820751 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
@@ -173,61 +167,71 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193820808 |  |  | kan ikke måles: 19 piksler |
 | bnr-193820824 |  |  | kan ikke måles: 27 piksler |
 | bnr-193820832 |  |  | kan ikke måles: 28 piksler |
+| bnr-193820883 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193820956 |  |  | kan ikke måles: 13 piksler |
 | bnr-193820964 |  |  | kan ikke måles: 13 piksler |
 | bnr-193867308 | Artillerismiens uthus |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193867316 | Tennishuset |  | kan ikke måles: 28 piksler |
 | bnr-193867332 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193867456 | Lysthuset |  | kan ikke måles: 10 piksler |
+| bnr-193867464 | Isegranhuset | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193867499 | Kommandantgården |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-193867502 | Kiørboegården |  | DOM-ruta har ikke ett tydelig møne: to møner |
 | bnr-193867529 | Kirken |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193867537 | Infanterikasernen |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-193867545 | Arnesgården | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193867553 |  |  | kan ikke måles: 11 piksler |
+| bnr-193867588 | Dunkejongården | gavl/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193867618 |  | halvvalm/halvvalm | ende 2 mot nabohus, beholdt |
-| bnr-193867626 |  | halvvalm/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193867626 |  | halvvalm/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193867677 | Ingeniørgården |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193867685 |  |  | kan ikke måles: møne − takfot 0.9 m (flatt tak eller støy) |
-| bnr-193867693 |  | valm/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193867693 |  |  | DOM-ruta har ikke ett tydelig møne: to møner |
 | bnr-193867715 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193867723 |  |  | Vegars lag (takform i vegar.json / dom) |
 | bnr-193867731 |  |  | kan ikke måles: sammensatt fotavtrykk (73%), ingen fløy kan måles |
 | bnr-193867758 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
-| bnr-193867766 |  | gavl/halvvalm | ende 2 mot nabohus, beholdt |
-| bnr-193867774 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
-| bnr-193867790 |  | halvvalm/valm | ende 1 mot nabohus, beholdt |
+| bnr-193867766 |  | gavl/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
+| bnr-193867774 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-193867782 |  | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt |
+| bnr-193867790 |  | halvvalm/valm | ende 1: husark lest i foto (halvvalm), beholdt |
 | bnr-193867804 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193867812 |  |  | kan ikke måles: 29 piksler |
 | bnr-193867839 |  |  | kan ikke måles: sammensatt fotavtrykk (74%), ingen fløy kan måles |
 | bnr-193867847 |  |  | kan ikke måles: sammensatt fotavtrykk (64%), ingen fløy kan måles |
 | bnr-193867855 |  |  | kan ikke måles: sammensatt fotavtrykk (75%), ingen fløy kan måles |
 | bnr-193867863 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
-| bnr-193867898 | Gamlebyen modelljernbanesenter | gavl/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193867898 | Gamlebyen modelljernbanesenter | gavl/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193867901 |  |  | Vegars lag (takform i vegar.json / dom) |
 | bnr-193867928 |  |  | kan ikke måles: sammensatt fotavtrykk (60%), ingen fløy kan måles |
-| bnr-193867944 | Therese M | halvvalm/halvvalm | ende 1 mot nabohus, beholdt |
+| bnr-193867944 | Therese M | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt |
 | bnr-193867952 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
-| bnr-193867979 |  | halvvalm/halvvalm | ende 1 mot nabohus, beholdt; ende 2 mot nabohus, beholdt |
-| bnr-193867987 |  | halvvalm/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193867979 |  | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
+| bnr-193867987 |  | halvvalm/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193867995 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
 | bnr-193868002 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868010 |  |  | kan ikke måles: sammensatt fotavtrykk (52%), ingen fløy kan måles |
 | bnr-193868029 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193868037 | Marketenteriet |  | godkjent husark har takform.ender med tall |
 | bnr-193868053 | Undervisningsbrakke | gavl/? | ende 2: tegnet form kan ikke leses |
+| bnr-193868061 | Artillerigården | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt; ende 2: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-193868096 |  | valm/halvvalm | ende 1: husark lest i foto (valm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193868118 |  |  | kan ikke måles: sammensatt fotavtrykk (71%), ingen fløy kan måles |
 | bnr-193868134 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193868150 | Salamandergården | gavl/halvvalm | ende 2 mot nabohus, beholdt |
 | bnr-193868207 |  |  | kan ikke måles: sammensatt fotavtrykk (78%), ingen fløy kan måles |
 | bnr-193868215 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-193868223 | Muldvadgården | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt |
 | bnr-193868231 | Balaklava |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868258 |  |  | kan ikke måles: sammensatt fotavtrykk (67%), ingen fløy kan måles |
-| bnr-193868266 |  | halvvalm/halvvalm | ende 1 mot nabohus, beholdt; ende 2 mot nabohus, beholdt |
+| bnr-193868266 |  | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193868290 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868312 | Rosinggården |  | kan ikke måles: sammensatt fotavtrykk (72%), ingen fløy kan måles |
-| bnr-193868320 |  | halvvalm/halvvalm | ende 1 mot nabohus, beholdt; ende 2 mot nabohus, beholdt |
+| bnr-193868320 |  | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193868339 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868347 |  |  | kan ikke måles: sammensatt fotavtrykk (78%), ingen fløy kan måles |
-| bnr-193868363 | Binggården | valm/valm | ende 1 mot nabohus, beholdt |
+| bnr-193868355 | Det gamle raadhus |  | DOM-ruta har ikke ett tydelig møne: to møner |
+| bnr-193868363 | Binggården | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-193868371 |  |  | kan ikke måles: sammensatt fotavtrykk (79%), ingen fløy kan måles |
 | bnr-193868398 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868401 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
@@ -235,6 +239,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193868436 | Skolebygningen |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868452 |  |  | Vegars lag (takform i vegar.json / dom) |
 | bnr-193868479 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
+| bnr-193868495 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193868517 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868525 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193868533 |  |  | kan ikke måles: sammensatt fotavtrykk (51%), ingen fløy kan måles |
@@ -264,10 +269,10 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193870163 |  |  | kan ikke måles: 27 piksler |
 | bnr-193870171 |  |  | møne − takfot under 1.5 m |
 | bnr-193870201 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
-| bnr-193870228 |  |  | mønet i kartet 82° fra målt lengdeakse; usikkert, ikke dreid |
-| bnr-193870236 |  | halvvalm/halvvalm | ende 1 mot nabohus, beholdt; ende 2 mot nabohus, beholdt |
+| bnr-193870228 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
+| bnr-193870236 |  | halvvalm/halvvalm | ende 1: husark lest i foto (halvvalm), beholdt; ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193870244 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
-| bnr-193870260 |  | valm/valm | ende 1 mot nabohus, beholdt; ende 2 mot nabohus, beholdt |
+| bnr-193870260 |  |  | DOM-ruta har ikke ett tydelig møne: to møner |
 | bnr-193870287 |  |  | kan ikke måles: 18 piksler |
 | bnr-193870309 | Offisersvakten |  | kan ikke måles: 22 piksler |
 | bnr-193870317 | Det grundmurede provianthus | ?/? | ende 1: tegnet form kan ikke leses; ende 2: tegnet form kan ikke leses |
@@ -292,6 +297,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193971199 |  |  | kan ikke måles: møne − takfot 1.0 m (flatt tak eller støy) |
 | bnr-193971202 |  |  | takformen er flatt (pult/flatt/knekk/vinkel) |
 | bnr-193971210 |  |  | kan ikke måles: sammensatt fotavtrykk (60%), ingen fløy kan måles |
+| bnr-193971229 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193971253 |  |  | kan ikke måles: 18 piksler |
 | bnr-193971261 |  |  | kan ikke måles: 25 piksler |
 | bnr-193971288 |  |  | under 40 piksler |
@@ -299,19 +305,20 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193971318 |  |  | kan ikke måles: sammensatt fotavtrykk (57%), ingen fløy kan måles |
 | bnr-193971342 |  |  | kan ikke måles: 19 piksler |
 | bnr-193971350 |  |  | kan ikke måles: 19 piksler |
-| bnr-193971369 |  | gavl/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193971369 |  | gavl/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193971377 |  |  | kan ikke måles: 29 piksler |
 | bnr-193971385 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193971539 |  |  | kan ikke måles: 24 piksler |
 | bnr-193971873 |  |  | kan ikke måles: 9 piksler |
 | bnr-193971903 |  |  | kan ikke måles: sammensatt fotavtrykk (70%), ingen fløy kan måles |
 | bnr-193971911 |  |  | kan ikke måles: 15 piksler |
-| bnr-193971946 |  | gavl/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193971946 |  | gavl/halvvalm | ende 2: husark lest i foto (halvvalm), beholdt |
 | bnr-193971954 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
-| bnr-193971970 |  | halvvalm/halvvalm | ende 2 mot nabohus, beholdt |
+| bnr-193971970 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193971989 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193972004 |  |  | kan ikke måles: 20 piksler |
 | bnr-193972012 | Det nye rådhus |  | sammensatt (fløyer), ikke tatt i denne runden |
+| bnr-193972039 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
 | bnr-193972047 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193972055 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
 | bnr-193972063 |  |  | kan ikke måles: sammensatt fotavtrykk (68%), ingen fløy kan måles |
@@ -329,7 +336,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193972209 |  |  | kan ikke måles: 24 piksler |
 | bnr-193972217 |  |  | kan ikke måles: 18 piksler |
 | bnr-193972225 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
-| bnr-193972276 |  |  | mønet i kartet 89° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-193972276 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-193972306 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-193972314 | Feiergården |  | kan ikke måles: sammensatt fotavtrykk (68%), ingen fløy kan måles |
 | bnr-193972322 |  |  | kan ikke måles: 18 piksler |
@@ -338,6 +345,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-193972373 |  |  | takformen er knekk (pult/flatt/knekk/vinkel) |
 | bnr-193972381 |  |  | kan ikke måles: 11 piksler |
 | bnr-193972403 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
+| bnr-193972411 | Sindinggården |  | omrisset er delt i flere takkropper (geometri_dom.deler) |
 | bnr-193972438 |  |  | sammensatt (fløyer), ikke tatt i denne runden |
 | bnr-193972446 |  |  | takformen er pult (pult/flatt/knekk/vinkel) |
 | bnr-193972454 |  |  | kan ikke måles: møne − takfot 1.0 m (flatt tak eller støy) |
@@ -382,6 +390,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-24215326 |  |  | kan ikke måles: sammensatt fotavtrykk (50%), ingen fløy kan måles |
 | bnr-24218023 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
 | bnr-24221342 |  |  | kan ikke måles: møne − takfot 1.0 m (flatt tak eller støy) |
+| bnr-250003021 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-300002508 |  |  | kan ikke måles: 12 piksler |
 | bnr-300016784 |  |  | under 40 piksler |
 | bnr-300053567 |  |  | møne − takfot under 1.5 m |
@@ -398,10 +407,13 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-6246729 |  |  | kan ikke måles: sammensatt fotavtrykk (80%), ingen fløy kan måles |
 | bnr-6246753 |  |  | kan ikke måles: sammensatt fotavtrykk (25%), ingen fløy kan måles |
 | bnr-6247814 |  |  | kan ikke måles: møne − takfot 0.4 m (flatt tak eller støy) |
+| bnr-6247822 |  |  | DOM-ruta har ikke ett tydelig møne: to møner |
 | bnr-6251218 |  |  | kan ikke måles: sammensatt fotavtrykk (71%), ingen fløy kan måles |
 | bnr-6251323 |  |  | kan ikke måles: sammensatt fotavtrykk (77%), ingen fløy kan måles |
 | bnr-6251331 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
+| bnr-6251765 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | bnr-6254179 |  |  | under 40 piksler |
+| bnr-6275338 |  | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-6275982 |  |  | kan ikke måles: sammensatt fotavtrykk (50%), ingen fløy kan måles |
 | bnr-6276008 |  |  | kan ikke måles: sammensatt fotavtrykk (79%), ingen fløy kan måles |
 | bnr-6276016 |  |  | Vegars lag (takform i vegar.json / dom) |
@@ -410,13 +422,22 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | bnr-6276040 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
 | bnr-6276326 |  |  | kan ikke måles: sammensatt fotavtrykk (50%), ingen fløy kan måles |
 | bnr-6276369 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
+| bnr-6276377 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-6276393 |  | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-6276423 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-6276458 |  | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | bnr-6276466 |  |  | takformen er knekk (pult/flatt/knekk/vinkel) |
-| bnr-6276482 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-6276474 |  | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-6276482 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-6276490 |  | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
+| bnr-6276539 |  | valm/halvvalm | ende 2: usikkert skille (halvvalm / målt valm), beholdt |
 | bnr-6276547 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
 | bnr-6276709 |  |  | kan ikke måles: sammensatt fotavtrykk (50%), ingen fløy kan måles |
 | bnr-6276725 |  |  | kan ikke måles: sammensatt fotavtrykk (57%), ingen fløy kan måles |
 | bnr-6276733 |  |  | kan ikke måles: sammensatt fotavtrykk (67%), ingen fløy kan måles |
 | bnr-6276776 |  |  | mønet i kartet 90° fra målt lengdeakse; usikkert, ikke dreid |
+| bnr-6276806 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
+| bnr-6276830 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
 | bnr-6277063 |  |  | kan ikke måles: sammensatt fotavtrykk (70%), ingen fløy kan måles |
 | bnr-6277837 |  |  | kan ikke måles: sammensatt fotavtrykk (76%), ingen fløy kan måles |
 | bnr-6277845 |  |  | endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert) |
@@ -424,6 +445,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | pb-10 | Kongeporten |  | kan ikke måles: 10 piksler |
 | pb-11 | Mellomporten |  | kan ikke måles: 11 piksler |
 | pb-12 |  |  | kan ikke måles: 28 piksler |
+| pb-13 |  |  | DOM-ruta har ikke ett tydelig møne: toppen står ved langveggen |
 | pb-14 |  |  | kan ikke måles: sammensatt fotavtrykk (56%), ingen fløy kan måles |
 | pb-16 |  |  | kan ikke måles: for lite (6 m²) |
 | pb-17 |  |  | kan ikke måles: 14 piksler |
@@ -450,7 +472,7 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | pb-37 |  |  | kan ikke måles: 6 piksler |
 | pb-38 |  |  | kan ikke måles: 8 piksler |
 | pb-39 |  |  | kan ikke måles: 9 piksler |
-| pb-4 |  |  | mønet i kartet 89° fra målt lengdeakse; usikkert, ikke dreid |
+| pb-4 |  |  | DOM-ruta har ikke ett tydelig møne: faller ikke mot begge langvegger |
 | pb-40 | skrå plate (luke/rampe i tre) foran skur |  | kan ikke måles: 7 piksler |
 | pb-41 |  |  | kan ikke måles: for lite (12 m²) |
 | pb-42 |  |  | kan ikke måles: for lite (11 m²) |
@@ -479,6 +501,8 @@ Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-do
 | pb-64 |  |  | kan ikke måles: 12 piksler |
 | pb-65 |  |  | kan ikke måles: 22 piksler |
 | pb-67 |  |  | kan ikke måles: møne − takfot 1.0 m (flatt tak eller støy) |
+| pb-68 | Tøihuset, nordfløya | valm/valm | ende 1: usikkert skille (valm / målt halvvalm), beholdt |
+| pb-69 | Tøihuset, sørfløya | valm/valm | ende 2: usikkert skille (valm / målt halvvalm), beholdt |
 | pb-7 |  |  | kan ikke måles: sammensatt fotavtrykk (76%), ingen fløy kan måles |
 | pb-70 |  | gavl/halvvalm | ende 2 mot nabohus, beholdt |
 | pb-8 |  |  | kan ikke måles: sammensatt fotavtrykk (73%), ingen fløy kan måles |

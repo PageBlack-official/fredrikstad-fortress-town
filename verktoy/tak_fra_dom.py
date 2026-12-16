@@ -12,6 +12,13 @@ ellers valm.
 Hoppes over (står i lista med grunn): kan ikke måles, under 40 piksler, over 30 % under trekroner, møne − takfot under 1,5 m,
 sammensatt (fløyer måles hver for seg), Vegars lag (vegar.json takform, Vegars dom), godkjent husark med takform.ender med tall,
 og hus der formen er pult/flatt/knekk/vinkel/atrium. En ende som støter mot et nabohus (ingen fri gavl) beholder det kartet tegner.
+Runde 2 (oppdrag tak-hele-byen-2, dom 18:56/19:04):
+  - DOM-ruta må ha ett tydelig møne: tverrprofilet har sin topp i midtre 70 % av bredden, faller minst 30 % av (møne − takfot)
+    mot begge langvegger og stiger ikke igjen (ingen ny topp over 25 %). Ellers hoppes huset over.
+  - Omriss delt i flere takkropper fra DOM (geometri_dom.deler) hoppes over: målingen gjelder ikke én kropp.
+  - Regel 1: en ende endres bare når skillet er sikkert (gavl ↔ ikke gavl). Tegnet valm/halvvalm og målt valm/halvvalm røres
+    ikke («usikkert skille»).
+  - Regel 2: en ende som tegnes valm/halvvalm på et hus med godkjent husark røres ikke («husark lest i foto»).
 
     ~/sot-maskin/py/bin/python verktoy/tak_fra_dom.py [--tørt]
 -> kilder/tak-dom-ender.json og rapport/tak-dom/liste.md (--tørt: bare lista). Idempotent: leser alltid kartet uten laget."""
@@ -36,6 +43,23 @@ IKKE_FORM = ('pult', 'flatt', 'knekk', 'vinkel', 'atrium')
 
 def form_av(r):
     return 'gavl' if r < GAVL else ('halvvalm' if r < HALV else 'valm')
+
+
+def ett_mone(m):
+    """None når DOM-ruta har ett tydelig møne på tvers, ellers grunnen."""
+    v = np.array([t for t in m.get('tvers') or [] if t is not None], float)
+    H = m['mone'] - m['takfot']
+    if len(v) < 5 or H <= 0:
+        return 'tverrprofilet er for kort'
+    n = len(v); k = int(np.argmax(v))
+    if not (0.15 * (n - 1) <= k <= 0.85 * (n - 1)):
+        return 'toppen står ved langveggen'
+    if v[k] - v[:k + 1].min() < 0.3 * H or v[k] - v[k:].min() < 0.3 * H:
+        return 'faller ikke mot begge langvegger'
+    for s in (v[:k + 1][::-1], v[k:]):
+        if float(np.max(s - np.minimum.accumulate(s))) > 0.25 * H:
+            return 'to møner'
+    return None
 
 
 def mone_vinkel(x, lr):
@@ -100,7 +124,7 @@ def main(tort=False):
     vegar = {r['id'] for r in datalag.vegar_linjer() if r['felt'] == 'takform'}
     dom = set(datalag.dom_hus())
     god = datalag.husark_ark()
-    ut, rader, hopp = {}, [], Counter()
+    ut, rader, hopp, hende = {}, [], Counter(), Counter()
 
     def navn(id_):
         x = ind.get(id_) or {}
@@ -128,6 +152,10 @@ def main(tort=False):
             grunn = f'møne − takfot under {MIN_TAK} m'
         elif str(x.get('takform') or '').split(':')[-1].startswith(IKKE_FORM) or x.get('_knekk'):
             grunn = f"takformen er {x.get('takform') or 'knekk'} (pult/flatt/knekk/vinkel)"
+        elif ett_mone(m):
+            grunn = 'DOM-ruta har ikke ett tydelig møne: ' + ett_mone(m)
+        elif (x.get('geometri_dom') or {}).get('deler'):
+            grunn = 'omrisset er delt i flere takkropper (geometri_dom.deler)'
         elif not x.get('tak2'):
             grunn = 'kartet har ingen takflater'
         elif id_ in god and any(any(E.get(k) is not None for k in ('inn', 'fall', 'dybde'))
@@ -153,8 +181,14 @@ def main(tort=False):
             foer.append(tegnet or '?')
             if tegnet is None:
                 etter.append(None); merk.append(f'ende {e + 1}: tegnet form kan ikke leses'); continue
+            if maalt != tegnet and tegnet != 'gavl' and maalt != 'gavl':
+                etter.append(tegnet); merk.append(f'ende {e + 1}: usikkert skille ({tegnet} / målt {maalt}), beholdt'); hende['regel 1: usikkert skille'] += 1; continue
+            if maalt != tegnet and tegnet != 'gavl' and id_ in god:
+                etter.append(tegnet); merk.append(f'ende {e + 1}: husark lest i foto ({tegnet}), beholdt'); hende['regel 2: husark lest i foto'] += 1; continue
             if maalt != tegnet and mot_nabo(x, xy, lr, m['B'], tre, polys, ider):
-                etter.append(tegnet); merk.append(f'ende {e + 1} mot nabohus, beholdt'); continue
+                etter.append(tegnet); merk.append(f'ende {e + 1} mot nabohus, beholdt'); hende['ende mot nabohus'] += 1; continue
+            if maalt != tegnet:
+                hende[f'{tegnet} → {maalt}'] += 1
             etter.append(maalt)
         if None in etter:
             hopp['tegnet form kan ikke leses'] += 1
@@ -162,7 +196,8 @@ def main(tort=False):
             continue
         if etter == foer:
             if merk:
-                hopp['ende mot nabohus (ingen fri gavl)'] += 1
+                hopp['alle endringer holdt tilbake (' + ', '.join(sorted({q.split(': ')[-1].split(' (')[0].replace('ende 1 ', '').replace('ende 2 ', '')
+                                                                       for q in merk})) + ')'] += 1
                 rader.append((id_, navn(id_), '/'.join(foer), '', '; '.join(merk)))
             continue
         ender = []
@@ -185,6 +220,8 @@ def main(tort=False):
               'Ende 1/ende 2 følger ende_xy i tak_dom.json. Halvvalm: inn/fall i kilder/tak-dom-ender.json.', '',
               '## Endret', '', '| id | navn/adresse | før | etter | merknad |', '|---|---|---|---|---|']
     linjer += [f'| {a} | {b} | {c} | {d} | {e} |' for a, b, c, d, e in endret]
+    linjer += ['', '## Ender', '', 'Endret og holdt tilbake per ende (bare hus som er målt og ikke hoppet over).', '',
+               '| ende | antall |', '|---|---|'] + [f'| {g} | {n} |' for g, n in sorted(hende.items())]
     linjer += ['', '## Hoppet over', '', '| grunn | antall |', '|---|---|'] + [f'| {g} | {n} |' for g, n in hopp.most_common()]
     linjer += ['', '| id | navn/adresse | før | grunn |', '|---|---|---|---|']
     linjer += [f'| {a} | {b} | {c} | {e} |' for a, b, c, d, e in rader if not d]
@@ -193,7 +230,7 @@ def main(tort=False):
     if not tort:
         json.dump(dict(meta=dict(om=__doc__.split('\n\n')[0], kilde='kilder/husregister/tak_dom.json', grenser=dict(gavl=GAVL, halvvalm=HALV)),
                        hus=ut), open(UT, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-    print(len(endret), 'endret', Counter(v['takform'] for v in ut.values()), dict(hopp))
+    print(len(endret), 'endret', Counter(v['takform'] for v in ut.values()), dict(hopp), dict(hende))
     return ut
 
 

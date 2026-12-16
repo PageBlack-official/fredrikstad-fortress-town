@@ -8,66 +8,6 @@
   }
  },
  "hus": {
-  "bnr-13384401": {
-   "th": 0.82475,
-   "ender": [
-    {
-     "xy": [
-      270.06,
-      -202.57
-     ],
-     "form": "halvvalm",
-     "endefall": 0.52,
-     "inn": 2.4,
-     "fall": 1.6
-    },
-    {
-     "xy": [
-      259.5,
-      -192.81
-     ],
-     "form": "halvvalm",
-     "endefall": 0.33,
-     "inn": 1.7,
-     "fall": 1.2
-    }
-   ],
-   "takform": "halvvalm",
-   "maalt_form": "halvvalm",
-   "mone": 8.1,
-   "takfot": 4.6,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13384444": {
-   "th": 0.82542,
-   "ender": [
-    {
-     "xy": [
-      364.4,
-      -231.06
-     ],
-     "form": "halvvalm",
-     "endefall": 0.35,
-     "inn": 1.7,
-     "fall": 1.2
-    },
-    {
-     "xy": [
-      354.93,
-      -241.32
-     ],
-     "form": "halvvalm",
-     "endefall": 0.46,
-     "inn": 2.3,
-     "fall": 1.6
-    }
-   ],
-   "takform": "halvvalm",
-   "maalt_form": "halvvalm",
-   "mone": 8.0,
-   "takfot": 4.6,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-13384452": {
    "th": 0.83753,
    "ender": [
@@ -142,11 +82,13 @@
       311.91,
       -98.38
      ],
-     "form": "valm",
-     "endefall": 0.59
+     "form": "halvvalm",
+     "endefall": 0.59,
+     "inn": 2.4,
+     "fall": 1.8
     }
    ],
-   "takform": "halvvalm+valm",
+   "takform": "halvvalm",
    "maalt_form": "valm (hel eller halv)",
    "mone": 8.1,
    "takfot": 4.7,
@@ -160,8 +102,10 @@
       343.79,
       -147.18
      ],
-     "form": "valm",
-     "endefall": 0.88
+     "form": "halvvalm",
+     "endefall": 0.88,
+     "inn": 2.4,
+     "fall": 1.6
     },
     {
      "xy": [
@@ -174,166 +118,10 @@
      "fall": 1.6
     }
    ],
-   "takform": "halvvalm+valm",
+   "takform": "halvvalm",
    "maalt_form": "valm (hel eller halv)",
    "mone": 8.3,
    "takfot": 4.7,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415846": {
-   "th": 1.45694,
-   "ender": [
-    {
-     "xy": [
-      -419.05,
-      263.63
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      -398.5,
-      261.28
-     ],
-     "form": "gavl",
-     "endefall": 0.12
-    }
-   ],
-   "takform": "gavl",
-   "maalt_form": "saltak",
-   "mone": 8.9,
-   "takfot": 5.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415854": {
-   "th": 1.40686,
-   "ender": [
-    {
-     "xy": [
-      -441.79,
-      279.72
-     ],
-     "form": "valm",
-     "endefall": 0.61
-    },
-    {
-     "xy": [
-      -436.27,
-      313.09
-     ],
-     "form": "valm",
-     "endefall": 0.61
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "helvalm",
-   "mone": 10.9,
-   "takfot": 6.4,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415862": {
-   "th": 1.48377,
-   "ender": [
-    {
-     "xy": [
-      -401.86,
-      289.59
-     ],
-     "form": "valm",
-     "endefall": 0.61
-    },
-    {
-     "xy": [
-      -403.16,
-      274.69
-     ],
-     "form": "valm",
-     "endefall": 0.78
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "helvalm",
-   "mone": 10.9,
-   "takfot": 4.9,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415870": {
-   "th": 1.48664,
-   "ender": [
-    {
-     "xy": [
-      -400.11,
-      310.28
-     ],
-     "form": "valm",
-     "endefall": 0.61
-    },
-    {
-     "xy": [
-      -401.49,
-      293.92
-     ],
-     "form": "valm",
-     "endefall": 0.7
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "helvalm",
-   "mone": 10.3,
-   "takfot": 4.5,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415900": {
-   "th": 1.4006,
-   "ender": [
-    {
-     "xy": [
-      -395.54,
-      378.4
-     ],
-     "form": "valm",
-     "endefall": 0.64
-    },
-    {
-     "xy": [
-      -392.23,
-      397.66
-     ],
-     "form": "valm",
-     "endefall": 0.55
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "helvalm",
-   "mone": 7.6,
-   "takfot": 3.5,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13415919": {
-   "th": 1.53571,
-   "ender": [
-    {
-     "xy": [
-      -382.87,
-      457.14
-     ],
-     "form": "gavl",
-     "endefall": 0.17
-    },
-    {
-     "xy": [
-      -383.4,
-      442.04
-     ],
-     "form": "valm",
-     "endefall": 0.92
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "gavl+valm",
-   "mone": 9.1,
-   "takfot": 4.3,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-13416087": {
@@ -344,8 +132,10 @@
       -282.61,
       443.78
      ],
-     "form": "valm",
-     "endefall": 0.96
+     "form": "halvvalm",
+     "endefall": 0.96,
+     "inn": 2.4,
+     "fall": 2.3
     },
     {
      "xy": [
@@ -356,7 +146,7 @@
      "endefall": 0.05
     }
    ],
-   "takform": "gavl+valm",
+   "takform": "gavl+halvvalm",
    "maalt_form": "gavl+valm",
    "mone": 9.4,
    "takfot": 4.6,
@@ -478,62 +268,6 @@
    "takfot": 5.5,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-13416346": {
-   "th": 1.53101,
-   "ender": [
-    {
-     "xy": [
-      -365.71,
-      395.47
-     ],
-     "form": "halvvalm",
-     "endefall": 0.27,
-     "inn": 1.2,
-     "fall": 0.8
-    },
-    {
-     "xy": [
-      -353.4,
-      394.98
-     ],
-     "form": "halvvalm",
-     "endefall": 0.38,
-     "inn": 1.7,
-     "fall": 1.2
-    }
-   ],
-   "takform": "halvvalm",
-   "maalt_form": "halvvalm",
-   "mone": 7.3,
-   "takfot": 4.2,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13416435": {
-   "th": 1.41878,
-   "ender": [
-    {
-     "xy": [
-      -443.42,
-      262.1
-     ],
-     "form": "valm",
-     "endefall": 0.65
-    },
-    {
-     "xy": [
-      -445.41,
-      249.11
-     ],
-     "form": "valm",
-     "endefall": 0.88
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "pyramide",
-   "mone": 11.4,
-   "takfot": 7.7,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-13416451": {
    "th": 1.40962,
    "ender": [
@@ -558,88 +292,6 @@
    "maalt_form": "saltak",
    "mone": 7.5,
    "takfot": 3.4,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13416478": {
-   "th": 1.53206,
-   "ender": [
-    {
-     "xy": [
-      -375.52,
-      382.96
-     ],
-     "form": "gavl",
-     "endefall": 0.05
-    },
-    {
-     "xy": [
-      -375.12,
-      393.28
-     ],
-     "form": "valm",
-     "endefall": 0.88
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "gavl+valm",
-   "mone": 6.5,
-   "takfot": 4.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13416559": {
-   "th": 1.41409,
-   "ender": [
-    {
-     "xy": [
-      -401.57,
-      355.16
-     ],
-     "form": "valm",
-     "endefall": 0.86
-    },
-    {
-     "xy": [
-      -386.38,
-      352.76
-     ],
-     "form": "halvvalm",
-     "endefall": 0.29,
-     "inn": 1.3,
-     "fall": 1.5
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 10.4,
-   "takfot": 5.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-13418268": {
-   "th": 1.40522,
-   "ender": [
-    {
-     "xy": [
-      -416.12,
-      441.08
-     ],
-     "form": "halvvalm",
-     "endefall": 0.07,
-     "inn": 1.0,
-     "fall": 0.7
-    },
-    {
-     "xy": [
-      -450.11,
-      446.76
-     ],
-     "form": "gavl",
-     "endefall": 0.07
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "saltak",
-   "mone": 5.6,
-   "takfot": 3.2,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193820409": {
@@ -668,60 +320,6 @@
    "maalt_form": "gavl+halvvalm",
    "mone": 8.7,
    "takfot": 5.0,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193820433": {
-   "th": 1.4463,
-   "ender": [
-    {
-     "xy": [
-      -409.22,
-      326.92
-     ],
-     "form": "valm",
-     "endefall": 0.65
-    },
-    {
-     "xy": [
-      -391.64,
-      324.72
-     ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 2.6
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 11.8,
-   "takfot": 4.8,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193820522": {
-   "th": 1.4992,
-   "ender": [
-    {
-     "xy": [
-      -382.06,
-      402.28
-     ],
-     "form": "gavl",
-     "endefall": 0.1
-    },
-    {
-     "xy": [
-      -369.79,
-      401.4
-     ],
-     "form": "valm",
-     "endefall": 0.52
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 5.6,
-   "takfot": 4.1,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193820638": {
@@ -768,46 +366,14 @@
       -304.06,
       359.63
      ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 2.4
+     "form": "valm",
+     "endefall": 0.49
     }
    ],
-   "takform": "halvvalm",
+   "takform": "halvvalm+valm",
    "maalt_form": "halvvalm",
    "mone": 11.0,
    "takfot": 5.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193820662": {
-   "th": 0.1471,
-   "ender": [
-    {
-     "xy": [
-      -268.96,
-      363.25
-     ],
-     "form": "halvvalm",
-     "endefall": 0.33,
-     "inn": 2.3,
-     "fall": 1.4
-    },
-    {
-     "xy": [
-      -252.56,
-      365.68
-     ],
-     "form": "halvvalm",
-     "endefall": 0.47,
-     "inn": 2.4,
-     "fall": 1.5
-    }
-   ],
-   "takform": "halvvalm",
-   "maalt_form": "halvvalm",
-   "mone": 10.8,
-   "takfot": 6.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193820670": {
@@ -834,34 +400,6 @@
    "maalt_form": "helvalm",
    "mone": 12.3,
    "takfot": 5.8,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193820719": {
-   "th": 0.0,
-   "ender": [
-    {
-     "xy": [
-      -346.39,
-      447.81
-     ],
-     "form": "gavl",
-     "endefall": 0.03
-    },
-    {
-     "xy": [
-      -329.4,
-      447.81
-     ],
-     "form": "halvvalm",
-     "endefall": 0.47,
-     "inn": 2.4,
-     "fall": 1.0
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 9.8,
-   "takfot": 6.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193867359": {
@@ -918,34 +456,6 @@
    "takfot": 3.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-193867464": {
-   "th": 0.50773,
-   "ender": [
-    {
-     "xy": [
-      -326.46,
-      95.21
-     ],
-     "form": "valm",
-     "endefall": 0.97
-    },
-    {
-     "xy": [
-      -309.08,
-      104.88
-     ],
-     "form": "halvvalm",
-     "endefall": 0.45,
-     "inn": 1.7,
-     "fall": 1.5
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.3,
-   "takfot": 5.0,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-193867480": {
    "th": 0.75769,
    "ender": [
@@ -974,200 +484,6 @@
    "takfot": 2.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-193867502": {
-   "th": 1.19332,
-   "ender": [
-    {
-     "xy": [
-      -108.65,
-      3.57
-     ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 1.3
-    },
-    {
-     "xy": [
-      -81.89,
-      -7.04
-     ],
-     "form": "valm",
-     "endefall": 0.67
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 10.6,
-   "takfot": 7.6,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193867545": {
-   "th": 1.00812,
-   "ender": [
-    {
-     "xy": [
-      -24.29,
-      1.99
-     ],
-     "form": "halvvalm",
-     "endefall": 0.05,
-     "inn": 1.0,
-     "fall": 0.7
-    },
-    {
-     "xy": [
-      -14.3,
-      17.83
-     ],
-     "form": "gavl",
-     "endefall": 0.16
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "saltak",
-   "mone": 8.5,
-   "takfot": 5.2,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193867588": {
-   "th": 1.19748,
-   "ender": [
-    {
-     "xy": [
-      -30.15,
-      47.1
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      -9.7,
-      39.09
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    }
-   ],
-   "takform": "gavl",
-   "maalt_form": "saltak",
-   "mone": 11.9,
-   "takfot": 6.0,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193867782": {
-   "th": 0.95145,
-   "ender": [
-    {
-     "xy": [
-      74.74,
-      -14.53
-     ],
-     "form": "gavl",
-     "endefall": 0.12
-    },
-    {
-     "xy": [
-      84.4,
-      -0.98
-     ],
-     "form": "halvvalm",
-     "endefall": 0.27,
-     "inn": 1.8,
-     "fall": 1.1
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 10.3,
-   "takfot": 6.4,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193868061": {
-   "th": 0.70396,
-   "ender": [
-    {
-     "xy": [
-      178.37,
-      199.57
-     ],
-     "form": "halvvalm",
-     "endefall": 0.42,
-     "inn": 2.4,
-     "fall": 2.1
-    },
-    {
-     "xy": [
-      218.09,
-      152.79
-     ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 2.1
-    }
-   ],
-   "takform": "halvvalm",
-   "maalt_form": "halvvalm",
-   "mone": 13.1,
-   "takfot": 6.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193868096": {
-   "th": 1.07681,
-   "ender": [
-    {
-     "xy": [
-      152.17,
-      148.81
-     ],
-     "form": "valm",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      164.11,
-      142.38
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "saltak",
-   "mone": 7.2,
-   "takfot": 4.7,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193868223": {
-   "th": 1.17652,
-   "ender": [
-    {
-     "xy": [
-      89.6,
-      102.34
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      67.56,
-      111.51
-     ],
-     "form": "halvvalm",
-     "endefall": 0.26,
-     "inn": 1.8,
-     "fall": 1.4
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 10.4,
-   "takfot": 5.1,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-193868460": {
    "th": 1.10738,
    "ender": [
@@ -1192,34 +508,6 @@
    "maalt_form": "gavl+valm",
    "mone": 8.4,
    "takfot": 4.4,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193868495": {
-   "th": 1.22842,
-   "ender": [
-    {
-     "xy": [
-      -17.08,
-      21.4
-     ],
-     "form": "halvvalm",
-     "endefall": 0.43,
-     "inn": 1.3,
-     "fall": 2.3
-    },
-    {
-     "xy": [
-      -25.89,
-      24.54
-     ],
-     "form": "valm",
-     "endefall": 0.94
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 12.0,
-   "takfot": 6.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193870252": {
@@ -1304,34 +592,6 @@
    "takfot": 1.7,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-193971229": {
-   "th": 1.14332,
-   "ender": [
-    {
-     "xy": [
-      67.04,
-      -82.9
-     ],
-     "form": "gavl",
-     "endefall": 0.07
-    },
-    {
-     "xy": [
-      56.35,
-      -78.03
-     ],
-     "form": "halvvalm",
-     "endefall": 0.22,
-     "inn": 1.0,
-     "fall": 0.8
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 7.1,
-   "takfot": 4.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-193972292": {
    "th": 1.15139,
    "ender": [
@@ -1356,32 +616,6 @@
    "maalt_form": "saltak",
    "mone": 7.2,
    "takfot": 4.1,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-193972411": {
-   "th": 1.14302,
-   "ender": [
-    {
-     "xy": [
-      -57.09,
-      31.56
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      -82.05,
-      42.94
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    }
-   ],
-   "takform": "gavl",
-   "maalt_form": "saltak",
-   "mone": 7.7,
-   "takfot": 2.7,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-193992846": {
@@ -1436,34 +670,6 @@
    "takfot": 7.7,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-250003021": {
-   "th": 0.80693,
-   "ender": [
-    {
-     "xy": [
-      218.04,
-      -412.09
-     ],
-     "form": "halvvalm",
-     "endefall": 0.44,
-     "inn": 1.7,
-     "fall": 0.7
-    },
-    {
-     "xy": [
-      212.36,
-      -418.02
-     ],
-     "form": "valm",
-     "endefall": 0.69
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 4.0,
-   "takfot": 2.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-300006318": {
    "th": 1.13143,
    "ender": [
@@ -1492,34 +698,6 @@
    "takfot": 2.5,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-6251765": {
-   "th": 1.20367,
-   "ender": [
-    {
-     "xy": [
-      -17.78,
-      79.85
-     ],
-     "form": "halvvalm",
-     "endefall": 0.35,
-     "inn": 1.2,
-     "fall": 0.5
-    },
-    {
-     "xy": [
-      -23.06,
-      66.12
-     ],
-     "form": "gavl",
-     "endefall": 0.07
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 4.7,
-   "takfot": 3.2,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-6269281": {
    "th": 1.54437,
    "ender": [
@@ -1544,34 +722,6 @@
    "maalt_form": "gavl+halvvalm",
    "mone": 7.6,
    "takfot": 3.5,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6275338": {
-   "th": 0.83522,
-   "ender": [
-    {
-     "xy": [
-      255.89,
-      -240.99
-     ],
-     "form": "halvvalm",
-     "endefall": 0.47,
-     "inn": 2.3,
-     "fall": 1.6
-    },
-    {
-     "xy": [
-      246.52,
-      -232.51
-     ],
-     "form": "valm",
-     "endefall": 0.57
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.5,
-   "takfot": 5.0,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-6275990": {
@@ -1600,34 +750,6 @@
    "takfot": 4.5,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
-  "bnr-6276377": {
-   "th": 0.82018,
-   "ender": [
-    {
-     "xy": [
-      208.93,
-      -398.22
-     ],
-     "form": "halvvalm",
-     "endefall": 0.47,
-     "inn": 2.2,
-     "fall": 1.3
-    },
-    {
-     "xy": [
-      217.53,
-      -389.0
-     ],
-     "form": "gavl",
-     "endefall": 0.16
-    }
-   ],
-   "takform": "gavl+halvvalm",
-   "maalt_form": "gavl+halvvalm",
-   "mone": 7.4,
-   "takfot": 4.7,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
   "bnr-6276385": {
    "th": 0.81668,
    "ender": [
@@ -1654,34 +776,6 @@
    "maalt_form": "pyramide",
    "mone": 8.8,
    "takfot": 5.5,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276393": {
-   "th": 0.83339,
-   "ender": [
-    {
-     "xy": [
-      337.85,
-      -261.2
-     ],
-     "form": "valm",
-     "endefall": 0.58
-    },
-    {
-     "xy": [
-      330.02,
-      -269.82
-     ],
-     "form": "halvvalm",
-     "endefall": 0.4,
-     "inn": 2.2,
-     "fall": 1.8
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.7,
-   "takfot": 4.1,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-6276407": {
@@ -1718,10 +812,8 @@
       351.07,
       -246.51
      ],
-     "form": "halvvalm",
-     "endefall": 0.33,
-     "inn": 1.7,
-     "fall": 1.6
+     "form": "valm",
+     "endefall": 0.33
     },
     {
      "xy": [
@@ -1732,146 +824,10 @@
      "endefall": 0.71
     }
    ],
-   "takform": "halvvalm+valm",
+   "takform": "valm",
    "maalt_form": "pyramide",
    "mone": 8.2,
    "takfot": 3.4,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276423": {
-   "th": 0.811,
-   "ender": [
-    {
-     "xy": [
-      157.39,
-      -395.13
-     ],
-     "form": "valm",
-     "endefall": 0.9
-    },
-    {
-     "xy": [
-      148.78,
-      -386.95
-     ],
-     "form": "valm",
-     "endefall": 0.9
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "helvalm",
-   "mone": 10.2,
-   "takfot": 5.0,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276458": {
-   "th": 0.8627,
-   "ender": [
-    {
-     "xy": [
-      368.47,
-      -227.08
-     ],
-     "form": "valm",
-     "endefall": 0.79
-    },
-    {
-     "xy": [
-      377.76,
-      -216.23
-     ],
-     "form": "halvvalm",
-     "endefall": 0.48,
-     "inn": 2.3,
-     "fall": 1.9
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.3,
-   "takfot": 4.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276474": {
-   "th": 0.82774,
-   "ender": [
-    {
-     "xy": [
-      383.82,
-      -211.03
-     ],
-     "form": "halvvalm",
-     "endefall": 0.45,
-     "inn": 2.2,
-     "fall": 2.1
-    },
-    {
-     "xy": [
-      392.07,
-      -202.05
-     ],
-     "form": "valm",
-     "endefall": 0.55
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.4,
-   "takfot": 3.8,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276490": {
-   "th": 0.8413,
-   "ender": [
-    {
-     "xy": [
-      405.02,
-      -187.68
-     ],
-     "form": "valm",
-     "endefall": 0.56
-    },
-    {
-     "xy": [
-      397.26,
-      -196.36
-     ],
-     "form": "halvvalm",
-     "endefall": 0.36,
-     "inn": 1.8,
-     "fall": 1.4
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.1,
-   "takfot": 4.3,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276539": {
-   "th": 0.85881,
-   "ender": [
-    {
-     "xy": [
-      350.22,
-      -179.3
-     ],
-     "form": "valm",
-     "endefall": 0.69
-    },
-    {
-     "xy": [
-      342.41,
-      -172.56
-     ],
-     "form": "valm",
-     "endefall": 0.59
-    }
-   ],
-   "takform": "valm",
-   "maalt_form": "pyramide",
-   "mone": 9.4,
-   "takfot": 3.2,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-6276741": {
@@ -1942,10 +898,8 @@
       100.34,
       -347.15
      ],
-     "form": "halvvalm",
-     "endefall": 0.5,
-     "inn": 2.4,
-     "fall": 1.7
+     "form": "valm",
+     "endefall": 0.5
     },
     {
      "xy": [
@@ -1958,7 +912,7 @@
      "fall": 1.7
     }
    ],
-   "takform": "halvvalm",
+   "takform": "halvvalm+valm",
    "maalt_form": "pyramide",
    "mone": 8.5,
    "takfot": 4.6,
@@ -1972,8 +926,10 @@
       107.98,
       -329.8
      ],
-     "form": "valm",
-     "endefall": 0.84
+     "form": "halvvalm",
+     "endefall": 0.84,
+     "inn": 2.4,
+     "fall": 1.3
     },
     {
      "xy": [
@@ -1984,38 +940,10 @@
      "endefall": 0.64
     }
    ],
-   "takform": "valm",
+   "takform": "halvvalm+valm",
    "maalt_form": "helvalm",
    "mone": 8.3,
    "takfot": 5.6,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276806": {
-   "th": 1.14042,
-   "ender": [
-    {
-     "xy": [
-      107.61,
-      -318.55
-     ],
-     "form": "valm",
-     "endefall": 0.73
-    },
-    {
-     "xy": [
-      119.46,
-      -323.99
-     ],
-     "form": "halvvalm",
-     "endefall": 0.51,
-     "inn": 2.3,
-     "fall": 2.1
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 8.5,
-   "takfot": 4.4,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-6276814": {
@@ -2036,13 +964,11 @@
       123.39,
       -309.47
      ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 1.5
+     "form": "valm",
+     "endefall": 0.49
     }
    ],
-   "takform": "halvvalm",
+   "takform": "halvvalm+valm",
    "maalt_form": "halvvalm",
    "mone": 8.0,
    "takfot": 4.5,
@@ -2074,32 +1000,6 @@
    "maalt_form": "gavl+halvvalm",
    "mone": 8.3,
    "takfot": 5.8,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "bnr-6276830": {
-   "th": 0.80788,
-   "ender": [
-    {
-     "xy": [
-      173.58,
-      -330.01
-     ],
-     "form": "gavl",
-     "endefall": 0.04
-    },
-    {
-     "xy": [
-      163.35,
-      -320.23
-     ],
-     "form": "valm",
-     "endefall": 0.68
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "gavl+valm",
-   "mone": 7.6,
-   "takfot": 2.8,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "bnr-6277047": {
@@ -2208,88 +1108,6 @@
    "maalt_form": "halvvalm",
    "mone": 8.6,
    "takfot": 4.5,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "pb-13": {
-   "th": 1.11887,
-   "ender": [
-    {
-     "xy": [
-      79.33,
-      74.34
-     ],
-     "form": "valm",
-     "endefall": 0.09
-    },
-    {
-     "xy": [
-      85.16,
-      86.35
-     ],
-     "form": "gavl",
-     "endefall": 0.09
-    }
-   ],
-   "takform": "gavl+valm",
-   "maalt_form": "saltak",
-   "mone": 7.3,
-   "takfot": 4.9,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "pb-68": {
-   "th": 1.32691,
-   "ender": [
-    {
-     "xy": [
-      -138.97,
-      -76.0
-     ],
-     "form": "halvvalm",
-     "endefall": 0.49,
-     "inn": 2.4,
-     "fall": 2.6
-    },
-    {
-     "xy": [
-      -3.22,
-      -109.78
-     ],
-     "form": "valm",
-     "endefall": 0.66
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 12.1,
-   "takfot": 2.9,
-   "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
-  },
-  "pb-69": {
-   "th": 1.33271,
-   "ender": [
-    {
-     "xy": [
-      -16.55,
-      -165.16
-     ],
-     "form": "valm",
-     "endefall": 0.66
-    },
-    {
-     "xy": [
-      -81.53,
-      -149.39
-     ],
-     "form": "halvvalm",
-     "endefall": 0.54,
-     "inn": 2.4,
-     "fall": 2.2
-    }
-   ],
-   "takform": "halvvalm+valm",
-   "maalt_form": "valm (hel eller halv)",
-   "mone": 11.8,
-   "takfot": 3.6,
    "kilde": "DOM − DTM 1 m (verktoy/tak_dom.py, tak_dom.json)"
   },
   "pb-9": {
