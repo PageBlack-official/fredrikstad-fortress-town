@@ -41,6 +41,9 @@ def ll(x, y):
 # TEGNES i rekkefølgen fra lista (Torvet/Torvgaten, Voldportgaten, Kirkegaten, Raadhusgaten, Toldbodgaten, resten)
 liste = open(os.path.join(ROT, 'rapport', 'ligner', 'liste.md'), encoding='utf8').read().split('## HOLDES')[0]
 rader = [(m.group(1), m.group(2)) for m in re.finditer(r'^\| (\S+) \| (.*?) \| \d+ \|', liste, re.M)]
+N = int(os.environ.get('N', '0'))     # N=24: bare de N første husene (ark 1 og 2), ingen oversikt (ligner-2)
+if N:
+    rader = rader[:N]
 A = datalag.husark_alle()
 kam = {}
 for f in glob.glob(os.path.join(GT, 'sv-alle', 'hent-*.json')):
@@ -71,12 +74,13 @@ for id_, navn in rader:
         pkt.append(dict(navn=id_, lat=lat, lon=lon, heading=math.degrees(math.atan2(-nx, -ny)) % 360, pitch=85, fov=75, oye=2.5))
         valg.append((id_, navn, None))
 # Gamlebyen skrått ovenfra (midten av TEGNES-husene, fra sørvest)
-B = {x['id']: x for x in datalag.alle()['bygg']}
-ms = [(sum(q[0] for q in B[i]['p']) / len(B[i]['p']), sum(q[1] for q in B[i]['p']) / len(B[i]['p'])) for i, _ in rader if i in B]
-cx, cy = sum(m[0] for m in ms) / len(ms), sum(m[1] for m in ms) / len(ms)
-h = 35; d = 420 * math.tan(math.radians(55))
-lat, lon = ll(cx - math.sin(math.radians(h)) * d, cy - math.cos(math.radians(h)) * d)
-pkt.append(dict(navn='oversikt', lat=lat, lon=lon, heading=h, pitch=55, fov=55, oye=420))
+B = {} if N else {x['id']: x for x in datalag.alle()['bygg']}
+ms = [] if N else [(sum(q[0] for q in B[i]['p']) / len(B[i]['p']), sum(q[1] for q in B[i]['p']) / len(B[i]['p'])) for i, _ in rader if i in B]
+if not N:
+  cx, cy = sum(m[0] for m in ms) / len(ms), sum(m[1] for m in ms) / len(ms)
+  h = 35; d = 420 * math.tan(math.radians(55))
+  lat, lon = ll(cx - math.sin(math.radians(h)) * d, cy - math.cos(math.radians(h)) * d)
+  pkt.append(dict(navn='oversikt', lat=lat, lon=lon, heading=h, pitch=55, fov=55, oye=420))
 
 PW = os.path.join(os.path.dirname(ROT), 'repo', 'node_modules', 'playwright', 'index.js')
 if not os.path.exists(PW):
@@ -114,6 +118,8 @@ for n, del_ in enumerate(ark, 1):
             a.paste(bilde(s), (c * (pw + 6), y + topp))
         d.text((4, y + topp + ph + 5), f"{id_}  {navn[:150]}", fill=(20, 20, 20), font=f)
     a.save(os.path.join(UT, f'ligner-gate-{n}.jpg'), quality=82); print('ark', n, a.size)
+if N:
+    sys.exit(0)
 a = Image.new('RGB', (pw * 2 + 6, ph + topp), (250, 250, 248)); d = ImageDraw.Draw(a)
 for c, u in enumerate(('foer', 'etter')):
     d.text((c * (pw + 6) + 4, 4), ('FØR' if u == 'foer' else 'ETTER') + ' (Gamlebyen skrått ovenfra, fra SV)', fill=(20, 20, 20), font=f)
