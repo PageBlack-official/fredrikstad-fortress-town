@@ -3,7 +3,7 @@
 
 Leser kilder/husregister/tak_dom.json (målt endefall per ende, verktoy/tak_dom.py) og det kartet tegner uten dette laget
 (datalag.alle() med TAK_DOM_ENDER=0), og finner hvert hus der målt endeform ≠ tegnet endeform. Per ende: gavl < 0,20 ≤ halvvalm
-< 0,55 ≤ valm (grensene i tak_dom). Forskjellene skrives til kilder/tak-dom-ender.json, som datalag.legg_paa_tak_dom leser.
+< 0,55 ≤ valm (grensene i tak_dom). Endefall over 1,0 er usikkert og hoppes over. Forskjellene skrives til kilder/tak-dom-ender.json, som datalag.legg_paa_tak_dom leser.
 
 Halvvalm: inn = endefall × halv bredde (1,0–2,4 m), fall = inn × (møne − takfot) / halv bredde, avrundet til 0,1.
 Tegnet endeform: høyden på takflaten 0,3 m inn fra midten av endeveggen, som andel av takets høyde: ≥ 0,9 gavl, ≥ 0,25 halvvalm,
@@ -122,6 +122,8 @@ def main(tort=False):
             grunn = f'under {MIN_PIKSLER} piksler'
         elif (m.get('under_tre') or 0) > MAKS_TRE:
             grunn = 'over 30 % under trekroner'
+        elif max(m.get('endefall') or [0]) > 1.0:
+            grunn = 'endefall over 1,0 (profilen når ikke mønet innen halv bredde; usikkert)'
         elif m['mone'] - m['takfot'] < MIN_TAK:
             grunn = f'møne − takfot under {MIN_TAK} m'
         elif str(x.get('takform') or '').split(':')[-1].startswith(IKKE_FORM) or x.get('_knekk'):

@@ -70,8 +70,8 @@ for i in set(topp) | set(kontroll):
     # skrått ovenfra, fra siden så begge endene synes (på tvers av mønet, 30° vridd)
     h = (math.degrees(math.atan2(v[0], v[1])) + 90 + 30) % 360
     s = max(TD[i]['L'], 12)
-    pkt.append(kamera(i + '-skraa', m[0], m[1], h, 55, s * 1.3, fov=50))
-    pkt.append(kamera(i + '-oven', m[0], m[1], (math.degrees(math.atan2(v[0], v[1]))) % 360, 1, s * 2.2, fov=50))
+    pkt.append(kamera(i + '-skraa', m[0], m[1], h, 55, min(s * 1.1, 40), fov=50))
+    pkt.append(kamera(i + '-oven', m[0], m[1], (math.degrees(math.atan2(v[0], v[1]))) % 360, 1, min(s * 2.0, 70), fov=50))
 env = dict(os.environ, PW_GPU='1', PW_MODUL=PW, BREDDE='1000', HOYDE='640', PATH='/usr/local/bin:' + os.environ.get('PATH', ''))
 for u in ('foer', 'etter'):
     d = os.path.join(ARB, u); pf = os.path.join(d, 'standpunkter.json'); json.dump(pkt, open(pf, 'w'))
@@ -113,7 +113,7 @@ for n in range(3):
             d.text((x0 + k * (pw + 6) + 6, y0 + 4), 'FØR' if u == 'foer' else 'ETTER', fill=(255, 255, 255), font=F, stroke_width=2, stroke_fill=(0, 0, 0))
         c_ = liste[i]
         d.text((x0 + 4, y0 + ph + 4), f'{i}  {c_[1] or "(uten navn)"}', fill=(20, 20, 20), font=F)
-        d.text((x0 + 4, y0 + ph + 22), f'ende 1/ende 2: {c_[2]} → {c_[3]}   målt {TD[i]["form"]} {TD[i]["endefall"]}', fill=(70, 70, 70), font=FS)
+        d.text((x0 + 4, y0 + ph + 22), f'ende 1/ende 2: {c_[2]} -> {c_[3]}   målt {TD[i]["form"]} {TD[i]["endefall"]}', fill=(70, 70, 70), font=FS)
     a.save(os.path.join(UT, f'tak-hele-byen-hus-{n + 1}.jpg'), quality=85); print('hus', n + 1, a.size)
 
 # kontroll: DOM − DTM i husets akser (gråtone, 0,5 m) | etter ovenfra
@@ -146,5 +146,5 @@ for j, i in enumerate(kontroll):
     d.text((x0 + pw + 12, y0 + 4), 'ETTER ovenfra', fill=(255, 255, 255), font=F, stroke_width=2, stroke_fill=(0, 0, 0))
     c_ = liste[i]
     d.text((x0 + 4, y0 + ph + 4), f'{i}  {c_[1] or "(uten navn)"}', fill=(20, 20, 20), font=F)
-    d.text((x0 + 4, y0 + ph + 22), f'{c_[2]} → {c_[3]}   endefall {TD[i]["endefall"]}  (ende 1 til venstre i ruta)', fill=(70, 70, 70), font=FS)
+    d.text((x0 + 4, y0 + ph + 22), f'{c_[2]} -> {c_[3]}   endefall {TD[i]["endefall"]}  (ende 1 til venstre i ruta)', fill=(70, 70, 70), font=FS)
 a.save(os.path.join(UT, 'tak-hele-byen-kontroll.jpg'), quality=85); print('kontroll', a.size)
