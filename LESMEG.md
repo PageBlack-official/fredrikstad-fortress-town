@@ -1021,3 +1021,6 @@ senter 6,68 b 4,63 takfot 6,3 spiss 8,0, fløy SØ senter 7,94 b 3,56 takfot 5,9
 NØ-gavlen satt lik SV (antatt), to piper ved mønet (6,1 og 9,0 m fra SV), `takarker: lest` (modellens SØ-ark er bakfløyen). Farger =
 Vegars «rød tegl» fra paletten. Regel 52 leser `takfot/spiss` på fløyene. Bevis: `fasit.py sjekk` bare dette huset; før/etter-ark i
 ~/Claude/sot-deler-16122026-foer-etter.jpg.
+
+## Tak for hele byen (16.12, tak-hele-byen-16122026)
+    ~/sot-maskin/py/bin/python verktoy/tak_fra_dom.py [--tørt] && ~/sot-maskin/py/bin/python verktoy/floy_dom.py [--tørt]     takendene og fløyene gjennom taket fra DOM − DTM for alle hus (kilder/tak-dom-ender.json, kilder/husregister/floy_dom.json; lister i rapport/tak-dom/), lagt på av datalag.legg_paa_tak_dom etter takakse og før Vegars lag; bilder: verktoy/tak_bilder.py <før-commit>

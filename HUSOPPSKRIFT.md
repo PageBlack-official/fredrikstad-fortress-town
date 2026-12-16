@@ -13,6 +13,7 @@ Kommunens omriss + takfot + møne. Omrisset er trolig takkanten (FKB skiller tak
 
 ## 2. Tak (ett oppslag)
 Høydekartet i husets akser (`dom-rute.py <bnr> 0.5`, ligger i prøvemappa `proeve-marketenteriet-16122026/se/`) viser formen som tall. Velg del: sal, valm, halvvalm, pult, flatt. Legg til fløyer og arker (senter, bredde, takfot, spiss) og piper.
+Tak for hele byen på én gang: `verktoy/tak_fra_dom.py && verktoy/floy_dom.py` (endene og fløyene fra DOM − DTM, alle hus; lista i rapport/tak-dom/).
 
 ## 3. Vegger
 Én vegg om gangen, flat, venstre → høyre sett utenfra. Åpninger fra rettet foto eller Gemini-bokser. Rader og akser, ikke enkeltmål. Samme vindu i samme rad har samme størrelse og høyde.
