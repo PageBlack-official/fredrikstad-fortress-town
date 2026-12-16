@@ -129,6 +129,7 @@ def alle(raa=False):
     import takakse
     data = takakse.rett_alle(legg_paa_dom(data), hopp_over=set(husark_ark()) | set(dom_hus()))  # Vegars dom (Del A) står fryst
     data.pop('_takakse', None)
+    data = legg_paa_tak_dom(data)     # endene på taket målt i høydemodellen (tak-hele-byen-16122026, verktoy/tak_fra_dom.py)
     _vm_sti = os.path.join(ROT, 'kilder', 'vegg-materiale.json')
     if os.path.exists(_vm_sti):
         _vm_hus = (json.load(open(_vm_sti, encoding='utf-8')) or {}).get('hus') or {}
@@ -146,6 +147,73 @@ def alle(raa=False):
             elif _mat == 'tegl':
                 _x['vegg_tegl_lest'] = 1
     return legg_paa_vegar(data)   # Vegars rettinger (kilder/vegar.json, verktoy/rett.py) står øverst: siste lag
+
+
+# ---- endene på taket fra høydemodellen, hele byen (tak-hele-byen-16122026) ----
+# kilder/tak-dom-ender.json skrives av verktoy/tak_fra_dom.py: per hus mønets retning (fra de målte endene i tak_dom.json) og formen
+# per ende (gavl / halvvalm med inn og fall / valm). Taket bygges på nytt med tak_enkel over ett rektangel; mønehøyden og takfoten
+# beholdes, halvvalmen går inn `inn` m fra gavlveggen (samme fall som langsidene). Piper og arker følger det nye taket.
+# Laget ligger etter takakse og før Vegars lag (vegar.json vinner). TAK_DOM_ENDER=0 gir kartet uten (det tak_fra_dom.py leser).
+TAK_DOM_FIL = os.path.join(ROT, 'kilder', 'tak-dom-ender.json')
+
+
+def tak_dom_ender_bygg(x, R):
+    """Bygger taket til x etter R = {th, ender: [{xy, form, inn}]}. Gir True når taket er bygd."""
+    import sys
+    if os.path.join(ROT, 'verktoy') not in sys.path:
+        sys.path.insert(0, os.path.join(ROT, 'verktoy'))
+    import numpy as np
+    import tak_enkel as TE
+    from shapely.geometry import Polygon
+    if not x.get('tak2') or len(x.get('p') or []) < 3:
+        return False
+    gammel = max(q[2] for f in x['tak2'] for q in f) * (x.get('th') or 1.0)
+    if gammel <= 0:
+        return False
+    P = Polygon(x['p']).buffer(0)
+    th, K = TE.kropper(P, None, maks=1)     # mønet følger hovedfasaden (takakse); R['th'] (målt akse) velger bare hvilken vei
+    k = dict(K[0])
+    E = R['ender']
+    a, b = TE.til_lokal(np.array([E[0]['xy'], E[1]['xy']], float), th)
+    k['langs'] = abs(b[0] - a[0]) >= abs(b[1] - a[1])
+    si = 0 if k['langs'] else 1
+    s0, s1 = (k['u0'], k['u1']) if k['langs'] else (k['v0'], k['v1'])
+    hm = ((k['v1'] - k['v0']) if k['langs'] else (k['u1'] - k['u0'])) / 2
+    ef = ['sal', 'sal']; halv = []
+    for e_, m in zip(E, (a, b)):
+        i = 0 if abs(m[si] - s0) < abs(m[si] - s1) else 1
+        f = {'gavl': 'sal'}.get(e_['form'], e_['form'])
+        ef[i] = f
+        if f == 'halvvalm':
+            halv.append(max(0.0, min(1.0 - float(e_.get('inn', HALVVALM_INN)) / hm, 0.98)))
+    if ef == ['sal', 'sal']:
+        k['form'] = 'sal'
+    else:
+        k['form'] = 'halvvalm' if 'halvvalm' in ef else 'valm'
+        k['ende_former'] = tuple(ef)
+        if halv:
+            k['halv'] = sum(halv) / len(halv)     # tak_enkel har én halv per kropp; to ulike halvvalmer tas som snittet
+    k['ender'] = ('fri', 'fri')
+    tak2, gavl2 = TE.tak_hus(P, dict(th=th, kropper=[k]))
+    tmax = max((q[2] for f in tak2 for q in f), default=0) or 1.0
+    x['tak2'], x['gavl2'], x['th'] = tak2, gavl2, round(gammel / tmax, 3)
+    x['takform'] = R.get('takform') or x.get('takform')
+    x.pop('takakse', None)        # sk står (src/07 tegner tak2 først), så bare takfeltene endres
+    for felt in ('piper', 'arker'):
+        if x.get(felt):
+            x[felt] = [[q[0], q[1], round(x['h'] + (tak_t(x, q[0], q[1]) or 0) * x['th'], 2)] + list(q[3:]) for q in x[felt]]
+    return True
+
+
+def legg_paa_tak_dom(data):
+    if os.environ.get('TAK_DOM_ENDER', '1') == '0' or not os.path.exists(TAK_DOM_FIL):
+        return data
+    H = (json.load(open(TAK_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
+    ind = indeks(data['bygg'])
+    for id_, R in H.items():
+        if id_ in ind and not data['bygg'][ind[id_]].get('skjul'):
+            tak_dom_ender_bygg(data['bygg'][ind[id_]], R)
+    return data
 
 
 # ---- Vegars rettinger: øverste lag (03.12, KILDERANG.md: Vegar > målt/tegning > lest > regel) ----
