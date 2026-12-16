@@ -704,11 +704,22 @@ DATA.bygg.forEach((b,i)=>{
     const flate=(pos,c)=>{ const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.computeVertexNormals();
       const m=new THREE.Mesh(g,c); m.castShadow=m.receiveShadow=true; legg(m); };
     const mv=mat(F.vegg||wall,dim,F.vegg?null:b.veggs,{ds:true}), mg=mat(F.gavl||[244,244,240],dim,null,{ds:true}), mr=mat(F.tak||roof,dim,F.tak?null:b.taks,{ds:true});   // F.tak/F.vegg: arkens egne farger (PAG-1986)
+    if(F.gjennom){
+      // FLØY GJENNOM TAKET (deler-16122026, Marketenteriet): murt gavl i fasadelivet. Fronten er ÉN flate fra under bakken til spissen
+      // i veggens stoff (tegl som veggen), uten list og uten kant ved hovedtakfoten (datalag klipper hovedtakets takfot foran fløyen).
+      // Vangene går fra hovedtakfoten til fløyens takfot bak til F.dyp; bak lukkes fløyen med en gavltrekant (synes bare der
+      // spissen står over hovedmønet). Saltaket går inn til F.dyp, der mønet møter hovedtakets flate.
+      const mt=mat(F.vegg||wall,dim,F.vegg?null:b.veggs,{ds:true,tegl:!!b.vegg_tegl||(TEKSTUR&&!!b.vegg_tegl_lest)}), zb=-grunn-0.3;
+      const G0=P(ax+nx*o,ay+ny*o,zb), H0=P(bx+nx*o,by+ny*o,zb), Tb=P(mx-nx*D,my-ny*D,z2);
+      flate([...quad(G0,H0,B1,A1), ...tri(A1,B1,T)], mt);                                  // fronten: bakke -> takfot -> spiss, én flate
+      flate([...quad(A0,Ab,Ab1,A1), ...quad(B0,Bb,Bb1,B1), ...tri(Ab1,Bb1,Tb)], mt);        // vangene og gavlen bak
+    } else {
     flate([...quad(A0,B0,B1,A1), ...quad(A0,Ab,Ab1,A1), ...quad(B0,Bb,Bb1,B1)], mv);   // frontveggen og vangene (bak i taket)
     flate(tri(A1,B1,T), mg);                                                           // gavltrekanten
     const lh=0.16, lu=0.1, l0=P(ax+nx*(o+lu)-ex*0.1,ay+ny*(o+lu)-ey*0.1,z1-lh), l1=P(bx+nx*(o+lu)+ex*0.1,by+ny*(o+lu)+ey*0.1,z1-lh),
       l2=P(bx+nx*(o+lu)+ex*0.1,by+ny*(o+lu)+ey*0.1,z1), l3=P(ax+nx*(o+lu)-ex*0.1,ay+ny*(o+lu)-ey*0.1,z1);
     flate([...quad(l0,l1,l2,l3), ...quad(l3,l2,B1,A1)], mg);                             // listen under trekanten (front og overside)
+    }
     const k=(x,y,z)=>P(x+nx*oh,y+ny*oh,z), Ra=k(ax-ex*0.15,ay-ey*0.15,z1-0.05), Rb=k(bx+ex*0.15,by+ey*0.15,z1-0.05), Rt=k(mx,my,z2+0.12);
     const Rab=P(ax-ex*0.15-nx*D,ay-ey*0.15-ny*D,z1-0.05), Rbb=P(bx+ex*0.15-nx*D,by+ey*0.15-ny*D,z1-0.05), Rtb=P(mx-nx*D,my-ny*D,z2+0.12);
     flate([...quad(Ra,Rab,Rtb,Rt), ...quad(Rt,Rtb,Rbb,Rb)], mr);                        // saltaket bakover inn i hovedtaket

@@ -820,9 +820,12 @@ def husark_element_vektor(F, e):
 
 ENDEPLAN_LOGG = []   # (id, ende, skjev, dybde, fall) per endeplan som er lagt langs veggen eller med dybde; bare til prøving
 SKJEV_ENDE = 1.5     # grader: en endevegg som står mer enn dette skjevt mot mønet, får endeplanet langs veggen (PAG-1987)
+# HALVVALM som del (deler-16122026, Marketenteriet): takform.ender[].inn = m fra gavlveggen til der mønet starter, .fall = m fra
+# mønet ned til toppen av gavlveggen (gavlen kuttes vannrett der). Står bare ett av dem, tas standarden for det andre
+HALVVALM_INN, HALVVALM_FALL = 1.6, 1.1
 
 
-def _husark_endeplan(P, th, k, T, TE, x):
+def _husark_endeplan(P, th, k, T, TE, x, H=None):
     """Endeplanene til en valm/halvvalm i husarkveien (PAG-1987, GEOMETRI 10 kodehull 1 og 2). Gir (plan0, plan1) i lokal ramme
     (t = a*u + b*v + c) eller None per ende (da standardplanet i tak_enkel.plan_kropp: vinkelrett på mønet i rektangelets ende).
 
@@ -839,13 +842,23 @@ def _husark_endeplan(P, th, k, T, TE, x):
     s0, s1 = (k['u0'], k['u1']) if langs else (k['v0'], k['v1'])
     q0, q1 = (k['v0'], k['v1']) if langs else (k['u0'], k['u1'])
     hm = (q1 - q0) / 2
-    dyb = [None, None]
+    dyb = [None, None]; fal = [None, None]
     if T.get('ender'):
         for E in T['ender']:
-            if E.get('dybde') is None:
+            nye = E.get('inn') is not None or E.get('fall') is not None
+            if E.get('dybde') is None and not nye:
                 continue
             m = TE.til_lokal(np.array([E['xy']], float), th)[0]
-            dyb[0 if abs(m[si] - s0) < abs(m[si] - s1) else 1] = float(E['dybde'])
+            e_ = 0 if abs(m[si] - s0) < abs(m[si] - s1) else 1
+            if E.get('dybde') is not None:
+                dyb[e_] = float(E['dybde'])
+            if nye:
+                # del HALVVALM (deler-16122026): inn og fall per ende; fall gir gavlens topp (mønet − fall) som andel av takhøyden
+                if E.get('dybde') is None:
+                    dyb[e_] = float(E.get('inn', HALVVALM_INN))
+                if H and H.get('mone') is not None and H['mone'] > H['takfot']:
+                    zg = H['mone'] - float(E.get('fall', HALVVALM_FALL))
+                    fal[e_] = max(0.0, min((zg - H['takfot']) / (H['mone'] - H['takfot']), 0.98))
     elif T.get('dybde') is not None:
         e = 0 if k['ende_former'][0] == T['form'] else 1
         dyb[e] = float(T['dybde'])
@@ -882,7 +895,7 @@ def _husark_endeplan(P, th, k, T, TE, x):
         if skj <= SKJEV_ENDE:
             n = np.array([1.0, 0.0] if si == 0 else [0.0, 1.0]) * (1 if e == 0 else -1)
             w = np.array([send, 0.0] if si == 0 else [0.0, send])
-        løft = k.get('halv', TE.HALV) * hm if fe == 'halvvalm' else 0.0
+        løft = (fal[e] if fal[e] is not None else k.get('halv', TE.HALV)) * hm if fe == 'halvvalm' else 0.0
         kk = 1.0
         if dyb[e] is not None:
             kk = (hm - løft) / max(dyb[e] * abs(n[si]), 0.3)
@@ -977,7 +990,7 @@ def _husark_tak(x, a):
         tg = d_ * g / hk if g <= hk else d_ + (g - hk) / max(hm - hk, 1e-6) * (hm_t - d_)
         k['halv'] = max(0.0, min(tg / hm_t, 0.98))
     if T['form'] in ('halvvalm', 'valm') and k.get('ende_former'):
-        k['ende_plan'] = _husark_endeplan(P, th, k, T, TE, x)
+        k['ende_plan'] = _husark_endeplan(P, th, k, T, TE, x, H)
     tak2, gavl2 = TE.tak_hus(P, dict(th=th, kropper=[k]))
     tmax = max(q[2] for f in tak2 for q in f) or 1.0
     thn = round((H['mone'] - H['takfot']) / tmax, 3)
@@ -999,6 +1012,70 @@ def _husark_tak(x, a):
                    for a_, b_ in zip(pts[:-1], pts[1:])]
         gavl2 = ny
     return tak2, gavl2, thn
+
+
+def _floy_dyp(x, H, p, n, spiss):
+    """Dybden (m inn fra fasadelivet) til en fløy gjennom taket: der fløyens møne møter hovedtakets flate. Står spissen over
+    hovedmønet, går fløyen til mønelinja (midt i huset); src/07 lukker den bak med en gavltrekant (deler-16122026)."""
+    from shapely.geometry import Polygon as _Pg, LineString as _LS
+    P = _Pg(x['p'])
+    inn = _LS([(p[0] - n[0] * 0.05, p[1] - n[1] * 0.05), (p[0] - n[0] * 60, p[1] - n[1] * 60)]).intersection(P)
+    W = inn.length + 0.05 if not inn.is_empty else 8.0
+    hm = W / 2; mone = H.get('mone') or (H['takfot'] + hm)
+    fall = (mone - H['takfot']) / hm
+    d = (spiss - H['takfot']) / fall if fall > 0 else hm
+    return round(min(d, hm), 2)
+
+
+def _klipp_takfot_ved_floy(tak2, front):
+    """Hovedtakets takfot tas bort der en fløy gjennom taket står (deler-16122026): en stripe fra fasadelivet 0,12 m inn, over
+    fløyens bredde. Uten den stikker takfoten (utvidet 6 cm i src/07) ut foran fløyveggen som en vannrett kant. Resten av
+    hovedtaket inne i fløyen ligger under fløytaket og mellom vangene, og synes ikke."""
+    import numpy as np
+    from shapely.geometry import Polygon as _Pg
+    kutt = []
+    for F in front:
+        (ax, ay), (bx, by), (nx, ny) = F['a'], F['b'], F['n']
+        kutt.append(_Pg([(ax + nx * 1.0, ay + ny * 1.0), (bx + nx * 1.0, by + ny * 1.0), (bx - nx * 0.12, by - ny * 0.12),
+                         (ax - nx * 0.12, ay - ny * 0.12)]))
+    ny_ = []
+    for f in tak2:
+        A = np.array([[q[0], q[1], 1.0] for q in f]); t = np.array([q[2] for q in f])
+        pl = np.linalg.lstsq(A, t, rcond=None)[0]
+        G = _Pg([(q[0], q[1]) for q in f]).buffer(0)
+        if not any(G.intersects(K) for K in kutt):
+            ny_.append(f)
+            continue
+        for K in kutt:
+            G = G.difference(K)
+        for g in (list(G.geoms) if hasattr(G, 'geoms') else [G]):
+            if g.is_empty or g.geom_type != 'Polygon' or g.area < 0.01:
+                continue
+            g = g.simplify(0.005)
+            ny_.append([[round(c[0], 3), round(c[1], 3), round(float(pl[0] * c[0] + pl[1] * c[1] + pl[2]), 3)]
+                        for c in list(g.exterior.coords)[:-1]])
+    return ny_
+
+
+def _trapp_under_dor(a, H, har):
+    """TRAPP UNDER DØR (deler-16122026, HUSOPPSKRIFT 4: dør over bakken -> trapp, alltid, også bak et gjerde; A4: bare under dør).
+    Slås på per hus med hus.trapp_under_dor = true. Hver dør med underkant over 0,12 m og uten egen trapp i arket får en trapp:
+    trinn fra døra (dor.trinn) eller z/0,17, 0,3 m per trinn, 0,3 m bredere enn døra, i sokkelens stein."""
+    ut = []
+    for F in a['fasader']:
+        (ax, ay), (ex, ey), (nx, ny), _ = _fasade_ramme(F)
+        eget = [e for e in F['elementer'] if e.get('form') == 'trapp']
+        for d in F['elementer']:
+            if d.get('form') != 'dor' or not (d.get('z') or 0) > 0.12:
+                continue
+            if any(abs(t['u'] - d['u']) <= max(t['b'], d['b']) / 2 for t in eget):
+                continue
+            n_ = int(d.get('trinn') or max(1, round(d['z'] / 0.17)))
+            so = H.get('sokkel') or {}
+            ut.append(dict(x=round(ax + ex * d['u'], 2), y=round(ay + ey * d['u'], 2), n=[round(nx, 4), round(ny, 4)], b=round(d['b'] + 0.3, 2),
+                           h=d['z'], dyp=round(0.3 * n_, 2), trinn=n_, farge=so.get('farge', [150, 146, 140]), skygge=so.get('skygge'),
+                           stein=so.get('type') == 'naturstein', rekkverk=None))
+    return ut
 
 
 def legg_paa_husark(data, ark=None):
@@ -1094,8 +1171,15 @@ def legg_paa_husark(data, ark=None):
                 px, py = ax + ex * e['u'], ay + ey * e['u']
                 if e['form'] == 'ark':
                     hb = e['b'] / 2
+                    vh_, rs_, dp_ = e.get('vegg_h'), e.get('reis'), e.get('dyp')
+                    if e.get('takfot') is not None:
+                        # FLØY GJENNOM TAKET (deler-16122026): takfot og spiss over bakken i stedet for vegg_h/reis over hovedtakfoten
+                        vh_ = round(float(e['takfot']) - H['takfot'], 3); rs_ = round(float(e['spiss']) - float(e['takfot']), 3)
+                    if e.get('gjennom'):
+                        dp_ = _floy_dyp(x, H, (px, py), (nx, ny), H['takfot'] + vh_ + rs_) if dp_ is None else dp_
                     front.append(dict(a=[round(px - ex * hb, 2), round(py - ey * hb, 2)], b=[round(px + ex * hb, 2), round(py + ey * hb, 2)],
-                                      n=[round(nx, 4), round(ny, 4)], z0=H['takfot'], vegg_h=e['vegg_h'], reis=e['reis'], dyp=e['dyp'],
+                                      n=[round(nx, 4), round(ny, 4)], z0=H['takfot'], vegg_h=vh_, reis=rs_, dyp=dp_,
+                                      **({'gjennom': 1} if e.get('gjennom') else {}),
                                       gavl=e.get('gavl', H.get('listverk')),
                                       # egen takfarge og frontfarge på arken (PAG-1986, GEOMETRI 9 kodehull 3: kobberarkene på Voldgt. 11 SØ)
                                       **({'tak': [int(c) for c in e['takfarge']]} if e.get('takfarge') else {}),
@@ -1227,6 +1311,10 @@ def legg_paa_husark(data, ark=None):
             vind += beholdt
         # takarkene (dormers) i modellen: arket eier dem bare når det sier at de er lest (takarker = «lest»). Ellers står modellens,
         # merket ukjent i registeret (PAG-1738 22.11: Tøyhusgt. 45 og Færgeportgt. 83 mistet tre takarker hver ved godkjenning)
+        if H.get('trapp_under_dor'):
+            trapper += _trapp_under_dor(a, H, trapper)
+        if any(F_.get('gjennom') for F_ in front) and x.get('tak2'):
+            x['tak2'] = _klipp_takfot_ved_floy(x['tak2'], [F_ for F_ in front if F_.get('gjennom')])
         x['vind'] = vind; x['frontispiser'] = front; x['trapper'] = trapper
         x['arker'] = [] if a.get('takarker') == 'lest' else (x.get('arker') or [])
         if not H.get('takform'):

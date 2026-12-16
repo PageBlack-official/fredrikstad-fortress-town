@@ -997,3 +997,27 @@ Huskortet tåler lang tekst (src/16_interaksjon.js «lang tekst», src/stil.css,
   `<meta name="bygg-sum">` = sha256 av siden (12 tegn): skiller to ulike bygg også når MAALT (../gemini-test, utenfor repoet) er endret.
 - Hygge og Lykke pekte på pb-66, som ble slått sammen inn i bnr-193867928 (Voldportgaten 75). Regel 47 er fortsatt rød for en dobbel
   fra VF&H-runden: «Du og jeg pappa» (osm-n10100990020 på bnr-193867944, vfh-2198003 på bnr-193868622).
+
+## Tre deler i husbyggeren (16.12, deler-16122026, bevist på Marketenteriet)
+HUSOPPSKRIFT.md (roten) er oppskriften: hus = deler som puslespill, kildene gir målene, det skal ligne fra gata. Tre deler manglet;
+de ligger nå i husarkveien (`datalag.legg_paa_husark` → src/07) og kan brukes av alle hus, men er bare slått på for bnr-193868037.
+1. **HALVVALM** (`hus.takform.ender[].inn` / `.fall`): `inn` = m fra gavlveggen til der mønet starter, `fall` = m fra mønet ned til
+   toppen av gavlveggen. Står bare én av dem, er standarden 1,6 / 1,1 (`datalag.HALVVALM_INN/FALL`). Gavlveggen kuttes vannrett i
+   mønet − fall (gavl2 fra tak_enkel). Bygget på det som fantes (`dybde`, `gavl_til`, PAG-1987): `inn` er dybden, `fall` er
+   halvvalmens løft per ende. `ender[].dybde` og `takform.gavl_til` virker som før.
+2. **FLØY GJENNOM TAKET** (fasade-element `form: ark` med `gjennom: true`, `u` = senter langs veggen, `b` = bredde, `takfot` og
+   `spiss` i m over bakken): murt gavl i fasadelivet. Bygd videre på `frontispiser` i src/07 (ingen parallell del): fronten er ÉN flate
+   i veggens stoff (tegl) fra under bakken til spissen, uten list og uten kant ved hovedtakfoten. `datalag._klipp_takfot_ved_floy`
+   tar bort hovedtakets takfot (0,12 m inn) foran fløyen, så takkanten ikke stikker ut over fløyveggen. Dybden (`_floy_dyp`) er der
+   fløymønet møter hovedtakets flate; står spissen over hovedmønet, går fløyen til mønelinja og lukkes bak med en gavltrekant.
+   Uten `gjennom` er arken som før (vegg_h/reis/dyp, lys gavltrekant med list).
+3. **TRAPP UNDER DØR** (`hus.trapp_under_dor: true`): hver dør med underkant over 0,12 m og uten egen `trapp` i arket får trapp, på
+   alle fasader (også bak). Trinn fra `dor.trinn` eller z/0,17, 0,3 m per trinn, 0,3 m bredere enn døra, i sokkelens stein (A4: bare
+   under dør; HUSOPPSKRIFT 4: alltid, også bak et gjerde).
+Teglregelen (HUSOPPSKRIFT 4): ingen etasjebånd på tegl og mur. Gesims under takfoten er IKKE slått på for Marketenteriet: gesimsen i
+src/07 er en ring rundt huset og ville tegnet kanten over fløyveggene som del 2 fjerner. Den må deles ved fløyene først.
+Marketenteriet (husarket, godkjent 16.12 til dom): takfot 3,9, møne 7,6, halvvalm 1,6/1,1 i begge ender (NØ antatt lik SV), fløy NV
+senter 6,68 b 4,63 takfot 6,3 spiss 8,0, fløy SØ senter 7,94 b 3,56 takfot 5,96 spiss 7,5, fire vinduer og dør på hver langside,
+NØ-gavlen satt lik SV (antatt), to piper ved mønet (6,1 og 9,0 m fra SV), `takarker: lest` (modellens SØ-ark er bakfløyen). Farger =
+Vegars «rød tegl» fra paletten. Regel 52 leser `takfot/spiss` på fløyene. Bevis: `fasit.py sjekk` bare dette huset; før/etter-ark i
+~/Claude/sot-deler-16122026-foer-etter.jpg.

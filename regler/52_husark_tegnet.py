@@ -92,7 +92,7 @@ for id_, a in datalag.husark_ark().items():
             if datalag.er_fasadefelt(e):
                 continue
             if e['form'] == 'ark':
-                if not any(abs(math.hypot(f['b'][0] - f['a'][0], f['b'][1] - f['a'][1]) - e['b']) < 0.05 and abs(f['reis'] - e['reis']) < 0.05 for f in x.get('frontispiser') or []):
+                if not any(abs(math.hypot(f['b'][0] - f['a'][0], f['b'][1] - f['a'][1]) - e['b']) < 0.05 and abs(f['reis'] - (e['reis'] if e.get('takfot') is None else e['spiss'] - e['takfot'])) < 0.05 for f in x.get('frontispiser') or []):   # fløy gjennom taket: takfot/spiss (deler-16122026)
                     mangler.append(f"{F['navn']}: ark u {e['u']}")
                 continue
             if e['form'] == 'felt':   # pusset felt (PAG-1756): et veggfelt med arkets ender, farge og høyde

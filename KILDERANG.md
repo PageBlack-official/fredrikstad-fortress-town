@@ -67,3 +67,8 @@ Rang: **1 Vegar** (dom, rettelser med hvem=Vegar, vegar-vegger) > **2 målt og t
 6. `takakse` og `tak_etter_kilde` blir rang 4 og 2-kandidater for takform, med samme velger.
 7. hvem.py leser rang og kilde direkte fra `kilderang` i stedet for å spore bakover.
 8. Bevis: `fasit.py sjekk` før og etter hvert steg; bare endringene som følger av motsigelsene over skal vises.
+
+## Åpen regel (16.12, deler-16122026): FKB-omrisset er trolig takkanten
+Marketenteriet: SEFRAK 13,7 × 7,6 m (veggen) mot FKB-omrisset 14,0 × 8,5 m. FKB skiller takkant og fasadeliv, og omrisset i kartet er
+trolig takkanten; veggen står da litt innenfor. HUSOPPSKRIFT 1 sier «ikke undersøk, bruk regelen», men regelen er IKKE brukt ennå:
+kartet tegner fortsatt veggen i omrisset for alle hus. Avgjøres i egen pakke (den flytter alle vegger og alle åpninger).
