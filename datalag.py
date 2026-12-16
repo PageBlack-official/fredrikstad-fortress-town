@@ -205,14 +205,60 @@ def tak_dom_ender_bygg(x, R):
     return True
 
 
+FLOY_DOM_FIL = os.path.join(ROT, 'kilder', 'husregister', 'floy_dom.json')
+
+
+def floy_dom_bygg(x, R):
+    """Fløy gjennom taket (del 2 fra deler-16122026) på et hus uten godkjent ark, fra floy_dom.json (verktoy/floy_dom.py): de klare
+    fløyene (paa) blir frontispiser med gjennom. Høydene er målt over bakken i DOM; takfoten og spissen legges relativt til
+    husets takfot (x['h']) med målt takfot som null, så fløyen står like høyt over taket som målt."""
+    import numpy as np
+    from shapely.geometry import LineString as _LS, Polygon as _Pg
+    if not x.get('tak2') or not x.get('h'):
+        return
+    E0, E1 = np.array(R['ende_xy'], float)
+    u = (E1 - E0) / np.linalg.norm(E1 - E0); w = np.array([-u[1], u[0]]); c = (E0 + E1) / 2
+    P = _Pg(x['p']).buffer(0)
+    gammel = max(q[2] for f in x['tak2'] for q in f) * (x.get('th') or 1.0)
+    H = dict(takfot=float(x['h']), mone=float(x['h']) + gammel)
+    front = []
+    for f in R['floyer']:
+        if not f.get('paa'):
+            continue
+        n = w * f['side']
+        m = c + u * f['s']
+        hit = _LS([m, m + n * 40]).intersection(P.exterior)
+        pts = [np.array(g.coords[0]) for g in getattr(hit, 'geoms', [hit]) if not g.is_empty]
+        if not pts:
+            continue
+        p = max(pts, key=lambda q: float((q - m) @ n))
+        vh = round(max(0.0, f['takfot'] - R['takfot']), 3); rs = round(f['spiss'] - f['takfot'], 3)
+        hb = f['b'] / 2
+        e = np.array([-n[1], n[0]])         # mot høyre sett utenfra (som _fasade_ramme: n = (ey, −ex))
+        a_, b_ = p - e * hb, p + e * hb
+        front.append(dict(a=[round(float(a_[0]), 2), round(float(a_[1]), 2)], b=[round(float(b_[0]), 2), round(float(b_[1]), 2)],
+                          n=[round(float(n[0]), 4), round(float(n[1]), 4)], z0=H['takfot'], vegg_h=vh, reis=rs,
+                          dyp=_floy_dyp(x, H, (float(p[0]), float(p[1])), (float(n[0]), float(n[1])), H['takfot'] + vh + rs),
+                          gjennom=1, gavl=None))
+    if front:
+        x['frontispiser'] = list(x.get('frontispiser') or []) + front
+        x['tak2'] = _klipp_takfot_ved_floy(x['tak2'], front)
+
+
 def legg_paa_tak_dom(data):
-    if os.environ.get('TAK_DOM_ENDER', '1') == '0' or not os.path.exists(TAK_DOM_FIL):
+    if os.environ.get('TAK_DOM_ENDER', '1') == '0':
         return data
-    H = (json.load(open(TAK_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
     ind = indeks(data['bygg'])
-    for id_, R in H.items():
-        if id_ in ind and not data['bygg'][ind[id_]].get('skjul'):
-            tak_dom_ender_bygg(data['bygg'][ind[id_]], R)
+    if os.path.exists(TAK_DOM_FIL):
+        H = (json.load(open(TAK_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
+        for id_, R in H.items():
+            if id_ in ind and not data['bygg'][ind[id_]].get('skjul'):
+                tak_dom_ender_bygg(data['bygg'][ind[id_]], R)
+    if os.path.exists(FLOY_DOM_FIL) and os.environ.get('FLOY_DOM', '1') != '0':
+        H = (json.load(open(FLOY_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
+        for id_, R in H.items():
+            if id_ in ind and not data['bygg'][ind[id_]].get('skjul') and any(f.get('paa') for f in R['floyer']):
+                floy_dom_bygg(data['bygg'][ind[id_]], R)
     return data
 
 
