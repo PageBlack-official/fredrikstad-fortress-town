@@ -9,7 +9,9 @@ godkjent i TEGNES og HOLDES, og skriver kilder/husark-ligner.json (id -> {ja, re
 TEGNES: minst én lest fasade mot gate eller plass, og ingen hard stopp.
 HARD STOPP: identitet uavklart / utgått / lagt inn i et annet ark • deler[] i arket som ikke er ført inn i tegningen • Vegars lag
 (kilder/vegar.json, Vegars dom, tillegg.vind) eller MAALT_TVING • en lest fasade uten vegg i kartet, eller avvik mellom arkets og
-kartets vegglengde over 1,5 m eller over 15 % • arkets åpninger står over kartets takfot (ingen vegg å stå i).
+kartets vegglengde over 1,5 m eller over 15 % • alle de leste åpningene måtte tas ut (ingenting igjen å tegne).
+RETTES PER ELEMENT (fredag-1, 18.12, datalag._ligner_rett), holder ikke huset: åpning over kartets vegg, for nær hjørne (regel 04),
+oppå hverandre (regel 48). Rytme (regel 17) og blank lest vegg (regel 44) stopper ikke. Hva som er rettet, står nederst i lista.
 STOPPER IKKE: avvik under grensa, usette vegger, usikker valm/møneplass, manglende mottakskontroll, farge ikke dømt.
 Idempotent: samme ark gir samme fil (datoen beholdes for hus som står som før). godkjent.ja i arkene røres ikke.
 """
@@ -86,18 +88,15 @@ def avgjor(id_, a, VEG, TVING, DOM, INN, U):
                               f"(avvik {r['avvik']} m)"), {}
     for0 = tell(x.get('vind'), x.get('trapper'))
     y = datalag.legg_paa_ligner(json.loads(json.dumps(x)), a)
-    # åpninger over kartets takfot uten tak over seg (gavl): ingen vegg å stå i
-    for w in y['vind']:
-        if w[9] == 3 or w[2] + w[8] / 2 <= y['h'] + 0.05:
-            continue
-        t = datalag.tak_t(y, w[0] - w[5] * 0.4, w[1] - w[6] * 0.4)
-        if t is None or w[2] + w[8] / 2 > y['h'] + t * (y.get('th') or 0.82) + 0.05:
-            if any(abs(w[0] - v[0]) < 1e-6 and abs(w[1] - v[1]) < 1e-6 for v in (x.get('vind') or [])):
-                continue   # kartets eget element på en usett vegg
-            return 'HOLDES', f"arkets åpning over kartets takfot ({round(w[2] + w[8] / 2, 2)} m mot takfot {y['h']} m)", {}
+    # kontrollen retter elementet, ikke huset (fredag-1): loggen viser hva som er flyttet, senket og tatt ut
+    logg = datalag.ligner_logg(x, a)
+    if logg and not datalag.ligner_elementer(x, a)[0]:
+        return 'HOLDES', f"alle leste åpninger måtte tas ut ({logg[0][2]})", {}
+    if any(map(datalag.er_inngang, x.get('vind') or [])) and not any(map(datalag.er_inngang, y['vind'])):
+        return 'HOLDES', 'huset ville mistet den eneste døra', {}
     etter = tell(y['vind'], y['trapper'])
     return 'TEGNES', f"{len(ok)} leste vegger, største avvik {max(r['avvik'] for r in ok)} m", dict(
-        vegger=len(ok), foer=for0, etter=etter, maks_avvik=max(r['avvik'] for r in ok))
+        vegger=len(ok), foer=for0, etter=etter, maks_avvik=max(r['avvik'] for r in ok), logg=logg)
 
 
 def rekkefolge(a):
@@ -122,7 +121,7 @@ def main():
     if os.path.exists(datalag.LIGNER_FIL):
         gml = json.load(open(datalag.LIGNER_FIL, encoding='utf8')).get('hus') or {}
         for i, r in gml.items():   # holdt for hånd tidligere (nye røde linjer): står til grunnen tas ut av fila
-            if not r.get('ja') and r.get('manuell'):
+            if not r.get('ja') and r.get('manuell') and not r['grunn'].startswith('nye røde linjer i regel'):   # de rettes nå per element
                 hold.setdefault(i, r['grunn'])
     idag = datetime.date.today().isoformat()
     tegnes, holdes, hus = [], [], {}
@@ -160,6 +159,18 @@ def main():
         f, e = r['foer'], r['etter']
         L.append(f"| {r['id']} | {r['navn']} | {r['vegger']} | {r['maks_avvik']} | " + ' | '.join(f"{f[k]} → {e[k]}" for k in ('vinduer', 'dorer', 'porter', 'trapper')) + ' |')
     L += ['', '## HOLDES', '', '| id | navn | grunn |', '|---|---|---|'] + [f"| {r['id']} | {r['navn']} | {r['grunn']} |" for r in holdes]
+    navn = {0: 'vindu', 1: 'dør', 2: 'port', 3: 'element'}
+    L += ['', '## RETTET PER ELEMENT (datalag._ligner_rett)', '', '| id | element | hva | grunn |', '|---|---|---|---|']
+    for r in tegnes:
+        for v, hva, g in r['logg']:
+            el = (f"{'dør/port' if datalag.er_inngang(v) else navn.get(int(v[9]), 'element')} {v[7]} × {v[8]} m ved ({v[0]}, {v[1]})" if isinstance(v, list)
+                  else f"trapp ved ({v['x']}, {v['y']})")
+            L.append(f"| {r['id']} | {el} | {hva} | {g} |")
+    tall = {}
+    for r in tegnes:
+        for _, hva, _g in r['logg']:
+            tall[hva] = tall.get(hva, 0) + 1
+    print('rettet per element: ' + ', '.join(f'{k} {v}' for k, v in tall.items()))
     os.makedirs(os.path.join(ROT, 'rapport', 'ligner'), exist_ok=True)
     open(os.path.join(ROT, 'rapport', 'ligner', 'liste.md'), 'w', encoding='utf8').write('\n'.join(L) + '\n')
     if not tort:

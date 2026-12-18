@@ -41,8 +41,13 @@ def ll(x, y):
 # TEGNES i rekkefølgen fra lista (Torvet/Torvgaten, Voldportgaten, Kirkegaten, Raadhusgaten, Toldbodgaten, resten)
 liste = open(os.path.join(ROT, 'rapport', 'ligner', 'liste.md'), encoding='utf8').read().split('## HOLDES')[0]
 rader = [(m.group(1), m.group(2)) for m in re.finditer(r'^\| (\S+) \| (.*?) \| \d+ \|', liste, re.M)]
+NYE = os.environ.get('NYE') == '1'     # NYE=1 (fredag-1): bare hus som ikke ble tegnet på ligner i <før-commit>, og der ETTER er synlig ulik FØR
+NAVN = os.environ.get('NAVN', 'ligner-gate')
+if NYE:
+    g = json.loads(subprocess.run(['git', '-C', ROT, 'show', fra + ':kilder/husark-ligner.json'], capture_output=True, check=True).stdout)['hus']
+    rader = [r for r in rader if not (g.get(r[0]) or {}).get('ja')]
 N = int(os.environ.get('N', '0'))     # N=24: bare de N første husene (ark 1 og 2), ingen oversikt (ligner-2)
-if N:
+if N and not NYE:
     rader = rader[:N]
 A = datalag.husark_alle()
 kam = {}
@@ -93,7 +98,7 @@ for u in ('foer', 'etter'):
     print(u, 'exit', q.returncode, (q.stdout + q.stderr)[-200:].replace('\n', ' / '), flush=True)
 
 f = ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc', 18)
-pw, ph, topp, bunn = 640, 360, 28, 30
+pw, ph, topp, bunn = (528, 297, 28, 30) if NYE else (640, 360, 28, 30)     # fredag-1: ark maks 1600 px brede
 
 
 def bilde(s):
@@ -107,6 +112,15 @@ def bilde(s):
     return Image.new('RGB', (pw, ph), (225, 225, 222))
 
 
+if NYE:
+    from PIL import ImageChops
+    def ulik(id_):
+        a_, b_ = (bilde(os.path.join(ARB, u, id_ + '.png')).convert('L') for u in ('foer', 'etter'))
+        h_ = ImageChops.difference(a_, b_).histogram()
+        return sum(h_[25:]) / (pw * ph)
+    maal = {v[0]: ulik(v[0]) for v in valg}
+    print('likt fra gata, ikke med på arkene:', ', '.join(i for i, m in maal.items() if m < 0.003))
+    valg = [v for v in valg if maal[v[0]] >= 0.003][:N or None]
 ark = [valg[i:i + 12] for i in range(0, len(valg), 12)]
 for n, del_ in enumerate(ark, 1):
     a = Image.new('RGB', (pw * 3 + 12, (ph + topp + bunn) * len(del_)), (250, 250, 248)); d = ImageDraw.Draw(a)
@@ -117,7 +131,7 @@ for n, del_ in enumerate(ark, 1):
             d.text((c * (pw + 6) + 4, y + 4), t, fill=(20, 20, 20), font=f)
             a.paste(bilde(s), (c * (pw + 6), y + topp))
         d.text((4, y + topp + ph + 5), f"{id_}  {navn[:150]}", fill=(20, 20, 20), font=f)
-    a.save(os.path.join(UT, f'ligner-gate-{n}.jpg'), quality=82); print('ark', n, a.size)
+    a.save(os.path.join(UT, f'{NAVN}-{n}.jpg'), quality=82); print('ark', n, a.size)
 if N:
     sys.exit(0)
 a = Image.new('RGB', (pw * 2 + 6, ph + topp), (250, 250, 248)); d = ImageDraw.Draw(a)

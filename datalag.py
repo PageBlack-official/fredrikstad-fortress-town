@@ -640,7 +640,14 @@ LIGNER_FORMER_UT = ('ark', 'felt', 'rampe', 'markise', 'kafebord')   # geometri 
 
 
 def ligner_elementer(xb, a):
-    """(vind, trapper, fasade_grunn, LL) for et ligner-hus: arkets elementer på kartets vegger, og de leste strekningene."""
+    """(vind, trapper, fasade_grunn, LL) for et ligner-hus: arkets elementer på kartets vegger, rettet (_ligner_rett), og strekningene."""
+    vind, trapper, fg, LL = ligner_raa(xb, a)
+    vind, trapper, _ = _ligner_rett(xb, vind, trapper, LL)
+    return vind, trapper, fg, LL
+
+
+def ligner_raa(xb, a):
+    """Som ligner_elementer, men slik arket leser dem (før rettingene per element)."""
     ok, _ = ligner_fasader(xb, a)
     H = a.get('hus') or {}
     vind, trapper, fg, LL = [], [], [], []
@@ -682,17 +689,173 @@ def ligner_elementer(xb, a):
     return vind, trapper, fg, LL
 
 
+# ---- RETTINGER PER ELEMENT (fredag-1, 18.12): kontrollen retter elementet, den holder ikke huset ----
+# 1. Over kartets vegg (takfoten; i gavl: takflaten; i en fløyfront: spissen): under 0,3 m for høyt -> overkanten senkes (kildene
+#    uenige under 0,3 m, HUSOPPSKRIFT 4). I en gavl flyttes åpningen først inn under takflaten. Ellers tas åpningen ut.
+# 2. For nær et hjørne (regel 04: halv bredde + 0,3 m) eller oppå et annet lest element (regel 48, over 5 %): elementet flyttes til
+#    nærmeste ledige plass på veggen. Får et vindu ikke plass innen 1,5 m, tas vinduet ut. En dør eller port tas aldri ut av den
+#    grunn: får den ikke plass, står den der den er lest (en garasjeport fyller veggen).
+# Trappa følger døra si. Hvert element får en linje i loggen: (elementet, hva, grunn).
+LIGNER_KUTT, LIGNER_FLYTT = 0.3, 1.5
+
+
+def _ligner_tak(x):
+    """Huset med taket slik kartet tegner det til slutt (takakse og takendene fra høydemodellen kommer etter arkene i alle())."""
+    import sys
+    if os.path.join(ROT, 'verktoy') not in sys.path:
+        sys.path.insert(0, os.path.join(ROT, 'verktoy'))
+    import takakse
+    return legg_paa_tak_dom(takakse.rett_alle({'bygg': [json.loads(json.dumps(x))]}))['bygg'][0]
+
+
+def _ligner_topp(y, px, py, nx, ny):
+    """Høyeste overkant en åpning kan ha i punktet på veggen: takfoten, takflaten over en gavl, eller spissen i en fløyfront."""
+    t = tak_t(y, px - nx * 0.15, py - ny * 0.15) or 0.0
+    topp = y['h'] + t * (y.get('th') or 0.82)
+    for F in y.get('frontispiser') or []:
+        (x0, y0), (x1, y1), n = F['a'], F['b'], F['n']
+        L = math.hypot(x1 - x0, y1 - y0) or 1.0
+        s = ((px - x0) * (x1 - x0) + (py - y0) * (y1 - y0)) / L
+        if 0 <= s <= L and abs((px - x0) * n[0] + (py - y0) * n[1]) < 0.3 and nx * n[0] + ny * n[1] > 0.9:
+            topp = max(topp, F['z0'] + F['vegg_h'] + F['reis'] * (1 - abs(2 * s / L - 1)))
+    return topp + 0.05
+
+
+def _hjorne_ok(p, px, py, b):
+    """Regel 04: halv bredde + 0,3 m til enden av nærmeste kant i omrisset."""
+    best = None
+    for i in range(len(p)):
+        (x0, y0), (x1, y1) = p[i][:2], p[(i + 1) % len(p)][:2]
+        L = math.hypot(x1 - x0, y1 - y0)
+        if L < 1e-6:
+            continue
+        ux, uy = (x1 - x0) / L, (y1 - y0) / L
+        t = (px - x0) * ux + (py - y0) * uy; d = abs((px - x0) * uy - (py - y0) * ux)
+        if 0 <= t <= L and (best is None or d < best[0]):
+            best = (d, t, L)
+    return not best or best[0] >= 1.0 or min(best[1], best[2] - best[1]) >= b / 2 + 0.3
+
+
+def _oppaa(v, w):
+    """Overlapp mellom to elementer på samme vegg som andel av det minste (samme mål som regel 48)."""
+    if v[5] * w[5] + v[6] * w[6] < 0.9:
+        return 0.0
+    dx, dy = w[0] - v[0], w[1] - v[1]
+    if abs(dx * v[5] + dy * v[6]) > 0.6:
+        return 0.0
+    la = dx * v[3] + dy * v[4]
+    ox = min(v[7] / 2, la + w[7] / 2) - max(-v[7] / 2, la - w[7] / 2)
+    oz = min(v[2] + v[8] / 2, w[2] + w[8] / 2) - max(v[2] - v[8] / 2, w[2] - w[8] / 2)
+    return 0.0 if ox <= 0 or oz <= 0 else ox * oz / max(1e-6, min(v[7] * v[8], w[7] * w[8]))
+
+
+def _ligner_rett(xb, vind, trapper, LL):
+    """(vind, trapper, logg) etter rettingene over. logg = [(element slik arket leser det, 'tatt ut'|'flyttet'|'senket'|'står', grunn)]."""
+    y = _ligner_tak(xb)
+    eier = []                                         # trappa hører til nærmeste dør/port foran seg
+    for t in trapper:
+        k = [(math.hypot(v[0] - t['x'], v[1] - t['y']), i) for i, v in enumerate(vind) if er_inngang(v)]
+        k = min(k, default=None)
+        eier.append(k[1] if k and k[0] <= max(vind[k[1]][7], t['b']) / 2 + 0.1 else None)
+    ut = [list(v) for v in vind]; logg = []
+    flytt = lambda v, d: [round(v[0] + v[3] * d, 2), round(v[1] + v[4] * d, 2)] + list(v[2:])
+    topp = lambda v: _ligner_topp(y, v[0], v[1], v[5], v[6])
+    steg = [s * k * 0.05 for k in range(1, 400) for s in (1, -1)]
+    def paa(v, i):
+        (x0, y0), (x1, y1), _, _ = LL[i]
+        L2 = (x1 - x0) ** 2 + (y1 - y0) ** 2 or 1.0
+        return 0 <= ((v[0] - x0) * (x1 - x0) + (v[1] - y0) * (y1 - y0)) / L2 <= 1
+    for i, v in enumerate(vind):
+        if v[9] == 3:
+            continue
+        over = v[2] + v[8] / 2 - topp(v)
+        if over <= 0.0:
+            continue
+        s = _ligner_strekning(v, LL)
+        hel = lambda w: all(w[2] + w[8] / 2 <= topp(flytt(w, d)) for d in (-w[7] / 2, w[7] / 2))
+        ny = None
+        if topp(v) > y['h'] + 0.3:                    # gavl
+            ny = next((flytt(v, d) for d in steg if abs(d) <= LIGNER_FLYTT and paa(flytt(v, d), s) and hel(flytt(v, d))
+                       and _hjorne_ok(xb['p'], *flytt(v, d)[:2], v[7])
+                       and not any(q and j != i and _oppaa(flytt(v, d), q) for j, q in enumerate(ut))), None)
+        if ny:
+            ut[i] = ny; logg.append((v, 'flyttet', 'inn under taket i gavlen'))
+        elif over <= LIGNER_KUTT:
+            h = round(v[8] - over, 2)
+            ut[i] = list(v[:2]) + [round(v[2] - v[8] / 2 + h / 2, 2)] + list(v[3:8]) + [h] + list(v[9:])
+            logg.append((v, 'senket', f"overkanten {over:.2f} m over kartets vegg"))
+        else:
+            ut[i] = None; logg.append((v, 'tatt ut', f"overkant {v[2] + v[8] / 2:.2f} m, kartets vegg slutter på {topp(v) - 0.05:.2f} m"))
+    # dører og porter først, så viker vinduene
+    for i in sorted(range(len(ut)), key=lambda i: (not er_inngang(ut[i] or vind[i]), i)):
+        v = ut[i]
+        if v is None:
+            continue
+        inn = er_inngang(v); s = _ligner_strekning(v, LL)
+        hj = not _hjorne_ok(xb['p'], v[0], v[1], v[7])
+        opp = not inn and any(q and j != i and _oppaa(v, q) > 0.05 for j, q in enumerate(ut))
+        if not hj and not opp:
+            continue
+        grunn = 'for nær hjørnet' if hj else 'oppå et annet lest element'
+        def ledig(w, alle):
+            return (paa(w, s) and _hjorne_ok(xb['p'], w[0], w[1], w[7]) and (w[9] == 3 or w[2] + w[8] / 2 <= topp(w) + 1e-6)
+                    and not any(q and j != i and (alle or er_inngang(q)) and _oppaa(w, q) for j, q in enumerate(ut)))
+        ny = next((flytt(v, d) for alle in ((True, False) if inn else (True,)) for d in steg
+                   if (inn or abs(d) <= LIGNER_FLYTT) and ledig(flytt(v, d), alle)), None)
+        if ny:
+            ut[i] = ny; logg.append((vind[i], 'flyttet', grunn))
+        elif inn:
+            logg.append((vind[i], 'står', grunn + ', ingen ledig plass på veggen'))
+        else:
+            ut[i] = None; logg.append((vind[i], 'tatt ut', grunn + ', ingen ledig plass på veggen'))
+    tr = []
+    for t, e in zip(trapper, eier):
+        if e is None:
+            tr.append(t)
+        elif ut[e] is not None:
+            dx, dy = ut[e][0] - vind[e][0], ut[e][1] - vind[e][1]
+            tr.append(dict(t, x=round(t['x'] + dx, 2), y=round(t['y'] + dy, 2)) if dx or dy else t)
+        else:
+            logg.append((t, 'tatt ut', 'trappa til en dør som er tatt ut'))
+    return [v for v in ut if v is not None], tr, logg
+
+
+def ligner_logg(xb, a):
+    """Loggen fra rettingene på huset (verktoy/ligner.py skriver den i lista, regel 52 teller etter den)."""
+    vind, trapper, _, LL = ligner_raa(xb, a)
+    return _ligner_rett(xb, vind, trapper, LL)[2]
+
+
+def _ligner_behold_rad(gamle_v, nye_v, logg, LL):
+    """Kartets egne vinduer på en lest vegg i høyden der en lest rad ble tatt ut (over takfoten): de står, ellers ble etasjen blank."""
+    ut = []
+    for v in gamle_v:
+        i = _ligner_strekning(v, LL)
+        if i is None or v[9] != 0:
+            continue
+        tatt = [w for w, hva, grunn in logg if hva == 'tatt ut' and isinstance(w, list) and _ligner_strekning(w, LL) == i
+                and 'kartets vegg slutter' in grunn]
+        her = [w for w in nye_v if _ligner_strekning(w, LL) == i]
+        if tatt and v[2] > min(w[2] - w[8] / 2 for w in tatt) - 1.5 and \
+                all(min(v[2] + v[8] / 2, w[2] + w[8] / 2) - max(v[2] - v[8] / 2, w[2] - w[8] / 2) <= 0.1 or w[9] != 0 for w in her) and \
+                not any(_oppaa(v, w) > 0.05 for w in her):
+            ut.append(v)
+    return ut
+
+
 def legg_paa_ligner(x, a):
     """Legger arkets leste fasader på et hus som tegnes fra tegningen (bygg_fra_arkene). Se LIGNER over."""
-    vind, trapper, fg, LL = ligner_elementer(x, a)
+    vind, trapper, fg, LL = ligner_raa(x, a)
+    vind, trapper, logg = _ligner_rett(x, vind, trapper, LL)
     if not LL:
         return x
     gamle_v = list(x.get('vind') or [])
     gamle_t = list(x.get('trapper') or []) if isinstance(x.get('trapper'), list) else []
-    x['vind'] = [w for w in gamle_v if ulest(w, LL)] + vind
+    rad = _ligner_behold_rad(gamle_v, vind, logg, LL)
+    x['vind'] = [w for w in gamle_v if ulest(w, LL)] + vind + rad
     tr = [t for t in gamle_t if ulest((t['x'], t['y']), LL)]
     # ligner-2 regel 2: en lest fasade tar aldri bort husets inngang (kartets dør/port med trapp står der arket ingen har)
-    inn_v, inn_t = _ligner_behold_inngang(gamle_v, gamle_t, vind, LL)
+    inn_v, inn_t = _ligner_behold_inngang(gamle_v, gamle_t, vind + rad, LL)
     x['vind'] += inn_v
     x['trapper'] = tr + trapper + inn_t
     if fg:
@@ -701,6 +864,10 @@ def legg_paa_ligner(x, a):
     x['ligner'] = dict(fil=f"kilder/husark/{a['id']}.json", vegger=[l[3] for l in LL], vind=len(vind), trapper=len(trapper))
     if inn_v:
         x['ligner']['inngang_beholdt'] = len(inn_v)
+    if logg:
+        x['ligner']['rettet'] = len(logg)
+    if rad:
+        x['ligner']['rad_beholdt'] = len(rad)
     return x
 
 
