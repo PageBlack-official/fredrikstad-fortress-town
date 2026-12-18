@@ -2,19 +2,20 @@
 
 Regel A6 ligner (ligner-16122026). Kilde: kilder/husark-ligner.json. Skript: verktoy/ligner.py.
 
-- TEGNES: 95
-- HOLDES: 24
+- TEGNES: 93
+- HOLDES: 26
   - MAALT_TVING: 4
   - arket har ingen tegning: 4
   - ingen lest fasade mot gate eller plass: 4
   - identitet uavklart / arket peker på et annet hus: 4
   - veggavvik over grensa: 3
+  - Vegar 18.12 11: 2
   - alle leste åpninger måtte tas ut: 2
   - regel 48 mot nabohuset bnr-193868533: 1
   - Vegars lag: 1
   - ser feil ut fra gata: 1
 
-Sum på TEGNES-husene, før → etter: vinduer 1589 → 1516, dorer 65 → 122, porter 16 → 31, trapper 0 → 52
+Sum på TEGNES-husene, før → etter: vinduer 1282 → 1244, dorer 58 → 110, porter 16 → 31, trapper 0 → 50
 
 ## TEGNES
 
@@ -33,7 +34,6 @@ Sum på TEGNES-husene, før → etter: vinduer 1589 → 1516, dorer 65 → 122, 
 | bnr-193867952 | Voldgt. 11, hovedbygning (Google: Voldgaten 10) | 4 | 0.01 | 53 → 61 | 2 → 3 | 1 → 0 | 0 → 3 |
 | bnr-193868533 | Voldportgaten 72, uthus til Kirkegaten 29 A: hvitkalket murhus med to gittervinduer og teglak mot Voldportgaten, øst for teglgavlen pb-13 | 1 | 0.0 | 4 → 4 | 1 → 1 | 0 → 0 | 0 → 0 |
 | bnr-193868347 | Hovedbygning, Kirkegaten 28B | 1 | 0.0 | 4 → 6 | 0 → 1 | 0 → 0 | 0 → 1 |
-| bnr-193867537 | Infanterikasernen (Torvkasernen) | 1 | 0.0 | 210 → 189 | 5 → 11 | 0 → 0 | 0 → 1 |
 | bnr-193987370 | Kasernegaten 46 / Kirkegaten 26 (Vennehaabet, frimurerlosjen): rødoransje panelt hus i én høy etasje med to etasjers risalitt mot Kasernegaten, valm mot Kirkegaten og gavl mot NV; bakfløy i to etasjer med lavt grått tak | 3 | 0.0 | 44 → 39 | 0 → 0 | 0 → 0 | 0 → 0 |
 | bnr-193868444 | Kirkegata 33, hovedbygningen (SEFRAK 0106-1105-226, hvitpusset teglmurhus i én etasje med takarker, 1775–1799) | 1 | 0.0 | 19 → 23 | 1 → 1 | 0 → 0 | 0 → 0 |
 | pb-60 | Meierigården, sidebygningen (Kirkegaten 30, SEFRAK -192), rødt teglhus i én etasje med saltak og tverrfløy mot gården (restauranten Værk) | 1 | 0.0 | 14 → 14 | 1 → 2 | 0 → 0 | 0 → 2 |
@@ -69,7 +69,6 @@ Sum på TEGNES-husene, før → etter: vinduer 1589 → 1516, dorer 65 → 122, 
 | bnr-193971970 | hvitpusset gårdshus med galleri, bak Toldbodgaten 38 mot plassen ved Tamburen (SEFRAK Uthus II, Toldbodgt. 38) | 1 | 0.0 | 6 → 5 | 0 → 1 | 0 → 0 | 0 → 1 |
 | bnr-193867472 |  | 1 | 0.0 | 12 → 9 | 0 → 2 | 0 → 0 | 0 → 0 |
 | pb-71 |  | 1 | 0.14 | 17 → 12 | 1 → 1 | 0 → 1 | 0 → 1 |
-| bnr-193868061 | Artillerigården / Det gamle tøihus / Det nye slaveri (Smedjegata 88) | 1 | 0.0 | 97 → 83 | 2 → 1 | 0 → 0 | 0 → 1 |
 | bnr-13416362 | Bings gate 15 (SEFRAK: bolighus) | 2 | 0.01 | 13 → 14 | 0 → 0 | 0 → 0 | 0 → 0 |
 | bnr-13416419 | Bings gate 22: hvitt bolighus i halvannen etasje med frontispis og sort teglsteinstak (SEFRAK Bolighus, Bingsgt. 22) | 1 | 0.0 | 21 → 18 | 0 → 0 | 0 → 0 | 0 → 0 |
 | bnr-13416427 | Bings gate 24 (SEFRAK: bolighus) | 2 | 0.0 | 17 → 18 | 1 → 1 | 0 → 0 | 0 → 0 |
@@ -121,11 +120,13 @@ Sum på TEGNES-husene, før → etter: vinduer 1589 → 1516, dorer 65 → 122, 
 | id | navn | grunn |
 |---|---|---|
 | bnr-13394024 | Torvgaten 58 (Øvregården) | MAALT_TVING |
+| bnr-193867537 | Infanterikasernen (Torvkasernen) | Vegar 18.12 11:15, vinduer og dører knepet sammen på midten av langveggen (arket har 10 akser, veggen 14). Står som /prove til arket er lest om |
 | bnr-193867618 | Torvgata 57, langsida mot Toldbodgata (SEFRAK: hovedbygning) | MAALT_TVING |
 | bnr-193867723 | Voldgaten 6 (Mammahuset), okergult panelt toetasjes hus mot Voldgaten | arket har ingen tegning |
 | bnr-193867758 | Torvgaten 68, hovedbygningen: lys rosa/beige panelt toetasjes vinkelhus på hjørnet Torvgaten/Voldgaten, langfasaden mot Voldgaten | MAALT_TVING |
 | bnr-193867901 | Voldgata 9, Vognmann Hansens gård (SEFRAK: hovedbygning) | arket har ingen tegning |
 | bnr-193867995 | Raadhusgaten 18, uthus II i bakgården (SEFRAK -208): hvitpusset lafteuthus med pulttak som faller mot SV | ingen lest fasade mot gate eller plass |
+| bnr-193868061 | Artillerigården / Det gamle tøihus / Det nye slaveri (Smedjegata 88) | Vegar 18.12 11:15, langveggene mistet vinduer og dør (arket gir 9 og 6 åpninger, /prove har 14 og 15 pluss dør). Står som /prove til arket er lest om |
 | bnr-193869548 | Voldporten med vaktstuen (Vollportvakten), Voldgata 98 | alle leste åpninger måtte tas ut (overkant 6.02 m, kartets vegg slutter på 3.22 m) |
 | bnr-193974686 | Toldbodveien 40 (Smedjegata 86) | veggavvik over grensa: «gavl NV» arket 4.2 m, kartet 8.01 m (avvik 3.81 m) |
 | bnr-193991718 | Torvgaten 60: smalt gult panelhus mot Torvgata med to butikkvinduer og dør, langt bakhus inn i gården (kvartal 7) | MAALT_TVING |
@@ -175,8 +176,6 @@ Sum på TEGNES-husene, før → etter: vinduer 1589 → 1516, dorer 65 → 122, 
 | bnr-193971199 | dør/port 1.0 × 2.07 m ved (-63.74, 96.01) | flyttet | for nær hjørnet |
 | bnr-193971903 | dør/port 2.4 × 2.4 m ved (-87.54, 33.3) | flyttet | for nær hjørnet |
 | pb-71 | vindu 1.0 × 0.64 m ved (111.7, 233.2) | senket | overkanten 0.20 m over kartets vegg |
-| bnr-193868061 | vindu 1.43 × 2.12 m ved (192.13, 171.85) | flyttet | for nær hjørnet |
-| bnr-193868061 | vindu 1.48 × 1.98 m ved (192.03, 171.96) | flyttet | for nær hjørnet |
 | bnr-13416362 | vindu 1.15 × 1.78 m ved (-428.75, 409.41) | flyttet | for nær hjørnet |
 | bnr-13416435 | vindu 0.51 × 1.67 m ved (-443.72, 248.85) | flyttet | for nær hjørnet |
 | bnr-13416435 | vindu 0.4 × 1.1 m ved (-442.64, 260.93) | flyttet | for nær hjørnet |
