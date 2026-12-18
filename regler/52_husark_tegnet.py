@@ -197,6 +197,18 @@ for x in reg:
 # tegnes nøyaktig som tegningen i arket (datalag.bygg_fra_arkene). Rødt hvis kartet tegner noe annet enn arket, eller arket mangler
 # tegning. Om tegningen er eldre enn råmaterialet, står i registeret (tegning_foreldet), og gir ikke rødt: arket er sannheten.
 ALLE_ARK = datalag.husark_alle(); n_ark = 0
+def med_logikk(y):
+    """Huset slik arket vil ha det, med regelen for trapp og gesims (naboene fra kartet). Materiallaget (vegg-materiale.json)
+    er fortsatt ukjent for regelen, som før."""
+    k = B.get(y['id']) or {}
+    if k.get('skjul'):
+        return y
+    mat = {f: k[f] for f in ('vegg_tegl_lest', 'vegg_panel', 'vegg_puss') if f in k and f not in y}     # bare til å regne gesimsen
+    y = dict(y, **mat)
+    datalag.legg_paa_logikk({'bygg': [q if q['id'] != y['id'] else y for q in B.values()]}, bare={y['id']})
+    return {f: v for f, v in y.items() if f not in mat}
+
+
 LIG = datalag.ligner(); n_lig = n_lig_el = n_lig_ut = 0
 for x in reg:
     if x['id'] in ARK or x['id'] in DOMHUS:
@@ -240,12 +252,13 @@ for x in reg:
     # takaksen (PAG-1950): kartet legger taket i tegningen om til hovedfasaden (datalag.alle -> takakse.rett_alle, b79d03e). Det
     # forventede taket går gjennom samme steg, så regelen ser bare avvik fra arket, ikke takaksen. takakse-koden er urørt.
     forvent = takakse.rett_alle({'bygg': [forvent]})['bygg'][0]
+    forvent = med_logikk(forvent)          # trapp under dør og gesims for alle hus (fredag-3), samme steg som i datalag.alle()
     if json.dumps(forvent, sort_keys=True) != json.dumps(x, sort_keys=True):
         ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: kartet tegner noe annet enn arket"); continue
     # delene i tegningen (PAG-1970, omriss_dom skrevet inn i arket): hver del tegnes nøyaktig som tegningen, gjennom samme takakse
     galt_del = []
     for y in DL:
-        fy = takakse.rett_alle({'bygg': [y]})['bygg'][0]
+        fy = med_logikk(takakse.rett_alle({'bygg': [y]})['bygg'][0])
         if json.dumps(fy, sort_keys=True) != json.dumps(B.get(y['id']), sort_keys=True):
             galt_del.append(y['id'])
     if galt_del:

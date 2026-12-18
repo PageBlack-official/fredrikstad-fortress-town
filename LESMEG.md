@@ -1036,3 +1036,12 @@ Vegars «rød tegl» fra paletten. Regel 52 leser `takfot/spiss` på fløyene. B
 - `tak_fra_dom.py`: sammensatte hus måles fløy for fløy mot dagens omriss. Taket bygges om bare når fløyene gjenskaper dagens tak.
 - `floy_dom.py`: en «fløy» som er husets eget møne på tvers av målt akse, slås av.
 - Bilder: `verktoy/deler_bilder.py <før-commit> --hus id … --floy id …`.
+
+## Logikken over hele byen: trapp under dør og gesims (18.12, fredag-3)
+    ~/sot-maskin/py/bin/python verktoy/logikk.py [--bilder <før-commit>]     lista i rapport/logikk/liste.md, arket i ~/Claude/fredag-3-gate.jpg
+- `datalag.legg_paa_logikk` gjelder alle hus, uten felt i arket. Den kjøres i alle() rett før Vegars lag og på nytt etter målt-laget.
+  Det regelen har lagt på, har `regel: 1` og regnes ut på nytt hver gang. `LOGIKK=0` gir kartet uten.
+- Trapp: dør med terskel 0,12–2,5 m uten trapp. Ikke luke (under 1,3 m høy), port (over 2,4 m bred), foran en port, inne i et annet bygg,
+  eller der over 3 trinn går gjennom en mur. `trapp=bort` i vegar.json vinner.
+- Gesims (`gesims.kanter`): stykker langs takfoten på teglhus, i veggens farge × 0,85. Ikke på gavler, over fløyer gjennom taket, mot et like
+  høyt nabobygg eller på felt/segmenter i annen farge. Uten `kanter` tegner src/07 ringen som før (Infanterikasernen). Teglhus: aldri etasjebånd.

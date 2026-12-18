@@ -557,9 +557,19 @@ DATA.bygg.forEach((b,i)=>{
   // gesims: lyst bånd under takfoten, 6 cm ut fra veggen (Kasernen: okergul gesims på fotoene og illustrasjonene, b.gesims fra verktoy/kaserna.py)
   if(b.gesims && !dim && !b.kirke){
     const G=b.gesims, gh=Math.min(G.h||0.35,h*0.2);
+    // gesims.kanter (fredag-3, datalag.gesims_kanter): stykker langs takfoten, delt ved fløyer gjennom taket og uten gavlene, i stedet for
+    // ringen. Høyden viker for vinduene og dørene på stykket; er det under 10 cm igjen, tegnes stykket ikke (window.__gesimsUt)
+    if(G.kanter){ G.kanter.forEach(([ax,ay,bx,by,nx,ny])=>{ const L=Math.hypot(bx-ax,by-ay), ex=(bx-ax)/L, ey=(by-ay)/L;
+      let topp=-Infinity; (b.vind||[]).forEach(v=>{ const t=(v[0]-ax)*ex+(v[1]-ay)*ey, d=Math.abs((v[0]-ax)*nx+(v[1]-ay)*ny); if(d<0.4 && t>-v[7]/2 && t<L+v[7]/2){ const o=v[2]+v[8]/2+fasOff(v[0],v[1]); if(v[2]+fasOff(v[0],v[1])<h) topp=Math.max(topp,o); } });
+      const zt=h-0.03-0.06*(b.th||0.82), g1=Math.min(gh, zt-0.02-topp); if(g1<0.1){ (window.__gesimsUt=window.__gesimsUt||[]).push({id:b.id,L:+L.toFixed(1),igjen:+g1.toFixed(2)}); return; }
+      const Q=(x,y,o)=>[x+nx*o,y+ny*o], gk=new THREE.ExtrudeGeometry(polyShape([Q(ax,ay,-0.05),Q(bx,by,-0.05),Q(bx,by,0.06),Q(ax,ay,0.06)]),{depth:g1,bevelEnabled:false});
+      gk.rotateX(-Math.PI/2); gk.translate(0,zt-g1,0);
+      const km=new THREE.Mesh(gk,mat(G.farge||wall,dim,G.skygge||null,{ds:true,tegl:!!b.vegg_tegl||(TEKSTUR&&!!b.vegg_tegl_lest)})); km.castShadow=km.receiveShadow=true; legg(km); }); }
+    else {
     const sh=polyShape(utvidPoly(pts,0.06)); sh.holes.push(new THREE.Path(utvidPoly(pts,-0.05).map(V).reverse()));
     const gg=new THREE.ExtrudeGeometry(sh,{depth:gh,bevelEnabled:false}); gg.rotateX(-Math.PI/2); gg.translate(0,h-gh-0.02,0);
     const gm=new THREE.Mesh(gg,[mat(G.farge,dim,G.skygge),mat(G.farge,dim,G.skygge)]); gm.castShadow=true; gm.receiveShadow=true; legg(gm);
+    }
   }
   // bånd/gesims mellom etasjer (husark PAG-1724): b.baand = [{z, h, farge, ut}] — en list rundt huset i høyde z (over foten), ut fra veggen
   // bånd per fasade (PAG-1986): B.a, B.b (og B.n, normalen ut) gir et stykke langs én kant i stedet for ringen, forlenget ut i hver ende

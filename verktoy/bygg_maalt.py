@@ -907,6 +907,9 @@ def _anvend_maalinger(data):
 
     bygg_liste = data.get('bygg') or []
     bygg_oppslag = {x.get('id'): x for x in bygg_liste if isinstance(x, dict) and x.get('id')}
+    for x in bygg_liste:                  # regelens trapper (datalag.legg_paa_logikk) viker for de målte og legges på igjen til slutt
+        if any(t.get('regel') for t in x.get('trapper') or []):
+            x['trapper'] = [t for t in x['trapper'] if not t.get('regel')]
     omg = VG.Omgivelser(bygg_liste, data.get('veier') or [], data.get('gardsrom') or [])
 
     norm = _beregn_vindu_norm(data)
@@ -1202,6 +1205,7 @@ def _anvend_maalinger(data):
     if tvungne_doerer_med_trapp < tvungne_doerer_paa_behandlet_vegg:
         for m_id, m_vegg, m_u in tvungne_mangler:
             print(f"MANGLER TRAPP: id={m_id} vegg={m_vegg} u={m_u}")
+    datalag.legg_paa_logikk(data)         # trapp under dør og gesims på nytt, etter de målte dørene (fredag-3)
     return datalag.legg_paa_vegar(data)   # Vegars rettinger står også over målt-laget (kilder/vegar.json)
 
 

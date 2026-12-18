@@ -146,6 +146,7 @@ def alle(raa=False):
                 _x['vegg_puss'] = 1
             elif _mat == 'tegl':
                 _x['vegg_tegl_lest'] = 1
+    data = legg_paa_logikk(data)      # trapp under dør og gesims for alle hus (fredag-3)
     return legg_paa_vegar(data)   # Vegars rettinger (kilder/vegar.json, verktoy/rett.py) står øverst: siste lag
 
 
@@ -311,6 +312,189 @@ def legg_paa_tak_dom(data):
         for id_, R in H.items():
             if id_ in ind and not data['bygg'][ind[id_]].get('skjul') and any(f.get('paa') for f in R['floyer']):
                 floy_dom_bygg(data['bygg'][ind[id_]], R)
+    return data
+
+
+# ---- LOGIKKEN OVER HELE BYEN: trapp under dør og gesims (fredag-3, 18.12; HUSOPPSKRIFT 4) ----
+# Ett lag for alle hus, rett før Vegars lag i alle() og på nytt etter målt-laget (bygg_maalt), så det ser de dørene kartet tegner.
+# Det laget selv har lagt på (regel: 1), tas bort først, så det kan kjøres flere ganger. LOGIKK=0 gir kartet uten.
+# Trapp: hver dør (typ 1, dør/overlysdør/rundbuet dør) med underkant over 0,12 m og uten trapp får en. Ikke porter, luker og
+# balkongdører, og ikke der trappa ville stå foran en port eller inne i et annet bygg, eller (over 3 trinn) gå gjennom en mur. Vegars trapp=bort står (laget over).
+# Gesims: teglhus med takfot (vegg_tegl / vegg-materiale.json) får den langs takfoten, i veggens fargetone. Ikke over gavler (veggen er
+# én flate til spissen), ikke over en fløy gjennom taket, ikke der et nabobygg står inntil. src/07 tegner gesims.kanter stykke for stykke.
+LOGIKK_DOR = (1, 9, 15)
+LOGIKK_Z, LOGIKK_Z_MAKS, LOGIKK_LUKE, LOGIKK_PORT = 0.12, 2.5, 1.3, 2.4      # m: terskel fra/til, minste dørhøyde, bredde som er port
+GESIMS_H, GESIMS_UT, GESIMS_MIN_HUS, GESIMS_TONE = 0.3, 0.06, 2.5, 0.85   # tone: veggens egen farge, litt mørkere, så kanten synes
+
+
+def _logikk_ramme(x, y, n, b, d):
+    """Rektangelet b bredt og d dypt ut fra veggpunktet (x, y) i retningen n."""
+    from shapely.geometry import Polygon as _Pg
+    ex, ey = n[1], -n[0]; h = b / 2
+    return _Pg([(x - ex * h + n[0] * o, y - ey * h + n[1] * o) for o in (0.05, d)] +
+               [(x + ex * h + n[0] * o, y + ey * h + n[1] * o) for o in (d, 0.05)])
+
+
+def logikk_trapper(x, naboer=(), porter=(), murer=()):
+    """(nye trapper, [(dør, grunn)] for dem som ikke fikk). naboer = [(id, polygon)], porter = [(id, v)] i hele byen."""
+    ut, nei = [], []; so = x.get('sokkel') or {}; egen = x['id'].split('~')[0]
+    for v in x.get('vind') or []:
+        if len(v) < 12 or int(v[9]) != 1 or int(v[11]) not in LOGIKK_DOR:
+            continue
+        z = round(v[2] - v[8] / 2, 2); n = [round(v[5], 4), round(v[6], 4)]
+        if z <= LOGIKK_Z:
+            continue
+        if any(abs((t['x'] - v[0]) * n[0] + (t['y'] - v[1]) * n[1]) < 1.0 and t['n'][0] * n[0] + t['n'][1] * n[1] > 0.7
+               and abs((t['x'] - v[0]) * n[1] - (t['y'] - v[1]) * n[0]) <= max(t['b'], v[7]) / 2 + 0.1 for t in (x.get('trapper') or []) + ut):
+            continue
+        if z > LOGIKK_Z_MAKS:
+            nei.append((v, f'balkongdør, terskel {z} m')); continue
+        if v[8] < LOGIKK_LUKE:
+            nei.append((v, f'luke, {v[8]} m høy')); continue
+        if v[7] > LOGIKK_PORT:
+            nei.append((v, f'port, {v[7]} m bred')); continue
+        trinn = max(1, round(z / 0.17)); b, dyp = round(v[7] + 0.3, 2), round(0.3 * trinn, 2)
+        R = _logikk_ramme(v[0], v[1], n, b, dyp)
+        pv = next((i for i, w in porter if abs(w[0] - v[0]) + abs(w[1] - v[1]) < 20 and w is not v
+                   and R.intersection(_logikk_ramme(w[0], w[1], (w[5], w[6]), w[7], 3.0)).area > 0.05), None)
+        if pv:
+            nei.append((v, f'trappa ville stått foran porten på {pv}')); continue
+        nv = next((i for i, P in naboer if i.split('~')[0] != egen and P.intersects(R) and P.intersection(R).area > 0.1 * R.area), None)
+        if nv:
+            nei.append((v, f'trappa ville stått inne i {nv}')); continue
+        if trinn > 3 and any(M.intersects(R) and M.intersection(R).area > 0.05 for M in murer):
+            nei.append((v, f'trappa ({dyp} m) ville gått gjennom en mur eller et gjerde')); continue
+        ut.append(dict(x=v[0], y=v[1], n=n, b=b, h=z, dyp=dyp, trinn=trinn, farge=so.get('farge', [150, 146, 140]), skygge=so.get('skygge'),
+                       stein=so.get('type') == 'naturstein', rekkverk=None, regel=1))
+    return ut, nei
+
+
+def gesims_kanter(x, naboer=()):
+    """[[ax, ay, bx, by, nx, ny]]: stykkene av omrisset der taket begynner i takfoten (ikke gavl), uten fløyene gjennom taket og
+    uten strekninger med et like høyt bygg inntil. Går stykket til et utoverhjørne, forlenges det med utstikket, så hjørnet lukkes."""
+    from shapely.geometry import Point as _Pt, Polygon as _Pg
+    p = [q[:2] for q in x['p']]; sg = 1 if _Pg(p).exterior.is_ccw else -1; th = x.get('th') or 0.82; ut = []
+    fl = [F for F in x.get('frontispiser') or [] if F.get('gjennom')]
+    felt = []                                        # pussede eller malte felt som går opp til takfoten: ikke teglgesims foran dem
+    for F in x.get('fasadefelt') or []:
+        us = [q[0] for q in F['ytre']]
+        if max(q[1] for q in F['ytre']) > x['h'] - GESIMS_H and max(us) - min(us) > 0.5:
+            felt.append((F['a'][0], F['a'][1], min(us), max(us), F['n'][0], F['n'][1], F['e'][0], F['e'][1]))
+    for S in x.get('fasadesegmenter') or []:         # flere fasader på samme vegg: bare segmentene i husets egen farge er teglveggen
+        L = math.hypot(S['b'][0] - S['a'][0], S['b'][1] - S['a'][1]) or 1.0
+        e = ((S['b'][0] - S['a'][0]) / L, (S['b'][1] - S['a'][1]) / L)
+        for g in S.get('segmenter') or []:
+            if g.get('vegg') and list(g['vegg']) != list(x.get('vegg') or []):
+                felt += [(S['a'][0], S['a'][1], g['fra_m'], g['til_m'], t * e[1], -t * e[0], e[0], e[1]) for t in (1, -1)]
+    kant = []
+    for a, c in zip(p, p[1:] + p[:1]):
+        L = math.hypot(c[0] - a[0], c[1] - a[1])
+        if L >= 0.05:
+            e = ((c[0] - a[0]) / L, (c[1] - a[1]) / L); kant.append((a, e, (e[1] * sg, -e[0] * sg), L))
+    for i, (a, e, n, L) in enumerate(kant):
+        N = max(1, round(L / 0.1)); st = L / N; fri = []
+        for k in range(N):
+            s = (k + 0.5) * st; q = (a[0] + e[0] * s, a[1] + e[1] * s)
+            t = [(tak_t(x, q[0] - n[0] * 0.15 + e[0] * o, q[1] - n[1] * 0.15 + e[1] * o) or 0) * th for o in (-0.04, 0.04)]
+            ok = max(t) < 0.35 and abs(t[1] - t[0]) < 0.02
+            for F in fl:
+                m = ((F['a'][0] + F['b'][0]) / 2, (F['a'][1] + F['b'][1]) / 2)
+                b = math.hypot(F['b'][0] - F['a'][0], F['b'][1] - F['a'][1])
+                if n[0] * F['n'][0] + n[1] * F['n'][1] > 0.9 and abs((q[0] - m[0]) * n[0] + (q[1] - m[1]) * n[1]) < 0.4 \
+                        and abs((q[0] - m[0]) * e[0] + (q[1] - m[1]) * e[1]) < b / 2 + 0.05:
+                    ok = False
+            if ok and any(abs((q[0] - f[0]) * n[0] + (q[1] - f[1]) * n[1]) < 0.4 and n[0] * f[4] + n[1] * f[5] > 0.9
+                          and f[2] <= (q[0] - f[0]) * f[6] + (q[1] - f[1]) * f[7] <= f[3] for f in felt):
+                ok = False
+            if ok and any(P.contains(_Pt(q[0] + n[0] * 0.2, q[1] + n[1] * 0.2)) for _, P in naboer):
+                ok = False
+            fri.append(ok)
+        k = 0
+        while k < N:
+            if not fri[k]:
+                k += 1; continue
+            j = k
+            while j < N and fri[j]:
+                j += 1
+            s0, s1 = k * st, j * st
+            if s1 - s0 >= min(1.0, L * 0.9) and s1 - s0 >= 0.3:
+                def utover(u, w):                    # hjørnet mellom kant u og neste w stikker ut
+                    return (u[1][0] * w[1][1] - u[1][1] * w[1][0]) * sg > 0.1
+                if k == 0 and utover(kant[i - 1], kant[i]):
+                    s0 -= GESIMS_UT
+                if j == N and utover(kant[i], kant[(i + 1) % len(kant)]):
+                    s1 += GESIMS_UT
+                ut.append([round(a[0] + e[0] * s0, 2), round(a[1] + e[1] * s0, 2), round(a[0] + e[0] * s1, 2), round(a[1] + e[1] * s1, 2),
+                           round(n[0], 4), round(n[1], 4)])
+            k = j
+    return ut
+
+
+def logikk_gesims(x, naboer=()):
+    """(gesims eller None, grunn) for ett hus."""
+    if not (x.get('vegg_tegl') or x.get('vegg_tegl_lest')):
+        return None, None
+    if x.get('gesims'):
+        return None, 'har gesims fra før'
+    if any(B['z'] + (B.get('h') or 0.2) >= x['h'] - 0.3 for B in x.get('baand') or []):
+        return None, 'arket har lest gesimsen (bånd under takfoten)'
+    if not x.get('gml'):
+        return None, 'tegnes lyst (utenfor Gamlebyen)'
+    if x.get('flatt') or x.get('takform') == 'flatt' or not x.get('tak2') or x.get('kirke') or x.get('fort'):
+        return None, 'ingen takfot'
+    if x['h'] < GESIMS_MIN_HUS:
+        return None, f"takfot {x['h']} m: mur, port eller skur"
+    K = gesims_kanter(x, naboer)
+    if not K:
+        return None, 'ingen fri takfot'
+    mork = lambda c: [int(round(v * GESIMS_TONE)) for v in c] if c else None
+    return dict(h=GESIMS_H, farge=mork(x.get('vegg')), skygge=mork(x.get('veggs')), kanter=K, regel=1), None
+
+
+def legg_paa_logikk(data, bare=None, logg=None):
+    """Trapp under dør og gesims på alle hus. bare = {id}: bare disse (naboene leses fra hele data). logg = liste som fylles med
+    (id, 'trapp' | 'gesims' | 'baand', 'på' | 'ikke', tekst)."""
+    if os.environ.get('LOGIKK', '1') == '0':
+        return data
+    from shapely.geometry import LineString as _LS, Polygon as _Pg, box as _box
+    from shapely.strtree import STRtree as _Tre
+    logg = [] if logg is None else logg
+    B = [x for x in data['bygg'] if x.get('id') and not x.get('skjul') and len(x.get('p') or []) > 2]
+    POL = [_Pg([q[:2] for q in x['p']]).buffer(0) for x in B]; TRE = _Tre(POL)
+    porter = [(x['id'], v) for x in B for v in x.get('vind') or [] if len(v) > 11 and (int(v[9]) == 2 or (int(v[9]) == 1 and (
+        int(v[11]) == 19 or (int(v[11]) in LOGIKK_DOR and v[7] > LOGIKK_PORT))))]
+    murer = []
+    for g in (data.get('murer') or []) + (data.get('gjerder') or []) + (data.get('teglmurer') or []):
+        q = g.get('p') if isinstance(g, dict) else g
+        if q and len(q) > 1:
+            murer.append(_LS([w[:2] for w in q]).buffer((g.get('tykk') or 0.2) / 2 if isinstance(g, dict) else 0.1))
+    for k, x in enumerate(B):
+        if bare is not None and x['id'] not in bare:
+            continue
+        if any(t.get('regel') for t in x.get('trapper') or []):
+            x['trapper'] = [t for t in x['trapper'] if not t.get('regel')]
+        if (x.get('gesims') or {}).get('regel'):
+            x.pop('gesims')
+        nb = [j for j in TRE.query(_box(*POL[k].bounds).buffer(6)) if j != k]
+        nye, nei = logikk_trapper(x, [(B[j]['id'], POL[j]) for j in nb], porter, murer)
+        if nye:
+            x['trapper'] = list(x.get('trapper') or []) + nye
+        logg += [(x['id'], 'trapp', 'på', f"terskel {t['h']} m, {t['trinn']} trinn") for t in nye] + [(x['id'], 'trapp', 'ikke', g) for _, g in nei]
+        tegl = x.get('vegg_tegl') or x.get('vegg_tegl_lest')
+        if tegl and x.get('baand'):              # teglhus: aldri bånd mellom etasjene, bare under takfoten
+            B_ = [b for b in x['baand'] if b['z'] + (b.get('h') or 0.2) >= x['h'] - 0.3]
+            if len(B_) < len(x['baand']):
+                logg.append((x['id'], 'baand', 'ikke', f"{len(x['baand']) - len(B_)} etasjebånd på tegl tatt bort")); x['baand'] = B_
+        hoye = [(B[j]['id'], POL[j]) for j in nb if B[j].get('h', 0) >= x.get('h', 0) - 0.3]
+        G, grunn = logikk_gesims(x, hoye)
+        if G:
+            x['gesims'] = G
+            logg.append((x['id'], 'gesims', 'på', f"{len(G['kanter'])} stykker, {sum(math.hypot(q[2] - q[0], q[3] - q[1]) for q in G['kanter']):.0f} m"))
+        elif grunn:
+            logg.append((x['id'], 'gesims', 'ikke', grunn))
+        elif any(F.get('gjennom') for F in x.get('frontispiser') or []):
+            logg.append((x['id'], 'gesims', 'ikke', 'fløy gjennom taket, men ikke lest som tegl: ' +
+                         ('panel' if x.get('vegg_panel') else 'puss' if x.get('vegg_puss') else 'materialet er ikke lest')))
     return data
 
 
