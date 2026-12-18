@@ -1026,3 +1026,13 @@ Vegars «rød tegl» fra paletten. Regel 52 leser `takfot/spiss` på fløyene. B
 
 ## Tak for hele byen (16.12, tak-hele-byen-16122026)
     ~/sot-maskin/py/bin/python verktoy/tak_fra_dom.py [--tørt] && ~/sot-maskin/py/bin/python verktoy/floy_dom.py [--tørt]     takendene og fløyene gjennom taket fra DOM − DTM for alle hus (kilder/tak-dom-ender.json, kilder/husregister/floy_dom.json; lister i rapport/tak-dom/), lagt på av datalag.legg_paa_tak_dom etter takakse og før Vegars lag; bilder: verktoy/tak_bilder.py <før-commit>
+
+## Sammensatte hus: deler og fløyer (18.12, fredag-2)
+    ~/sot-maskin/py/bin/python verktoy/deler_inn.py && ~/sot-maskin/py/bin/python verktoy/tak_fra_dom.py && ~/sot-maskin/py/bin/python verktoy/floy_dom.py && ~/sot-maskin/py/bin/python verktoy/ligner.py
+- `deler_inn.py`: deler[] i et ikke godkjent husark blir egne kropper i tegningen («<id>~<n>»), hovedkroppen får arkets takfot/møne/takform,
+  type inn skjuler det innlagte bygget (tegning.inn). Den udelte tegningen står i `tegning.bygg_udelt`. Liste: rapport/deler/liste.md.
+  `husregister_ark.py --tegning <id>` på et slikt hus skriver tegningen på nytt uten delene: kjør deler_inn.py etterpå.
+- `datalag.ligner_fordel`: en lest fasade legges på den kroppen veggen hører til, og deles der to kropper møtes i samme liv.
+- `tak_fra_dom.py`: sammensatte hus måles fløy for fløy mot dagens omriss. Taket bygges om bare når fløyene gjenskaper dagens tak.
+- `floy_dom.py`: en «fløy» som er husets eget møne på tvers av målt akse, slås av.
+- Bilder: `verktoy/deler_bilder.py <før-commit> --hus id … --floy id …`.

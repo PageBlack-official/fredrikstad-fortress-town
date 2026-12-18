@@ -70,7 +70,7 @@ def avgjor(id_, a, VEG, TVING, DOM, INN, U):
         return 'HOLDES', 'Vegars lag (vegar.json / dom / tillegg.vind)', {}
     if id_ in TVING:
         return 'HOLDES', 'MAALT_TVING', {}
-    if a.get('deler') and not (a.get('tegning') or {}).get('deler'):
+    if a.get('deler') and 'deler' not in (a.get('tegning') or {}):
         return 'HOLDES', 'deler[] i arket er ikke ført inn i tegningen', {}
     leste = [F for F in a.get('fasader') or [] if not datalag._ikke_maalt(F) and F.get('venstre')]
     if not leste:
@@ -79,22 +79,33 @@ def avgjor(id_, a, VEG, TVING, DOM, INN, U):
         return 'HOLDES', 'ingen lest fasade mot gate eller plass', {}
     x = json.loads(json.dumps(T))
     datalag.legg_paa_tillegg(x, a); datalag.legg_paa_utfylling(x, U.get(id_))
-    ok, feil = datalag.ligner_fasader(x, a)
+    # sammensatt hus (fredag-2): hver fasade på kroppen veggen hører til, hovedkroppen eller en del
+    D = json.loads(json.dumps(a['tegning'].get('deler') or []))
+    UD = datalag.utfylling_deler(T, D, U.get(id_))
+    for y in D:
+        y['vind'] = list(y.get('vind') or []) + (UD.get(y['id']) or [])
+    LA = datalag.ligner_fordel(x, D, a)
+    K = [(k, LA[k['id']]) for k in [x] + D if k is x or LA[k['id']]['fasader']]
+    ok, feil = [], []
+    for k, ak in K:
+        o, f = datalag.ligner_fasader(k, ak); ok += o; feil += f
     if feil:
         return 'HOLDES', f"lest fasade uten vegg i kartet ({feil[0][0]})", {}
     for r in ok:
         if r['avvik'] > GRENSE_M or r['avvik'] > GRENSE_P * r['L_ark']:
             return 'HOLDES', (f"veggavvik over grensa: «{r['F'].get('navn')}» arket {r['L_ark']} m, kartet {r['L_kart']} m "
                               f"(avvik {r['avvik']} m)"), {}
-    for0 = tell(x.get('vind'), x.get('trapper'))
-    y = datalag.legg_paa_ligner(json.loads(json.dumps(x)), a)
+    def samle(hus, felt):
+        return [w for k in hus for w in (k.get(felt) or [])]
+    for0 = tell(samle([x] + D, 'vind'), samle([x] + D, 'trapper'))
+    y = [datalag.legg_paa_ligner(json.loads(json.dumps(k)), ak) for k, ak in K] + [k for k in D if not LA[k['id']]['fasader']]
     # kontrollen retter elementet, ikke huset (fredag-1): loggen viser hva som er flyttet, senket og tatt ut
-    logg = datalag.ligner_logg(x, a)
-    if logg and not datalag.ligner_elementer(x, a)[0]:
+    logg = [q for k, ak in K for q in datalag.ligner_logg(k, ak)]
+    if logg and not any(datalag.ligner_elementer(k, ak)[0] for k, ak in K):
         return 'HOLDES', f"alle leste åpninger måtte tas ut ({logg[0][2]})", {}
-    if any(map(datalag.er_inngang, x.get('vind') or [])) and not any(map(datalag.er_inngang, y['vind'])):
+    if any(map(datalag.er_inngang, samle([x] + D, 'vind'))) and not any(map(datalag.er_inngang, samle(y, 'vind'))):
         return 'HOLDES', 'huset ville mistet den eneste døra', {}
-    etter = tell(y['vind'], y['trapper'])
+    etter = tell(samle(y, 'vind'), samle(y, 'trapper'))
     return 'TEGNES', f"{len(ok)} leste vegger, største avvik {max(r['avvik'] for r in ok)} m", dict(
         vegger=len(ok), foer=for0, etter=etter, maks_avvik=max(r['avvik'] for r in ok), logg=logg)
 

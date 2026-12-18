@@ -1,6 +1,6 @@
 # Tverrfløyer fra høydemodellen (fløy gjennom taket)
 
-Skrevet av verktoy/floy_dom.py. 45 fløyer funnet på 36 hus; 20 klare er slått på, 25 står som forslag.
+Skrevet av verktoy/floy_dom.py. 45 fløyer funnet på 36 hus; 16 klare er slått på, 29 står som forslag.
 
 | id | navn | vegg | s (m fra midten) | b | takfot | spiss | over hovedtaket | sikkerhet | grunn |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,18 +22,18 @@ Skrevet av verktoy/floy_dom.py. 45 fløyer funnet på 36 hus; 20 klare er slått
 | bnr-193868061 | Artillerigården | venstre | 0.05 | 2.5 | 8.6 | 11.6 | 1.8 | forslag | hus med navn (landemerke): forslag, fløyen er ikke over 4 m bred og 1,5 m over taket |
 | bnr-193868061 | Artillerigården | venstre | 22.05 | 2.5 | 8.2 | 11.2 | 1.5 | forslag | hus med navn (landemerke): forslag, fløyen er ikke over 4 m bred og 1,5 m over taket |
 | bnr-193868355 | Det gamle raadhus | hoyre | -5.65 | 4.5 | 9.2 | 10.5 | 1.8 | forslag | godkjent husark (fløyer legges i arket) |
-| bnr-193870228 |  | hoyre | 2.85 | 3.5 | 8.8 | 9.9 | 1.6 | forslag | godkjent husark (fløyer legges i arket) |
+| bnr-193870228 |  | hoyre | 2.85 | 3.5 | 8.8 | 9.9 | 1.6 | forslag | godkjent husark (fløyer legges i arket); husets eget møne på tvers av målt akse, ikke en fløy |
 | bnr-193870236 |  | hoyre | 0.4 | 4.0 | 8.0 | 9.4 | 1.4 | forslag | godkjent husark (fløyer legges i arket) |
 | bnr-193870252 |  | venstre | -0.6 | 8.5 | 6.2 | 8.5 | 1.9 | forslag | bredde 8.5 m |
 | bnr-193870317 | Det grundmurede provianthus | hoyre | 1.4 | 29.0 | 8.3 | 15.0 | 2.4 | forslag | bredde 29.0 m; godkjent husark (fløyer legges i arket) |
-| bnr-193971989 |  | venstre | -3.05 | 2.0 | 7.6 | 8.7 | 1.8 | forslag | bredde 2.0 m; spiss 8.7 over møne + 1,0 (7.1) |
-| bnr-193972276 |  | hoyre | 1.3 | 5.0 | 9.3 | 11.2 | 1.7 | klar |  |
+| bnr-193971989 |  | venstre | -3.05 | 2.0 | 7.6 | 8.7 | 1.8 | forslag | bredde 2.0 m; spiss 8.7 over møne + 1,0 (7.1); husets eget møne på tvers av målt akse, ikke en fløy |
+| bnr-193972276 |  | hoyre | 1.3 | 5.0 | 9.3 | 11.2 | 1.7 | forslag | husets eget møne på tvers av målt akse, ikke en fløy |
 | bnr-193987494 |  | hoyre | 0.1 | 4.0 | 5.0 | 8.4 | 1.5 | klar |  |
 | bnr-193987680 |  | venstre | 0.55 | 4.5 | 10.3 | 11.8 | 2.2 | klar |  |
-| bnr-24218023 |  | venstre | -2.8 | 5.5 | 8.9 | 9.9 | 1.7 | klar |  |
-| bnr-24218023 |  | hoyre | -3.8 | 5.5 | 7.7 | 9.9 | 1.9 | klar |  |
-| bnr-6242812 |  | venstre | -3.4 | 5.0 | 9.1 | 10.4 | 1.7 | klar |  |
-| bnr-6247822 |  | venstre | -5.3 | 2.0 | 8.8 | 9.9 | 1.5 | forslag | bredde 2.0 m |
+| bnr-24218023 |  | venstre | -2.8 | 5.5 | 8.9 | 9.9 | 1.7 | forslag | husets eget møne på tvers av målt akse, ikke en fløy |
+| bnr-24218023 |  | hoyre | -3.8 | 5.5 | 7.7 | 9.9 | 1.9 | forslag | husets eget møne på tvers av målt akse, ikke en fløy |
+| bnr-6242812 |  | venstre | -3.4 | 5.0 | 9.1 | 10.4 | 1.7 | forslag | huset er delt i egne kropper (deler[]); husets eget møne på tvers av målt akse, ikke en fløy; takform knekk |
+| bnr-6247822 |  | venstre | -5.3 | 2.0 | 8.8 | 9.9 | 1.5 | forslag | bredde 2.0 m; huset er delt i egne kropper (deler[]) |
 | bnr-6276040 |  | hoyre | -2.9 | 5.0 | 5.4 | 7.0 | 1.8 | klar |  |
 | bnr-6276369 |  | venstre | 1.0 | 4.0 | 7.1 | 10.4 | 2.4 | klar |  |
 | bnr-6276369 |  | hoyre | 1.0 | 4.0 | 8.3 | 10.3 | 2.4 | klar |  |

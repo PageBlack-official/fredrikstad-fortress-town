@@ -7,6 +7,9 @@ langs veggen der
   - taket 1,5–2,5 m inn står minst 1,0 m over hovedtakets flate (tverrmønet), og
   - høyden ved vegglivet (0,5–1,0 m inn) er minst takfot + 1,0 (fløyen når helt ut til langveggen: «fløy gjennom taket»),
   - minst 2,0 m bred, og ikke nærmere enn 1,0 m fra endene.
+Ikke en tverrfløy, men husets eget møne (fredag-2, sett på nært hold): toppen går gjennom hele dybden (laveste topp ≤ 0,35 av møne −
+takfot under mønet), og utenfor strekningen finnes ikke noe hovedmøne på langs (midten ≤ 0,15 over vegglivet og ≥ 0,9 under mønet).
+Da er «fløyen» gavlen til et hus der mønet går på tvers av målt akse: av, med grunn.
 Det som ikke når veggen er ark, og står ikke her. spiss = p90 av høyden over strekningen, fløyens takfot = p25 av høyden ved
 vegglivet i strekningens ytterste 0,5 m.
 Klar (slås på i kartet: frontispis med gjennom, datalag.legg_paa_tak_dom): bredde 2,5–8 m, spiss ≤ møne + 1,0, under 10 % under
@@ -71,6 +74,21 @@ def finn(m, HO):
     return ut
 
 
+def eget_mone(m, f, HO):
+    """True når strekningen er husets egen mønegavl, ikke en tverrfløy (se over)."""
+    E0, E1 = np.array(m['ende_xy'], float); L, B = m['L'], m['B']; H = m['mone'] - m['takfot']
+    u = (E1 - E0) / np.linalg.norm(E1 - E0); w = np.array([-u[1], u[0]]); c = (E0 + E1) / 2
+    s = np.arange(-L / 2 + 0.75, L / 2 - 0.5, STEG); t = np.arange(-B / 2 + 0.75, B / 2 - 0.5, STEG)
+    S, T = np.meshgrid(s, t, indexing='ij')
+    Z = HO.z(*np.moveaxis(HO.utm(np.stack([c[0] + u[0] * S + w[0] * T, c[1] + u[1] * S + w[1] * T], -1)), -1, 0))
+    inne = np.abs(s - f['s']) <= f['b'] / 2; ute = np.abs(s - f['s']) > f['b'] / 2 + 1
+    if inne.sum() < 3 or ute.sum() < 3 or H <= 0:
+        return False
+    gjennom = m['mone'] - min(float(np.nanmax(Z[inne][:, k])) for k in range(len(t)))
+    midt = float(np.nanmedian(Z[ute][:, np.abs(t) < 1.0])); kant = float(np.nanmedian(Z[ute][:, np.abs(t) > B / 2 - 1.3]))
+    return gjennom <= 0.35 * H and midt - kant <= 0.15 * H and m['mone'] - midt >= 0.9 * H
+
+
 def main(tort=False):
     TD = json.load(open(os.path.join(ROT, 'kilder', 'husregister', 'tak_dom.json'), encoding='utf8'))['hus']
     HO = tak_dom.Hoyde()
@@ -100,6 +118,10 @@ def main(tort=False):
                 grunner.append('Vegars lag')
             if id_ in god:
                 grunner.append('godkjent husark (fløyer legges i arket)')
+            if (x.get('geometri_dom') or {}).get('av') == 'verktoy/deler_inn.py':
+                grunner.append('huset er delt i egne kropper (deler[])')
+            if eget_mone(m, f, HO):
+                grunner.append('husets eget møne på tvers av målt akse, ikke en fløy')
             if x.get('navn') and not (f['b'] > 4.0 and f['over_tak'] > 1.5):
                 grunner.append('hus med navn (landemerke): forslag, fløyen er ikke over 4 m bred og 1,5 m over taket')
             if any(fr.get('gjennom') for fr in x.get('frontispiser') or []):

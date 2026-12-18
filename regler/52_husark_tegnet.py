@@ -182,7 +182,7 @@ for x in reg:
     if x['id'] in datalag.ligner():
         _a = datalag.husark_alle()[x['id']]
         _t = datalag.legg_paa_utfylling(datalag.legg_paa_tillegg(json.loads(json.dumps(_a['tegning']['bygg'])), _a), UTF.get(x['id']))
-        fra_utf |= {json.dumps(v) for v in datalag.ligner_elementer(_t, _a)[0]}
+        fra_utf |= {json.dumps(v) for v in datalag.ligner_elementer(_t, datalag.ligner_fordel(_t, _a['tegning'].get('deler'), _a)[x['id']])[0]}
     for v in x.get('vind') or []:
         if json.dumps(v) in fra_tillegg or json.dumps(v) in fra_utf:
             continue
@@ -208,21 +208,35 @@ for x in reg:
     forvent = datalag.legg_paa_utfylling(datalag.legg_paa_tillegg(json.loads(json.dumps(T['bygg'])), ALLE_ARK.get(x['id']) or {}), UTF.get(x['id']))
     # LIGNER (ligner-16122026, regel A6): de leste fasadene i arket legges på tegningen (datalag.legg_paa_ligner). Hvert lest
     # element (vindu, dør, port, trapp) skal stå i kartet; ellers rødt
+    UD = datalag.utfylling_deler(T['bygg'], T.get('deler'), UTF.get(x['id']))     # PAG-1976: utfyllingen på delenes vegger
+    DL = json.loads(json.dumps(T.get('deler') or []))
+    for y in DL:
+        if UD.get(y['id']):
+            y['vind'] = list(y.get('vind') or []) + UD[y['id']]
     if x['id'] in LIG:
         # rettingene per element (fredag-1): hvert lest element er tegnet, eller står i loggen som tatt ut med grunn
-        rv, rt, _, _ = datalag.ligner_raa(forvent, ALLE_ARK[x['id']])
-        lv, lt, _, _ = datalag.ligner_elementer(forvent, ALLE_ARK[x['id']])
-        tatt = [g for _, hva, g in datalag.ligner_logg(forvent, ALLE_ARK[x['id']]) if hva == 'tatt ut']
-        forvent = datalag.legg_paa_ligner(forvent, ALLE_ARK[x['id']])
-        if len(rv) + len(rt) != len(lv) + len(lt) + len(tatt) or not all(tatt):
-            ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: ligner, {len(rv) + len(rt)} leste elementer, men {len(lv) + len(lt)} "
-                                      f"tegnet og {len(tatt)} tatt ut med grunn"); continue
-        n_lig_ut += len(tatt)
-        her = {json.dumps(w) for w in x.get('vind') or []}
-        mangler_l = sum(1 for w in lv if json.dumps(w) not in her) + sum(1 for t in lt if t not in (x.get('trapper') or []))
-        if mangler_l:
-            ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: ligner, {mangler_l} leste elementer er ikke tegnet"); continue
-        n_lig += 1; n_lig_el += len(lv) + len(lt)
+        # sammensatt hus (fredag-2): fasaden står på kroppen veggen hører til, så tellingen går over hovedkroppen og delene
+        LA = datalag.ligner_fordel(forvent, T.get('deler'), ALLE_ARK[x['id']])
+        feil_l = None
+        for k, (kropp, kart) in enumerate([(forvent, x)] + [(y, B.get(y['id']) or {}) for y in DL]):
+            ak = LA[kropp['id']]
+            if k and not ak['fasader']:
+                continue
+            rv, rt, _, _ = datalag.ligner_raa(kropp, ak)
+            lv, lt, _, _ = datalag.ligner_elementer(kropp, ak)
+            tatt = [g for _, hva, g in datalag.ligner_logg(kropp, ak) if hva == 'tatt ut']
+            datalag.legg_paa_ligner(kropp, ak)
+            if len(rv) + len(rt) != len(lv) + len(lt) + len(tatt) or not all(tatt):
+                feil_l = f"{len(rv) + len(rt)} leste elementer på {kropp['id']}, men {len(lv) + len(lt)} tegnet og {len(tatt)} tatt ut med grunn"; break
+            n_lig_ut += len(tatt)
+            her = {json.dumps(w) for w in kart.get('vind') or []}
+            mangler_l = sum(1 for w in lv if json.dumps(w) not in her) + sum(1 for t in lt if t not in (kart.get('trapper') or []))
+            if mangler_l:
+                feil_l = f"{mangler_l} leste elementer er ikke tegnet på {kropp['id']}"; break
+            n_lig_el += len(lv) + len(lt)
+        if feil_l:
+            ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: ligner, {feil_l}"); continue
+        n_lig += 1
     # takaksen (PAG-1950): kartet legger taket i tegningen om til hovedfasaden (datalag.alle -> takakse.rett_alle, b79d03e). Det
     # forventede taket går gjennom samme steg, så regelen ser bare avvik fra arket, ikke takaksen. takakse-koden er urørt.
     forvent = takakse.rett_alle({'bygg': [forvent]})['bygg'][0]
@@ -230,11 +244,7 @@ for x in reg:
         ok = False; linjer.append(f"FEIL {x['id']} {x.get('navn') or ''}: kartet tegner noe annet enn arket"); continue
     # delene i tegningen (PAG-1970, omriss_dom skrevet inn i arket): hver del tegnes nøyaktig som tegningen, gjennom samme takakse
     galt_del = []
-    UD = datalag.utfylling_deler(T['bygg'], T.get('deler'), UTF.get(x['id']))     # PAG-1976: utfyllingen på delenes vegger
-    for y in T.get('deler') or []:
-        y = json.loads(json.dumps(y))
-        if UD.get(y['id']):
-            y['vind'] = list(y.get('vind') or []) + UD[y['id']]
+    for y in DL:
         fy = takakse.rett_alle({'bygg': [y]})['bygg'][0]
         if json.dumps(fy, sort_keys=True) != json.dumps(B.get(y['id']), sort_keys=True):
             galt_del.append(y['id'])

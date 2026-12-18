@@ -209,6 +209,54 @@ def tak_dom_ender_bygg(x, R):
     return True
 
 
+def tak_floyer_spek(x, floyer, felt='form'):
+    """Takspeken (verktoy/tak_enkel.py) for et sammensatt hus: hver fløy med mønet langs den målte aksen og formen per ende
+    (floyer = [{u0, u1, v0, v1 som nøkkel (kropp-nummer), ender: [{xy, form, tegnet, fri, inn}]}], fredag-2). Kroppene er
+    tak_enkel.kropper(maks=3), de samme verktoy/tak_dom.py målte."""
+    import sys
+    if os.path.join(ROT, 'verktoy') not in sys.path:
+        sys.path.insert(0, os.path.join(ROT, 'verktoy'))
+    import numpy as np
+    import tak_enkel as TE
+    from shapely.geometry import Polygon
+    P = Polygon(x['p']).buffer(0)
+    th, K = TE.kropper(P, None, maks=3)
+    for R in floyer:
+        k = K[R['kropp']]
+        a, b = TE.til_lokal(np.array([R['ender'][0]['xy'], R['ender'][1]['xy']], float), th)
+        k['langs'] = bool(abs(b[0] - a[0]) >= abs(b[1] - a[1]))
+        si = 0 if k['langs'] else 1
+        snu = a[si] > b[si]
+        E = R['ender'][::-1] if snu else R['ender']
+        s0, s1, q0, q1 = (k['u0'], k['u1'], k['v0'], k['v1']) if k['langs'] else (k['v0'], k['v1'], k['u0'], k['u1'])
+        hm = (q1 - q0) / 2
+        k['ender'] = tuple('fri' if e['fri'] else 'inne' for e in E)
+        ef = tuple({'gavl': 'sal'}.get(e[felt], e[felt]) if e['fri'] else 'sal' for e in E)
+        k['form'] = 'sal' if ef == ('sal', 'sal') else ('halvvalm' if 'halvvalm' in ef else 'valm')
+        if k['form'] != 'sal':
+            k['ende_former'] = ef
+            halv = [max(0.0, min(1.0 - float(e.get('inn', HALVVALM_INN)) / hm, 0.98)) for e, f in zip(E, ef) if f == 'halvvalm']
+            if halv:
+                k['halv'] = sum(halv) / len(halv)
+    return P, dict(th=th, kropper=K)
+
+
+def tak_floyer_bygg(x, R):
+    """Legger taket på et sammensatt hus etter de målte endene per fløy. Mønehøyden (th, det høyeste punktet) står."""
+    import tak_enkel as TE
+    gammel = max(q[2] for f in x['tak2'] for q in f)
+    P, spek = tak_floyer_spek(x, R['floyer'])
+    tak2, gavl2 = TE.tak_hus(P, spek)
+    sk = gammel / (max((q[2] for f in tak2 for q in f), default=0) or 1.0)
+    x['tak2'] = [[[q[0], q[1], round(q[2] * sk, 3)] + list(q[3:]) for q in f] for f in tak2]
+    x['gavl2'] = [[[q[0], q[1], round(q[2] * sk, 3)] + list(q[3:]) for q in g] for g in gavl2]
+    x['takform'] = R['takform']
+    x.pop('takakse', None)
+    for felt in ('piper', 'arker'):
+        if x.get(felt):
+            x[felt] = [[q[0], q[1], round(x['h'] + (tak_t(x, q[0], q[1]) or 0) * x['th'], 2)] + list(q[3:]) for q in x[felt]]
+
+
 FLOY_DOM_FIL = os.path.join(ROT, 'kilder', 'husregister', 'floy_dom.json')
 
 
@@ -257,7 +305,7 @@ def legg_paa_tak_dom(data):
         H = (json.load(open(TAK_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
         for id_, R in H.items():
             if id_ in ind and not data['bygg'][ind[id_]].get('skjul'):
-                tak_dom_ender_bygg(data['bygg'][ind[id_]], R)
+                (tak_floyer_bygg if R.get('floyer') else tak_dom_ender_bygg)(data['bygg'][ind[id_]], R)
     if os.path.exists(FLOY_DOM_FIL) and os.environ.get('FLOY_DOM', '1') != '0':
         H = (json.load(open(FLOY_DOM_FIL, encoding='utf8')) or {}).get('hus') or {}
         for id_, R in H.items():
@@ -393,14 +441,17 @@ def bygg_fra_arkene(data):
         data['bygg'][ind[id_]] = json.loads(json.dumps(T['bygg']))
         legg_paa_tillegg(data['bygg'][ind[id_]], alle_ark.get(id_) or {})
         legg_paa_utfylling(data['bygg'][ind[id_]], U.get(id_))
+        LA = ligner_fordel(data['bygg'][ind[id_]], T.get('deler'), alle_ark[id_]) if id_ in LIG else {}
         if id_ in LIG:
-            legg_paa_ligner(data['bygg'][ind[id_]], alle_ark[id_])
+            legg_paa_ligner(data['bygg'][ind[id_]], LA[id_])
         # delene i tegningen (PAG-1970, omriss_dom fra DOM/DTM skrevet inn med husregister_ark.py --tegning): egne bygg «<id>~<n>»
         UD = utfylling_deler(T['bygg'], T.get('deler'), U.get(id_))     # PAG-1976: utfyllingen følger veggen inn i delen
         for y in T.get('deler') or []:
             y = json.loads(json.dumps(y))
             if UD.get(y['id']):
                 y['vind'] = list(y.get('vind') or []) + UD[y['id']]
+            if (LA.get(y['id']) or {}).get('fasader'):
+                legg_paa_ligner(y, LA[y['id']])
             data['bygg'].append(y)
     if mangler:
         raise SystemExit(f"{len(mangler)} hus i registeret har ingen tegning i arket ({', '.join(mangler[:6])}"
@@ -597,13 +648,18 @@ def _flytt_F(F, dx, dy):
 def ligner_fasader(xb, a):
     """Arkets leste fasader lagt på kartets vegger: [{F (arkets), M (fasaden på kartets vegg), s (skala), L_ark, L_kart, avvik}]
     og [(fasadenavn, grunn)] for fasader uten vegg. xb = bygget slik tegningen gir det (omriss etter geometri_dom)."""
-    dx, dy = ((xb.get('geometri_dom') or {}).get('flytt') or (0.0, 0.0))
+    G = xb.get('geometri_dom')
+    dx, dy = (G.get('flytt') if isinstance(G, dict) else None) or (0.0, 0.0)
     V = _vegger(xb.get('p') or [])
     ok, feil = [], []
     for F0 in a.get('fasader') or []:
         if _ikke_maalt(F0) or not F0.get('venstre') or not F0.get('hoyre'):
             continue
         F = _flytt_F(F0, dx, dy)
+        if F0.get('_paa'):                  # fasaden er alt lagt på sin vegg (ligner_fordel)
+            avvik, L_ark, L_kart = F0['_paa']
+            ok.append(dict(F=F0, M=F, s=1.0, L_ark=L_ark, L_kart=L_kart, avvik=avvik))
+            continue
         (ax, ay), (ex, ey), (nx, ny), L = _fasade_ramme(F)
         mx, my = ax + ex * L / 2, ay + ey * L / 2
         best = None
@@ -634,6 +690,88 @@ def ligner_fasader(xb, a):
         M['elementer'] = [dict(e, u=round(e['u'] * s, 3)) if 'u' in e else e for e in F0.get('elementer') or []]
         ok.append(dict(F=F0, M=M, s=s, L_ark=round(L, 2), L_kart=round(Lw, 2), avvik=round(abs(Lw - L), 2)))
     return ok, feil
+
+
+# ---- sammensatte hus (fredag-2, 18.12): fasaden står på den kroppen veggen hører til ----
+# Et hus med deler i tegningen er flere bygg (hovedkroppen og «<id>~<n>»). En lest fasade kan stå på en del, eller gå over flere
+# kropper i samme liv. Den deles da der kroppene møtes, og hvert element følger veggen det står på.
+def _frie_vegger(xb, andre):
+    """Veggene i xb som ikke står inne i en annen kropp i huset: [(A, B, n)], n = normalen ut."""
+    from shapely.geometry import LineString, Point, Polygon
+    from shapely.ops import unary_union
+    P = Polygon(xb['p']).buffer(0); O = unary_union([Polygon(y['p']).buffer(0.02) for y in andre]) if andre else Polygon()
+    ut = []
+    for A, B in _vegger(xb.get('p') or []):
+        L = math.hypot(B[0] - A[0], B[1] - A[1])
+        if L < 0.5:
+            continue
+        n = ((B[1] - A[1]) / L, -(B[0] - A[0]) / L)
+        if P.contains(Point((A[0] + B[0]) / 2 + n[0] * 0.1, (A[1] + B[1]) / 2 + n[1] * 0.1)):
+            n = (-n[0], -n[1])
+        S = LineString([(q[0] + n[0] * 0.15, q[1] + n[1] * 0.15) for q in (A, B)]).difference(O)
+        for s in getattr(S, 'geoms', [S]):
+            if s.length >= 0.5:
+                a, b = s.coords[0], s.coords[-1]
+                ut.append(((a[0] - n[0] * 0.15, a[1] - n[1] * 0.15), (b[0] - n[0] * 0.15, b[1] - n[1] * 0.15), n))
+    return ut
+
+
+def ligner_fordel(x, deler, a):
+    """{bygg-id: arket med fasadene som hører til den kroppen}. Uten deler: arket som det er. En fasade blir på hovedkroppen når
+    veggen der passer like godt (avstand + lengdeavvik) som veggene på delene."""
+    if not deler:
+        return {x['id']: a}
+    G = x.get('geometri_dom'); dx, dy = (G.get('flytt') if isinstance(G, dict) else None) or (0.0, 0.0)
+    kropper = [x] + list(deler)
+    V = [(k['id'], A, B, n) for k in kropper for A, B, n in _frie_vegger(k, [y for y in kropper if y is not k])]
+    ut = {k['id']: [] for k in kropper}
+    for F0 in a.get('fasader') or []:
+        if _ikke_maalt(F0) or not F0.get('venstre') or not F0.get('hoyre'):
+            ut[x['id']].append(F0); continue
+        F = _flytt_F(F0, dx, dy)
+        (ax, ay), (ex, ey), (nx, ny), L = _fasade_ramme(F)
+        u_ = lambda q: (q[0] - ax) * ex + (q[1] - ay) * ey
+        kand = []
+        for id_, A, B, n in V:
+            if math.degrees(math.acos(max(-1.0, min(1.0, n[0] * nx + n[1] * ny)))) > LIGNER_VINKEL:
+                continue
+            A, B = sorted((A, B), key=u_); u0, u1 = u_(A), u_(B)
+            d = abs(((A[0] + B[0]) / 2 - ax) * nx + ((A[1] + B[1]) / 2 - ay) * ny)
+            if d <= LIGNER_AVSTAND and min(u1, L) - max(u0, 0.0) >= 0.5 * min(u1 - u0, L):
+                kand.append((d, u0, u1, id_, A, B))
+        valgt = []
+        for k in sorted(kand, key=lambda k: k[0] - 0.01 * (k[2] - k[1])):
+            if all(min(k[2], v[2]) - max(k[1], v[1]) <= 0.3 for v in valgt):
+                valgt.append(k)
+        if not valgt:
+            ut[x['id']].append(F0); continue
+        valgt.sort(key=lambda k: k[1])
+        t0, t1 = valgt[0][1], valgt[-1][2]
+        if len(valgt) > 1:        # veggen går videre forbi fasadens ende (et omriss lagt inn på hjørnet): fasaden strekkes ikke
+            t0, t1 = (0.0 if t0 < -LIGNER_AVSTAND else t0), (L if t1 > L + LIGNER_AVSTAND else t1)
+        hull = sum(max(0.0, w[1] - v[2]) for v, w in zip(valgt, valgt[1:]))
+        avvik = round(abs(t1 - t0 - L) + hull, 2)
+        gml, _ = ligner_fasader(x, {'fasader': [F0]})
+        if gml:
+            (gx, gy), _, _, _ = _fasade_ramme(gml[0]['M'])
+            if abs((gx - ax) * nx + (gy - ay) * ny) + gml[0]['avvik'] <= valgt[0][0] + avvik + 0.3:
+                ut[x['id']].append(F0); continue
+        s = (t1 - t0) / L
+        for j, (d, u0, u1, id_, A, B) in enumerate(valgt):
+            lo = -1e9 if j == 0 else (valgt[j - 1][2] + u0) / 2
+            hi = 1e9 if j == len(valgt) - 1 else (u1 + valgt[j + 1][1]) / 2
+            sx, sy = (dx, dy) if id_ == x['id'] else (0.0, 0.0)          # ligner_fasader flytter hovedkroppens fasader selv
+            F1 = dict(F0, venstre=[round(A[0] - sx, 3), round(A[1] - sy, 3)], hoyre=[round(B[0] - sx, 3), round(B[1] - sy, 3)],
+                      _paa=[avvik, round(L, 2), round(t1 - t0, 2)])
+            F1['elementer'] = [dict(e, u=round(t0 + e['u'] * s - u0, 3)) for e in F0.get('elementer') or []
+                               if 'u' in e and lo <= t0 + e['u'] * s < hi]
+            if F0.get('lest_u'):
+                l0, l1 = (min(max(t0 + q * s - u0, 0.0), u1 - u0) for q in F0['lest_u'])
+                if l1 - l0 < 0.1:
+                    continue
+                F1['lest_u'] = [round(l0, 3), round(l1, 3)]
+            ut[id_].append(F1)
+    return {i: dict(a, fasader=Fs) for i, Fs in ut.items()}
 
 
 LIGNER_FORMER_UT = ('ark', 'felt', 'rampe', 'markise', 'kafebord')   # geometri og tilbehør: ikke del av ligner
@@ -1928,7 +2066,12 @@ def legg_paa_husark(data, ark=None):
 # følger ikke med: arket eier dem (fasaden fra stripa flyttes inn i dette arket). Som resten av arket: bare når arket er godkjent.
 def husark_inn():
     """{fra-id: id} for omriss som et godkjent ark har lagt inn i seg (deler[].type inn)."""
-    return {d['fra']: id_ for id_, a in husark_ark().items() for d in a.get('deler') or [] if d.get('type') == 'inn' and d.get('fra')}
+    ut = {d['fra']: id_ for id_, a in husark_ark().items() for d in a.get('deler') or [] if d.get('type') == 'inn' and d.get('fra')}
+    # fredag-2: tegningen til et ikke godkjent ark kan også ha lagt inn et omriss (verktoy/deler_inn.py, tegning.inn)
+    for id_, a in husark_alle().items():
+        for f in (a.get('tegning') or {}).get('inn') or []:
+            ut.setdefault(f, id_)
+    return ut
 
 
 def husark_legg_inn(data, ind, x, a, id_):

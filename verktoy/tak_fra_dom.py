@@ -19,6 +19,10 @@ Runde 2 (oppdrag tak-hele-byen-2, dom 18:56/19:04):
   - Regel 1: en ende endres bare når skillet er sikkert (gavl ↔ ikke gavl). Tegnet valm/halvvalm og målt valm/halvvalm røres
     ikke («usikkert skille»).
   - Regel 2: en ende som tegnes valm/halvvalm på et hus med godkjent husark røres ikke («husark lest i foto»).
+Sammensatte hus (fredag-2, 18.12): hver fløy i tak_dom.json (`floyer`) måles for seg med de samme reglene (gavl ↔ ikke gavl, ett
+  tydelig møne per fløy). En ende som møter en annen fløy, er ikke fri og røres ikke; endefallet der teller ikke. Taket legges om
+  bare når fløyene med formene kartet tegner nå, gjenskaper taket kartet har (median avvik ≤ 0,25 m, p90 ≤ 0,8 m). Ellers er
+  kartets tak ikke satt sammen av disse fløyene, og huset står i lista. Det samme gjelder fløyer taket ikke kan leses i.
 
     ~/sot-maskin/py/bin/python verktoy/tak_fra_dom.py [--tørt]
 -> kilder/tak-dom-ender.json og rapport/tak-dom/liste.md (--tørt: bare lista). Idempotent: leser alltid kartet uten laget."""
@@ -32,6 +36,7 @@ import numpy as np  # noqa: E402
 from shapely.geometry import LineString, Point, Polygon  # noqa: E402
 from shapely.strtree import STRtree  # noqa: E402
 import datalag  # noqa: E402
+import tak_dom  # noqa: E402
 
 TD = os.path.join(ROT, 'kilder', 'husregister', 'tak_dom.json')
 UT = datalag.TAK_DOM_FIL
@@ -115,6 +120,88 @@ def mot_nabo(x, xy, langs_retning, B, tre, polys, ider):
     return False
 
 
+def sammensatt(x, m, god, ark, tre, polys, ider, hende):
+    """(R for tak-dom-ender.json eller None, før, etter, merknad) for et hus målt fløy for fløy."""
+    import shapely
+    import tak_enkel as TE
+    if not x.get('tak2'):
+        return None, '', '', 'kartet har ingen takflater'
+    if str(x.get('takform') or '').split(':')[-1].startswith(('pult', 'flatt', 'knekk', 'atrium')) or x.get('_knekk') or \
+            any(q in str(x.get('takform') or '') for q in ('pult', 'flatt', 'knekk')):
+        return None, '', '', f"takformen er {x.get('takform') or 'knekk'} (pult/flatt/knekk)"
+    if any(i.startswith(x['id'] + '~') for i in ider):
+        return None, '', '', 'huset har egne deler, delene har taket fra arket/DOM'
+    P = Polygon(x['p']).buffer(0)
+    th, K = TE.kropper(P, None, maks=3)
+    nr = [j for j, k in enumerate(K) if k['del_'].area >= 20]         # samme utvalg og rekkefølge som tak_dom.maal
+    if len(nr) != len(m['floyer']):
+        return None, '', '', 'fløyene i målingen er ikke de samme som i omrisset'
+    maalt_f = dict(zip(nr, m['floyer']))
+    R, foer, etter, merk = [], [], [], []
+    for n, (j, k) in enumerate(zip(range(len(K)), K), 1):
+        f = maalt_f.get(j) or dict(status='kan ikke måles', grunn='under 20 m²')
+        D = Polygon(TE.fra_lokal(np.array(k['del_'].exterior.coords), th)).buffer(0)
+        if 'ende_xy' not in f:
+            # fløyen kan ikke måles: aksen er den lengste siden, og endene beholder formen kartet tegner
+            merk.append(f"fløy {n} kan ikke måles: {f.get('grunn', '')}")
+            um, vm = (k['u0'] + k['u1']) / 2, (k['v0'] + k['v1']) / 2
+            langs = k['u1'] - k['u0'] >= k['v1'] - k['v0']
+            q = np.array([[k['u0'], vm], [k['u1'], vm]] if langs else [[um, k['v0']], [um, k['v1']]], float)
+            f = dict(f, ende_xy=[list(map(float, v)) for v in TE.fra_lokal(q, th)], B=float(k['v1'] - k['v0'] if langs else k['u1'] - k['u0']),
+                     mone=0.0, takfot=0.0, piksler=0, endefall=None)
+        E0, E1 = np.array(f['ende_xy'], float)
+        lr = (E1 - E0) / (np.linalg.norm(E1 - E0) or 1.0)
+        H = f['mone'] - f['takfot']; ender = []
+        hold = ('kan ikke måles' if f.get('status') != 'målt' else f'under {MIN_PIKSLER} piksler' if f['piksler'] < MIN_PIKSLER
+                else 'over 30 % under trekroner' if (f.get('under_tre') or 0) > MAKS_TRE else f'møne − takfot under {MIN_TAK} m' if H < MIN_TAK
+                else ett_mone(f))
+        xf = dict(x, p=[list(q) for q in D.exterior.coords[:-1]])
+        for e, (xy, inn_r) in enumerate(((E0, lr), (E1, -lr))):
+            ut_ = xy - inn_r * 0.8
+            fri = not P.contains(Point(*ut_))
+            tegnet = tegnet_ende(xf, xy, inn_r, f['B']) if fri else 'gavl'
+            if tegnet is None:
+                return None, '', '', f'fløy {n}: tegnet form kan ikke leses'
+            form = tegnet; fall = (f.get('endefall') or [None, None])[e]
+            navn_ = f'fløy {n} ende {e + 1}'
+            if fri and fall is not None:
+                maalt = form_av(fall)
+                if maalt != tegnet:
+                    if hold:
+                        merk.append(f'{navn_}: {hold}, beholdt'); hende['fløy: ' + hold] += 1
+                    elif fall > 1.0:
+                        merk.append(f'{navn_}: endefall over 1,0, beholdt'); hende['fløy: endefall over 1,0'] += 1
+                    elif 'gavl' not in (tegnet, maalt):
+                        merk.append(f'{navn_}: usikkert skille ({tegnet} / målt {maalt}), beholdt'); hende['regel 1: usikkert skille'] += 1
+                    elif tegnet != 'gavl' and god:
+                        merk.append(f'{navn_}: husark lest i foto ({tegnet}), beholdt'); hende['regel 2: husark lest i foto'] += 1
+                    elif mot_nabo(x, xy, lr, f['B'], tre, polys, ider):
+                        merk.append(f'{navn_} mot nabohus, beholdt'); hende['ende mot nabohus'] += 1
+                    else:
+                        form = maalt; hende[f'fløy: {tegnet} → {maalt}'] += 1
+            E = dict(xy=[round(float(xy[0]), 2), round(float(xy[1]), 2)], form=form, tegnet=tegnet, fri=bool(fri), endefall=fall)
+            if form == 'halvvalm' and form != tegnet:
+                E['inn'] = round(min(max(fall * f['B'] / 2, 1.0), 2.4), 1)
+            ender.append(E)
+        R.append(dict(kropp=j, ender=ender))
+        foer.append('/'.join(E['tegnet'] if E['fri'] else 'inne' for E in ender)); etter.append('/'.join(E['form'] if E['fri'] else 'inne' for E in ender))
+    foer, etter = ' + '.join(foer), ' + '.join(etter)
+    if foer == etter:
+        return None, foer, '', '; '.join(merk) or 'kartet tegner alt de målte endene'
+    # prøven: fløyene med dagens former skal gi dagens tak
+    Pp, spek = datalag.tak_floyer_spek(x, R, 'tegnet')
+    y = dict(x); y['tak2'], y['gavl2'] = TE.tak_hus(Pp, spek)
+    th_ = x.get('th') or 1.0; sk = max(q[2] for f in x['tak2'] for q in f) / (max(q[2] for f in y['tak2'] for q in f) or 1.0)
+    b = P.bounds; gx, gy = np.meshgrid(np.arange(b[0], b[2], 0.7), np.arange(b[1], b[3], 0.7)); inn = shapely.contains_xy(P.buffer(-0.4), gx, gy)
+    d = [abs((datalag.tak_t(x, u, v) or 0) - (datalag.tak_t(y, u, v) or 0) * sk) * th_ for u, v in zip(gx[inn], gy[inn])]
+    if np.median(d) > 0.25 or np.percentile(d, 90) > 0.8:
+        return None, foer, '', (f'målt {etter}, men kartets tak er ikke satt sammen av disse fløyene (avvik median {np.median(d):.1f} m, '
+                                f'p90 {np.percentile(d, 90):.1f} m), ikke bygd om')
+    former = ['+'.join(sorted({E['form'] for E in q['ender'] if E['fri']} or {'gavl'}, key=['gavl', 'halvvalm', 'valm'].index)) for q in R]
+    return dict(floyer=R, takform='vinkel:' + '+'.join('sal' if f == 'gavl' else f.split('+')[-1] for f in former), maalt_form=m['form'],
+                mone=m['mone'], takfot=m['takfot'], kilde='DOM − DTM 1 m per fløy (verktoy/tak_dom.py, tak_dom.json)'), foer, etter, '; '.join(merk)
+
+
 def main(tort=False):
     TDH = json.load(open(TD, encoding='utf8'))['hus']
     A = datalag.alle()
@@ -125,6 +212,7 @@ def main(tort=False):
     dom = set(datalag.dom_hus())
     god = datalag.husark_ark()
     ut, rader, hopp, hende = {}, [], Counter(), Counter()
+    HO = None; krone = [Point(t[0], t[1]).buffer(max(1.0, t[2])) for t in A.get('traer', [])]; KT = STRtree(krone) if krone else None
 
     def navn(id_):
         x = ind.get(id_) or {}
@@ -141,7 +229,17 @@ def main(tort=False):
             g = str(m.get('grunn', ''))
             grunn = ('over 30 % under trekroner' if 'trekroner' in g else 'kan ikke måles: ' + g[:60])
         elif str(m.get('form', '')).startswith('fløyer'):
-            grunn = 'sammensatt (fløyer), ikke tatt i denne runden'
+            # målt på nytt mot dagens omriss: tak_dom.json er eldre enn omrissene som er rettet siden
+            HO = HO or tak_dom.Hoyde()
+            m = tak_dom.maal(x, HO, krone, KT)
+            if not str(m.get('form', '')).startswith('fløyer'):
+                hopp['sammensatt (fløyer), ikke endret'] += 1
+                rader.append((id_, navn(id_), '', '', 'sammensatt i tak_dom.json, men ikke med dagens omriss: ' + str(m.get('grunn') or m.get('form')))); continue
+            R_, f_, e_, g_ = sammensatt(x, m, id_ in god, god.get(id_), tre, polys, ider, hende)
+            if R_:
+                ut[id_] = R_; rader.append((id_, navn(id_), f_, e_, g_)); continue
+            hopp['sammensatt (fløyer), ikke endret'] += 1
+            rader.append((id_, navn(id_), f_, '', 'sammensatt: ' + g_)); continue
         elif (m.get('piksler') or 0) < MIN_PIKSLER:
             grunn = f'under {MIN_PIKSLER} piksler'
         elif (m.get('under_tre') or 0) > MAKS_TRE:
@@ -154,7 +252,7 @@ def main(tort=False):
             grunn = f"takformen er {x.get('takform') or 'knekk'} (pult/flatt/knekk/vinkel)"
         elif ett_mone(m):
             grunn = 'DOM-ruta har ikke ett tydelig møne: ' + ett_mone(m)
-        elif (x.get('geometri_dom') or {}).get('deler'):
+        elif any(i.startswith(id_ + '~') for i in ider) or (x.get('geometri_dom') or {}).get('deler'):
             grunn = 'omrisset er delt i flere takkropper (geometri_dom.deler)'
         elif not x.get('tak2'):
             grunn = 'kartet har ingen takflater'
