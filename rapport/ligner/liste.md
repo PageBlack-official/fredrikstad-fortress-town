@@ -2,8 +2,8 @@
 
 Regel A6 ligner (ligner-16122026). Kilde: kilder/husark-ligner.json. Skript: verktoy/ligner.py.
 
-- TEGNES: 81
-- HOLDES: 38
+- TEGNES: 80
+- HOLDES: 39
   - deler[] i arket er ikke ført inn i tegningen: 12
   - MAALT_TVING: 4
   - lest fasade uten vegg i kartet: 4
@@ -14,8 +14,9 @@ Regel A6 ligner (ligner-16122026). Kilde: kilder/husark-ligner.json. Skript: ver
   - alle leste åpninger måtte tas ut: 2
   - regel 48 mot nabohuset bnr-193868533: 1
   - Vegars lag: 1
+  - ser feil ut fra gata: 1
 
-Sum på TEGNES-husene, før → etter: vinduer 1325 → 1222, dorer 57 → 94, porter 11 → 28, trapper 0 → 39
+Sum på TEGNES-husene, før → etter: vinduer 1312 → 1213, dorer 55 → 94, porter 11 → 26, trapper 0 → 39
 
 ## TEGNES
 
@@ -74,7 +75,6 @@ Sum på TEGNES-husene, før → etter: vinduer 1325 → 1222, dorer 57 → 94, p
 | bnr-16324507 | Cicignongata 9 B | 1 | 0.0 | 0 → 3 | 0 → 0 | 0 → 1 | 0 → 0 |
 | bnr-193868045 | Den gamle spisesal – Artillerigårdens kjøkkenbygning (Smedjegata 88) | 2 | 0.0 | 26 → 23 | 0 → 0 | 0 → 0 | 0 → 0 |
 | bnr-193972314 | Feiergården, uthus/bod mot Smedjegata (SEFRAK: uthus, Smedjegt. 89) | 1 | 0.0 | 0 → 0 | 0 → 0 | 0 → 1 | 0 → 0 |
-| pb-9 | Færgeporten (fredet, Askeladden 116956-52), porten gjennom Nordre redang ved enden av Færgeportgaten | 2 | 0.0 | 13 → 9 | 2 → 0 | 0 → 2 | 0 → 0 |
 | bnr-193972292 | Færgeportgaten 80 (SEFRAK -263, hovedbygning), lys grå stående panel i to etasjer med rødt teglsaltak, hvite sprossevinduer og tofløyet bordport | 1 | 0.0 | 14 → 14 | 2 → 1 | 0 → 1 | 0 → 1 |
 | bnr-13418268 | Garasjerekka i bakgården mellom Ferjestedsveien og Ridehusgata | 1 | 0.0 | 11 → 11 | 2 → 0 | 0 → 2 | 0 → 0 |
 | bnr-193867804 | Kasernegaten 50, toetasjes terrakottarosa panelt hus med hvite utforinger og port (omrisset er slått sammen med Bethanias sidebygning) | 1 | 0.01 | 17 → 13 | 0 → 1 | 1 → 0 | 0 → 0 |
@@ -145,6 +145,7 @@ Sum på TEGNES-husene, før → etter: vinduer 1325 → 1222, dorer 57 → 94, p
 | pb-59 | Voldportgaten 75: langveggen mot SV av det røde hjørnehuset med kobberkledde takarker (stripe skåret av bnr-193867952 i husdeling.json) | identitet uavklart / arket peker på et annet hus |
 | pb-62 | gammelrosa panelhus med uteservering, Smedjegata mot plassen ved Raadhusgaten (stripe 3 × 9,6 m av bnr-193868096) | identitet uavklart / arket peker på et annet hus |
 | pb-63 | Kjørbogården, sørfløya i gården (Kirkegaten/Kasernegaten): hvitpusset fløy i halvannen etasje med saltak og gavl mot S | ingen lest fasade mot gate eller plass |
+| pb-9 | Færgeporten (fredet, Askeladden 116956-52), porten gjennom Nordre redang ved enden av Færgeportgaten | ser feil ut fra gata: den leste porten tegnes over den åpne passasjen (porthuset har egen gjennomgang) |
 
 ## RETTET PER ELEMENT (datalag._ligner_rett)
 
