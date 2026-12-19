@@ -59,3 +59,4 @@ Deler tatt i bruk 19.12 på Rosinggården (bnr-193868282):
 - `form: "trapp"` med `trinn`, `dyp`, `b`, `rekkverk` i arket (fantes): logikken regner ellers terskel/0,17 og ga 11 trinn 3,3 m ut i gata.
 - `takform.skjev_ende = true` (fantes, av som standard): takfoten følger en skjev kortvegg. Uten den får veggen en kile over takfoten. 13 godkjente ark har skjeve valmender og er ikke sett på.
 - `hus.gesims = true` (ny bryter): gesims under takfoten også på pusset murhus (logikken ga den bare til tegl).
+- Takutstikk (19.12 kveld, Vegar: «nå som du vet det bør det være en enkel sak å fikse»): ALLE hus med tak2 får 0,35 m utstikk langs takfoten, i flatens eget fall, med mørk takkant (0,2 m) og vannrett underside i veggens farge (gesimskassa). src/07, `TAK_UT`. Av med `?utstikk=0`. Flate tak får ingen. Ingen data endret (fasit 0). Sett forfra blir bare kassa og kanten synlige, som i fotoet.

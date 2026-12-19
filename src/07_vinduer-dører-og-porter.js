@@ -8,6 +8,7 @@ import { GL_HUS_V, KONTAKT_BREDDE, KONTAKT_Y, U_HUS, biterAv, city, flatGruppe, 
 import { buildings, bygKirke } from './06_kirka-bygget-etter-2017.js';
 import { plenMat } from './04_brostein-i-hele-gamlebyen.js';
 // ---- vinduer, dører og porter: plassering og størrelse fra Vegars kvartaltegninger (etter/42_fasader.py); alt tegnes her ----
+const TAK_UT=(new URLSearchParams(location.search).get('utstikk')==='0') ? 0 : 0.35;   // takutstikk i meter (19.12.2026)
 const VIND_GEO=new THREE.PlaneGeometry(1,1); VIND_GEO.translate(0,0,0);
 // Fargepaletten for dører og karmer (07.11, gatevandringen): husets dor_farge/karm_farge og elementets egen farge (13. plass).
 const PAL=[], PAL_IX={};   // 09.11: var vec3 uPal[64] og mistet farge nr. 65+ (229 distinkte dør/karm/element-farger) -> dørfarger falt til brun standard. Nå flyttekstur: ingen grense, ingen uniform-budsjett (trygt på alle GPU-er).
@@ -630,8 +631,20 @@ DATA.bygg.forEach((b,i)=>{
       const v2=f.map(q=>new THREE.Vector2(q[0],q[1])); const tri=THREE.ShapeUtils.triangulateShape(v2,[]);
       tri.forEach(t=>{ const P=t.map(k=>{const q=f[k]; return new THREE.Vector3(q[0], h+q[2]*SLOPE, -q[1]);}); const nrm=new THREE.Vector3().subVectors(P[1],P[0]).cross(new THREE.Vector3().subVectors(P[2],P[0])); if(nrm.y<0) P.reverse(); P.forEach(v=>pos.push(v.x,v.y,v.z)); });
     });
+    // takutstikk (19.12.2026, Vegar etter Rosinggården-prøven: fra gata sto huset som en kasse med flat topp): hver takflate fortsetter TAK_UT m ut over veggen langs takfoten, i flatens eget fall, med en mørk takkant ytterst. Alle hus med tak2; flate tak får ingen. ?utstikk=0 slår det av
+    const kant=[], und=[];   // und = undersiden av utstikket (gesimskassa): vannrett fra veggen ut til takkanten, så utstikket synes nedenfra gata
+    if(TAK_UT>0) b.tak2.forEach(f=>{ const n=f.length; let tm=0, vm=null; f.forEach(q=>{ if(q[2]>tm){ tm=q[2]; vm=q; } }); if(tm<0.3) return;
+      for(let k=0;k<n;k++){ const a=f[k], c=f[(k+1)%n]; if(a[2]>0.03 || c[2]>0.03) continue; const ex=c[0]-a[0], ey=c[1]-a[1], L=Math.hypot(ex,ey); if(L<0.6) continue;
+        let nx=ey/L, ny=-ex/L; const dm=(vm[0]-a[0])*nx+(vm[1]-a[1])*ny; if(dm>0){ nx=-nx; ny=-ny; } const d=Math.abs(dm); if(d<0.3) continue;
+        const fall=Math.min(0.28, TAK_UT*tm/d*SLOPE), ux=ex/L*TAK_UT, uy=ey/L*TAK_UT;
+        const A=[a[0]-ux,a[1]-uy], C=[c[0]+ux,c[1]+uy], A2=[A[0]+nx*TAK_UT,A[1]+ny*TAK_UT], C2=[C[0]+nx*TAK_UT,C[1]+ny*TAK_UT], z0=h+0.01, z1=h-fall;
+        const Q=[[A[0],z0,-A[1]],[C[0],z0,-C[1]],[C2[0],z1,-C2[1]],[A2[0],z1,-A2[1]]];
+        [[0,1,2],[0,2,3]].forEach(t=>{ const p=Q[t[0]], q=Q[t[1]], r=Q[t[2]]; const opp=((q[2]-p[2])*(r[0]-p[0])-(q[0]-p[0])*(r[2]-p[2]))>=0; (opp ? [p,q,r] : [p,r,q]).forEach(v=>pos.push(v[0],v[1],v[2])); });
+        const K=0.2; kant.push(A2[0],z1,-A2[1], C2[0],z1,-C2[1], C2[0],z1-K,-C2[1],  A2[0],z1,-A2[1], C2[0],z1-K,-C2[1], A2[0],z1-K,-A2[1]);
+        und.push(A[0],z1-K,-A[1], C[0],z1-K,-C[1], C2[0],z1-K,-C2[1],  A[0],z1-K,-A[1], C2[0],z1-K,-C2[1], A2[0],z1-K,-A2[1]); } });
     const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.computeVertexNormals();
-    const rm=new THREE.Mesh(g,mat(roof,dim,b.taks,{ds:true, forv:!!b.tak_forvitret})); rm.castShadow=rm.receiveShadow=true; legg(rm);
+    const rm=new THREE.Mesh(g,mat(roof,dim,b.taks,{ds:true, forv:!!b.tak_forvitret})); rm.castShadow=rm.receiveShadow=true; legg(rm); if(kant.length){ const kg=new THREE.BufferGeometry(); kg.setAttribute('position',new THREE.Float32BufferAttribute(kant,3)); kg.computeVertexNormals(); const km=new THREE.Mesh(kg,mat(Array.from(roof).slice(0,3).map(v=>Math.round(v*0.6)),dim,null,{ds:true})); km.castShadow=true; legg(km); }   // takkanten (vindskia langs takfoten)
+    if(und.length && Array.isArray(wall)){ const ug=new THREE.BufferGeometry(); ug.setAttribute('position',new THREE.Float32BufferAttribute(und,3)); ug.computeVertexNormals(); const um=new THREE.Mesh(ug,mat(wall.slice(0,3).map(v=>Math.round(v*0.74)),dim,null,{ds:true})); legg(um); }   // undersiden i veggens farge, mørkere (skygge)
     if (b.gavl2 && b.gavl2.length){
       const gp=[];
       b.gavl2.forEach(pl=>{ for(let k=0;k<pl.length-1;k++){ const a=pl[k], c=pl[k+1]; const za=h+a[2]*SLOPE, zc=h+c[2]*SLOPE;
