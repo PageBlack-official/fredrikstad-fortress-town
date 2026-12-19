@@ -157,7 +157,8 @@
      ],
      "form": "valm"
     }
-   ]
+   ],
+   "skjev_ende": true
   },
   "piper": [
    {
@@ -180,7 +181,10 @@
      85
     ]
    }
-  ]
+  ],
+  "takform_merknad_skjev": "Kortveggen mot Kirkegata står 9° skjevt på mønet. Uten skjev_ende fikk veggen en kile på 1,15 m over takfoten mot nordhjørnet (sett i kartet 19.12); fotoet v7 viser vannrett gesims langs hele veggen",
+  "gesims": true,
+  "gesims_merknad": "profilert hvit gesims under takfoten på begge gatefasadene (v7, v8)"
  },
  "behold_ulest": true,
  "fasader": [
@@ -309,17 +313,38 @@
     },
     {
      "form": "dor",
-     "type": "tofloyet_overlys",
+     "type": "portal",
+     "u": 13.38,
+     "z": 1.45,
+     "b": 2.8,
+     "h": 3.8,
+     "farge": [
+      226,
+      223,
+      214
+     ],
+     "merknad": "inngangspartiet sett i v8 (mai 2024) 19.12.2026: hvit tofløyet fyllingsdør (1,1 bred) mellom to kannelerte søyler på sokler, bjelkelag og vifteformet overlys i rundbue. Terskel 1,8. Mål fra fotoet med dørbredden 1,1 som målestokk: søylene ±1,0 fra midten, bjelkelaget 2,35–2,8 over terskelen, buens radius 0,7",
+     "antatt": "dørbladet lest som hvitt/lyst grått i sol (arket sa grått 120/125/125)"
+    },
+    {
+     "form": "trapp",
      "u": 13.38,
      "z": 1.8,
-     "b": 1.1,
-     "h": 3.2,
+     "b": 1.5,
+     "dyp": 2.0,
+     "trinn": 8,
      "farge": [
-      120,
-      125,
-      125
+      156,
+      152,
+      146
      ],
-     "merknad": "grå tofløyet dør med rundbuet vifteformet overlys, to hvite søyler/pilastre og gesims, steintrapp med 5–6 trinn; bredden 1,1 og høyden 3,2 til buens topp fra g8a (andel av takfoten)"
+     "rekkverk": [
+      52,
+      54,
+      56
+     ],
+     "merknad": "steintrapp mellom søylesoklene (1,5 bred i v8). Fem trinn synes over biltaket, resten antatt: 8 trinn à 0,22 på 2,0 m. Smijernsrekkverk. Grå granitt i fotoet, ikke sokkelens farge",
+     "antatt": "antall trinn og dybde"
     },
     {
      "form": "vindu",
@@ -429,10 +454,6 @@
   "møne (DOM p90 9,6)"
  ],
  "ikke_uttrykt": [
-  {
-   "hva": "inngangspartiet med overlys og pilastre (søyler, gesims og steintrapp)",
-   "hvorfor": "modellen kan ikke tegne det (ikke feil i arket, Fable mottak 25.11 21:35): døra tegnes som tofløyet med overlys; pilastre, gesims og trapp har ingen form i husarket, og trappa er ikke målt"
-  },
   {
    "hva": "plankeporten og den profilerte murkrona i teglmuren mot Kirkegata",
    "hvorfor": "muren er en del med type mur (deler[]): en flat mur i én farge uten åpninger (PAG-1892)"

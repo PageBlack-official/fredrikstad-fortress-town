@@ -93,7 +93,30 @@ const vindMat=new THREE.ShaderMaterial({
         if(foring>0.5 && bue<1.5) hvit=mix(pf*0.52, pf*0.82*sf, lit);                // brun dørkarm (opt-in som foringen, R3F): karm i elementets egen farge, litt lysere enn bladet
         c=mix(hvit, dorf, smoothstep(0.07,0.07+fw,kant));
         c=mix(c, dorf*0.75, (1.-smoothstep(0.02,0.02+fw,abs(m.x-vSz.x*0.5)))*step(0.07,kant)*0.6);
-        if(spross>18.5 && spross<19.5){   // fyllingsport (PAG-1898, Raadhusgt. 17): ramme, rigler og midtfals i elementets farge; fire fyllinger per fløy i felt_farge (palettplass bue-10) med lys list rundt
+        if(spross>20.5 && spross<21.5){   // portal (19.12.2026, Rosinggården): tofløyet fyllingsdør mellom to kannelerte søyler på sokler, bjelkelag og vifteformet overlys. Grunnmål 2,8 × 3,8 m, skaleres med høyden. Utenfor omrisset tegnes ingenting (veggen synes), og under døra er det åpent for trappa
+          float s=vSz.y/3.8, fq=fw/s, nf=1.-smoothstep(0.05,0.14,fw); vec2 q=vec2(m.x-vSz.x*0.5, m.y)/s; float ax=abs(q.x), rb=length(vec2(q.x,q.y-3.15));
+          if(q.y<0.35 ? (ax<0.74 || ax>1.34) : (q.y<3.15 ? ax>1.40 : rb>0.84)) discard;
+          vec3 lyst=mix(vec3(0.70,0.70,0.70)*KALD, vec3(0.96,0.94,0.90)*sf, lit), strek=mix(lyst, lyst*0.58, nf);
+          c=lyst*0.88;   // nisjen ligger litt inn
+          if(q.y<0.35){ c=mix(lyst, strek, 1.-smoothstep(0.,fq*1.3,min(min(ax-0.74,1.34-ax),0.35-q.y))); }   // soklene under søylene
+          else if(q.y<2.69){
+            float cx=ax-1.0, bred=(q.y>2.55||q.y<0.45) ? 0.27 : 0.22-0.02*(q.y-0.45)/2.1;   // kapitél og base bredere, skaftet smalner svakt
+            if(ax>1.30) c=lyst*0.78;   // skyggen i nisjekanten
+            if(abs(cx)<bred){ float rd=sqrt(max(0.,1.-(cx/bred)*(cx/bred))); c=lyst*(0.80+0.20*rd);   // rund søyle: lysest midt på
+              float kn=abs(fract(cx/0.075)-0.5)*0.075; if(q.y<2.55 && q.y>0.45) c=mix(c, c*0.84, (1.-smoothstep(0.007,0.007+fq,kn))*nf);   // kannelyrene
+              c=mix(c, strek, 1.-smoothstep(0.,fq*1.3,min(bred-abs(cx), min(abs(q.y-2.55),abs(q.y-0.45))))); }
+            else if(ax<0.67 && q.y<2.52){ c=lyst;   // karmen
+              if(ax<0.55 && q.y<2.45){ c=dorf; float py=mod(q.y-0.35,0.525), fk=min(min(ax-0.07,0.48-ax),min(py-0.07,0.455-py));   // to fløyer, fire fyllinger i hver
+                c=mix(c, dorf*0.80, (1.-smoothstep(0.,fq*1.3,abs(fk)))*nf); c=mix(c, dorf*0.55, 1.-smoothstep(0.012,0.012+fq,ax)); }
+              else c=mix(c, strek, 1.-smoothstep(0.,fq*1.3,min(abs(ax-0.55),abs(q.y-2.45)))); }
+          } else if(q.y<3.15){ c=mix(lyst, strek, 1.-smoothstep(0.,fq*1.3,min(min(abs(q.y-2.69),abs(q.y-2.83)),min(abs(q.y-3.03),min(3.15-q.y,1.40-ax))))); }   // bjelkelaget
+          else { c=lyst;   // buen med vifta
+            if(rb<0.69){ float dv=3.14159265/9., fr=fract(atan(q.y-3.15,q.x)/dv), st=min(fr,1.-fr)*dv*rb;
+              float sp=max(1.-smoothstep(0.011,0.011+fq,st), 1.-smoothstep(0.011,0.011+fq,abs(rb-0.15))); if(rb<0.15) sp=1.;
+              sp*=nf; c=mix(glas, lyst, sp); gm=1.-sp; }
+            c=mix(c, strek, 1.-smoothstep(0.,fq*1.3,min(abs(rb-0.69),min(0.84-rb,q.y-3.15)))); }
+          flate=1.;
+        } else if(spross>18.5 && spross<19.5){   // fyllingsport (PAG-1898, Raadhusgt. 17): ramme, rigler og midtfals i elementets farge; fire fyllinger per fløy i felt_farge (palettplass bue-10) med lys list rundt
           int p2=int(bue+0.5)-11; vec3 ff=p2>=0 ? texture2D(uPalTex, vec2((float(p2)+0.5)/uPalN, 0.5)).rgb : vec3(0.42,0.22,0.20);
           vec3 fyl=mix(ff*0.62, ff*sf, lit), list=mix(vec3(0.62,0.62,0.62)*KALD, vec3(0.86,0.86,0.84)*sf, lit);
           float hw=vSz.x*0.5, lx=mod(m.x,hw), st=min(0.13,hw*0.12), rb=0.12, ph=(vSz.y-rb)/4.;

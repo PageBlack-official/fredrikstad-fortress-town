@@ -432,7 +432,7 @@ def gesims_kanter(x, naboer=()):
 
 def logikk_gesims(x, naboer=()):
     """(gesims eller None, grunn) for ett hus."""
-    if not (x.get('vegg_tegl') or x.get('vegg_tegl_lest')):
+    if not (x.get('vegg_tegl') or x.get('vegg_tegl_lest') or x.get('gesims_lest')):   # gesims_lest (19.12): husarket sier hus.gesims = true (pusset murhus med profilert gesims, sett i fotoet)
         return None, None
     if x.get('gesims'):
         return None, 'har gesims fra før'
@@ -1622,7 +1622,7 @@ def husark_element_vektor(F, e):
         if farge and not F.get('listverk_kilde'):
             raise SystemExit(f"husark: fasaden «{F.get('navn')}» har listverk uten listverk_kilde")
     elif e['form'] == 'dor':
-        typ, bue, ant = 1, 0, 9 if e.get('type') == 'tofloyet_overlys' else 1
+        typ, bue, ant = 1, 0, {'tofloyet_overlys': 9, 'portal': 21}.get(e.get('type'), 1)   # portal (19.12): søyler, bjelkelag og vifte; u = midten, z = under soklene, b × h = hele portalen (2,8 × 3,8 i grunnmål)
     elif e['form'] == 'aapning':                     # buet åpning i vegg/sokkel: dør, luke eller port; omramming tegl -> ant 8, ellers 7
         typ, bue, ant = (2 if e.get('type') == 'port' else 1), (1 if e.get('bue') == 'rund' else 0), 8 if e.get('omramming') == 'tegl' else 7
     elif e['form'] == 'port':                        # rett overkant, planker, gangdør i høyre fløy -> ant 9
@@ -2219,6 +2219,8 @@ def legg_paa_husark(data, ark=None):
         x['fasade_kilde'] = 'husark'
         x['vegg_kilde'] = x['tak_kilde'] = x['farge_kilde'] = kilde
         x['vegg_aar'] = x['tak_aar'] = 2024
+        if a['hus'].get('gesims'):
+            x['gesims_lest'] = True          # 19.12: gesims under takfoten sett i fotoet (logikk_gesims tegner den som på teglhus)
         x['husark'] = dict(fil=f'kilder/husark/{id_}.json', godkjent=a['godkjent'].get('av'), dato=a['godkjent'].get('dato'),
                            ikke_uttrykt=[i['hva'] for i in a.get('ikke_uttrykt', [])],
                            felt_kilder=a.get('felt_kilder') or {})

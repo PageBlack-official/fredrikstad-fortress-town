@@ -45,3 +45,17 @@ Passer ikke huset i settet, legges delen til i husbyggeren én gang, med paramet
 
 ## Lærepenge 16.12.2026
 Tre runder og 2 t 45 min på Marketenteriet, utenfor kartet, mot en kopi fra 22.11. Jeg målte i stedet for å tenke, bygde egen modell i stedet for å bruke kartets, og stoppet på valmen i stedet for å bruke symmetrien. Arbeidsmappa hadde ligget i _kastes på LaCie siden 09.12 uten at jeg sjekket.
+
+## SE-LØKKA (19.12.2026, Vegar: «tving deg selv til å se som et menneske ved å sende skjermbilder til deg selv»)
+Tall sier ikke om huset ligner. Øyet gjør det. Hvert hus går gjennom denne løkka, og ingen endring er ferdig før bildet er sett.
+1. SE FØR: `verktoy/se.py <id> foer` (gatefoto | kartet rett forfra, per vegg mot gate) og `verktoy/skraa.py <id> foer` (fire kanter ovenfra). Åpne bildene. Skriv ned det et menneske ser som feil, størst først: tak og takfot, inngang og trapp, rader av vinduer, sokkel, farge.
+2. FINN DELEN: hver feil er enten en del som finnes men ikke er slått på (søk i datalag.py og husarket først), eller en del som mangler (legg den til én gang i husbyggeren, med parametre).
+3. RETT I ARKET: kilder/husark/<id>.json. Ikke koordinater i koden.
+4. BYGG OG SE ETTER: samme to kommandoer med merke `etter`. Sammenlign mot fotoet, ikke mot FØR. Maks to runder; runde tre betyr at en del mangler.
+5. BEVIS: `fasit.py lag` + diff mot hovedlinje = bare dette huset. Så /rask.
+Felle (19.12): kameraet «fra fotoets standpunkt» bommer med flere meter på 5 m hold og viser feil vegg. se.py står derfor midt foran veggen.
+Deler tatt i bruk 19.12 på Rosinggården (bnr-193868282):
+- `dor.type = "portal"` (ny, src/07 ant 21): søyler, bjelkelag, vifteformet overlys, fyllingsdør. u = midten, z = under soklene, b × h = hele portalen (2,8 × 3,8 i grunnmål, skaleres).
+- `form: "trapp"` med `trinn`, `dyp`, `b`, `rekkverk` i arket (fantes): logikken regner ellers terskel/0,17 og ga 11 trinn 3,3 m ut i gata.
+- `takform.skjev_ende = true` (fantes, av som standard): takfoten følger en skjev kortvegg. Uten den får veggen en kile over takfoten. 13 godkjente ark har skjeve valmender og er ikke sett på.
+- `hus.gesims = true` (ny bryter): gesims under takfoten også på pusset murhus (logikken ga den bare til tegl).
