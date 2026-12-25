@@ -1,0 +1,342 @@
+{
+ "kilde": "1e3496f1",
+ "head": "e85ec88c",
+ "versjon": "41",
+ "tid": "2026-12-25 20:34",
+ "maal": "forside",
+ "vinduer": 4289,
+ "kall": 622,
+ "trekanter": 5060365,
+ "nett": 735,
+ "hustabell": {
+  "maksABygg": 549,
+  "husN": 1024,
+  "ok": true
+ },
+ "regler": {
+  "06_bygger_og_laster": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "07_ingen_feil_i_bruk": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "08_lint": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "48_vinduer_ikke_oppaa_hverandre": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "49_innhold_kildefestet": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "57_hustabell_rommer_alle": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "05_kvalitet_bare_kamera": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "10_mobiltrinn_tegner_likt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "11_kamera_glir": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "12_kontaktskygge": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "19_skyggekart_stabilt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "22_flyt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "35_mobil_sluttbilde": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "46_ingen_papirflekk": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "51_nattlys_i_dagvinduer": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "01_bygg_finnes": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "15_flater": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "16_vann": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "18_brygger": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "20_grunnmur_fkb": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "21_register": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "23_parkering": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "24_statue": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "31_overflater": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "32_gater": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "33_gjerder": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "34_traer": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "38_porter_og_murer_fri": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "40_parkering_paa_brostein": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "42_bakkelag": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "45_brostein_paa_brostein": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "50_vei_ikke_paa_brygge": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "53_ingen_bar_bakke": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "54_bruer": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "02_hoyder_maalt": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "avviker": 126,
+    "navnfeil": 0
+   },
+   "fersk": true
+  },
+  "04_vinduer_ikke_i_hjorner": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 64
+   },
+   "fersk": true
+  },
+  "13_deler_staar_paa_topp": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "piper og arker ikke på taket": 28,
+    "tårn ikke på topp": 0
+   },
+   "fersk": true
+  },
+  "17_vinduer_rytme": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "loddrett": 20,
+    "rytme": 12,
+    "felles": 3,
+    "dor": 4,
+    "gesims": 18
+   },
+   "fersk": true
+  },
+  "41_sokkel_skjuler_ikke": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 1
+   },
+   "fersk": true
+  },
+  "43_streetview_kobling": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 22
+   },
+   "fersk": true
+  },
+  "44_ingen_blanke_vegger": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 36
+   },
+   "fersk": true
+  },
+  "52_husark_tegnet": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 279
+   },
+   "fersk": true
+  },
+  "55_tak_parallell": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 41
+   },
+   "fersk": true
+  },
+  "56_vinduer_har_luft": {
+   "gruppe": "tavle",
+   "ok": true,
+   "tall": {
+    "under bakken": 0,
+    "under 0,25 m": 1,
+    "forbi hjørnet": 4
+   },
+   "fersk": true
+  },
+  "14_id": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "37_egne_fasader": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "39_kjeden_stabil": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "47_steder": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  }
+ },
+ "verre": [
+  "forsiden: bnr-16312916: 10 → 9 vinduer (husarket er ikke endret)",
+  "forsiden: bnr-193870317: 41 → 39 vinduer (husarket er ikke endret)",
+  "forsiden: bnr-193972012: 77 → 73 vinduer (husarket er ikke endret)",
+  "forsiden: bnr-300216650: 6 → 5 vinduer (husarket er ikke endret)",
+  "forsiden: bnr-6276520: 19 → 18 vinduer (husarket er ikke endret)"
+ ],
+ "tillatt": "Vegar 25.12.2026 kl. 20:28, på kort: «Ja, flytt når alt er grønt» (fem hus har ett til fire færre vinduer enn forsiden a092dd7e; bildet «Forsiden fem hus»)"
+}
