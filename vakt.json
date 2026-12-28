@@ -1,15 +1,15 @@
 {
- "kilde": "9b27257b",
- "head": "752be848",
+ "kilde": "36599f7e",
+ "head": "e8550933",
  "versjon": "41",
- "tid": "2026-12-26 00:49",
+ "tid": "2026-12-28 11:27",
  "maal": "forside",
- "vinduer": 4284,
- "kall": 622,
- "trekanter": 5057927,
- "nett": 739,
+ "vinduer": 4216,
+ "kall": 637,
+ "trekanter": 5064198,
+ "nett": 765,
  "hustabell": {
-  "maksABygg": 549,
+  "maksABygg": 570,
   "husN": 1024,
   "ok": true
  },
@@ -104,6 +104,12 @@
    "tall": null,
    "fersk": true
   },
+  "58_kirka_en_kilde": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
   "01_bygg_finnes": {
    "gruppe": "grunnlag",
    "ok": true,
@@ -178,7 +184,7 @@
   },
   "38_porter_og_murer_fri": {
    "gruppe": "grunnlag",
-   "ok": true,
+   "ok": false,
    "tall": null,
    "fersk": true
   },
@@ -222,7 +228,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "avviker": 126,
+    "avviker": 18,
     "navnfeil": 0
    },
    "fersk": true
@@ -231,7 +237,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "tall": 64
+    "tall": 2
    },
    "fersk": true
   },
@@ -248,11 +254,11 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "loddrett": 20,
+    "loddrett": 18,
     "rytme": 12,
     "felles": 3,
-    "dor": 4,
-    "gesims": 18
+    "dor": 8,
+    "gesims": 37
    },
    "fersk": true
   },
@@ -268,7 +274,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "tall": 22
+    "tall": 1
    },
    "fersk": true
   },
@@ -276,7 +282,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "tall": 26
+    "tall": 29
    },
    "fersk": true
   },
@@ -284,7 +290,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "tall": 279
+    "tall": 268
    },
    "fersk": true
   },
@@ -292,7 +298,7 @@
    "gruppe": "tavle",
    "ok": false,
    "tall": {
-    "tall": 41
+    "tall": 13
    },
    "fersk": true
   },
@@ -302,7 +308,7 @@
    "tall": {
     "under bakken": 0,
     "under 0,25 m": 1,
-    "forbi hjørnet": 4
+    "forbi hjørnet": 3
    },
    "fersk": true
   },
@@ -331,6 +337,11 @@
    "fersk": true
   }
  },
- "verre": [],
- "tillatt": null
+ "verre": [
+  "17_vinduer_rytme: dor 4 → 8 (tallet har økt)",
+  "17_vinduer_rytme: gesims 18 → 37 (tallet har økt)",
+  "38_porter_og_murer_fri (grunnlag) er rød, og var grønn på det som ligger ute",
+  "44_ingen_blanke_vegger: tall 26 → 29 (tallet har økt)"
+ ],
+ "tillatt": "Vegar 28.12 11:19: legg ut likevel"
 }
