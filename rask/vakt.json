@@ -1,13 +1,13 @@
 {
- "kilde": "af05724b",
- "head": "af05724b",
+ "kilde": "eea7dc3d",
+ "head": "eea7dc3d",
  "versjon": "41",
- "tid": "2026-12-30 18:38",
+ "tid": "2026-12-30 18:51",
  "maal": "rask",
  "vinduer": 4209,
  "kall": 659,
- "trekanter": 5071128,
- "nett": 849,
+ "trekanter": 5080932,
+ "nett": 886,
  "hustabell": {
   "maksABygg": 574,
   "husN": 1024,
@@ -58,7 +58,7 @@
   },
   "10_mobiltrinn_tegner_likt": {
    "gruppe": "merker",
-   "ok": true,
+   "ok": null,
    "tall": null,
    "fersk": false
   },
@@ -70,7 +70,7 @@
   },
   "12_kontaktskygge": {
    "gruppe": "merker",
-   "ok": true,
+   "ok": null,
    "tall": null,
    "fersk": false
   },
@@ -112,19 +112,19 @@
   },
   "01_bygg_finnes": {
    "gruppe": "grunnlag",
-   "ok": false,
+   "ok": true,
    "tall": null,
    "fersk": false
   },
   "15_flater": {
    "gruppe": "grunnlag",
-   "ok": false,
+   "ok": null,
    "tall": null,
    "fersk": false
   },
   "16_vann": {
    "gruppe": "grunnlag",
-   "ok": false,
+   "ok": null,
    "tall": null,
    "fersk": false
   },
@@ -227,19 +227,25 @@
   "02_hoyder_maalt": {
    "gruppe": "tavle",
    "ok": false,
-   "tall": null,
+   "tall": {
+    "avviker": 17,
+    "navnfeil": 0
+   },
    "fersk": false
   },
   "04_vinduer_ikke_i_hjorner": {
    "gruppe": "tavle",
-   "ok": false,
+   "ok": null,
    "tall": null,
    "fersk": false
   },
   "13_deler_staar_paa_topp": {
    "gruppe": "tavle",
-   "ok": false,
-   "tall": null,
+   "ok": true,
+   "tall": {
+    "piper og arker ikke på taket": 0,
+    "tårn ikke på topp": 0
+   },
    "fersk": false
   },
   "17_vinduer_rytme": {
@@ -290,7 +296,7 @@
   },
   "14_id": {
    "gruppe": "orden",
-   "ok": false,
+   "ok": true,
    "tall": null,
    "fersk": false
   },
