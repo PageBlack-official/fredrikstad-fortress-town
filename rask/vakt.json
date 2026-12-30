@@ -1,8 +1,8 @@
 {
- "kilde": "eea7dc3d",
- "head": "eea7dc3d",
+ "kilde": "edf0721a",
+ "head": "edf0721a",
  "versjon": "41",
- "tid": "2026-12-30 18:51",
+ "tid": "2026-12-30 19:00",
  "maal": "rask",
  "vinduer": 4209,
  "kall": 659,
@@ -58,7 +58,7 @@
   },
   "10_mobiltrinn_tegner_likt": {
    "gruppe": "merker",
-   "ok": null,
+   "ok": true,
    "tall": null,
    "fersk": false
   },
@@ -70,7 +70,7 @@
   },
   "12_kontaktskygge": {
    "gruppe": "merker",
-   "ok": null,
+   "ok": true,
    "tall": null,
    "fersk": false
   },
@@ -112,19 +112,19 @@
   },
   "01_bygg_finnes": {
    "gruppe": "grunnlag",
-   "ok": true,
+   "ok": false,
    "tall": null,
    "fersk": false
   },
   "15_flater": {
    "gruppe": "grunnlag",
-   "ok": null,
+   "ok": false,
    "tall": null,
    "fersk": false
   },
   "16_vann": {
    "gruppe": "grunnlag",
-   "ok": null,
+   "ok": false,
    "tall": null,
    "fersk": false
   },
@@ -227,25 +227,19 @@
   "02_hoyder_maalt": {
    "gruppe": "tavle",
    "ok": false,
-   "tall": {
-    "avviker": 17,
-    "navnfeil": 0
-   },
+   "tall": null,
    "fersk": false
   },
   "04_vinduer_ikke_i_hjorner": {
    "gruppe": "tavle",
-   "ok": null,
+   "ok": false,
    "tall": null,
    "fersk": false
   },
   "13_deler_staar_paa_topp": {
    "gruppe": "tavle",
-   "ok": true,
-   "tall": {
-    "piper og arker ikke på taket": 0,
-    "tårn ikke på topp": 0
-   },
+   "ok": false,
+   "tall": null,
    "fersk": false
   },
   "17_vinduer_rytme": {
@@ -296,7 +290,7 @@
   },
   "14_id": {
    "gruppe": "orden",
-   "ok": true,
+   "ok": false,
    "tall": null,
    "fersk": false
   },
