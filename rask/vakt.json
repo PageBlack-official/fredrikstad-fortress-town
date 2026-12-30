@@ -1,8 +1,8 @@
 {
- "kilde": "135016f3",
- "head": "135016f3",
+ "kilde": "af05724b",
+ "head": "af05724b",
  "versjon": "41",
- "tid": "2026-12-30 16:45",
+ "tid": "2026-12-30 18:38",
  "maal": "rask",
  "vinduer": 4209,
  "kall": 659,
@@ -106,7 +106,7 @@
   },
   "58_kirka_en_kilde": {
    "gruppe": "merker",
-   "ok": null,
+   "ok": true,
    "tall": null,
    "fersk": false
   },
@@ -280,8 +280,12 @@
   },
   "56_vinduer_har_luft": {
    "gruppe": "tavle",
-   "ok": null,
-   "tall": null,
+   "ok": true,
+   "tall": {
+    "under bakken": 0,
+    "under 0,25 m": 1,
+    "forbi hjørnet": 3
+   },
    "fersk": false
   },
   "14_id": {
