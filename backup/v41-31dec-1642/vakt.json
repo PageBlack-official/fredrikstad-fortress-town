@@ -1,0 +1,342 @@
+{
+ "kilde": "0802cca6",
+ "head": "8e8c804b",
+ "versjon": "41",
+ "tid": "2026-12-31 14:25",
+ "maal": "forside",
+ "vinduer": 4537,
+ "kall": 666,
+ "trekanter": 5178880,
+ "nett": 1489,
+ "hustabell": {
+  "maksABygg": 623,
+  "husN": 1024,
+  "ok": true
+ },
+ "regler": {
+  "06_bygger_og_laster": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "07_ingen_feil_i_bruk": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "08_lint": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "48_vinduer_ikke_oppaa_hverandre": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "49_innhold_kildefestet": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "57_hustabell_rommer_alle": {
+   "gruppe": "vakt",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "05_kvalitet_bare_kamera": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "10_mobiltrinn_tegner_likt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "11_kamera_glir": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "12_kontaktskygge": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "19_skyggekart_stabilt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "22_flyt": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "35_mobil_sluttbilde": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "46_ingen_papirflekk": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "51_nattlys_i_dagvinduer": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "58_kirka_en_kilde": {
+   "gruppe": "merker",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "01_bygg_finnes": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "15_flater": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "16_vann": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "18_brygger": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "20_grunnmur_fkb": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "21_register": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "23_parkering": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "24_statue": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "31_overflater": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "32_gater": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "33_gjerder": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "34_traer": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "38_porter_og_murer_fri": {
+   "gruppe": "grunnlag",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "40_parkering_paa_brostein": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "42_bakkelag": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "45_brostein_paa_brostein": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "50_vei_ikke_paa_brygge": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "53_ingen_bar_bakke": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "54_bruer": {
+   "gruppe": "grunnlag",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "02_hoyder_maalt": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "avviker": 16,
+    "navnfeil": 0
+   },
+   "fersk": true
+  },
+  "04_vinduer_ikke_i_hjorner": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 2
+   },
+   "fersk": true
+  },
+  "13_deler_staar_paa_topp": {
+   "gruppe": "tavle",
+   "ok": true,
+   "tall": {
+    "piper og arker ikke på taket": 0,
+    "tårn ikke på topp": 0
+   },
+   "fersk": true
+  },
+  "17_vinduer_rytme": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "loddrett": 17,
+    "rytme": 12,
+    "felles": 3,
+    "dor": 8,
+    "gesims": 23
+   },
+   "fersk": true
+  },
+  "41_sokkel_skjuler_ikke": {
+   "gruppe": "tavle",
+   "ok": true,
+   "tall": {
+    "tall": 0
+   },
+   "fersk": true
+  },
+  "43_streetview_kobling": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 1
+   },
+   "fersk": true
+  },
+  "44_ingen_blanke_vegger": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 26
+   },
+   "fersk": true
+  },
+  "52_husark_tegnet": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 264
+   },
+   "fersk": true
+  },
+  "55_tak_parallell": {
+   "gruppe": "tavle",
+   "ok": false,
+   "tall": {
+    "tall": 12
+   },
+   "fersk": true
+  },
+  "56_vinduer_har_luft": {
+   "gruppe": "tavle",
+   "ok": true,
+   "tall": {
+    "under bakken": 0,
+    "under 0,25 m": 1,
+    "forbi hjørnet": 3
+   },
+   "fersk": true
+  },
+  "14_id": {
+   "gruppe": "orden",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  },
+  "37_egne_fasader": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "39_kjeden_stabil": {
+   "gruppe": "orden",
+   "ok": false,
+   "tall": null,
+   "fersk": true
+  },
+  "47_steder": {
+   "gruppe": "orden",
+   "ok": true,
+   "tall": null,
+   "fersk": true
+  }
+ },
+ "verre": [],
+ "tillatt": null
+}
