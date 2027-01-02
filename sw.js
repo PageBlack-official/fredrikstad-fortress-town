@@ -2,8 +2,8 @@
 // (31.12.2026) To feil ga gammelt kart til den som hadde vært her før: navnet fulgte bare dataene (ren kodeendring nådde aldri ut), og addAll
 // hentet gjennom nettleserens 10-minutters buffer og lagret den gamle siden under det nye navnet. Nå følger navnet både siden og dataene,
 // siden hentes forbi alle buffere, dataadressen bærer sin egen sum, og siden selv tas fra nettet først (bufferen brukes uten nett eller etter 4 s).
-const NAVN='gamlebyen-41-dc8b1d0b';
-const DATA='data/by.json?v=d8195163';
+const NAVN='gamlebyen-41-dd6ef815';
+const DATA='data/by.json?v=b29cacaa';
 const FILER=[DATA,
  'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js',
  'https://cdn.jsdelivr.net/npm/maplibre-gl@6.14.0/dist/maplibre-gl.mjs','https://cdn.jsdelivr.net/npm/maplibre-gl@6.14.0/dist/maplibre-gl-shared.mjs','https://cdn.jsdelivr.net/npm/maplibre-gl@6.14.0/dist/maplibre-gl-worker.mjs',
